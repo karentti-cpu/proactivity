@@ -9,7 +9,7 @@ TOOLS2 = {
 'hd.t':      ('מה קשה לי עכשיו?', 'What is hard for me right now?', 'Qu\'est-ce qui est difficile pour moi en ce moment ?', 'Что мне сейчас трудно?', 'ما الصعب عليّ الآن؟'),
 'hd.s':      ('בוחרים, ומקבלים כלים שמתאימים בדיוק לזה.', 'Pick one, and get tools made for exactly that.', 'Choisis, et reçois des outils faits pour ça.',
               'Выбери — и получи инструменты именно для этого.', 'اختر، واحصل على أدوات مناسبة لذلك تماماً.'),
-'hd.procr':  ('😩 אני דוחה', '😩 I keep putting it off', '😩 Je remets à plus tard', '😩 Я откладываю', '😩 أنا أؤجّل'),
+'hd.procr': ('😩 אני דוחה', '😩 I keep putting it off', '😩 Je procrastine', '😩 Я откладываю', '😩 أنا أؤجّل'),
 'hd.time':   ('⏰ אין לי זמן', '⏰ I have no time', '⏰ Je n\'ai pas le temps', '⏰ Нет времени', '⏰ ليس لديّ وقت'),
 'hd.much':   ('🌪️ יש לי יותר מדי', '🌪️ Too much on my plate', '🌪️ J\'ai trop de choses', '🌪️ Слишком много всего', '🌪️ لديّ الكثير جداً'),
 'hd.energy': ('🔋 אין לי כוח', '🔋 No energy', '🔋 Pas d\'énergie', '🔋 Нет сил', '🔋 لا طاقة لديّ'),
@@ -77,7 +77,7 @@ TOOLS2 = {
 'tl2.tiny.small': ('הצעד הראשון, 2 דקות', 'The first step, 2 minutes', 'Le premier pas, 2 minutes', 'Первый шаг, 2 минуты', 'الخطوة الأولى، دقيقتان'),
 
 # ---- the 2-minute rule ----
-'tl2.two.t': ('כלל 2 הדקות', 'The 2-minute rule', 'La règle des 2 minutes', 'Правило двух минут', 'قاعدة الدقيقتين'),
+'tl2.two.t': ('כלל 2 הדקות', 'The 2-minute rule', 'La règle des 2 minutes (David Allen)', 'Правило двух минут', 'قاعدة الدقيقتين'),
 'tl2.two.s': ('מה שלוקח פחות מ־2 דקות, עושים עכשיו', 'If it takes under 2 minutes, do it now', 'Si ça prend moins de 2 minutes, fais-le maintenant', 'Если это меньше двух минут — сделай сейчас', 'ما يستغرق أقل من دقيقتين، افعله الآن'),
 'tl2.two.w': ('דברים קטנים שנדחים מצטברים ומכבידים. לסגור אותם מיד משחרר את הראש.', 'Small things that wait pile up and weigh on you. Closing them at once frees your head.',
               'Les petites choses qui attendent s\'accumulent et pèsent. Les régler tout de suite libère la tête.', 'Мелочи, которые ждут, копятся и давят. Закрыть их сразу — освободить голову.',
@@ -93,11 +93,9 @@ TOOLS2 = {
                  'Оплатить счёт, записаться на приём, ответить на сообщение', 'ادفع فاتورة، احجز موعداً، رُدّ على رسالة'),
 
 # ---- today's frog ----
-'tl2.frog.t': ('הצפרדע של היום 🐸', 'Today\'s frog 🐸', 'La grenouille du jour 🐸', 'Лягушка дня 🐸', 'ضفدع اليوم 🐸'),
+'tl2.frog.t': ('הצפרדע של היום 🐸', "Today's frog 🐸", 'Avaler le crapaud 🐸', 'Лягушка дня 🐸', 'ضفدع اليوم 🐸'),
 'tl2.frog.s': ('הדבר הכי קשה, ראשון', 'The hardest thing, first', 'La chose la plus dure, en premier', 'Самое трудное — первым', 'الأصعب أولاً'),
-'tl2.frog.w': ('כשהדבר הכי קשה מאחוריך, כל השאר קל יותר, והוא לא מעיק עליך כל היום.', 'Once the hardest thing is behind you, the rest is easier, and it does not weigh on you all day.',
-               'Une fois la chose la plus dure derrière toi, le reste est plus facile, et elle ne te pèse pas toute la journée.',
-               'Когда самое трудное позади, остальное легче, и оно не давит весь день.', 'حين يصبح الأصعب خلفك، يسهل الباقي، ولا يُثقلك طوال اليوم.'),
+'tl2.frog.w': ('כשהדבר הכי קשה מאחוריך, כל השאר קל יותר, והוא לא מעיק עליך כל היום.', 'Once the hardest thing is behind you, the rest is easier, and it does not weigh on you all day.', "D'après Brian Tracy (« Avalez le crapaud ! ») : une fois la tâche la plus difficile derrière toi, le reste paraît plus facile, et elle ne te pèse plus de toute la journée.", 'Когда самое трудное позади, остальное легче, и оно не давит весь день.', 'حين يصبح الأصعب خلفك، يسهل الباقي، ولا يُثقلك طوال اليوم.'),
 'tl2.frog.1': ('לבחור מ„היום שלי” את הדבר הכי קשה', 'Choose the hardest thing in My day', 'Choisir la chose la plus dure dans Ma journée', 'Выбрать в «Моём дне» самое трудное', 'اختر الأصعب من «يومي»'),
 'tl2.frog.2': ('לעשות אותו ראשון, לפני הכל', 'Do it first, before anything else', 'La faire en premier, avant tout', 'Сделать его первым, раньше всего', 'افعله أولاً قبل أي شيء'),
 'tl2.frog.3': ('לסמן ✓ ולהרגיש את ההקלה', 'Tick it ✓ and feel the relief', 'Cocher ✓ et sentir le soulagement', 'Отметить ✓ и почувствовать облегчение', 'ضع ✓ واشعر بالارتياح'),
@@ -137,11 +135,9 @@ TOOLS2 = {
                   '«جيد بما يكفي» أفضل من «مثالي لم يحدث». حدّد وقتاً وتوقّف عند انتهائه.'),
 
 # ---- if, then ----
-'tl2.ifthen.t': ('אם, אז', 'If, then', 'Si…, alors…', 'Если…, то…', 'إذا…، إذن…'),
+'tl2.ifthen.t': ('אם, אז', 'If, then', 'Si…, alors… (intention de mise en œuvre)', 'Если…, то…', 'إذا…، إذن…'),
 'tl2.ifthen.s': ('להחליט מראש מתי ואיפה', 'Decide in advance when and where', 'Décider à l\'avance quand et où', 'Заранее решить, когда и где', 'قرّر مسبقاً متى وأين'),
-'tl2.ifthen.w': ('מי שמחליט מראש „מתי” ו„איפה” עושה את זה הרבה יותר. זה אחד הכלים הכי חזקים שנבדקו במחקר.', 'People who decide “when” and “where” in advance do it far more often. It is one of the best-researched tools there is.',
-                 'Ceux qui décident à l\'avance « quand » et « où » le font bien plus souvent. C\'est l\'un des outils les mieux étudiés.',
-                 'Кто заранее решает «когда» и «где», делает это гораздо чаще. Это один из самых изученных инструментов.', 'من يقرّر مسبقاً «متى» و«أين» يفعل ذلك أكثر بكثير. إنها من أكثر الأدوات المدروسة بحثياً.'),
+'tl2.ifthen.w': ('מי שמחליט מראש „מתי” ו„איפה” עושה את זה הרבה יותר. זה אחד הכלים הכי חזקים שנבדקו במחקר.', 'People who decide “when” and “where” in advance do it far more often. It is one of the best-researched tools there is.', "Selon les travaux de Peter Gollwitzer, préciser à l'avance « quand » et « où » augmente nettement les chances de passer à l'action. C'est l'un des outils les mieux étudiés en psychologie de la motivation.", 'Кто заранее решает «когда» и «где», делает это гораздо чаще. Это один из самых изученных инструментов.', 'من يقرّر مسبقاً «متى» و«أين» يفعل ذلك أكثر بكثير. إنها من أكثر الأدوات المدروسة بحثياً.'),
 'tl2.ifthen.1': ('לבחור דבר אחד שרוצים לעשות היום', 'Pick one thing you want to do today', 'Choisir une chose à faire aujourd\'hui', 'Выбрать одно дело на сегодня', 'اختر شيئاً واحداً تريد فعله اليوم'),
 'tl2.ifthen.2': ('לבחור שעה', 'Choose a time', 'Choisir une heure', 'Выбрать время', 'اختر ساعة'),
 'tl2.ifthen.3': ('התוכנית נכנסת ל„היום שלי”, עם השעה', 'The plan goes into My day, with the time', 'Le plan entre dans Ma journée, avec l\'heure', 'План попадает в «Мой день» со временем', 'تدخل الخطة إلى «يومي» مع الساعة'),
@@ -165,7 +161,7 @@ TOOLS2 = {
 'tl2.top3.3': ('הם נכנסים ל„היום שלי” ומסומנים ⭐', 'They go into My day marked ⭐', 'Elles entrent dans Ma journée avec ⭐', 'Они попадают в «Мой день» с ⭐', 'تدخل إلى «يومي» مع ⭐'),
 
 # ---- focus timer ----
-'tl2.focus.t': ('טיימר ריכוז', 'Focus timer', 'Minuteur de concentration', 'Таймер фокуса', 'مؤقّت التركيز'),
+'tl2.focus.t': ('טיימר ריכוז', 'Focus timer', 'Minuteur de concentration (Pomodoro)', 'Таймер фокуса', 'مؤقّت التركيز'),
 'tl2.focus.s': ('זמן עבודה, ואז הפסקה קצרה', 'Work time, then a short break', 'Un temps de travail, puis une courte pause', 'Время работы, потом короткий перерыв', 'وقت عمل ثم استراحة قصيرة'),
 'tl2.focus.w': ('זמן קצוב עם הפסקה עוזר להתרכז בלי להתעייף. ובכל סבב רואים כמה כבר עשית.', 'A set time with a break helps you focus without wearing out. And every round shows how much you have done.',
                 'Un temps limité avec une pause aide à se concentrer sans s\'épuiser. Et chaque tour montre ce que tu as déjà fait.',
@@ -180,7 +176,7 @@ TOOLS2 = {
 'tl2.focus.brk':   ('כל הכבוד! עכשיו הפסקה.', 'Well done! Now a break.', 'Bravo ! Maintenant, une pause.', 'Молодец! Теперь перерыв.', 'أحسنت! الآن استراحة.'),
 
 # ---- important or urgent ----
-'tl2.matrix.t': ('חשוב או דחוף?', 'Important or urgent?', 'Important ou urgent ?', 'Важно или срочно?', 'مهم أم عاجل؟'),
+'tl2.matrix.t': ('חשוב או דחוף?', 'Important or urgent?', "Important ou urgent ? (matrice d'Eisenhower)", 'Важно или срочно?', 'مهم أم عاجل؟'),
 'tl2.matrix.s': ('למיין את „היום שלי” לארבע קבוצות', 'Sort My day into four groups', 'Trier Ma journée en quatre groupes', 'Разложить «Мой день» на четыре группы', 'قسّم «يومي» إلى أربع مجموعات'),
 'tl2.matrix.w': ('לא כל דבר דחוף הוא חשוב. ככה רואים מה לעשות עכשיו, מה לתכנן, ומה אפשר לשחרר.', 'Not everything urgent is important. This shows what to do now, what to plan, and what you can let go.',
                  'Tout ce qui est urgent n\'est pas important. On voit ce qu\'il faut faire maintenant, planifier, ou laisser tomber.',

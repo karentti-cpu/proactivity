@@ -27,7 +27,7 @@ TILES = {
 'tod.liked': ('עזר לך בעבר 👍', 'Helped you before 👍', 'T\'a déjà aidé 👍', 'Уже помогал тебе 👍', 'ساعدك من قبل 👍'),
 
 # ---- a minute of attention ----
-'tl2.mind.t': ('דקה של קשב', 'A minute of attention', 'Une minute d\'attention', 'Минута внимания', 'دقيقة انتباه'),
+'tl2.mind.t': ('דקה של קשב', 'A minute of attention', 'Une minute de pleine conscience', 'Минута внимания', 'دقيقة انتباه'),
 'tl2.mind.s': ('חוש אחד, דקה אחת, כאן ועכשיו', 'One sense, one minute, here and now', 'Un sens, une minute, ici et maintenant', 'Одно чувство, одна минута, здесь и сейчас', 'حاسّة واحدة، دقيقة واحدة، هنا والآن'),
 'tl2.mind.w': ('כשמתמקדים בחוש אחד, המחשבות שרצות נרגעות, והגוף חוזר להווה. דקה מספיקה כדי להרגיש את ההבדל.',
                'Focusing on one sense calms racing thoughts and brings the body back to the present. One minute is enough to feel the difference.',

@@ -642,4 +642,18 @@ function orderStep(){
     prSort(base).forEach(function(a){ var e=byKey[a]; if(e){ list.appendChild(e); prLikedMark(e,a); } });
   });
 }
+
+/* ================= the site's "rate" button =================
+   On karenmor.com/proacty the site adds a floating "rate" pill. It is moved
+   into the header, next to help and settings, as a round star button: the
+   same in every language, and covering nothing. Its words stay as its name. */
+function adoptRatePill(){
+  var pill=document.querySelector('body > .kmr-pill'), acts=document.querySelector('#app .head-acts');
+  if(!pill || !acts) return;
+  acts.insertBefore(pill, acts.firstChild);
+  var name=function(){ var x=(pill.textContent||'').replace('★','').trim(); if(x){ pill.title=x; pill.setAttribute('aria-label',x); } };
+  name(); new MutationObserver(name).observe(pill,{characterData:true, subtree:true, childList:true});
+}
+new MutationObserver(adoptRatePill).observe(document.body,{childList:true});
+adoptRatePill();
 """
