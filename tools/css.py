@@ -2397,4 +2397,8 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .tp-grid td{padding:0;}
 .tp-grid td i{display:block;width:18px;height:18px;border-radius:5px;border:1.5px solid color-mix(in srgb,var(--sc,var(--acc)) 45%,var(--ink-2));background:var(--ink-0);}
 .tp-grid.month td i{width:12px;height:12px;border-radius:3px;}
+
+.pr-liked{font-style:normal;font-size:11px;font-weight:800;color:#2F6B4F;background:#DDF0E4;border-radius:var(--r-pill);padding:1px 7px;white-space:nowrap;}
+.pr-item .pr-liked{align-self:flex-start;}
+.st-ch .pr-liked{margin-inline-start:4px;}
 """

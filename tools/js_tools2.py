@@ -595,4 +595,51 @@ function renderTod(){
   box.querySelector('[data-tod-go]').addEventListener('click',function(){ tl2Open(id); });
   box.querySelector('[data-tod-next]').addEventListener('click',function(){ S.tod.skip.push(id); save(); renderTod(); });
 }
+
+/* ================= the most important and relevant tools first =================
+   The order written for each step is the base: the essentials first. On top
+   of it, what is personal: a tool marked "it helped" rises (and "not
+   really" sinks), what is used often rises a little, a few tools suit
+   adults more than children, and the evening brings planning forward.
+   Practice shows the first four of each step, the rest under "more". */
+var KID_LOW=['tool:matrix','tool:rocks','tool:blocks','tool:enough','tool:vfit','page:sheetc','tool:ten'];
+function prPersonal(a){
+  var k=a.split(':')[0], v=a.split(':')[1], n=0;
+  if(k==='tool'){ var h=(tl2St().help||{})[v]; if(h) n+=4*Math.max(-2,Math.min(2,h[0]-h[1])); }
+  n+=Math.min(3,((S.usedN||{})[a]||0));
+  if(ageK()==='k' && KID_LOW.indexOf(a)>=0) n-=8;
+  var hr=new Date().getHours();
+  if(hr>=17){ if(a==='pz:ahead') n+=8; else if(a==='well:grat' || a==='tool:top3') n+=3; }
+  if(a==='page:values' && !((S.values&&S.values.list)||[]).length) n+=2;
+  return n;
+}
+function prLiked(a){ var v=a.split(':')[1], h=a.indexOf('tool:')===0 && (tl2St().help||{})[v]; return !!(h && h[0]>h[1]); }
+function prSort(acts){
+  var L=acts.length;
+  return acts.map(function(a,i){ return {a:a, s:(L-i)+prPersonal(a)}; }).sort(function(x,y){ return y.s-x.s; }).map(function(x){ return x.a; });
+}
+function prLikedMark(el,a){
+  var host=el.classList.contains('st-card') ? el.querySelector('.st-ch') : el, m=host.querySelector('.pr-liked');
+  if(prLiked(a)){ if(!m){ m=document.createElement('em'); m.className='pr-liked'; host.appendChild(m); } m.textContent=t('rk.liked'); }
+  else if(m) m.remove();
+}
+function orderPractice(){
+  document.querySelectorAll('#page-more .pr-verb').forEach(function(sec){
+    if(sec.classList.contains('v-other')) return;
+    var main=sec.querySelector(':scope > .pr-list'), moreBox=sec.querySelector('.pr-more'), more=moreBox && moreBox.querySelector('.pr-list');
+    if(!main || !more) return;
+    if(!sec.dataset.base){ sec.dataset.base=JSON.stringify([].slice.call(sec.querySelectorAll('.pr-item[data-prac]')).map(function(e){ return e.dataset.prac; })); }
+    var base=JSON.parse(sec.dataset.base), byAct={};
+    sec.querySelectorAll('.pr-item[data-prac]').forEach(function(e){ byAct[e.dataset.prac]=e; });
+    prSort(base).forEach(function(a,i){ var e=byAct[a]; if(!e) return; (i<4 ? main : more).appendChild(e); prLikedMark(e,a); });
+  });
+}
+function orderStep(){
+  document.querySelectorAll('#page-step [data-catbody="tools"] .st-list').forEach(function(list){
+    if(!list.dataset.base) list.dataset.base=JSON.stringify([].slice.call(list.querySelectorAll('.st-card[data-key]')).map(function(e){ return e.dataset.key; }));
+    var base=JSON.parse(list.dataset.base), byKey={};
+    list.querySelectorAll('.st-card[data-key]').forEach(function(e){ byKey[e.dataset.key]=e; });
+    prSort(base).forEach(function(a){ var e=byKey[a]; if(e){ list.appendChild(e); prLikedMark(e,a); } });
+  });
+}
 """
