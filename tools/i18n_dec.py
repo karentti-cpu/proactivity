@@ -29,7 +29,7 @@ DEC = {
               'Например: сменить работу или остаться?', 'مثلاً: أغيّر العمل أم أبقى؟'),
 
 # ---- pros and cons, with weight ----
-'tl2.pros.t': ('שקילת בעד ונגד', 'Pros and cons, weighted', 'Pour et contre pondérés', 'За и против, с весом', 'مع وضدّ، بأوزان'),
+'tl2.pros.t': ('שקילת בעד ונגד', 'Weighted pros and cons', 'Pour et contre pondérés', 'Взвешенные «за» и «против»', 'الموازنة بين الإيجابيات والسلبيات'),
 'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', 'Voir quelle option pèse le plus', 'Увидеть, какой вариант весомее', 'انظر أيّ خيار يرجح'),
 'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', 'When it is all in your head, everything looks the same size. Writing it down with a weight shows what really matters.',
                'Quand tout reste dans la tête, tout paraît de la même taille. En l\'écrivant avec un poids, on voit ce qui compte vraiment.',
@@ -41,7 +41,7 @@ DEC = {
 'tl2.pros.con': ('נגד…', 'Against…', 'Contre…', 'Против…', 'ضدّ…'),
 
 # ---- 10, 10, 10 ----
-'tl2.ten.t': ('10, 10, 10 (סוזי וולש)', '10, 10, 10', '10-10-10 (Suzy Welch)', '10, 10, 10', '10، 10، 10'),
+'tl2.ten.t': ('10, 10, 10 (סוזי וולש)', '10-10-10 (Suzy Welch)', '10-10-10 (Suzy Welch)', '10-10-10 (Сьюзи Уэлч)', '10-10-10 (سوزي ويلش)'),
 'tl2.ten.s': ('איך ארגיש בעוד 10 דקות, 10 חודשים, 10 שנים', 'How will I feel in 10 minutes, 10 months, 10 years', 'Comment je me sentirai dans 10 minutes, 10 mois, 10 ans',
               'Что я почувствую через 10 минут, 10 месяцев, 10 лет', 'كيف سأشعر بعد 10 دقائق، 10 أشهر، 10 سنوات'),
 'tl2.ten.w': ('הלחץ של הרגע נראה ענק. כשמסתכלים רחוק יותר, רואים מה באמת ישפיע.', 'The pressure of the moment looks huge. Looking further ahead shows what will really matter.',
@@ -98,10 +98,10 @@ DEC = {
 'tl2.coin.dis.t':('כנראה בלב רצית את השנייה: {o}.', 'Deep down you probably wanted the other one: {o}.', 'Au fond, tu voulais sans doute l\'autre : {o}.', 'В глубине души ты, наверное, хотел другое: {o}.', 'في قلبك أردت الآخر على الأرجح: {o}.'),
 
 # ---- good enough ----
-'tl2.enough.t': ('מספיק טוב', 'Good enough', 'Le choix « suffisamment bon »', 'Достаточно хорошо', 'جيد بما يكفي'),
+'tl2.enough.t': ('מספיק טוב', 'Good enough (satisficing)', 'Le choix « suffisamment bon »', 'Достаточно хорошо', 'جيد بما يكفي'),
 'tl2.enough.s': ('לקבוע מה חייב להיות, ולבחור בלי לחפש מושלם', 'Set what must be there, and choose without hunting for perfect', 'Fixer l\'essentiel, et choisir sans chercher la perfection',
                  'Определить обязательное и выбрать, не ища идеала', 'حدّد ما يجب أن يكون، واختر دون البحث عن الكمال'),
-'tl2.enough.w': ('בארי שוורץ („פרדוקס הבחירה”) הראה: מי שמחפש את האפשרות המושלמת מתלבט עוד ועוד, ופחות מרוצה בסוף. בחירה „מספיק טובה” משחררת.', 'Hunting for the perfect option means endless doubt, and less satisfaction in the end. “Good enough” sets you free.', "Barry Schwartz (« Le paradoxe du choix ») le montre : chercher l'option parfaite (« maximiser ») fait hésiter sans fin et rend moins satisfait. Se contenter d'une option « suffisamment bonne » libère.", 'Поиск идеального варианта — бесконечные сомнения и меньше удовлетворения в итоге. «Достаточно хорошо» освобождает.', 'من يبحث عن الخيار المثالي يتردّد بلا نهاية ويرضى أقل في النهاية. «جيد بما يكفي» يحرّر.'),
+'tl2.enough.w': ('בארי שוורץ („פרדוקס הבחירה”) הראה: מי שמחפש את האפשרות המושלמת מתלבט עוד ועוד, ופחות מרוצה בסוף. בחירה „מספיק טובה” משחררת.', 'Barry Schwartz (“The Paradox of Choice”) showed that hunting for the perfect option, “maximising”, means endless doubt and less satisfaction. Settling for “good enough” sets you free.', "Barry Schwartz (« Le paradoxe du choix ») le montre : chercher l'option parfaite (« maximiser ») fait hésiter sans fin et rend moins satisfait. Se contenter d'une option « suffisamment bonne » libère.", 'Барри Шварц («Парадокс выбора») показал: поиск идеального варианта ведёт к бесконечным сомнениям и меньшему удовлетворению. Выбор «достаточно хорошего» освобождает.', 'بيّن باري شوارتز («مفارقة الاختيار») أن البحث عن الخيار المثالي يقود إلى تردّد لا ينتهي ورضا أقل. اختيار «الجيد بما يكفي» يحرّر.'),
 'tl2.enough.1': ('לכתוב עד שלושה דברים שחייבים להיות', 'Write up to three must-haves', 'Écrire jusqu\'à trois choses indispensables', 'Записать до трёх обязательных условий', 'اكتب حتى ثلاثة أمور لا بدّ منها'),
 'tl2.enough.2': ('לקבוע עד מתי מחליטים', 'Set a date to decide by', 'Fixer une date pour décider', 'Назначить срок решения', 'حدّد موعداً للقرار'),
 'tl2.enough.3': ('לבחור את האפשרות הראשונה שעומדת בהם', 'Choose the first option that meets them', 'Choisir la première option qui les remplit', 'Выбрать первый вариант, который им отвечает', 'اختر أول خيار يستوفيها'),
