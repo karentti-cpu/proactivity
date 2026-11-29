@@ -1866,8 +1866,8 @@ function goPage(name, fromHistory){
   if(name==='well') renderWell();
   if(name==='values') renderValues();
   if(name==='notes') renderNotes();
-  if(name==='step'){ renderStep(); addMinChips(document.getElementById('page-step')); }
-  if(name==='more'){ pracUsedMarks(); addMinChips(document.getElementById('page-more')); }
+  if(name==='step'){ orderStep(); renderStep(); addMinChips(document.getElementById('page-step')); }
+  if(name==='more'){ orderPractice(); pracUsedMarks(); addMinChips(document.getElementById('page-more')); }
   if(name==='sheet') renderTrackers();
   if(name==='games'){ gmRun=null; renderGames(); }
   if(name==='body') renderBodyGate();

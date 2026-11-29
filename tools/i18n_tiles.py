@@ -82,4 +82,5 @@ TILES = {
 'trk.b.edit':     ('לערוך את הטבלה', 'Edit the table', 'Modifier le tableau', 'Изменить таблицу', 'عدّل الجدول'),
 'trk.b.head2': ('מטרה ראשית נוספת', 'Another main goal', 'Un autre objectif principal', 'Ещё одна главная цель', 'هدف رئيسي آخر'),
 'trk.b.prev': ('ככה תיראה הטבלה:', 'This is how the table will look:', 'Voici à quoi ressemblera le tableau :', 'Так будет выглядеть таблица:', 'هكذا سيبدو الجدول:'),
+'rk.liked': ('👍 עזר לך', '👍 Helped you', '👍 T\'a aidé', '👍 Помогло тебе', '👍 ساعدك'),
 }
