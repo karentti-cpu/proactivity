@@ -132,9 +132,12 @@ def step_html():
                          f'<button class="btn btn-ghost btn-sm st-mark" data-used="game:{g}">{i("check")}<span data-i18n="sp.mark"></span></button><small class="st-n"></small></div></div>' for g in games)
         out.append(f'<section class="st-verb v-{v}" data-stepv="{v}" hidden><div class="st-head"><span class="pr-ic">{i(ic_)}</span><h2 class="ptitle" data-i18n="{title}"></h2></div>'
                    f'<p class="st-long" data-i18n="sp.long.{v}"></p><div class="st-today" data-st-today="{v}"></div>' + ('<div class="st-trk" data-st-trk></div>' if v == 'init' else '') +
-                   f'<h3 class="st-h3">🛠️ <span data-i18n="sp.tools"></span></h3><p class="pr-s" data-i18n="sp.tools.s"></p><p class="st-count" data-st-count="{v}"></p>'
-                   f'<div class="st-list">{"".join(step_card(*x) for x in items + extra)}</div>'
-                   f'<div class="st-gamebox"><h3 class="st-h3">🎮 <span data-i18n="sp.games"></span></h3><p class="pr-s" data-i18n="pr.games.s"></p><div class="st-list">{gcards}</div></div></section>')
+                   f'<div class="st-cats">'
+                   f'<button type="button" class="st-cat" data-cat="tools" aria-expanded="false"><span class="st-cat-ic">🛠️</span><b><span data-i18n="sp.cat.tools"></span> <span class="st-cat-n numf">{len(items) + len(extra)}</span></b><small data-i18n="sp.cat.tools.s"></small>{i("chevron", "st-cat-chev")}</button>'
+                   f'<button type="button" class="st-cat st-cat-g" data-cat="games" aria-expanded="false"><span class="st-cat-ic">🎮</span><b><span data-i18n="sp.cat.games"></span> <span class="st-cat-n numf">{len(games)}</span></b><small data-i18n="sp.cat.games.s"></small>{i("chevron", "st-cat-chev")}</button></div>'
+                   f'<div class="st-catbody" data-catbody="tools" hidden><p class="pr-s" data-i18n="sp.tools.s"></p><p class="st-count" data-st-count="{v}"></p>'
+                   f'<div class="st-list">{"".join(step_card(*x) for x in items + extra)}</div></div>'
+                   f'<div class="st-catbody st-gamebox" data-catbody="games" hidden><p class="pr-s" data-i18n="pr.games.s"></p><div class="st-list">{gcards}</div></div></section>')
     return ''.join(out)
 
 # How to use it: the same steps on the landing page and under More.

@@ -107,4 +107,8 @@ STEP = {
                   'Un objectif choisi par soi-même oriente tout le reste : quoi lancer, à quoi dire « non », quoi planifier. Ici, on choisit un objectif et on le découpe jusqu\'au pas du jour.',
                   'Цель, выбранная самим собой, задаёт направление всему остальному: что начать, от чего отказаться, что планировать. Здесь выбирают цель и разбивают её до шага на сегодня.',
                   'الهدف الذي تختاره بنفسك يمنح الاتجاه لكل شيء آخر: بماذا تبادر، ولماذا تقول «لا»، وماذا تخطّط. هنا تختار هدفاً وتقسّمه حتى خطوة اليوم.'),
+'sp.cat.tools':   ('כלים', 'Tools', 'Outils', 'Инструменты', 'أدوات'),
+'sp.cat.tools.s': ('תרגילים קצרים לרגע הזה', 'Short exercises for this moment', 'De courts exercices pour ce moment', 'Короткие упражнения на сейчас', 'تمارين قصيرة لهذه اللحظة'),
+'sp.cat.games':   ('משחקים', 'Games', 'Jeux', 'Игры', 'ألعاب'),
+'sp.cat.games.s': ('לתרגל בכיף', 'Practise for fun', 'S\'entraîner en s\'amusant', 'Тренироваться играючи', 'تمرّن بمتعة'),
 }

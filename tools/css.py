@@ -2346,4 +2346,22 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 /* Rubik: the display texts that had a single-weight font get a real weight */
 .hero-sub,.pullquote p{font-weight:600;}
 .stp .num,.plan .amt,.ringmid .pct,.stat .v{font-weight:700;}
+
+/* ---- step page: tools and games as two groups that open on a tap ---- */
+.st-cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 12px;scroll-margin-top:12px;}
+.st-cat{position:relative;display:grid;justify-items:start;gap:3px;padding:14px;border-radius:18px;text-align:start;cursor:pointer;font:inherit;color:var(--fg);
+  border:1.5px solid color-mix(in srgb,var(--vc) 40%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--vc) 14%,var(--ink-1)),var(--ink-1) 75%);scroll-margin-top:12px;}
+.st-cat-g{border-color:#B8A8E0;background:linear-gradient(160deg,#EEE9FA,#FBF1E2);}
+.st-cat-ic{font-size:28px;line-height:1;}
+.st-cat b{font-size:17px;display:inline-flex;align-items:center;gap:6px;}
+.st-cat-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:var(--r-pill);background:var(--vc);color:#fff;font-size:12px;font-weight:800;}
+.st-cat-g .st-cat-n{background:#6C5BA6;}
+.st-cat small{font-size:var(--t-xs);color:var(--fg-2);line-height:1.35;}
+.st-cat-chev{position:absolute;top:14px;inset-inline-end:12px;width:18px;height:18px;color:var(--fg-3);transform:rotate(90deg);transition:transform .2s;}
+.st-cat.on .st-cat-chev{transform:rotate(-90deg);}
+.st-cat.on{box-shadow:0 4px 14px rgba(0,0,0,.08);}
+.st-catbody{margin:0 0 14px;}
+.st-catbody[hidden]{display:none;}
+.st-catbody.st-gamebox{margin-top:0;}
+:root[data-theme="dark"] .st-cat-g{background:linear-gradient(160deg,#2C2640,#2F2A22);}
 """
