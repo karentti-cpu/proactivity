@@ -66,4 +66,20 @@ TILES = {
 'pr.tools': ('כלים', 'Tools', 'Outils', 'Инструменты', 'أدوات'),
 'pr.games.s': ('משחקים קצרים לתרגול הצעד, בכיף', 'Short games to practise this step, for fun', 'De petits jeux pour pratiquer ce pas, en s\'amusant', 'Короткие игры для этого шага, в удовольствие', 'ألعاب قصيرة لتمرين هذه الخطوة بمتعة'),
 'pr.game':  ('משחק', 'Game', 'Jeu', 'Игра', 'لعبة'),
+
+# ---- tables: building and ticking ----
+'trk.mode.build': ('בנייה', 'Build', 'Construire', 'Создать', 'بناء'),
+'trk.mode.mark':  ('סימון', 'Tick', 'Cocher', 'Отмечать', 'تعليم'),
+'trk.b.title':    ('מה בניתי עד עכשיו:', 'What I have built so far:', 'Ce que j\'ai construit jusqu\'ici :', 'Что я уже построил:', 'ما بنيته حتى الآن:'),
+'trk.b.empty':    ('עוד אין כלום. מתחילים במטרה ראשית, ומתחתיה כותבים יעדים קטנים שמסמנים כל יום.', 'Nothing yet. Start with a main goal, then write small targets under it to tick every day.',
+                   'Rien pour l\'instant. Commence par un objectif principal, puis écris dessous de petites cibles à cocher chaque jour.',
+                   'Пока пусто. Начни с главной цели, а под ней запиши маленькие шаги, которые отмечаешь каждый день.',
+                   'لا شيء بعد. ابدأ بهدف رئيسي، ثم اكتب تحته أهدافاً صغيرة تعلّمها كل يوم.'),
+'trk.b.head':     ('מטרה ראשית', 'Main goal', 'Objectif principal', 'Главная цель', 'الهدف الرئيسي'),
+'trk.b.head.ph':  ('למשל: יותר תנועה', 'For example: more movement', 'Par exemple : bouger plus', 'Например: больше движения', 'مثلاً: حركة أكثر'),
+'trk.b.sub':      ('יעד קונקרטי מתחתיה: מה, כמה, מתי', 'A concrete target under it: what, how much, when', 'Une cible concrète dessous : quoi, combien, quand', 'Конкретный шаг под ней: что, сколько, когда', 'هدف ملموس تحته: ماذا، كم، متى'),
+'trk.b.done':     ('סיימתי, לטבלה', 'Done, to the table', 'Terminé, vers le tableau', 'Готово, к таблице', 'انتهيت، إلى الجدول'),
+'trk.b.edit':     ('לערוך את הטבלה', 'Edit the table', 'Modifier le tableau', 'Изменить таблицу', 'عدّل الجدول'),
+'trk.b.head2': ('מטרה ראשית נוספת', 'Another main goal', 'Un autre objectif principal', 'Ещё одна главная цель', 'هدف رئيسي آخر'),
+'trk.b.prev': ('ככה תיראה הטבלה:', 'This is how the table will look:', 'Voici à quoi ressemblera le tableau :', 'Так будет выглядеть таблица:', 'هكذا سيبدو الجدول:'),
 }

@@ -545,6 +545,17 @@ function trkCands(cfg){
   else list=liveGoals().map(function(g){ return {t:g.title, gid:g.id}; }).concat((S.missions||[]).map(function(m){ return {t:label(m)}; }));
   return list.filter(function(c,i,a){ return !have[normLine(c.t)] && a.findIndex(function(x){ return normLine(x.t)===normLine(c.t); })===i; });
 }
+var trkBuild={}, trkHeadOpen=false;
+/* while building: the field sits just above the keyboard, so as much of the
+   table as possible stays in view above it */
+function trkFocusField(el){
+  if(!el) return; try{ el.focus({preventScroll:true}); }catch(e){ el.focus(); }
+  var fit=function(){ var vv=window.visualViewport, h=vv ? vv.height : innerHeight, r=el.getBoundingClientRect();
+    /* and above the tab bar, when it is still on screen */
+    var bar=document.getElementById('tabBar'), bt=bar ? bar.getBoundingClientRect().top : h; if(bt>0 && bt<h) h=bt;
+    window.scrollBy({top:r.bottom-(h-12), behavior:'instant'}); };
+  fit(); setTimeout(fit,300);
+}
 function renderTrackers(){
   var box=document.getElementById('trkBox'); if(!box) return;
   var kid=trkKid(); if(!kid && S.trkWho && S.trkWho!=='me') S.trkWho='me';
@@ -580,8 +591,33 @@ function renderTrackers(){
       ' aria-pressed="'+on+'" aria-label="'+esc(r.t+' · '+trkLoc(d,{weekday:'long',day:'numeric',month:'numeric'}))+'">'+
       (type==='c30' ? '<span class="c30-n">'+(di+1)+'</span>' : '')+trkMarkHtml()+'</button>';
   };
+  /* week and month tables have two modes: building (a plain list of the goal
+     and its concrete targets, with the fields right under it, easy to read
+     while typing) and ticking (the grid of days). An empty table starts in
+     building. */
+  var canBuild = type==='week' || type==='month';
+  if(canBuild && (!cfg.rows.length || trkBuild[type]===undefined)) trkBuild[type] = !cfg.rows.length;
+  var building = canBuild && trkBuild[type];
+  var modeSeg = canBuild ? '<div class="t3seg trk-mode"><button type="button" data-trk-mode="build" class="'+(building?'on':'')+'">✏️ '+esc(t('trk.mode.build'))+'</button>'+
+    '<button type="button" data-trk-mode="mark" class="'+(building?'':'on')+'"'+(cfg.rows.length?'':' disabled')+'>✓ '+esc(t('trk.mode.mark'))+'</button></div>' : '';
   var grid='';
-  if(type==='day') grid='<p class="hint">'+ic('sun')+'<span>'+esc(t('trk.day.h'))+'</span></p>';
+  if(building){
+    grid='<div class="trk-outline"><div class="to-title">'+ic('calendar')+'<span>'+esc(t('trk.b.title'))+'</span></div>'+
+      (cfg.rows.length ? cfg.rows.map(function(r,i){
+        if(r.h) return '<div class="to-h">'+nameCell(r,i)+
+          '<button class="trk-rdel" data-trk-del="'+i+'" aria-label="'+esc(t('c.delete'))+'">'+ic('x')+'</button></div>';
+        return '<div class="to-r'+(trkUnder(cfg.rows,i)?' sub':'')+'"><span class="to-dot"></span>'+nameCell(r,i)+
+          '<button class="trk-rdel" data-trk-del="'+i+'" aria-label="'+esc(t('c.delete'))+'">'+ic('x')+'</button></div>'; }).join('')
+      : '<p class="hint to-empty">'+esc(t('trk.b.empty'))+'</p>')+'</div>'+
+      /* and the table itself, small, as it will look: it grows with each row */
+      (cfg.rows.length ? '<div class="trk-prev"><div class="to-title">'+ic('calendar')+'<span>'+esc(t('trk.b.prev'))+'</span></div><div class="scroller"><table class="tp-grid '+type+'">'+
+        '<thead><tr><th></th>'+days.map(function(d){ return '<th>'+esc(trkLoc(d,{weekday:'narrow'}))+'<br><b>'+d.getDate()+'</b></th>'; }).join('')+'</tr></thead><tbody>'+
+        cfg.rows.map(function(r,i){
+          if(r.h) return '<tr class="tp-h"><th colspan="'+(days.length+1)+'">'+trkEmo(r,i)+' '+esc(r.t)+'</th></tr>';
+          return '<tr><th class="tp-n">'+trkEmo(r,i)+' '+esc(r.t)+'</th>'+days.map(function(){ return '<td><i></i></td>'; }).join('')+'</tr>'; }).join('')+
+        '</tbody></table></div></div>' : '');
+  }
+  else if(type==='day') grid='<p class="hint">'+ic('sun')+'<span>'+esc(t('trk.day.h'))+'</span></p>';
   else if(!cfg.rows.length) grid='<p class="trk-emptymsg">'+esc(t('trk.empty'))+'</p>';
   else if(type==='c30'){
     var r0=cfg.rows.filter(function(x){ return !x.h; })[0]||cfg.rows[0], arr0=rec && rec.ticks[normLine(r0.t)], n0=arr0 ? arr0.filter(Boolean).length : 0;
@@ -616,7 +652,20 @@ function renderTrackers(){
       '</tbody></table></div><p class="trk-edith">'+esc(t('trk.edit.h'))+'</p>';
   }
   var cands=tdef.max ? trkCands(cfg) : [];
-  var adder = (tdef.max && trkRowsUsed(cfg)<tdef.max) ?
+  var full = !(tdef.max && trkRowsUsed(cfg)<tdef.max);
+  /* one field at a time: a main goal first; then its concrete targets, with a way to add another main goal */
+  var hasHead=cfg.rows.some(function(r){ return r.h; }), showHead=!hasHead || trkHeadOpen;
+  var builder = building ? '<div class="trk-build">'+
+      (showHead ? '<label class="mg-lab" for="trkHeadIn">🎯 '+esc(t('trk.b.head'))+'</label>'+
+        '<div class="addrow"><input type="text" id="trkHeadIn" maxlength="60" placeholder="'+esc(t('trk.b.head.ph'))+'"'+(full?' disabled':'')+'><button class="btn btn-primary" id="trkHeadAdd2"'+(full?' disabled':'')+'>'+ic('plus')+'</button></div>' : '')+
+      (hasHead && !trkHeadOpen ? '<label class="mg-lab" for="trkOwn">• '+esc(t('trk.b.sub'))+'</label>'+
+        '<div class="addrow"><input type="text" id="trkOwn" maxlength="60" placeholder="'+esc(t('trk.sub.ph'))+'"'+(full?' disabled':'')+'><button class="btn btn-primary" id="trkOwnAdd"'+(full?' disabled':'')+'>'+ic('plus')+'</button></div>'+
+        (full ? '' : '<button type="button" class="btn btn-quiet btn-sm trk-morehead" data-trk-headopen>🎯 + '+esc(t('trk.b.head2'))+'</button>') : '')+
+      (trkCands(cfg).length && !full ? '<div class="mg-picks trk-ideas"><span class="trk-ideas-l">'+esc(t('trk.ideas'))+'</span>'+trkCands(cfg).slice(0,8).map(function(c){
+        return '<button type="button" class="t3idea" data-trk-add="'+esc(c.t)+'"'+(c.gid?' data-gid="'+c.gid+'"':'')+'>'+ic('plus')+'<span>'+esc(c.t)+'</span></button>'; }).join('')+'</div>' : '')+
+      (cfg.rows.length ? '<button class="btn btn-primary btn-block trk-bdone" data-trk-mode="mark">'+ic('check')+'<span>'+esc(t('trk.b.done'))+'</span></button>' : '')+'</div>'
+    : (canBuild ? '<button class="btn btn-ghost btn-sm trk-bedit" data-trk-mode="build">✏️ <span>'+esc(t('trk.b.edit'))+'</span></button>' : '');
+  var adder = canBuild ? builder : (tdef.max && trkRowsUsed(cfg)<tdef.max) ?
     (type!=='c30' ? '<p class="trk-conc">'+ic('target')+'<span>'+esc(t('trk.conc'))+'</span></p>' : '')+
     '<div class="addrow trk-addrow"><input type="text" id="trkOwn" maxlength="60" placeholder="'+esc(type==='c30'?t('ps.own'):t('trk.sub.ph'))+'">'+
       '<button class="btn btn-ghost" id="trkOwnAdd">'+ic('plus')+'<span>'+esc(t('trk.addrow'))+'</span></button>'+
@@ -627,7 +676,7 @@ function renderTrackers(){
       '<input type="text" id="kidPrize" maxlength="60" value="'+esc(cfg.prize||'')+'" placeholder="'+esc(t('kid.prize.ph'))+'"></div>' : '';
   var sty=trkStyle();
   var main='<section class="trk-main'+(kid?' kid':'')+(trkMark()==='check'?'':' trk-emomark')+'" style="--sc:'+(TRK_COLORS[sty.color]||TRK_COLORS.green)[0]+'">'+
-    '<div class="trk-head"><h3>'+esc(title)+'</h3><span>'+esc(trkTitle(type,days))+'</span></div>'+period+grid+adder+prize+
+    '<div class="trk-head"><h3>'+esc(title)+'</h3><span>'+esc(trkTitle(type,days))+'</span></div>'+modeSeg+period+grid+adder+prize+
     (kid ? '<p class="trk-kidnote">'+esc(t('kid.note',{n:kid.name}))+'</p>' : '')+
     '<div class="trk-actions"><button class="btn btn-primary" id="trkPrint">'+ic('share')+'<span>'+esc(t('trk.printb'))+'</span></button>'+
       '<button class="btn btn-ghost'+(trkDesignOpen?' on':'')+'" id="trkDesign">'+ic('palette')+'<span>'+esc(t('trk.designb'))+'</span></button>'+
@@ -682,6 +731,17 @@ function renderTrackers(){
       var hg=cfg.rows[i]; cfg.rows.splice(j,0,{t:v, gid:hg&&hg.gid||null}); trkSubFor=-1; save(); renderTrackers(); };
     box.querySelector('#trkSubAdd').addEventListener('click',addSub);
     sIn.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); addSub(); } if(e.key==='Escape'){ trkSubFor=-1; renderTrackers(); } }); }
+  box.querySelectorAll('[data-trk-mode]').forEach(function(b){ b.addEventListener('click',function(){
+    trkBuild[type] = b.dataset.trkMode==='build'; trkEditRow=-1; renderTrackers();
+    var m=box.querySelector('.trk-main'); if(m) m.scrollIntoView({behavior:'smooth',block:'start'}); }); });
+  var ho=box.querySelector('[data-trk-headopen]'); if(ho) ho.addEventListener('click',function(){ trkHeadOpen=true; renderTrackers(); trkFocusField(document.getElementById('trkHeadIn')); });
+  var hIn=box.querySelector('#trkHeadIn');
+  if(hIn){ var addHead=function(){ var v=hIn.value.trim(); if(!v){ hIn.focus(); return; }
+      cfg.rows.push({t:v, h:true}); trkHeadOpen=false; save(); renderTrackers();
+      /* straight on to its concrete targets */
+      trkFocusField(document.getElementById('trkOwn')); };
+    box.querySelector('#trkHeadAdd2').addEventListener('click',addHead);
+    hIn.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); addHead(); } }); }
   var hAdd=box.querySelector('#trkHeadAdd');
   if(hAdd) hAdd.addEventListener('click',function(){ var o=box.querySelector('#trkOwn'), v=o.value.trim();
     if(!v){ o.placeholder=t('trk.head.ph'); o.focus(); return; }
@@ -707,7 +767,7 @@ function renderTrackers(){
   if(rs) rs.addEventListener('click',function(){ cfg.start=dayKey(); save(); renderTrackers(); });
   var own=box.querySelector('#trkOwn');
   if(own){ var add=function(){ var v=own.value.trim(); if(!v){ own.focus(); return; } cfg.rows.push({t:v}); save(); renderTrackers();
-      var o2=document.getElementById('trkOwn'); if(o2) o2.focus(); };
+      trkFocusField(document.getElementById('trkOwn')); };
     box.querySelector('#trkOwnAdd').addEventListener('click',add);
     own.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); add(); } }); }
   box.querySelectorAll('[data-trk-r]').forEach(function(b){
