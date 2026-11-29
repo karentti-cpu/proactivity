@@ -27,10 +27,7 @@ REG = {
 # ---- STOP ----
 'tl2.stop.t': ('עצור (STOP, קשיבות)', 'STOP (mindfulness)', 'STOP (pleine conscience)', 'СТОП (осознанность)', 'قِف (STOP، اليقظة الذهنية)'),
 'tl2.stop.s': ('ארבעה צעדים לפני שמגיבים', 'Four steps before you react', 'Quatre étapes avant de réagir', 'Четыре шага перед реакцией', 'أربع خطوات قبل أن تتفاعل'),
-'tl2.stop.w': ('בין מה שקרה לבין התגובה יש רווח קטן. ארבעת הצעדים מגדילים אותו, ובתוכו אפשר לבחור.', 'Between what happened and the reaction there is a small gap. These four steps widen it, and inside it you can choose.',
-               'Entre ce qui arrive et la réaction, il y a un petit espace. Ces quatre étapes l\'agrandissent, et on peut y choisir.',
-               'Между событием и реакцией есть маленький промежуток. Эти четыре шага расширяют его, и в нём можно выбрать.',
-               'بين ما حدث وردّ الفعل مساحة صغيرة. هذه الخطوات الأربع توسّعها، وفيها يمكنك أن تختار.'),
+'tl2.stop.w': ('בין מה שקרה לבין התגובה יש רווח קטן. ארבעת הצעדים מגדילים אותו, ובתוכו אפשר לבחור.', 'Between what happened and the reaction there is a small gap. These four steps widen it, and inside it you can choose.', "Entre ce qui arrive et notre réaction, il y a un espace, celui dont parlait Viktor Frankl. Ces quatre étapes l'agrandissent, et c'est là qu'on peut choisir.", 'Между событием и реакцией есть маленький промежуток. Эти четыре шага расширяют его, и в нём можно выбрать.', 'بين ما حدث وردّ الفعل مساحة صغيرة. هذه الخطوات الأربع توسّعها، وفيها يمكنك أن تختار.'),
 'tl2.stop.1': ('לעצור את מה שעושים', 'Stop what you are doing', 'Arrêter ce qu\'on fait', 'Остановить то, что делаешь', 'أوقف ما تفعله'),
 'tl2.stop.2': ('לנשום ולשים לב לגוף, לרגש ולמחשבה', 'Breathe, and notice body, feeling and thought', 'Respirer, et remarquer le corps, l\'émotion et la pensée', 'Дышать и замечать тело, чувство и мысль', 'تنفّس ولاحظ الجسم والشعور والفكرة'),
 'tl2.stop.3': ('להמשיך, הפעם מבחירה', 'Carry on, this time by choice', 'Continuer, cette fois par choix', 'Продолжить — на этот раз осознанно', 'تابع، هذه المرة باختيارك'),
