@@ -318,7 +318,7 @@ SUGGEST = {
 'wk.choices':('רגעי בחירה', 'moments of choice', 'moments de choix', 'моментов выбора', 'لحظات اختيار'),
 
 # ---------- the circle of influence ----------
-'cir.t': ('מעגל ההשפעה', 'Circle of influence', "Cercle d'influence (Covey)", 'Круг влияния', 'دائرة التأثير'),
+'cir.t': ('מעגל ההשפעה (סטיבן קובי)', 'Circle of influence', "Cercle d'influence (Covey)", 'Круг влияния', 'دائرة التأثير'),
 'more.circle':('מה בידיים שלי, ומה לא', 'What is in my hands, and what is not', 'Ce qui dépend de moi, et ce qui n\'en dépend pas', 'Что в моих руках, а что нет', 'ما بيدي، وما ليس بيدي'),
 'cir.s':     ('יש דברים שמטרידים אותנו ואין לנו שליטה עליהם, ויש דברים שבידיים שלנו. פרואקטיביים שמים את הכוח במה שאפשר להזיז.',
               'Some things worry us and are out of our control; others are in our hands. Proactive people put their energy where they can move something.',
