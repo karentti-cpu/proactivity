@@ -1792,10 +1792,6 @@ a.t3act{display:inline-grid;place-items:center;color:var(--acc);}
   #app{padding-block-end:calc(78px + env(safe-area-inset-bottom));}
   .toast{inset-block-end:calc(74px + env(safe-area-inset-bottom));}
   .tipcard{inset-block-end:calc(120px + env(safe-area-inset-bottom));}
-  /* the site's "rate" pill (reviews.js on karenmor.com): up by the languages, where it covers
-     neither the tab bar nor a row of My day, and scrolls away with the page */
-  .kmr-pill{position:absolute!important;top:calc(7px + env(safe-area-inset-top,0px))!important;bottom:auto!important;
-    inset-inline-start:auto!important;inset-inline-end:10px!important;padding:6px 11px!important;font-size:13px!important;box-shadow:0 1px 6px rgba(0,0,0,.12)!important;}
   .ch-areas{grid-template-columns:repeat(2,1fr);}
   body.in-app .sticky-cta{display:none;}
 }
@@ -2401,4 +2397,9 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .pr-liked{font-style:normal;font-size:11px;font-weight:800;color:#2F6B4F;background:#DDF0E4;border-radius:var(--r-pill);padding:1px 7px;white-space:nowrap;}
 .pr-item .pr-liked{align-self:flex-start;}
 .st-ch .pr-liked{margin-inline-start:4px;}
+
+/* the site's rate pill, moved into the header: a round star button like help and settings */
+.head-acts .kmr-pill{position:static!important;display:grid!important;place-items:center;width:38px;height:38px;padding:0!important;border-radius:50%!important;
+  font-size:0!important;background:var(--ink-1)!important;border:1px solid var(--ink-2)!important;box-shadow:none!important;}
+.head-acts .kmr-pill span{font-size:19px!important;line-height:1;}
 """

@@ -10,7 +10,7 @@ REG = {
 'hd.strong':  ('🌋 רגש חזק מדי', '🌋 A feeling that is too strong', '🌋 Une émotion trop forte', '🌋 Слишком сильное чувство', '🌋 شعور قويّ جداً'),
 
 # ---- \u20665\u20114\u20113\u20112\u20111\u2069 ----
-'tl2.ground.t': ('חיבור להווה דרך החושים', 'Back to the present through the senses', 'Revenir au présent par les sens', 'Вернуться в настоящее через чувства', 'العودة إلى الحاضر عبر الحواس'),
+'tl2.ground.t': ('חיבור להווה דרך החושים', 'Back to the present through the senses', 'Ancrage par les sens (\u20665‑4‑3‑2‑1\u2069)', 'Вернуться в настоящее через чувства', 'العودة إلى الحاضر عبر الحواس'),
 'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, to here and now', '\u20665‑4‑3‑2‑1\u2069 : sens après sens, ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: чувство за чувством, здесь и сейчас', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، هنا والآن'),
 'tl2.ground.w': ('כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.',
                  'Quand une émotion t\'emporte, la tête court en avant ou en arrière. Les sens la ramènent au présent, et le corps se calme.',
@@ -28,7 +28,7 @@ REG = {
             'Воздух, одежда, стул — неправильных ответов нет.', 'الهواء، الملابس، الكرسي: لا جواب خاطئ.'),
 
 # ---- STOP ----
-'tl2.stop.t': ('עצור (STOP)', 'STOP', 'STOP', 'СТОП', 'قِف (STOP)'),
+'tl2.stop.t': ('עצור (STOP)', 'STOP', 'STOP (pleine conscience)', 'СТОП', 'قِف (STOP)'),
 'tl2.stop.s': ('ארבעה צעדים לפני שמגיבים', 'Four steps before you react', 'Quatre étapes avant de réagir', 'Четыре шага перед реакцией', 'أربع خطوات قبل أن تتفاعل'),
 'tl2.stop.w': ('בין מה שקרה לבין התגובה יש רווח קטן. ארבעת הצעדים מגדילים אותו, ובתוכו אפשר לבחור.', 'Between what happened and the reaction there is a small gap. These four steps widen it, and inside it you can choose.',
                'Entre ce qui arrive et la réaction, il y a un petit espace. Ces quatre étapes l\'agrandissent, et on peut y choisir.',
@@ -53,12 +53,9 @@ REG = {
                 'ما الردّ الذي أريد أن أختاره الآن، ردّاً أفخر به لاحقاً؟'),
 
 # ---- name the feeling ----
-'tl2.name.t': ('לתת שם לרגש', 'Name the feeling', 'Nommer l\'émotion', 'Назвать чувство', 'سمِّ الشعور'),
+'tl2.name.t': ('לתת שם לרגש', 'Name the feeling', "Nommer l'émotion", 'Назвать чувство', 'سمِّ الشعور'),
 'tl2.name.s': ('כשנותנים לרגש שם, הוא נחלש קצת', 'Naming a feeling softens it a little', 'Nommer une émotion l\'adoucit un peu', 'Названное чувство немного слабеет', 'حين تسمّي الشعور يخفّ قليلاً'),
-'tl2.name.w': ('מחקרים מראים שעצם המילים „אני מרגיש{|ה}…” מרגיעות את המוח. רגש עם שם הוא רגש שאפשר לעבוד איתו.', 'Research shows that just saying “I feel…” calms the brain. A feeling with a name is a feeling you can work with.',
-               'Des études montrent que dire simplement « je ressens… » apaise le cerveau. Une émotion nommée, on peut travailler avec.',
-               'Исследования показывают: сами слова «я чувствую…» успокаивают мозг. С названным чувством можно работать.',
-               'تُظهر الأبحاث أن مجرّد قول «أشعر بـ…» يهدّئ الدماغ. الشعور الذي له اسم يمكن العمل معه.'),
+'tl2.name.w': ('מחקרים מראים שעצם המילים „אני מרגיש{|ה}…” מרגיעות את המוח. רגש עם שם הוא רגש שאפשר לעבוד איתו.', 'Research shows that just saying “I feel…” calms the brain. A feeling with a name is a feeling you can work with.', "Les recherches sur l'étiquetage affectif (Matthew Lieberman) montrent que mettre des mots sur une émotion en réduit l'intensité. Une émotion nommée devient plus facile à réguler.", 'Исследования показывают: сами слова «я чувствую…» успокаивают мозг. С названным чувством можно работать.', 'تُظهر الأبحاث أن مجرّد قول «أشعر بـ…» يهدّئ الدماغ. الشعور الذي له اسم يمكن العمل معه.'),
 'tl2.name.1': ('לבחור את הרגש הכי קרוב', 'Pick the closest feeling', 'Choisir l\'émotion la plus proche', 'Выбрать самое близкое чувство', 'اختر الشعور الأقرب'),
 'tl2.name.2': ('לקרוא את המשפט לאט, בלב או בקול', 'Read the sentence slowly, silently or out loud', 'Lire la phrase lentement, dans ta tête ou à voix haute', 'Медленно прочитать фразу — про себя или вслух', 'اقرأ الجملة ببطء، في سرّك أو بصوت عالٍ'),
 'tl2.name.3': ('לשים לב מה השתנה, גם אם רק קצת', 'Notice what changed, even a little', 'Remarquer ce qui a changé, même un peu', 'Заметить, что изменилось, хоть немного', 'لاحظ ما تغيّر ولو قليلاً'),
@@ -108,7 +105,7 @@ REG = {
                  'الآن اهدأ فقط. لا تقرّر ولا تردّ. \u20665\u20114\u20113\u20112\u20111\u2069، أو شيء من صندوق الهدوء.'),
 
 # ---- the calm box ----
-'tl2.calmbox.t': ('קופסת הרגעה', 'Calm box', 'Boîte à calme', 'Коробка спокойствия', 'صندوق الهدوء'),
+'tl2.calmbox.t': ('קופסת הרגעה', 'Calm box', 'Boîte à apaisement', 'Коробка спокойствия', 'صندوق الهدوء'),
 'tl2.calmbox.s': ('לבחור מראש מה עוזר לי להירגע', 'Choose in advance what helps me calm down', 'Choisir à l\'avance ce qui m\'aide à me calmer', 'Заранее выбрать, что помогает успокоиться', 'اختر مسبقاً ما يساعدك على الهدوء'),
 'tl2.calmbox.w': ('ברגע סוער קשה לחשוב מה עוזר. כשזה כבר כתוב, רק בוחרים.', 'In a stormy moment it is hard to think of what helps. When it is already written down, you just pick.',
                   'Dans un moment agité, difficile de penser à ce qui aide. Quand c\'est déjà écrit, il suffit de choisir.',
@@ -140,7 +137,7 @@ REG = {
 'path.intro': ('ארבעה צעדים קטנים שמחזקים פרואקטיביות: לעצור לפני שמגיבים, לבחור איך להיות, ליזום צעד, ולתכנן את מחר. לחיצה על צעד מראה על מה עובדים בו.', 'Four small steps that build proactivity: pause before reacting, choose how to be, take a step, and plan tomorrow. Tap a step to see what it works on.', "Quatre petits pas qui renforcent la proactivité : faire une pause avant de réagir, choisir comment être, faire un pas, et planifier demain. Touche un pas pour voir ce qu'il travaille.", 'Четыре маленьких шага, которые развивают проактивность: остановиться перед реакцией, выбрать, каким быть, сделать шаг и спланировать завтра. Нажми на шаг, чтобы увидеть, над чем он работает.', 'أربع خطوات صغيرة تقوّي المبادرة: توقّف قبل أن تتفاعل، اختر كيف تكون، بادر بخطوة، وخطّط للغد. اضغط على خطوة لترى على ماذا تعمل.'),
 'path.w.pause':  ('לנשום ולהרגיש', 'breathe, feel', 'respirer, ressentir', 'дышать, чувствовать', 'تنفّس واشعر'),
 'path.w.choose': ('כוונה ליום', 'the day\'s intention', 'l\'intention du jour', 'намерение дня', 'نيّة اليوم'),
-'path.w.init':   ('צעד בלי שיבקשו', 'a step unasked', 'un pas spontané', 'шаг без просьб', 'خطوة دون طلب'),
+'path.w.init': ('צעד בלי שיבקשו', 'a step unasked', 'une initiative', 'шаг без просьб', 'خطوة دون طلب'),
 'path.w.ahead':  ('צעד למחר', 'a step for tomorrow', 'un pas pour demain', 'шаг на завтра', 'خطوة للغد'),
 'path.wp.pause.1': ('ארבע נשימות: שאיפה מהאף, נשיפה ארוכה ואיטית מהפה', 'Four breaths: in through the nose, out long and slow through the mouth',
                     'Quatre respirations : inspirer par le nez, expirer longuement par la bouche', 'Четыре вдоха: вдох носом, длинный медленный выдох ртом', 'أربعة أنفاس: شهيق من الأنف وزفير طويل بطيء من الفم'),
