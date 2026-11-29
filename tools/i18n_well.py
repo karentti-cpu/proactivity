@@ -29,7 +29,7 @@ WELL = {
 'wl.s':      ('תרגילים קצרים שמחקרים מראים שעושים טוב.', 'Short exercises that research shows do you good.', 'De courts exercices dont la recherche montre les bienfaits.',
               'Короткие упражнения, польза которых подтверждена исследованиями.', 'تمارين قصيرة أثبتت الأبحاث فائدتها.'),
 
-'gr.t': ('יומן הכרת תודה', 'Gratitude journal', 'Journal de gratitude (trois bonnes choses)', 'Дневник благодарности', 'يوميات الامتنان'),
+'gr.t': ('יומן הכרת תודה (שלושה דברים טובים)', 'Gratitude journal', 'Journal de gratitude (trois bonnes choses)', 'Дневник благодарности', 'يوميات الامتنان'),
 'gr.s':      ('כל ערב: 3 דברים טובים שקרו, ולמה הם קרו.', 'Every evening: 3 good things that happened, and why they happened.',
               'Chaque soir : 3 bonnes choses qui sont arrivées, et pourquoi.', 'Каждый вечер: 3 хороших события и почему они случились.',
               'كل مساء: 3 أشياء جيدة حدثت، ولماذا حدثت.'),
@@ -40,7 +40,7 @@ WELL = {
 'gr.done':   ('כתבת היום ✓ אפשר לערוך', 'Written today ✓ You can edit it', 'Écrit aujourd\'hui ✓ Modifiable', 'Сегодня записано ✓ Можно изменить', '{كتبت|كتبتِ} اليوم ✓ يمكن التعديل'),
 'gr.hist':   ('היומן שלי ({n})', 'My journal ({n})', 'Mon journal ({n})', 'Мой дневник ({n})', 'يومياتي ({n})'),
 
-'sc.t': ('הפסקת חמלה עצמית', 'A self-compassion break', "Une pause d'autocompassion (Kristin Neff)", 'Пауза самосострадания', 'استراحة تعاطف مع الذات'),
+'sc.t': ('הפסקת חמלה עצמית (קריסטין נף)', 'A self-compassion break', "Une pause d'autocompassion (Kristin Neff)", 'Пауза самосострадания', 'استراحة تعاطف مع الذات'),
 'sc.s':      ('דקה לרגע קשה, בשלושה משפטים.', 'A minute for a hard moment, in three sentences.', 'Une minute pour un moment difficile, en trois phrases.', 'Минута для трудного момента — три фразы.', 'دقيقة للحظة صعبة، في ثلاث جمل.'),
 'sc.go':     ('להתחיל', 'Begin', 'Commencer', 'Начать', 'ابدأ'),
 'sc.0':      ('חושבים על משהו שקשה לך עכשיו. שמים יד על הלב.', 'Think of something that is hard for you right now. Put a hand on your heart.',

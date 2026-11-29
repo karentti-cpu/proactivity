@@ -12,10 +12,7 @@ REG = {
 # ---- \u20665\u20114\u20113\u20112\u20111\u2069 ----
 'tl2.ground.t': ('חיבור להווה דרך החושים', 'Back to the present through the senses', 'Ancrage par les sens (\u20665‑4‑3‑2‑1\u2069)', 'Вернуться в настоящее через чувства', 'العودة إلى الحاضر عبر الحواس'),
 'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, to here and now', '\u20665‑4‑3‑2‑1\u2069 : sens après sens, ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: чувство за чувством, здесь и сейчас', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، هنا والآن'),
-'tl2.ground.w': ('כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.',
-                 'Quand une émotion t\'emporte, la tête court en avant ou en arrière. Les sens la ramènent au présent, et le corps se calme.',
-                 'Когда чувство захлёстывает, мысли бегут вперёд или назад. Ощущения возвращают в настоящее, и тело успокаивается.',
-                 'حين يجرفك الشعور يركض الرأس إلى الأمام أو الخلف. الحواس تعيده إلى الحاضر، فيهدأ الجسم.'),
+'tl2.ground.w': ('תרגיל קרקוע מוכר: כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.', "Quand une émotion t'emporte, la tête court en avant ou en arrière. Les sens la ramènent au présent, et le corps se calme.", 'Когда чувство захлёстывает, мысли бегут вперёд или назад. Ощущения возвращают в настоящее, и тело успокаивается.', 'حين يجرفك الشعور يركض الرأس إلى الأمام أو الخلف. الحواس تعيده إلى الحاضر، فيهدأ الجسم.'),
 'tl2.ground.1': ('לעבור חוש אחרי חוש, לאט', 'Go sense by sense, slowly', 'Passer d\'un sens à l\'autre, lentement', 'Идти от чувства к чувству, медленно', 'انتقل من حاسّة إلى أخرى ببطء'),
 'tl2.ground.2': ('לומר בלב, או בקול, כל דבר שמוצאים', 'Name each thing you find, silently or out loud', 'Nommer chaque chose trouvée, dans ta tête ou à voix haute', 'Называть каждую найденную вещь — про себя или вслух', 'سمِّ كل شيء تجده، في سرّك أو بصوت عالٍ'),
 'tl2.ground.3': ('בסוף, נשימה אחת עמוקה', 'At the end, one deep breath', 'À la fin, une grande respiration', 'В конце — один глубокий вдох', 'في النهاية، نفَس عميق واحد'),
@@ -28,7 +25,7 @@ REG = {
             'Воздух, одежда, стул — неправильных ответов нет.', 'الهواء، الملابس، الكرسي: لا جواب خاطئ.'),
 
 # ---- STOP ----
-'tl2.stop.t': ('עצור (STOP)', 'STOP', 'STOP (pleine conscience)', 'СТОП', 'قِف (STOP)'),
+'tl2.stop.t': ('עצור (STOP, קשיבות)', 'STOP', 'STOP (pleine conscience)', 'СТОП', 'قِف (STOP)'),
 'tl2.stop.s': ('ארבעה צעדים לפני שמגיבים', 'Four steps before you react', 'Quatre étapes avant de réagir', 'Четыре шага перед реакцией', 'أربع خطوات قبل أن تتفاعل'),
 'tl2.stop.w': ('בין מה שקרה לבין התגובה יש רווח קטן. ארבעת הצעדים מגדילים אותו, ובתוכו אפשר לבחור.', 'Between what happened and the reaction there is a small gap. These four steps widen it, and inside it you can choose.',
                'Entre ce qui arrive et la réaction, il y a un petit espace. Ces quatre étapes l\'agrandissent, et on peut y choisir.',
@@ -55,7 +52,7 @@ REG = {
 # ---- name the feeling ----
 'tl2.name.t': ('לתת שם לרגש', 'Name the feeling', "Nommer l'émotion", 'Назвать чувство', 'سمِّ الشعور'),
 'tl2.name.s': ('כשנותנים לרגש שם, הוא נחלש קצת', 'Naming a feeling softens it a little', 'Nommer une émotion l\'adoucit un peu', 'Названное чувство немного слабеет', 'حين تسمّي الشعور يخفّ قليلاً'),
-'tl2.name.w': ('מחקרים מראים שעצם המילים „אני מרגיש{|ה}…” מרגיעות את המוח. רגש עם שם הוא רגש שאפשר לעבוד איתו.', 'Research shows that just saying “I feel…” calms the brain. A feeling with a name is a feeling you can work with.', "Les recherches sur l'étiquetage affectif (Matthew Lieberman) montrent que mettre des mots sur une émotion en réduit l'intensité. Une émotion nommée devient plus facile à réguler.", 'Исследования показывают: сами слова «я чувствую…» успокаивают мозг. С названным чувством можно работать.', 'تُظهر الأبحاث أن مجرّد قول «أشعر بـ…» يهدّئ الدماغ. الشعور الذي له اسم يمكن العمل معه.'),
+'tl2.name.w': ('מחקרים על „תיוג רגשי” (מתיו ליברמן) מראים שכשנותנים לרגש שם, עוצמתו יורדת. רגש עם שם קל יותר לווסת.', 'Research shows that just saying “I feel…” calms the brain. A feeling with a name is a feeling you can work with.', "Les recherches sur l'étiquetage affectif (Matthew Lieberman) montrent que mettre des mots sur une émotion en réduit l'intensité. Une émotion nommée devient plus facile à réguler.", 'Исследования показывают: сами слова «я чувствую…» успокаивают мозг. С названным чувством можно работать.', 'تُظهر الأبحاث أن مجرّد قول «أشعر بـ…» يهدّئ الدماغ. الشعور الذي له اسم يمكن العمل معه.'),
 'tl2.name.1': ('לבחור את הרגש הכי קרוב', 'Pick the closest feeling', 'Choisir l\'émotion la plus proche', 'Выбрать самое близкое чувство', 'اختر الشعور الأقرب'),
 'tl2.name.2': ('לקרוא את המשפט לאט, בלב או בקול', 'Read the sentence slowly, silently or out loud', 'Lire la phrase lentement, dans ta tête ou à voix haute', 'Медленно прочитать фразу — про себя или вслух', 'اقرأ الجملة ببطء، في سرّك أو بصوت عالٍ'),
 'tl2.name.3': ('לשים לב מה השתנה, גם אם רק קצת', 'Notice what changed, even a little', 'Remarquer ce qui a changé, même un peu', 'Заметить, что изменилось, хоть немного', 'لاحظ ما تغيّر ولو قليلاً'),
