@@ -9,8 +9,8 @@ CSS = r"""
   /* one notch larger than before - this is a reading surface */
   --t-display:clamp(38px,8.5vw,68px); --t-h1:clamp(26px,4.5vw,34px); --t-h2:22px;
   --t-h3:17px; --t-body:16px; --t-sm:14px; --t-xs:12px;
-  --f-display:'Secular One','Secular-fallback','Archivo Black','Noto Sans Arabic','Heebo',sans-serif;
-  --f-ui:'Heebo','Heebo-fallback','Inter','Noto Sans Arabic',system-ui,sans-serif;
+  --f-display:'Rubik','Secular-fallback','Noto Sans Arabic',sans-serif;
+  --f-ui:'Rubik','Heebo-fallback','Noto Sans Arabic',system-ui,sans-serif;
 }
 
 /* fallback for the instant before the head script runs, and if JS is off */
@@ -84,7 +84,7 @@ input,select,textarea{font-size:max(16px,1rem);}
 @media (hover:none){
   .btn:active,.opt:active,.tab:active,.qz-opt:active,.cb:active{transform:scale(.985);}
 }
-h1,h2,h3,.display{font-family:var(--f-display);font-weight:400;line-height:1.08;letter-spacing:-.02em;}
+h1,h2,h3,.display{font-family:var(--f-display);font-weight:700;line-height:1.12;letter-spacing:-.01em;}
 ::selection{background:var(--acc);color:var(--on-acc);}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px;}
 .tab:focus-visible{outline-offset:-3px;}
@@ -304,7 +304,7 @@ footer{text-align:center;color:var(--fg-3);font-size:var(--t-xs);padding:var(--s
 .brand-tag{font-size:var(--t-xs);color:var(--fg-3);font-weight:500;margin-top:6px;letter-spacing:.01em;}
 .apphead .who{display:flex;align-items:center;gap:var(--s3);min-width:0;}
 .apphead img{width:32px;height:32px;border-radius:8px;flex:none;}
-.apphead .greet{font-family:var(--f-display);font-weight:400;letter-spacing:-.02em;line-height:1.15;font-size:var(--t-h2);}
+.apphead .greet{font-family:var(--f-display);font-weight:700;letter-spacing:-.01em;line-height:1.15;font-size:var(--t-h2);}
 .xp-n{font-size:var(--t-xs);color:var(--fg-3);margin-top:4px;font-variant-numeric:tabular-nums;}
 .xp{height:3px;border-radius:var(--r-pill);background:var(--ink-2);overflow:hidden;}
 .xp>i{display:block;height:100%;background:var(--acc);transition:width .35s ease;}
@@ -395,7 +395,7 @@ footer{text-align:center;color:var(--fg-3);font-size:var(--t-xs);padding:var(--s
 
 /* goals */
 .goal{background:var(--ink-1);border-radius:var(--r-card);padding:var(--s4);margin-bottom:var(--s3);}
-.goal>h3{display:flex;align-items:center;gap:var(--s2);font-family:var(--f-display);font-weight:400;
+.goal>h3{display:flex;align-items:center;gap:var(--s2);font-family:var(--f-display);font-weight:700;
   font-size:var(--t-h2);line-height:1.2;letter-spacing:-.01em;margin-bottom:var(--s3);}
 .goal>h3 svg{color:var(--acc);flex:none;}
 .goal>h3 .icon-btn{margin-inline-start:auto;}
@@ -1450,7 +1450,7 @@ a.t3act{display:inline-grid;place-items:center;color:var(--acc);}
 .rg-box .mg-lab{margin-bottom:var(--s2);}
 .lookrow{display:flex;align-items:center;gap:var(--s2);}
 
-.mg-title{font-family:var(--f-display);font-weight:400;font-size:var(--t-h2);line-height:1.2;color:var(--fg);
+.mg-title{font-family:var(--f-display);font-weight:700;font-size:var(--t-h2);line-height:1.2;color:var(--fg);
   margin-bottom:var(--s3);display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s2);}
 .mg-freq{font-family:var(--f-ui);font-size:var(--t-xs);font-weight:600;color:var(--fg-3);
   background:var(--ink-2);padding:2px 10px;border-radius:var(--r-pill);}
@@ -2326,4 +2326,24 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .tod-box .btn-primary{background:var(--vc);border-color:var(--vc);}
 .tod-box .btn svg{width:16px;height:16px;}
 [dir=rtl] .tod-box .btn-primary svg{transform:scaleX(-1);}
+
+/* ---- tools first, games apart ---- */
+.pr-lab{font-size:var(--t-xs);font-weight:800;color:var(--fg-2);margin:2px 0 6px;letter-spacing:.02em;}
+.pr-gamebox{margin-top:12px;padding:10px 12px;border-radius:16px;background:linear-gradient(135deg,#EEE9FA,#FBF1E2);border:1px dashed #B8A8E0;}
+.pr-gamebox .pr-gl{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;font-size:var(--t-sm);font-weight:800;color:#5B4A99;margin:0 0 8px;}
+.pr-gamebox .pr-gl small{font-weight:500;color:var(--fg-2);font-size:var(--t-xs);}
+.pr-gamebox .pr-games{margin:0;}
+.pr-gamebox .pr-game{background:rgba(255,255,255,.85);border:1px solid #CFC3EE;border-radius:12px;padding:7px 11px;font-weight:600;box-shadow:0 1px 3px rgba(91,74,153,.12);}
+.pr-gamebox .pr-game svg{color:#6C5BA6;}
+.st-gamebox{margin-top:20px;padding:12px;border-radius:18px;background:linear-gradient(135deg,#EEE9FA,#FBF1E2);border:1px dashed #B8A8E0;}
+.st-gamebox .st-h3{margin-top:2px;color:#5B4A99;}
+.st-gcard{border-inline-start-color:#8A74D0;background:rgba(255,255,255,.9);}
+.st-gtag{font-size:11px;font-weight:800;color:#5B4A99;background:#E6DEFA;border-radius:var(--r-pill);padding:2px 8px;white-space:nowrap;}
+.st-gcard .st-acts .btn-primary{background:#6C5BA6;border-color:#6C5BA6;}
+:root[data-theme="dark"] .pr-gamebox,:root[data-theme="dark"] .st-gamebox{background:linear-gradient(135deg,#2C2640,#2F2A22);border-color:#5B4A99;}
+:root[data-theme="dark"] .pr-gamebox .pr-game,:root[data-theme="dark"] .st-gcard{background:rgba(255,255,255,.06);}
+
+/* Rubik: the display texts that had a single-weight font get a real weight */
+.hero-sub,.pullquote p{font-weight:600;}
+.stp .num,.plan .amt,.ringmid .pct,.stat .v{font-weight:700;}
 """

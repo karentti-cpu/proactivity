@@ -348,9 +348,8 @@ def main():
 
 
     fonts = ('https://fonts.googleapis.com/css2'
-             '?family=Heebo:wght@400;500;600;700;900'
-             '&family=Secular+One'
-             '&family=Inter:wght@400;600;700;800'
+             '?family=Rubik:wght@400;500;600;700;800'
+             '&family=Inter:wght@800'
              '&family=Noto+Sans+Arabic:wght@400;600;700'
              '&display=swap')
 
