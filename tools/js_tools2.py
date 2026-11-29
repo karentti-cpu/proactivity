@@ -24,6 +24,7 @@ var TL2={
   stop:   {icon:'shield',   v:'pause', m:1, ex:0, kind:'seq', seq:['1','2','3','4']},
   name:   {icon:'face',     v:'pause', m:1, ex:0, kind:'name'},
   move:   {icon:'activity', v:'pause', m:1, ex:0, kind:'timer'},
+  mind:   {icon:'sun',      v:'pause', m:1, ex:0, kind:'mind'},
   therm:  {icon:'gauge',    v:'pause', m:1, ex:0, kind:'therm'},
   calmbox:{icon:'gift',     v:'pause', m:2, ex:0, kind:'calmbox'},
   phone:  {icon:'zap',      v:'init',  m:20, ex:0, kind:'timer'},
@@ -262,6 +263,11 @@ function tl2Render(){
       (r[i] ? '<button type="button" class="btn btn-ghost btn-sm" data-rockday="'+i+'">'+esc(t('tl2.rocks.today'))+'</button>' : '')+'</div>'; }).join('')+
       '<button class="btn btn-primary btn-block" id="tlOk">'+ic('check')+'<span>'+esc(t('c.save'))+'</span></button>';
   }
+  else if(d.kind==='mind'){
+    html+='<p class="tl2-q">'+esc(t('tl2.mind.pick'))+'</p><div class="mg-picks pz-chips">'+['ear','feet','taste','eye'].map(function(k){
+      return '<button type="button" class="t3idea t3chip'+(tl2.sense===k?' on':'')+'" data-ms="'+k+'"><span>'+esc(t('ms.'+k))+'</span></button>'; }).join('')+'</div>';
+    if(tl2.sense){ if(tl2.total==null) tl2SetTimer(1); html+='<div class="tl2-tip">'+ic('sparkles')+'<p>'+esc(t('ms.'+tl2.sense+'.i'))+'</p></div>'+tl2TimerHtml(); }
+  }
   else if(d.kind==='seq'){
     var si=tl2.si||0, k=d.seq[si], last=si===d.seq.length-1;
     html+='<div class="rg-card"><span class="rg-n">'+(id==='ground' ? k : 'STOP'.charAt(si))+'</span>'+
@@ -314,7 +320,8 @@ function regBind(box,d){
 }
 function tl2Bind(box,d,td){
   var $=function(s){ return box.querySelector(s); };
-  if(d.kind==='timer' || d.kind==='focus'){
+  box.querySelectorAll('[data-ms]').forEach(function(b){ b.addEventListener('click',function(){ tl2.sense=b.dataset.ms; tl2Render(); }); });
+  if(d.kind==='timer' || d.kind==='focus' || d.kind==='mind'){
     var w=$('#tlWhat'); if(w) w.addEventListener('input',function(){ tl2.what=w.value; });
     var go=$('#tlGo'); if(go) go.addEventListener('click',function(){
       if(tl2.id==='five' && tl2.what && tl2.what.trim() && !tl2.added){ addDayItem(tl2.what.trim()); tl2.added=true; }
@@ -388,6 +395,7 @@ function renderHard(){
   box.innerHTML=HARD[hardOn].map(function(a){ var L=pracLabel(a);
     return '<button class="pr-item" data-prac="'+a+'">'+ic(L[0])+'<span><b>'+esc(L[1])+'</b>'+(L[2]?'<small>'+esc(L[2])+'</small>':'')+'</span>'+ic('chevron')+'</button>'; }).join('');
   box.querySelectorAll('[data-prac]').forEach(pracBind);
+  addMinChips(box);
 }
 document.querySelectorAll('[data-hard]').forEach(function(b){ b.addEventListener('click',function(){ hardOn = hardOn===b.dataset.hard ? null : b.dataset.hard; renderHard(); }); });
 
@@ -519,4 +527,64 @@ function pracUsedMarks(){ document.querySelectorAll('#page-more [data-prac]').fo
 document.querySelectorAll('[data-used]').forEach(function(b){ b.addEventListener('click',function(){
   var k=b.dataset.used; markUsed(k, !usedToday()[k]); if(usedToday()[k]) toast(t('sp.marked')); renderStep(); }); });
 document.querySelectorAll('[data-stepgo]').forEach(function(b){ b.addEventListener('click',function(){ openStep(b.dataset.stepgo); }); });
+
+/* ================= minutes, "I have … minutes", the tool of the day ================= */
+var PR_MIN={'pz:day':2,'pz:feel':2,'pz:sc':3,'pz:ahead':3,'page:values':3,'page:circle':3,'mean':3,'page:tasks':5,'well:kd':2,'well:str':3,
+  'well:grat':3,'page:notes':1,'page:sheet':1,'page:sheetc':3,'page:well':5,'page:learn':5,'page:body':10,'page:games':2};
+function prMin(a){
+  var k=a.split(':')[0], v=a.split(':')[1];
+  if(k==='tool' && TL2[v]) return TL2[v].kind==='focus' ? (ageK()==='k'?15:25) : TL2[v].m;
+  if(k==='game') return 1;
+  return PR_MIN[a]||null;
+}
+/* a minutes label on every tool and game, in Practice and on the step pages */
+function addMinChips(root){
+  (root||document).querySelectorAll('.pr-item[data-prac], .pr-game[data-prac], .st-card[data-key]').forEach(function(el){
+    var a=el.dataset.prac||el.dataset.key, m=prMin(a); if(!m) return;
+    var host=el.classList.contains('st-card') ? el.querySelector('.st-ch') : el;
+    var c=host.querySelector('.pr-min'); if(!c){ c=document.createElement('em'); c.className='pr-min'; host.appendChild(c); }
+    c.textContent='⏱ '+t('tl2.mins',{n:m});
+  });
+}
+var tmOn=null, VERB_ORDER=['pause','choose','init','ahead','other'];
+function renderTimeBox(){
+  var box=document.getElementById('timeBox'); if(!box) return;
+  document.querySelectorAll('[data-tmh]').forEach(function(b){ b.classList.toggle('on', +b.dataset.tmh===tmOn); });
+  if(!tmOn){ box.hidden=true; box.innerHTML=''; return; }
+  box.hidden=false; box.innerHTML='<p class="tm-res">'+esc(t('tm.res',{n:tmOn}))+'</p>';
+  var seen={};
+  VERB_ORDER.forEach(function(v){
+    document.querySelectorAll('#page-more .pr-verb.v-'+v+' .pr-item[data-prac]').forEach(function(el){
+      var a=el.dataset.prac, m=prMin(a); if(seen[a] || !m || m>tmOn) return; seen[a]=1;
+      var c=el.cloneNode(true); c.removeAttribute('data-prac-bound'); c.classList.add('v-'+v); box.appendChild(c); pracBind(c);
+    });
+  });
+  addMinChips(box);
+}
+document.querySelectorAll('[data-tmh]').forEach(function(b){ b.addEventListener('click',function(){ tmOn = tmOn===+b.dataset.tmh ? null : +b.dataset.tmh; renderTimeBox(); }); });
+/* one tool a day, big, on Today: what helped before comes first, what was
+   used today or put aside is left out; "another tool" moves on */
+function todPick(){
+  var today=dayKey(); if(!S.tod || S.tod.day!==today) S.tod={day:today, skip:[]};
+  var st=tl2St(), used=st.used[today]||[];
+  var ids=Object.keys(TL2).filter(function(id){ return used.indexOf(id)<0 && S.tod.skip.indexOf(id)<0; });
+  if(!ids.length){ S.tod.skip=[]; ids=Object.keys(TL2).filter(function(id){ return used.indexOf(id)<0; }); }
+  if(!ids.length) ids=Object.keys(TL2);
+  var hash=function(x){ var h=0; for(var i=0;i<x.length;i++) h=(h*31+x.charCodeAt(i))%1000; return h/1000; };
+  var score=function(id){ var h=st.help[id]||[0,0]; return h[0]-2*h[1]+hash(today+id); };
+  return ids.sort(function(a,b){ return score(b)-score(a); })[0];
+}
+function renderTod(){
+  var box=document.getElementById('todBox'); if(!box) return;
+  var id=todPick(), d=TL2[id], liked=((tl2St().help[id]||[0,0])[0]>0);
+  box.className='tod-box v-'+d.v;
+  box.innerHTML='<div class="tod-top"><span class="tod-lab">'+ic('sparkles')+esc(t('tod.t'))+'</span><em class="pr-min">⏱ '+esc(t('tl2.mins',{n:prMin('tool:'+id)}))+'</em></div>'+
+    '<div class="tod-main"><span class="tod-ic">'+ic(d.icon)+'</span><div><b>'+esc(t('tl2.'+id+'.t'))+'</b><span>'+esc(t('tl2.'+id+'.s'))+'</span>'+
+      (liked ? '<small class="tod-liked">'+esc(t('tod.liked'))+'</small>' : '')+'</div></div>'+
+    '<p class="tod-why">'+esc(t('tl2.'+id+'.w'))+'</p>'+
+    '<div class="row-btns"><button type="button" class="btn btn-primary" data-tod-go>'+esc(t('tod.try'))+' '+ic('arrow')+'</button>'+
+    '<button type="button" class="btn btn-quiet" data-tod-next>'+ic('refresh')+'<span>'+esc(t('tod.other'))+'</span></button></div>';
+  box.querySelector('[data-tod-go]').addEventListener('click',function(){ tl2Open(id); });
+  box.querySelector('[data-tod-next]').addEventListener('click',function(){ S.tod.skip.push(id); save(); renderTod(); });
+}
 """

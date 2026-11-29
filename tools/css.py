@@ -2287,4 +2287,43 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .st-trkbox .it-row span{flex:1;}
 .st-trkbox .it-row.done span{text-decoration:line-through;color:var(--fg-3);}
 .st-trkbox .it-row em{font-style:normal;font-weight:800;color:var(--vc);}
+
+/* ---- what the app is for ---- */
+.apphead .brand-tag{font-weight:700;color:var(--acc);font-size:13.5px;line-height:1.4;max-width:250px;}
+.purpose-how{margin:-6px 0 12px;font-size:var(--t-sm);color:var(--fg-2);line-height:1.5;}
+/* ---- tools as tiles, with minutes ---- */
+.pr-verb .pr-list,#hardBox,#timeBox{grid-template-columns:1fr 1fr;}
+.pr-verb .pr-item,#hardBox .pr-item,#timeBox .pr-item{position:relative;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;min-height:118px;
+  border-radius:16px;background:linear-gradient(160deg,color-mix(in srgb,var(--vc) 10%,var(--ink-0)),var(--ink-0) 70%);border-color:color-mix(in srgb,var(--vc) 25%,var(--ink-2));}
+.pr-verb .pr-item>svg:first-child,#hardBox .pr-item>svg:first-child,#timeBox .pr-item>svg:first-child{width:34px;height:34px;padding:7px;border-radius:11px;background:color-mix(in srgb,var(--vc) 14%,transparent);box-sizing:border-box;}
+.pr-verb .pr-item>svg:last-of-type,#hardBox .pr-item>svg:last-of-type,#timeBox .pr-item>svg:last-of-type{display:none;}
+.pr-verb .pr-item b,#hardBox .pr-item b,#timeBox .pr-item b{font-size:14.5px;line-height:1.3;}
+.pr-verb .pr-item small,#hardBox .pr-item small,#timeBox .pr-item small{line-height:1.4;}
+.pr-min{font-style:normal;font-size:11px;font-weight:800;color:var(--vc,var(--acc));white-space:nowrap;}
+.pr-item .pr-min{position:absolute;top:12px;inset-inline-end:12px;}
+.pr-game .pr-min{margin-inline-start:4px;opacity:.8;}
+.st-ch .pr-min{margin-inline-start:6px;}
+.tm-have{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px;}
+.tm-l{font-weight:800;font-size:var(--t-sm);}
+.tm-have .t3chip.on{background:var(--acc);border-color:var(--acc);color:#fff;}
+#timeBox{margin:0 0 14px;}
+#timeBox[hidden]{display:none;}
+.tm-res{grid-column:1/-1;margin:0;font-weight:700;font-size:var(--t-sm);}
+/* ---- the tool of the day ---- */
+.tod-box{margin:0 0 var(--s3);padding:14px;border-radius:var(--r-card);color:var(--fg);
+  background:linear-gradient(150deg,color-mix(in srgb,var(--vc) 20%,var(--ink-1)),var(--ink-1) 75%);border:1.5px solid color-mix(in srgb,var(--vc) 45%,transparent);}
+.tod-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+.tod-lab{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);font-weight:800;color:var(--vc);text-transform:uppercase;letter-spacing:.03em;}
+.tod-lab svg{width:15px;height:15px;}
+.tod-main{display:flex;align-items:center;gap:12px;}
+.tod-ic{display:grid;place-items:center;flex:none;width:54px;height:54px;border-radius:17px;background:var(--vc);}
+.tod-ic svg{width:28px;height:28px;color:#fff;}
+.tod-main>div{display:grid;gap:2px;}
+.tod-main b{font-size:19px;line-height:1.3;}
+.tod-main span{color:var(--fg-2);font-size:var(--t-sm);}
+.tod-liked{font-size:var(--t-xs);font-weight:700;color:var(--vc);}
+.tod-why{font-size:var(--t-sm);line-height:1.6;margin:10px 0 12px;color:var(--fg);}
+.tod-box .btn-primary{background:var(--vc);border-color:var(--vc);}
+.tod-box .btn svg{width:16px;height:16px;}
+[dir=rtl] .tod-box .btn-primary svg{transform:scaleX(-1);}
 """
