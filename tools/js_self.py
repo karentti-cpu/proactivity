@@ -36,7 +36,7 @@ function renderVision(){
     box.className='vision vis-card';
     box.innerHTML='<button type="button" class="vision-line" data-vis-edit aria-label="'+esc(t('ge.btn'))+'">'+ic('compass')+
       '<span><small>'+esc(t('vis.lab'))+'</small><b>'+esc(v)+'</b></span>'+ic('edit','vis-edit')+'</button>'+
-      ((S.meaning&&S.meaning.why) ? '<button type="button" class="vis-why" data-vis-vals>🌱 <small>'+esc(t('mn.lab'))+':</small> '+esc(S.meaning.why)+'</button>' : '')+
+      ((S.meaning&&S.meaning.why) ? '<button type="button" class="vis-why" data-vis-vals>🌱 <small>'+esc(t('mn.lab'))+(cur==='fr'?' :':':')+'</small> '+esc(S.meaning.why)+'</button>' : '')+
       ((S.values&&S.values.list&&S.values.list.length)
         ? '<button type="button" class="vis-vals" data-vis-vals aria-label="'+esc(t('vis.vl.change'))+'"><small class="vis-vl">'+ic('compass')+esc(t('vis.vl.mine'))+
             '<em class="vis-chg">'+ic('edit')+esc(t('vis.vl.change'))+'</em></small>'+
