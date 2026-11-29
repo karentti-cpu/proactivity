@@ -159,7 +159,7 @@ REG = {
 'path.tools':      ('כלים לצעד הזה', 'Tools for this step', 'Outils pour ce pas', 'Инструменты для этого шага', 'أدوات لهذه الخطوة'),
 
 # ---- my values: chosen by me, and changeable ----
-'vis.vl.mine':  ('הערכים שבחרתי', 'The values I chose', 'Les valeurs que j\'ai choisies', 'Ценности, которые я выбрал{|а}', 'القيم التي اخترتها'),
+'vis.vl.mine': ('הערכים והחוזקות שבחרתי', 'The values and strengths I chose', "Les valeurs et forces que j'ai choisies", 'Ценности и сильные стороны, которые я выбрал{|а}', 'القيم ونقاط القوة التي اخترتها'),
 'vis.vl.change':('לשנות', 'Change', 'Modifier', 'Изменить', 'تغيير'),
 'vis.vl.hint':  ('הבחירה שלך. אפשר לשנות בכל רגע.', 'Your choice. You can change it any time.', 'C\'est ton choix. Tu peux le changer à tout moment.',
                  'Это твой выбор. Его можно изменить в любой момент.', 'اختيارك. يمكنك تغييره في أي وقت.'),

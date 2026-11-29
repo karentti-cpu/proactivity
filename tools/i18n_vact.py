@@ -8,9 +8,7 @@ card linked to my values, and the game "values in action".
 VACT = {
 'st.mine':  ('בחרי חוזקה לשבוע מתוך החוזקות שלך:', 'Pick a strength for the week from your strengths:', 'Choisis une force pour la semaine parmi les tiennes :',
              'Выбери сильную сторону на неделю из своих:', 'اختر نقطة قوّة للأسبوع من نقاط قوّتك:'),
-'st.none':  ('עוד לא בחרת חוזקות. בוחרים אותן ב„הערכים שלי”, והן יופיעו כאן.', 'No strengths chosen yet. Pick them in “My values”, and they will appear here.',
-             'Pas encore de forces choisies. Choisis-les dans « Mes valeurs », elles apparaîtront ici.', 'Сильные стороны ещё не выбраны. Выбери их в «Моих ценностях» — они появятся здесь.',
-             'لم تختر نقاط قوّة بعد. اخترها في «قيَمي» وستظهر هنا.'),
+'st.none': ('עוד לא בחרת חוזקות. בוחרים אותן ב„הערכים והחוזקות שלי”, והן יופיעו כאן.', 'No strengths chosen yet. Pick them in “My values and strengths”, and they will appear here.', 'Pas encore de forces choisies. Choisis-les dans « Mes valeurs et mes forces », elles apparaîtront ici.', 'Сильные стороны ещё не выбраны. Выбери их в «Моих ценностях и сильных сторонах» — они появятся здесь.', 'لم تختر نقاط قوّة بعد. اخترها في «قيمي ونقاط قوّتي» وستظهر هنا.'),
 'st.go':    ('לבחור חוזקות', 'Choose strengths', 'Choisir des forces', 'Выбрать', 'اختر نقاط القوّة'),
 'v.judg.i':  ('לפני החלטה היום, לכתוב שתי סיבות בעד ושתיים נגד', 'Before a decision today, write two reasons for and two against', 'Avant une décision aujourd\'hui, écrire deux raisons pour et deux contre',
               'Перед решением сегодня записать два довода за и два против', 'قبل قرار اليوم، اكتب سببين مع وسببين ضدّ'),
