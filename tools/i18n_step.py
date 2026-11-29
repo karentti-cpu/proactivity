@@ -100,4 +100,11 @@ STEP = {
                    'Choisir sur quoi travailler, c\'est déjà une décision proactive. Un objectif clair avec de petites cibles concrètes transforme une envie en habitude. Les cases du jour se cochent dans Initier.',
                    'Выбрать, над чем работать, — уже проактивное решение. Ясная цель с маленькими конкретными шагами превращает желание в привычку. Ежедневные отметки — в «Начать».',
                    'اختيار ما تعمل عليه قرار مبادر بحدّ ذاته. هدف واضح بأهداف صغيرة ملموسة يحوّل الرغبة إلى عادة. العلامات اليومية تكون في «بادر».'),
+'sp.goal.t': ('המטרות שלי', 'My goals', 'Mes objectifs', 'Мои цели', 'أهدافي'),
+'sp.goal.s': ('לבחור מטרה ולפרק אותה לצעדים קטנים', 'Choose a goal and break it into small steps', 'Choisir un objectif et le découper en petits pas', 'Выбрать цель и разбить её на маленькие шаги', 'اختر هدفاً وقسّمه إلى خطوات صغيرة'),
+'sx.page.goals': ('מטרה שבחרת בעצמך נותנת כיוון לכל השאר: מה ליזום, על מה להגיד „לא”, ומה לתכנן. כאן בוחרים מטרה ומפרקים אותה לצעד של היום.',
+                  'A goal you chose yourself gives direction to everything else: what to start, what to say “no” to, what to plan. Here you choose a goal and break it down to today\'s step.',
+                  'Un objectif choisi par soi-même oriente tout le reste : quoi lancer, à quoi dire « non », quoi planifier. Ici, on choisit un objectif et on le découpe jusqu\'au pas du jour.',
+                  'Цель, выбранная самим собой, задаёт направление всему остальному: что начать, от чего отказаться, что планировать. Здесь выбирают цель и разбивают её до шага на сегодня.',
+                  'الهدف الذي تختاره بنفسك يمنح الاتجاه لكل شيء آخر: بماذا تبادر، ولماذا تقول «لا»، وماذا تخطّط. هنا تختار هدفاً وتقسّمه حتى خطوة اليوم.'),
 }

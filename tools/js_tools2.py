@@ -530,7 +530,7 @@ document.querySelectorAll('[data-stepgo]').forEach(function(b){ b.addEventListen
 
 /* ================= minutes, "I have … minutes", the tool of the day ================= */
 var PR_MIN={'pz:day':2,'pz:feel':2,'pz:sc':3,'pz:ahead':3,'page:values':3,'page:circle':3,'mean':3,'page:tasks':5,'well:kd':2,'well:str':3,
-  'well:grat':3,'page:notes':1,'page:sheet':1,'page:sheetc':3,'page:well':5,'page:learn':5,'page:body':10,'page:games':2};
+  'well:grat':3,'page:notes':1,'page:sheet':1,'page:sheetc':3,'page:goals':3,'page:well':5,'page:learn':5,'page:body':10,'page:games':2};
 function prMin(a){
   var k=a.split(':')[0], v=a.split(':')[1];
   if(k==='tool' && TL2[v]) return TL2[v].kind==='focus' ? (ageK()==='k'?15:25) : TL2[v].m;
