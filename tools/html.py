@@ -63,9 +63,9 @@ TABS = [('home', 'home', 'n.tab.home'),
 # path, and a fifth group for what is not one of them. An item is
 # (action, icon, title key, subtitle key or None); actions are page:<name>,
 # pz:<mode>, game:<id>, or well:<section>.
-VERBS = [('pause', 'wind', [('pz:day', 'wind', 'pz.btn', 'pz.d.s'), ('pz:feel', 'face', 'pz.ck.t', 'pz.ck.s'),
-                           ('tool:stop', 'shield', 'tl2.stop.t', 'tl2.stop.s'), ('tool:ground', 'seedling', 'tl2.ground.t', 'tl2.ground.s')],
-          [('tool:therm', 'gauge', 'tl2.therm.t', 'tl2.therm.s'), ('tool:name', 'face', 'tl2.name.t', 'tl2.name.s'),
+VERBS = [('pause', 'wind', [('pz:day', 'wind', 'pz.btn', 'pz.d.s'), ('tool:ground', 'seedling', 'tl2.ground.t', 'tl2.ground.s'),
+                           ('tool:mind', 'sun', 'tl2.mind.t', 'tl2.mind.s'), ('pz:feel', 'face', 'pz.ck.t', 'pz.ck.s')],
+          [('tool:stop', 'shield', 'tl2.stop.t', 'tl2.stop.s'), ('tool:therm', 'gauge', 'tl2.therm.t', 'tl2.therm.s'), ('tool:name', 'face', 'tl2.name.t', 'tl2.name.s'),
            ('tool:calmbox', 'gift', 'tl2.calmbox.t', 'tl2.calmbox.s'), ('tool:move', 'activity', 'tl2.move.t', 'tl2.move.s'), ('pz:sc', 'shield', 'sc.t', None)],
           ['calm', 'feel', 'kind']),
          ('choose', 'compass', [('tool:pros', 'target', 'tl2.pros.t', 'tl2.pros.s'), ('tool:ten', 'clock', 'tl2.ten.t', 'tl2.ten.s'),
@@ -98,6 +98,8 @@ def practice_html():
     hard = ''.join(f'<div class="hd-g v-{v}"><span class="hd-gl" data-i18n="path.{v}"></span>' +
                    ''.join(f'<button type="button" class="t3idea t3chip" data-hard="{k}"><span data-i18n="hd.{k}"></span></button>' for k in ks) + '</div>'
                    for v, ks in groups)
+    have = ''.join(f'<button type="button" class="t3idea t3chip" data-tmh="{n}"><b class="numf">{n}</b> <span data-i18n="tm.min"></span></button>' for n in (2, 5, 10))
+    out.append(f'<div class="tm-have"><span class="tm-l" data-i18n="tm.have"></span>{have}</div><div class="pr-list pr-tiles" id="timeBox" hidden></div>')
     out.append(f'<section class="pr-hard"><h3 class="pr-h"><span data-i18n="hd.t"></span></h3><p class="pr-s" data-i18n="hd.s"></p>'
                f'{hard}<div class="pr-list" id="hardBox" hidden></div></section>')
     for v, ic_, items, extra, games in VERBS:
@@ -397,6 +399,7 @@ def build_body(logo):
  <nav class="tabs" id="tabBar" role="tablist" data-i18n-title="n.nav.label">{tabs}</nav>
 
  <div class="page" id="page-home" role="tabpanel">
+  <p class="purpose-how" data-i18n="pu.how"></p>
   <section class="vision" id="visionBox"></section>
   <section class="dash-box gndask" id="gndBox" hidden>
    <h2 class="boxh">{i("user")}<span data-i18n="n.o.2.gender"></span></h2>
@@ -408,11 +411,8 @@ def build_body(logo):
   <button type="button" class="pause-btn" id="pauseBtn" hidden></button>
   <section class="dash-box today3" id="todayBox"></section>
   <button type="button" class="pause-btn feel-btn" id="feelBtn" hidden><span class="pz-ic">{i("face")}</span><span><b data-i18n="pz.ck.t"></b><small data-i18n="pz.ck.s"></small></span>{i("chevron")}</button>
-  <section class="dash-box extra-box" id="extraBox">
-   <h2 class="boxh">{i("sparkles")}<span data-i18n="ex.t"></span></h2>
-   <div class="tl-box" id="toolBox" hidden></div>
-   <button type="button" class="home-game" id="gameRow" hidden></button>
-  </section>
+  <section class="tod-box" id="todBox"></section>
+  <div hidden><div class="tl-box" id="toolBox" hidden></div><button type="button" class="home-game" id="gameRow" hidden></button></div>
   <section class="dash-box fb-ask" id="fbAsk" hidden></section>
   <section class="dash-box eve" id="eveBox" hidden></section>
   <section class="dash-box bkask" id="bkAsk" hidden></section>

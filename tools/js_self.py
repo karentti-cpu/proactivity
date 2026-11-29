@@ -1992,7 +1992,7 @@ function tmTomBind(box){
 /* ================= the welcome tour =================
    Three short screens, once: the daily path, My day, and where everything
    else lives. Seen again from How to use it. */
-var TOUR=[{ic:'compass',k:1},{ic:'sun',k:2},{ic:'zap',k:3}], tourI=0;
+var TOUR=[{ic:'flag',k:0},{ic:'compass',k:1},{ic:'sun',k:2},{ic:'zap',k:3}], tourI=0;
 function tourShow(){
   var st=TOUR[tourI];
   document.getElementById('tourIc').innerHTML=ic(st.ic);

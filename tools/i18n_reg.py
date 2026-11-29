@@ -10,8 +10,8 @@ REG = {
 'hd.strong':  ('🌋 רגש חזק מדי', '🌋 A feeling that is too strong', '🌋 Une émotion trop forte', '🌋 Слишком сильное чувство', '🌋 شعور قويّ جداً'),
 
 # ---- \u20665\u20114\u20113\u20112\u20111\u2069 ----
-'tl2.ground.t': ('\u20665\u20114\u20113\u20112\u20111\u2069', '\u20665\u20114\u20113\u20112\u20111\u2069', '\u20665\u20114\u20113\u20112\u20111\u2069', '\u20665\u20114\u20113\u20112\u20111\u2069', '\u20665\u20114\u20113\u20112\u20111\u2069'),
-'tl2.ground.s': ('לחזור לכאן ועכשיו דרך החושים', 'Come back to here and now through your senses', 'Revenir ici et maintenant par les sens', 'Вернуться в «здесь и сейчас» через чувства', 'عُد إلى هنا والآن عبر الحواس'),
+'tl2.ground.t': ('חיבור להווה דרך החושים', 'Back to the present through the senses', 'Revenir au présent par les sens', 'Вернуться в настоящее через чувства', 'العودة إلى الحاضر عبر الحواس'),
+'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, to here and now', '\u20665‑4‑3‑2‑1\u2069 : sens après sens, ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: чувство за чувством, здесь и сейчас', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، هنا والآن'),
 'tl2.ground.w': ('כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.',
                  'Quand une émotion t\'emporte, la tête court en avant ou en arrière. Les sens la ramènent au présent, et le corps se calme.',
                  'Когда чувство захлёстывает, мысли бегут вперёд или назад. Ощущения возвращают в настоящее, и тело успокаивается.',

@@ -1706,7 +1706,7 @@ function bindSettings(){
 }
 function renderDash(){
   renderVision(); renderGenderAsk(); renderToday3(); renderEvening(); renderBackupAsk(); renderDashStats(); renderGameRow(); renderTool(); renderPauseBtn(); renderPath(); renderGreet(); renderFbAsk();
-  renderAvatarCard(); renderInvite(); renderNoteStrip();
+  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod();
 }
 
 
@@ -1866,8 +1866,8 @@ function goPage(name, fromHistory){
   if(name==='well') renderWell();
   if(name==='values') renderValues();
   if(name==='notes') renderNotes();
-  if(name==='step') renderStep();
-  if(name==='more') pracUsedMarks();
+  if(name==='step'){ renderStep(); addMinChips(document.getElementById('page-step')); }
+  if(name==='more'){ pracUsedMarks(); addMinChips(document.getElementById('page-more')); }
   if(name==='sheet') renderTrackers();
   if(name==='games'){ gmRun=null; renderGames(); }
   if(name==='body') renderBodyGate();
