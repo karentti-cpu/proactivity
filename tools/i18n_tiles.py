@@ -9,11 +9,7 @@ TILES = {
              'Comment ? Quatre petits pas par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.',
              'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
 'tr.0.t':   ('מה זה Proacty?', 'What is Proacty?', 'Qu\'est-ce que Proacty ?', 'Что такое Proacty?', 'ما هو Proacty؟'),
-'tr.0.b':   ('כמה דקות ביום, כדי להוביל את עצמי ופחות להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.',
-             'A few minutes a day to lead myself, and be dragged along less. Four small steps a day, and short tools for the hard moments.',
-             'Quelques minutes par jour pour me mener moi-même, et moins me laisser entraîner. Quatre petits pas par jour, et de courts outils pour les moments difficiles.',
-             'Несколько минут в день, чтобы вести себя самому и меньше плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.',
-             'دقائق قليلة في اليوم لأقود نفسي وأنجرّ أقل. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
+'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes par jour pour me mener moi-même, au lieu de me laisser entraîner. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы вести себя самому, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرّ. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
 
 # ---- I have … minutes ----
 'tm.have':  ('יש לי:', 'I have:', 'J\'ai :', 'У меня есть:', 'لديّ:'),

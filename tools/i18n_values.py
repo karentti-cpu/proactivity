@@ -4,7 +4,7 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 VALUES = {
-'vl.t':      ('הערכים שלי', 'My values', 'Mes valeurs', 'Мои ценности', 'قيَمي'),
+'vl.t': ('הערכים והחוזקות שלי', 'My values and strengths', 'Mes valeurs et mes forces', 'Мои ценности и сильные стороны', 'قيمي ونقاط قوّتي'),
 'vl.s':      ('הערכים הם המצפן: מה הכי חשוב לי, ואיך זה נראה ביום־יום.', 'Values are the compass: what matters most to me, and how it looks day to day.',
               'Les valeurs sont la boussole : ce qui compte le plus pour moi, et à quoi ça ressemble au quotidien.',
               'Ценности — это компас: что для меня важнее всего и как это выглядит каждый день.',
@@ -23,7 +23,7 @@ VALUES = {
 'vl.last':   ('בשבוע שעבר: {n}', 'Last week: {n}', 'Semaine dernière : {n}', 'На прошлой неделе: {n}', 'الأسبوع الماضي: {n}'),
 'vl.saved':  ('נשמר ✓', 'Saved ✓', 'Enregistré ✓', 'Сохранено ✓', 'حُفظ ✓'),
 'vl.mine':   ('מהערכים שלי:', 'From my values:', 'Parmi mes valeurs :', 'Из моих ценностей:', 'من قيَمي:'),
-'vl.vision': ('הערכים שלי', 'My values', 'Mes valeurs', 'Мои ценности', 'قيَمي'),
+'vl.vision': ('הערכים והחוזקות שלי', 'My values and strengths', 'Mes valeurs et mes forces', 'Мои ценности и сильные стороны', 'قيمي ونقاط قوّتي'),
 'vl.empty':  ('עוד לא בחרת ערכים. 3 דקות, וזה המצפן שלך.', 'No values chosen yet. 3 minutes, and it is your compass.', 'Pas encore de valeurs. 3 minutes, et c\'est ta boussole.',
               'Ценности ещё не выбраны. 3 минуты — и у тебя есть компас.', 'لم تختر قيماً بعد. 3 دقائق، وتصبح بوصلتك.'),
 'tl.vl.t':   ('לגלות את הערכים שלך', 'Discover your values', 'Découvrir tes valeurs', 'Найти свои ценности', 'اكتشف قيمك'),
@@ -32,7 +32,7 @@ VALUES = {
               'Ценности — компас проактивных решений. 3 минуты, чтобы выбрать главное, и путь дня свяжется с ними.',
               'القيم بوصلة الاختيارات المبادِرة. 3 دقائق لتختار الأهمّ، ويرتبط مسارك اليومي بها.'),
 'ln.val':    ('הערך שהכי חי אצלך השבוע: {v}', 'The value most alive for you this week: {v}', 'La valeur la plus vivante cette semaine : {v}', 'Самая живая ценность этой недели: {v}', 'القيمة الأكثر حضوراً لديك هذا الأسبوع: {v}'),
-'help.10.t': ('הערכים שלי', 'My values', 'Mes valeurs', 'Мои ценности', 'قيَمي'),
+'help.10.t': ('הערכים והחוזקות שלי', 'My values and strengths', 'Mes valeurs et mes forces', 'Мои ценности и сильные стороны', 'قيمي ونقاط قوّتي'),
 'help.10.b': ('ב„עוד”: בוחרים עד 5 ערכים, כותבים מה כל אחד אומר בשבילך וצעד קטן לשבוע. הערכים מופיעים ב„לבחור” במסלול, ופעם בשבוע בודקים כמה חיית לפיהם.',
               'Under “More”: choose up to 5 values, write what each means to you and a small step for the week. They appear in “Choose” on the path, and once a week you check how much you lived by them.',
               'Dans « Plus » : choisis jusqu\'à 5 valeurs, écris ce que chacune veut dire pour toi et un petit pas pour la semaine. Elles apparaissent dans « Choisir », et chaque semaine tu fais le point.',

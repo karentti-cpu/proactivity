@@ -77,8 +77,7 @@ DEC = {
 'tl2.vfit.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', 'اكتب الخيارين'),
 'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which option fits it?', 'Pour chacune de mes valeurs : quelle option lui correspond ?', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
 'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See where most of the values point', 'Voir vers où pointent la plupart des valeurs', 'Посмотреть, куда указывает большинство ценностей', 'انظر إلى أين تشير معظم القيم'),
-'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים שלי”.', 'You have not chosen values yet. You can choose them in My values.', 'Tu n\'as pas encore choisi de valeurs. Tu peux le faire dans Mes valeurs.',
-                  'Ты ещё не выбрал ценности. Это можно сделать в «Моих ценностях».', 'لم تختر قيماً بعد. يمكنك اختيارها في «قيمي».'),
+'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים והחוזקות שלי”.', 'You have not chosen values yet. You can choose them in My values and strengths.', "Tu n'as pas encore choisi de valeurs. Tu peux le faire dans Mes valeurs et mes forces.", 'Ты ещё не выбрал ценности. Это можно сделать в «Моих ценностях и сильных сторонах».', 'لم تختر قيماً بعد. يمكنك اختيارها في «قيمي ونقاط قوّتي».'),
 
 # ---- the coin ----
 'tl2.coin.t': ('🪙 מטבע', '🪙 Toss a coin', '🪙 Pile ou face', '🪙 Монетка', '🪙 رمي عملة'),

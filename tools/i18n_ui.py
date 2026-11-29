@@ -114,8 +114,8 @@ UI = {
                   'نعم. الاستبيان والأهداف وأحمال التمرين تُبنى ممّا قلته عن نفسك، فلا يحصل شخصان مختلفان على الأسئلة نفسها ولا التمارين نفسها.'),
 
 # ---------- landing: final ----------
-'b.tag': ('כמה דקות ביום, כדי להוביל את עצמי ופחות להיגרר.', 'A few minutes a day to lead myself, and be dragged along less.', 'Quelques minutes par jour pour me mener moi-même, et moins me laisser entraîner.', 'Несколько минут в день, чтобы вести себя самому и меньше плыть по течению.', 'دقائق قليلة في اليوم، لأقود نفسي وأنجرّ أقل.'),
-'b.tag.n': ('כמה דקות ביום, כדי להוביל את עצמי ופחות להיגרר.', 'A few minutes a day to lead myself, and be dragged along less.', 'Quelques minutes par jour pour me mener moi-même, et moins me laisser entraîner.', 'Несколько минут в день, чтобы вести себя самому и меньше плыть по течению.', 'دقائق قليلة في اليوم، لأقود نفسي وأنجرّ أقل.'),
+'b.tag': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר.', 'A few minutes a day to lead myself, instead of being dragged along.', 'Quelques minutes par jour pour me mener moi-même, au lieu de me laisser entraîner.', 'Несколько минут в день, чтобы вести себя самому, а не плыть по течению.', 'دقائق قليلة في اليوم، لأقود نفسي بدل أن أنجرّ.'),
+'b.tag.n': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר.', 'A few minutes a day to lead myself, instead of being dragged along.', 'Quelques minutes par jour pour me mener moi-même, au lieu de me laisser entraîner.', 'Несколько минут в день, чтобы вести себя самому, а не плыть по течению.', 'دقائق قليلة في اليوم، لأقود نفسي بدل أن أنجرّ.'),
 'sp.line':       ('פחות לחכות. יותר לעשות. צעד קטן בכל יום.', 'Less waiting. More doing. One small step a day.',
                   'Moins attendre. Plus agir. Un petit pas chaque jour.', 'Меньше ждать. Больше делать. Маленький шаг каждый день.',
                   'انتظار أقل. فعل أكثر. خطوة صغيرة كل يوم.'),
