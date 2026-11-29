@@ -489,7 +489,15 @@ function isUsed(key){
     (key.indexOf('tool:')===0 && (tl2St().used[dayKey()]||[]).indexOf(key.slice(5))>=0) ||
     (key==='page:sheet' && trkTodayRows().some(function(r){ return r.done; }));
 }
-function openStep(v){ stepOn=v; goPage('step'); }
+/* the step page opens with both groups closed; each opens on a tap */
+function openStep(v){ stepOn=v;
+  document.querySelectorAll('#page-step [data-catbody]').forEach(function(b){ b.hidden=true; });
+  document.querySelectorAll('#page-step [data-cat]').forEach(function(b){ b.setAttribute('aria-expanded','false'); b.classList.remove('on'); });
+  goPage('step'); }
+document.querySelectorAll('#page-step [data-cat]').forEach(function(b){ b.addEventListener('click',function(){
+  var sec=b.closest('[data-stepv]'), body=sec.querySelector('[data-catbody="'+b.dataset.cat+'"]'), open=body.hidden;
+  body.hidden=!open; b.classList.toggle('on',open); b.setAttribute('aria-expanded',open?'true':'false');
+  if(open) setTimeout(function(){ b.scrollIntoView({behavior:'smooth',block:'start'}); },30); }); });
 var STEP_MODE={pause:'day', choose:'intent', init:'init', ahead:'ahead'};
 function renderStep(){
   var pg=document.getElementById('page-step'); if(!pg) return;
