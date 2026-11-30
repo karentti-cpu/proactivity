@@ -41,7 +41,7 @@ KIDGAMES = {
 'gm.react.k2.q': ('הפסדת במשחק.', 'You lost the game.', 'Tu as perdu la partie.', 'Ты проиграл{|а} в игре.', 'خسرت في اللعبة.'),
 'gm.react.k2.a': ('{אומר|אומרת} „משחק טוב” {ומבקש|ומבקשת} עוד סיבוב', 'Say “good game” and ask for another round', 'Dire « bien joué » et demander une autre partie',
                   'Сказать «хорошая игра» и попросить ещё раунд', 'أقول «لعبة جيدة» وأطلب جولة أخرى'),
-'gm.react.k2.b': ('{זורק|זורקת} את הקלפים בכעס', 'Throw the cards down in anger', 'Jeter les cartes de colère', 'Со злостью бросить карты', 'أرمي الأوراق بغضب'),
+'gm.react.k2.b': ('{זורק|זורקת} את הקלפים בכעס', 'Throw the cards down in anger', 'Jeter les cartes, en colère', 'Со злостью бросить карты', 'أرمي الأوراق بغضب'),
 'gm.react.k2.c': ('{מחליט|מחליטה} לא לשחק יותר אף פעם', 'Decide never to play again', 'Décider de ne plus jamais jouer', 'Решить больше никогда не играть', 'أقرّر ألّا ألعب مجدداً أبداً'),
 'gm.react.k3.q': ('אמא אומרת שנגמר הזמן מול המסך.', 'Mum says screen time is over.', 'Maman dit que le temps d\'écran est fini.', 'Мама говорит, что время у экрана закончилось.', 'أمّي تقول إن وقت الشاشة انتهى.'),
 'gm.react.k3.a': ('{נושם ומבקש|נושמת ומבקשת} דקה לסיים את השלב', 'Take a breath and ask for one minute to finish the level', 'Respirer et demander une minute pour finir le niveau',
@@ -63,6 +63,6 @@ KIDGAMES = {
                   'Младший брат сломал башню из лего, которую ты построил{|а}.', 'أخ صغير هدم برج الليغو الذي بنيته.'),
 'gm.react.k6.a': ('{נושם עמוק ומראה|נושמת עמוק ומראה} לו איך בונים ביחד', 'Breathe deeply and show him how to build together', 'Respirer et lui montrer comment construire ensemble',
                   'Глубоко вдохнуть и показать, как строить вместе', 'أتنفّس بعمق وأريه كيف نبني معاً'),
-'gm.react.k6.b': ('{הורס|הורסת} לו משהו בחזרה', 'Break something of his back', 'Casser quelque chose à lui en retour', 'Сломать что-нибудь у него в ответ', 'أكسر له شيئاً بالمقابل'),
+'gm.react.k6.b': ('{הורס|הורסת} לו משהו בחזרה', 'Break something of his back', 'Lui casser quelque chose en retour', 'Сломать что-нибудь у него в ответ', 'أكسر له شيئاً بالمقابل'),
 'gm.react.k6.c': ('{צועק|צועקת} שהוא הכי מעצבן בעולם', 'Shout that he is the most annoying in the world', 'Crier qu\'il est le plus énervant du monde', 'Закричать, что он самый вредный на свете', 'أصرخ أنه أكثر شخص مزعج في العالم'),
 }

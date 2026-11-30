@@ -5,7 +5,7 @@ Order of tuple values: he, en, fr, ru, ar
 
 PATH = {
 'a.greet.m': ('בוקר טוב, {name} ☀️', 'Good morning, {name} ☀️', 'Bonjour, {name} ☀️', 'Доброе утро, {name} ☀️', 'صباح الخير، {name} ☀️'),
-'a.greet.n': ('צהריים טובים, {name}', 'Good afternoon, {name}', 'Bon après-midi, {name}', 'Добрый день, {name}', 'نهارك سعيد، {name}'),
+'a.greet.n': ('צהריים טובים, {name}', 'Good afternoon, {name}', 'Bonjour, {name}', 'Добрый день, {name}', 'نهارك سعيد، {name}'),
 'a.greet.e': ('ערב טוב, {name} 🌙', 'Good evening, {name} 🌙', 'Bonsoir, {name} 🌙', 'Добрый вечер, {name} 🌙', 'مساء الخير، {name} 🌙'),
 'path.t':    ('המסלול שלי היום', 'My path today', 'Mon parcours du jour', 'Мой путь сегодня', 'مساري اليوم'),
 'path.pause':('לעצור', 'Pause', 'Pause', 'Пауза', 'توقّف'),

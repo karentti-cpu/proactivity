@@ -17,16 +17,7 @@ PRO = {
                    'Посмотреть, что входит в Pro', 'اطّلع على ما يشمله Pro'),
 'pro.have':       ('יש לי כבר קוד', 'I already have a key', 'J\'ai déjà une clé',
                    'У меня уже есть ключ', 'لديّ مفتاح بالفعل'),
-'pro.f.body':     ('טאב הגוף — תוכנית אימונים שנבנית לפי מה שאמרת, שגרת טיפוח לפי סוג עור, '
-                   'והמקרר שמציע מתכון ממה שיש בבית.',
-                   'The Body tab — a workout plan built from what you told it, a skincare routine '
-                   'by skin type, and the fridge that suggests a recipe from what you already have.',
-                   'L\'onglet Corps — un programme sportif construit à partir de tes réponses, une '
-                   'routine soin selon le type de peau, et le frigo qui propose une recette avec ce que tu as.',
-                   'Вкладка «Тело» — план тренировок, собранный из твоих ответов, уход за кожей по её '
-                   'типу и холодильник, который предлагает рецепт из того, что уже есть дома.',
-                   'تبويب الجسم — خطة تمارين تُبنى ممّا قلته، وروتين عناية حسب نوع البشرة، '
-                   'والثلاجة التي تقترح وصفة مما هو موجود في البيت.'),
+'pro.f.body': ('טאב הגוף — תוכנית אימונים שנבנית לפי מה שאמרת, שגרת טיפוח לפי סוג עור, והמקרר שמציע מתכון ממה שיש בבית.', 'The Body tab — a workout plan built from what you told it, a skincare routine by skin type, and the fridge that suggests a recipe from what you already have.', "L'onglet Corps — un programme sportif construit à partir de tes réponses, une routine de soins selon ton type de peau, et le frigo qui propose une recette avec ce que tu as.", 'Вкладка «Тело» — план тренировок, собранный из твоих ответов, уход за кожей по её типу и холодильник, который предлагает рецепт из того, что уже есть дома.', 'تبويب الجسم — خطة تمارين تُبنى ممّا قلته، وروتين عناية حسب نوع البشرة، والثلاجة التي تقترح وصفة مما هو موجود في البيت.'),
 'pro.f.trend':    ('הגרף שמראה איך מדד הפרואקטיביות שלך זז לאורך הזמן, שאלון אחרי שאלון.',
                    'The chart that shows how your proactivity score has moved over time, '
                    'check-in after check-in.',
@@ -51,16 +42,8 @@ PRO = {
                       'Tout est ouvert pour toi — tu étais là avant Pro, et ça ne change pas.',
                       'У тебя открыто всё — ты был здесь до появления Pro, и так и останется.',
                       'كل شيء مفتوح لك — كنت هنا قبل وجود Pro، وسيبقى الأمر كذلك.'),
-'pro.state.trial':   ('ניסיון — נשארו {n} ימים עם הכל פתוח.',
-                      'Trial — {n} days left with everything open.',
-                      'Essai — encore {n} jours avec tout ouvert.',
-                      'Пробный период — осталось {n} дней со всем открытым.',
-                      'تجربة — بقيت {n} أيام وكل شيء مفتوح.'),
-'pro.state.free':    ('התוכנית החינמית. הליבה נשארת פתוחה תמיד.',
-                      'The free plan. The core always stays open.',
-                      'Le plan gratuit. Le cœur reste toujours ouvert.',
-                      'Бесплатный тариф. Основа всегда открыта.',
-                      'الخطة المجانية. الأساس يبقى مفتوحاً دائماً.'),
+'pro.state.trial': ('ניסיון — נשארו {n} ימים עם הכל פתוח.', 'Trial — {n} days left with everything open.', 'Essai — encore {n} jours avec tout débloqué.', 'Пробный период — осталось {n} дней со всем открытым.', 'تجربة — بقيت {n} أيام وكل شيء مفتوح.'),
+'pro.state.free': ('התוכנית החינמית. הליבה נשארת פתוחה תמיד.', 'The free plan. The core always stays open.', "L'offre gratuite. L'essentiel reste toujours accessible.", 'Бесплатный тариф. Основа всегда открыта.', 'الخطة المجانية. الأساس يبقى مفتوحاً دائماً.'),
 
 # ---------- licence ----------
 'pro.lic.s':      ('הקוד מגיע במייל אחרי התשלום. הוא מפעיל את פרו גם במכשיר אחר.',
@@ -126,18 +109,8 @@ PRO = {
 'pay.done.t':     ('התשלום עבר. פרו פתוח.', 'Payment went through. Pro is open.',
                    'Paiement effectué. Pro est ouvert.',
                    'Оплата прошла. Pro открыт.', 'تم الدفع. Pro مفتوح.'),
-'pay.done.s':     ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. '
-                   'יש לך מנוי — לא התחייבות: אפשר לבטל מתי שתרצה.',
-                   'Thank you. Everything is open on this device, and the receipt was sent to the '
-                   'email you entered. It is a subscription, not a commitment: cancel whenever you want.',
-                   'Merci. Tout est ouvert sur cet appareil, et le reçu a été envoyé à l\'adresse '
-                   'que tu as saisie. C\'est un abonnement, pas un engagement : annule quand tu veux.',
-                   'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. '
-                   'Это подписка, а не обязательство: отменить можно когда захочешь.',
-                   'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. '
-                   'هذا اشتراك وليس التزاماً: يمكنك الإلغاء وقتما تريد.'),
-'pay.ok':         ('קחו אותי לאפליקציה', 'Take me to the app', 'Emmène-moi dans l\'app',
-                   'Открыть приложение', 'خذني إلى التطبيق'),
+'pay.done.s': ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. יש לך מנוי — לא התחייבות: אפשר לבטל מתי שתרצה.', 'Thank you. Everything is open on this device, and the receipt was sent to the email you entered. It is a subscription, not a commitment: cancel whenever you want.', "Merci. Tout est ouvert sur cet appareil, et le reçu a été envoyé à l'adresse que tu as saisie. C'est un abonnement sans engagement : tu peux annuler quand tu veux.", 'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. Это подписка, а не обязательство: отменить можно когда захочешь.', 'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. هذا اشتراك وليس التزاماً: يمكنك الإلغاء وقتما تريد.'),
+'pay.ok': ('קחו אותי לאפליקציה', 'Take me to the app', "Aller dans l'appli", 'Открыть приложение', 'خذني إلى التطبيق'),
 # The honest version of the privacy promise, for when a card can be entered.
 'pay.privacy':    ('לא מבקשים מייל, טלפון או כתובת, והכל נשמר בדפדפן שלך בלבד. '
                    'רק אם תחליט לשלם — הפרטים האלה נמסרים לספק התשלומים, לא לי.',
@@ -213,11 +186,7 @@ PRO = {
                    'الساعة التي تُسجَّل في التقويم عند إضافة هدف.'),
 
 # ---------- install ----------
-'pwa.t':          ('אפשר להתקין את זה כאפליקציה על המסך הראשי.',
-                   'You can install this as an app on your home screen.',
-                   'Tu peux l\'installer comme une app sur ton écran d\'accueil.',
-                   'Это можно установить как приложение на домашний экран.',
-                   'يمكنك تثبيت هذا كتطبيق على الشاشة الرئيسية.'),
+'pwa.t': ('אפשר להתקין את זה כאפליקציה על המסך הראשי.', 'You can install this as an app on your home screen.', "Tu peux l'installer comme une appli sur ton écran d'accueil.", 'Это можно установить как приложение на домашний экран.', 'يمكنك تثبيت هذا كتطبيق على الشاشة الرئيسية.'),
 'pwa.go':         ('התקן', 'Install', 'Installer', 'Установить', 'ثبّت'),
 'pwa.no':         ('אחר כך',
                   'Later',
@@ -238,8 +207,7 @@ PRO = {
                    'افتح قائمة المتصفح (⋮) واختر "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".'),
 
 # ---------- the trend ----------
-'tr.sec':         ('איך זה זז', 'How it has moved', 'Comment ça a bougé',
-                   'Как это менялось', 'كيف تحرّك الأمر'),
+'tr.sec': ('איך זה זז', 'How it has moved', 'Ton évolution', 'Как это менялось', 'كيف تحرّك الأمر'),
 'tr.t':           ('מדד הפרואקטיביות', 'Proactivity score', 'Indice de proactivité',
                    'Индекс проактивности', 'مؤشر المبادرة'),
 'tr.none':        ('אחרי השאלון השני יופיע כאן גרף ההתקדמות שלך.',
@@ -247,11 +215,7 @@ PRO = {
                   'Après ton deuxième bilan, ton graphique de progrès apparaîtra ici.',
                   'После второй проверки здесь появится график твоего прогресса.',
                   'بعد المراجعة الثانية سيظهر هنا رسم تقدّمك.'),
-'tr.one':         ('יש שאלון אחד. עוד אחד בעוד חודש, ויהיה כאן קו.',
-                   'One check-in so far. Another in a month and there will be a line here.',
-                   'Un seul bilan pour l\'instant. Un autre dans un mois et il y aura une courbe.',
-                   'Пока одна проверка. Ещё одна через месяц — и здесь будет линия.',
-                   'هناك مراجعة واحدة حتى الآن. واحدة أخرى بعد شهر وسيظهر خط هنا.'),
+'tr.one': ('יש שאלון אחד. עוד אחד בעוד חודש, ויהיה כאן קו.', 'One check-in so far. Another in a month and there will be a line here.', "Un seul bilan pour l'instant. Refais-le dans un mois pour voir apparaître une courbe.", 'Пока одна проверка. Ещё одна через месяц — и здесь будет линия.', 'هناك مراجعة واحدة حتى الآن. واحدة أخرى بعد شهر وسيظهر خط هنا.'),
 'tr.retake':      ('לענות על השאלון שוב', 'Take the check-in again', 'Refaire le bilan',
                    'Пройти проверку заново', 'أعد المراجعة'),
 'tr.since':       ('מאז {d}', 'Since {d}', 'Depuis le {d}', 'С {d}', 'منذ {d}'),
@@ -274,11 +238,7 @@ PRO = {
 'gc.done':        ('הושלם ב־{d}', 'Completed {d}', 'Terminé le {d}',
                    'Завершено {d}', 'اكتمل في {d}'),
 'gc.reopen':      ('לפתוח מחדש', 'Reopen', 'Rouvrir', 'Открыть снова', 'أعد فتحه'),
-'t.gpaused':      ('היעד בהפסקה, שמור ומחכה לך.',
-                  'The target is on a break, saved and waiting for you.',
-                  "L'objectif est en pause, gardé et il t'attend.",
-                  'Цель на паузе — сохранена и ждёт тебя.',
-                  'الهدف في استراحة، محفوظ وبانتظارك.'),
+'t.gpaused': ('היעד בהפסקה, שמור ומחכה לך.', 'The target is on a break, saved and waiting for you.', "L'objectif est en pause : il est gardé et t'attend.", 'Цель на паузе — сохранена и ждёт тебя.', 'الهدف في استراحة، محفوظ وبانتظارك.'),
 't.gresumed':     ('חזרנו ליעד הזה.', 'Back on this target.', 'De retour sur cet objectif.',
                    'Возвращаемся к этой цели.', 'عدنا إلى هذا الهدف.'),
 't.gdone':        ('יעד הושלם. זה נשמר.', 'Target completed. It is kept.',
@@ -286,11 +246,7 @@ PRO = {
                    'Цель достигнута. Она сохранена.', 'اكتمل الهدف. تم حفظه.'),
 
 # ---------- streak ----------
-'d.sk.rescue':    ('{עשה|עשי} דבר אחד היום, והרצף של {n} ממשיך!',
-                  'Do one thing today and your {n}-day run keeps going!',
-                  "Fais une chose aujourd'hui et ta série de {n} continue !",
-                  'Сделай одно дело сегодня — и серия из {n} продолжится!',
-                  '{افعل|افعلي} شيئاً واحداً اليوم ويستمر تتابع الـ{n}!'),
+'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף של {n} ממשיך!', 'Do one thing today and your {n}-day run keeps going!', "Fais une chose aujourd'hui et ta série de {n} jours continue !", 'Сделай одно дело сегодня — и серия из {n} продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم ويستمر تتابع الـ{n}!'),
 # ---------- the check-in: age, multi-select, the two closing questions ----------
 'qz.age.q':       ('בן כמה את/ה?',
                    'How old are you?',
@@ -305,19 +261,11 @@ PRO = {
 'qz.next':        ('המשך', 'Continue', 'Continuer', 'Дальше', 'متابعة'),
 'qz.multi':       ('אפשר לבחור כמה', 'You can pick more than one', 'Tu peux en choisir plusieurs',
                    'Можно выбрать несколько', 'يمكنك اختيار أكثر من واحد'),
-'qz.p.areas':     ('באילו תחומים את/ה רוצה להשתפר?',
-                   'Which areas do you want to work on?',
-                   'Sur quels domaines veux-tu progresser ?',
-                   'В каких областях ты хочешь продвинуться?',
-                   'في أي المجالات تريد أن تتحسّن؟'),
+'qz.p.areas': ('באילו תחומים את/ה רוצה להשתפר?', 'Which areas do you want to work on?', 'Dans quels domaines veux-tu progresser ?', 'В каких областях ты хочешь продвинуться?', 'في أي المجالات تريد أن تتحسّن؟'),
 'qz.p.blocks':    ('מה הכי מעכב אותך?',
                    'What gets in your way most?',
                    'Qu\'est-ce qui te freine le plus ?',
                    'Что мешает тебе больше всего?',
                    'ما الذي يعيقك أكثر؟'),
-'gc.fromquiz':    ('מסומן מה שאמרת בשאלון — אפשר לבחור אחרת.',
-                   'Marked from what you said in the check-in — you can pick differently.',
-                   'Marqué d\'après ton bilan — tu peux choisir autrement.',
-                   'Отмечено по твоим ответам — можно выбрать иначе.',
-                   'مُعلَّم بحسب ما قلته في المراجعة — يمكنك الاختيار بشكل مختلف.'),
+'gc.fromquiz': ('מסומן מה שאמרת בשאלון — אפשר לבחור אחרת.', 'Marked from what you said in the check-in — you can pick differently.', "Présélectionné d'après ton bilan — tu peux choisir autrement.", 'Отмечено по твоим ответам — можно выбрать иначе.', 'مُعلَّم بحسب ما قلته في المراجعة — يمكنك الاختيار بشكل مختلف.'),
 }
