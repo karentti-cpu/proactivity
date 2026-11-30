@@ -1777,13 +1777,13 @@ function fullStreak(){
 }
 /* The one thing to do now, big, at the top of Today. "Ahead" waits for the
    evening; until then the next thing is My day itself. */
-function pathNextCard(done,n){
+function pathNextCard(done,n,quiet){
   var icons={pause:'wind',choose:'compass',init:'rocket',ahead:'flag',today:'sun'};
   if(n===4) return '<div class="nx-card nx-done"><span class="nx-ic">'+ic('check')+'</span><div class="nx-t"><b>'+esc(t('pz.allDone'))+'</b><span>'+esc(t('nx.done.s'))+'</span></div></div>';
   var k=PZ_ORDER.filter(function(x){ return !done[x]; })[0];
   if(k==='ahead' && new Date().getHours()<17) k='today';
   var title=k==='today' ? t('nx.day.t') : t('path.'+k), sub=k==='today' ? t('nx.day') : t('nx.'+k);
-  return '<div class="nx-card v-'+k+'"><span class="nx-ic">'+ic(icons[k])+'</span><div class="nx-t"><small>'+esc(t('nx.lab'))+'</small><b>'+esc(title)+'</b><span>'+esc(sub)+'</span></div>'+
+  return '<div class="nx-card v-'+k+(quiet?' nx-quiet':'')+'"><span class="nx-ic">'+ic(icons[k])+'</span><div class="nx-t"><small>'+esc(t('nx.lab'))+'</small><b>'+esc(title)+'</b><span>'+esc(sub)+'</span></div>'+
     '<button type="button" class="btn btn-primary nx-go" data-path="'+k+'">'+esc(k==='today' ? t('nx.day.go') : t('nx.go'))+' '+ic('arrow')+'</button></div>';
 }
 var pathInfo=null;
@@ -1810,7 +1810,7 @@ function renderPath(){
         '<ul>'+[1,2,3].map(function(j){ return '<li>'+esc(t('path.wp.'+info.k+'.'+j))+'</li>'; }).join('')+'</ul>'+
         '<div class="row-btns"><button type="button" class="btn btn-primary btn-sm" data-path="'+info.k+'">'+esc(t('path.go.step',{s:t('path.'+info.k)}))+'</button>'+
         '<button type="button" class="btn btn-quiet btn-sm" data-ptools="'+info.k+'">'+esc(t('path.tools'))+'</button></div></div>' : '')+
-    pathNextCard(done,n)+
+    pathNextCard(done,n,!!info)+
     (streak>=2 ? '<p class="path-msg"><span class="path-streak">'+esc(t('path.streak',{n:streak}))+'</span></p>' : '')+
     (Ltoday.intent ? '<p class="path-note">'+ic('compass')+'<span>'+esc(t('in.line',{x:Ltoday.intent}))+'</span></p>' : '')+
     (yPlan ? '<p class="path-note pn-plan">'+ic('flag')+'<span>'+esc(t('ah.plan',{o:yPlan.o, t:yPlan.t}))+'</span></p>' : '')+

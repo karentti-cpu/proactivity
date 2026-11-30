@@ -364,7 +364,7 @@ def main():
              "var th=(st==='dark'||st==='light')?st:'light';"
              "d.setAttribute('data-theme',th);"
              "var sa=localStorage.getItem('proactive_accent');"
-             "d.setAttribute('data-accent',['sage','flame','bloom','mint'].indexOf(sa)>=0?sa:'sage');"
+             "d.setAttribute('data-accent',['sage','flame','bloom','mint','ocean','plum'].indexOf(sa)>=0?sa:'sage');"
              "}catch(e){}})();")
 
     js = '\n'.join([i18n_js(table), JS_CORE, JS_QUIZ, JS_APP, JS_PRO, JS_DATA,
