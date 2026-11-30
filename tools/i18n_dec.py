@@ -59,9 +59,7 @@ DEC = {
 # ---- what would I tell a friend ----
 'tl2.friend.t': ('מה הייתי אומר{|ת} לחבר?', 'What would I tell a friend?', 'Que dirais-je à un ami ?', 'Что я сказал бы другу?', 'ماذا كنت سأقول لصديق؟'),
 'tl2.friend.s': ('לראות את המצב מבחוץ', 'See the situation from outside', 'Voir la situation de l\'extérieur', 'Посмотреть со стороны', 'انظر إلى الموقف من الخارج'),
-'tl2.friend.w': ('לאחרים קל לנו לתת עצה ברורה וחמה. כשמסתכלים על עצמנו מבחוץ, העצה הזו מגיעה גם אלינו.', 'It is easy to give others clear, warm advice. Looking at ourselves from outside, that advice reaches us too.',
-                 'Il est facile de donner aux autres un conseil clair et chaleureux. En se regardant de l\'extérieur, ce conseil nous arrive aussi.',
-                 'Другим легко дать ясный и тёплый совет. Если посмотреть на себя со стороны, этот совет дойдёт и до нас.', 'من السهل أن نعطي الآخرين نصيحة واضحة ودافئة. حين ننظر إلى أنفسنا من الخارج تصلنا هذه النصيحة أيضاً.'),
+'tl2.friend.w': ('לאחרים קל לנו לתת עצה ברורה וחמה. כשמסתכלים על עצמנו מבחוץ, העצה הזו מגיעה גם אלינו.', 'It is easy to give others clear, warm advice. Looking at ourselves from outside, that advice reaches us too.', "Il est facile de donner aux autres un conseil clair et chaleureux. Quand on se regarde de l'extérieur, on peut aussi se l'appliquer.", 'Другим легко дать ясный и тёплый совет. Если посмотреть на себя со стороны, этот совет дойдёт и до нас.', 'من السهل أن نعطي الآخرين نصيحة واضحة ودافئة. حين ننظر إلى أنفسنا من الخارج تصلنا هذه النصيحة أيضاً.'),
 'tl2.friend.1': ('לתאר את המצב כאילו הוא של חבר טוב', 'Describe the situation as if it were a good friend\'s', 'Décrire la situation comme si c\'était celle d\'un bon ami', 'Описать ситуацию, будто она у хорошего друга', 'صِف الموقف كأنه لصديق عزيز'),
 'tl2.friend.2': ('לכתוב: מה הייתי אומר{|ת} לו?', 'Write: what would I tell them?', 'Écrire : que lui dirais-je ?', 'Написать: что бы я ему сказал?', 'اكتب: ماذا كنت سأقول له؟'),
 'tl2.friend.3': ('לקרוא את זה לעצמי', 'Read it to myself', 'Me le relire', 'Прочитать это себе', 'اقرأه لنفسك'),
@@ -116,8 +114,7 @@ DEC = {
                 'Chaque notification vole la concentration, et revenir prend du temps. Un téléphone hors de portée, c\'est le plus simple pour se concentrer.',
                 'Каждое уведомление крадёт внимание, а вернуться — долго. Телефон вне досягаемости — самый простой способ сосредоточиться.',
                 'كل إشعار يسرق التركيز، والعودة تستغرق وقتاً. هاتف بعيد عن متناول اليد أبسط طريقة للتركيز.'),
-'tl2.phone.1': ('להשתיק התראות, ולשים את הטלפון בחדר אחר או הפוך', 'Silence notifications, and put the phone in another room or face down', 'Couper les notifications, et poser le téléphone dans une autre pièce ou à l\'envers',
-                'Выключить уведомления и положить телефон в другую комнату или экраном вниз', 'أوقف الإشعارات وضع الهاتف في غرفة أخرى أو مقلوباً'),
+'tl2.phone.1': ('להשתיק התראות, ולשים את הטלפון בחדר אחר או הפוך', 'Silence notifications, and put the phone in another room or face down', 'Couper les notifications, et poser le téléphone dans une autre pièce ou écran vers le bas', 'Выключить уведомления и положить телефон в другую комнату или экраном вниз', 'أوقف الإشعارات وضع الهاتف في غرفة أخرى أو مقلوباً'),
 'tl2.phone.2': ('להפעיל את הטיימר ולעבוד על דבר אחד', 'Start the timer and work on one thing', 'Lancer le minuteur et travailler sur une seule chose', 'Запустить таймер и заниматься одним делом', 'شغّل المؤقّت واعمل على شيء واحد'),
 'tl2.phone.3': ('בסוף, מותר להציץ בטלפון 5 דקות', 'At the end, you may check the phone for 5 minutes', 'À la fin, tu peux regarder ton téléphone 5 minutes', 'В конце можно заглянуть в телефон на 5 минут', 'في النهاية يمكنك النظر في الهاتف 5 دقائق'),
 

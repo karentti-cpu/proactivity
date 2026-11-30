@@ -25,11 +25,7 @@ CHAIN = {
 
 # ================= the chain screens =================
 'gc.t':        ('מה בא לך לשפר?', 'What do you want to improve?', 'Tu veux améliorer quoi ?', 'Что хочешь улучшить?', 'ما الذي تريد تحسينه؟'),
-'gc.s':        ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן חשוב בדרך. שלוש שאלות קצרות, ונבנה אותה יחד.',
-                  'A goal is a target that matters to you over time. Every small step on the way counts. Three short questions, and we build it together.',
-                  'Un objectif, c\'est un cap qui compte pour toi dans la durée. Chaque petit pas compte sur le chemin. Trois questions courtes, et on le construit ensemble.',
-                  'Цель — это ориентир, важный для тебя надолго. Каждый маленький шаг на пути важен. Три коротких вопроса — и построим её вместе.',
-                  'الهدف غاية تهمّك على المدى الطويل. كل خطوة صغيرة مهمّة في الطريق. ثلاثة أسئلة قصيرة، ونبنيه معاً.'),
+'gc.s': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן חשוב בדרך. שלוש שאלות קצרות, ונבנה אותה יחד.', 'A goal is a target that matters to you over time. Every small step on the way counts. Three short questions, and we build it together.', "Un objectif, c'est un cap qui t'importe dans la durée. Chaque petit pas compte en chemin. Trois questions courtes, et on le construit ensemble.", 'Цель — это ориентир, важный для тебя надолго. Каждый маленький шаг на пути важен. Три коротких вопроса — и построим её вместе.', 'الهدف غاية تهمّك على المدى الطويل. كل خطوة صغيرة مهمّة في الطريق. ثلاثة أسئلة قصيرة، ونبنيه معاً.'),
 'gc.kind.q':   ('מה בדיוק?', 'What exactly?', 'Quoi, exactement ?', 'Что именно?', 'ماذا بالضبط؟'),
 'gc.kind.s':   ('כמה שיותר ספציפי, ככה קל יותר להתחיל.',
                 'The more specific, the easier it is to start.',
@@ -37,7 +33,7 @@ CHAIN = {
                 'Чем конкретнее, тем легче начать.',
                 'كلّما كان أدقّ، كان البدء أسهل.'),
 'gc.other':    ('משהו אחר', 'Something else', 'Autre chose', 'Что-то другое', 'شيء آخر'),
-'gc.other.ph': ('{כתוב|כתבי} מה', 'Write what', 'Écris quoi', 'Напиши что', '{اكتب|اكتبي} ماذا'),
+'gc.other.ph': ('{כתוב|כתבי} מה', 'Write what', 'Précise ici', 'Напиши что', '{اكتب|اكتبي} ماذا'),
 'gc.freq.q':   ('כמה פעמים בשבוע?', 'How many times a week?', 'Combien de fois par semaine ?', 'Сколько раз в неделю?', 'كم مرة في الأسبوع؟'),
 'gc.freq.s':   ('מספר שאפשר באמת לעמוד בו. תמיד אפשר להעלות.',
                 'A number you can actually keep. You can always raise it.',
@@ -148,7 +144,7 @@ CHAIN = {
 'gk.sleep.5': ('שעות קבועות', 'Consistent hours', 'Des horaires réguliers', 'Стабильный график', 'ساعات ثابتة'),
 'gk.sleep.6': ('פחות קפאין', 'Less caffeine', 'Moins de caféine', 'Меньше кофеина', 'كافيين أقل'),
 
-'gk.social.1': ('ליזום מפגש עם חברים', 'Initiating time with friends', 'Proposer des sorties aux amis', 'Звать друзей', 'المبادرة للقاء الأصدقاء'),
+'gk.social.1': ('ליזום מפגש עם חברים', 'Initiating time with friends', 'Proposer des sorties à mes amis', 'Звать друзей', 'المبادرة للقاء الأصدقاء'),
 'gk.social.2': ('להכיר אנשים חדשים', 'Meeting new people', 'Rencontrer de nouvelles personnes', 'Знакомиться с новыми людьми', 'التعرّف على أشخاص جدد'),
 'gk.social.3': ('זמן עם המשפחה', 'Family time', 'Du temps en famille', 'Время с семьёй', 'وقت مع العائلة'),
 'gk.social.4': ('להקשיב יותר', 'Listening more', 'Écouter plus', 'Больше слушать', 'الإصغاء أكثر'),
@@ -168,7 +164,7 @@ CHAIN = {
 'gw.line':   ('{freq}: {kind}', '{freq}: {kind}', '{freq} : {kind}', '{freq}: {kind}', '{freq}: {kind}'),
 
 # the "today" rung, per area
-'gd.sport':  ('אימון אחד של 20–30 דקות', 'One 20–30 minute session', 'Une séance de 20–30 minutes', 'Одна тренировка на 20–30 минут', 'تمرين واحد من 20–30 دقيقة'),
+'gd.sport': ('אימון אחד של 20–30 דקות', 'One 20–30 minute session', 'Une séance de 20 à 30 minutes', 'Одна тренировка на 20–30 минут', 'تمرين واحد من 20–30 دقيقة'),
 'gd.study':  ('20 דקות מרוכזות על {kind}', '20 focused minutes on {kind}', '20 minutes concentrées sur {kind}', '20 сосредоточенных минут на {kind}', '20 دقيقة تركيز على {kind}'),
 'gd.time':   ('לבחור משימה אחת ולהתחיל אותה', 'Pick one task and start it', 'Choisir une tâche et la commencer', 'Выбрать одну задачу и начать', 'اختيار مهمة واحدة والبدء بها'),
 'gd.goals':  ('לכתוב את הצעד הבא', 'Write down the next step', 'Écrire la prochaine étape', 'Записать следующий шаг', 'كتابة الخطوة التالية'),
@@ -178,7 +174,7 @@ CHAIN = {
                   'Une chose de ta propre initiative',
                   'Одно дело по своей инициативе',
                   'شيء واحد بمبادرتك'),
-'gd.sleep':  ('ללכת לישון בשעה שקבעת', 'Go to bed at the time you set', 'Me coucher à l\'heure fixée', 'Лечь в назначенное время', 'النوم في الوقت الذي حدّدته'),
+'gd.sleep': ('ללכת לישון בשעה שקבעת', 'Go to bed at the time you set', "Se coucher à l'heure prévue", 'Лечь в назначенное время', 'النوم في الوقت الذي حدّدته'),
 'gd.social': ('הודעה או שיחה אחת', 'One message or one conversation', 'Un message ou une conversation', 'Одно сообщение или разговор', 'رسالة أو محادثة واحدة'),
 'gd.learn':  ('15 דקות תרגול', '15 minutes of practice', '15 minutes de pratique', '15 минут практики', '15 دقيقة تدريب'),
 
@@ -190,15 +186,15 @@ CHAIN = {
                   '5 минут сейчас. Достаточно начать — дальше пойдёт само.',
                   '5 دقائق الآن. يكفي أن تبدأ — والباقي يأتي وحده.'),
 'gn.delay':  ('לקבוע יום ושעה, ולכתוב אותם.', 'Set a day and an hour, and write them down.', 'Fixer un jour et une heure, et les noter.', 'Назначить день и час — и записать.', 'تحديد يوم وساعة، وكتابتهما.'),
-'gn.time':   ('להקטין: מה הגרסה של 10 דקות?', 'Shrink it: what is the 10-minute version?', 'Réduire : c\'est quoi la version 10 minutes ?', 'Уменьшить: какая версия на 10 минут?', 'تصغيره: ما نسخة الـ10 دقائق؟'),
+'gn.time': ('להקטין: מה הגרסה של 10 דקות?', 'Shrink it: what is the 10-minute version?', 'Réduire : quelle serait la version en 10 minutes ?', 'Уменьшить: какая версия на 10 минут?', 'تصغيره: ما نسخة الـ10 دقائق؟'),
 'gn.keep':   ('להצמיד את זה למשהו שכבר קורה כל יום.', 'Attach it to something that already happens every day.', 'L\'accrocher à quelque chose qui arrive déjà chaque jour.', 'Привязать к тому, что уже происходит каждый день.', 'ربطه بشيء يحدث يومياً بالفعل.'),
-'gn.what':   ('לכתוב את הצעד הראשון הכי קטן שיש.', 'Write the very smallest first step.', 'Écrire la toute plus petite première étape.', 'Записать самый маленький первый шаг.', 'كتابة أصغر خطوة أولى ممكنة.'),
-'gn.other':  ('לבחור מתי מתחילים.', 'Decide when you start.', 'Décider quand tu commences.', 'Решить, когда начинаешь.', 'اختيار موعد البدء.'),
+'gn.what': ('לכתוב את הצעד הראשון הכי קטן שיש.', 'Write the very smallest first step.', 'Écrire la toute première petite étape.', 'Записать самый маленький первый шаг.', 'كتابة أصغر خطوة أولى ممكنة.'),
+'gn.other': ('לבחור מתי מתחילים.', 'Decide when you start.', 'Décider quand commencer.', 'Решить, когда начинаешь.', 'اختيار موعد البدء.'),
 
 # the offered plan, per area: sport goes to the training plan that
 # already exists; the rest open the lesson that fits
 'gp.sport':  ('תוכנית אימון שמתאימה לגיל שלך', 'A training plan that fits your age', 'Un programme adapté à ton âge', 'План тренировок под твой возраст', 'خطة تمرين تناسب عمرك'),
-'gp.study':  ('איך הופכים לימוד להרגל', 'How studying becomes a habit', 'Comment réviser devient une habitude', 'Как учёба становится привычкой', 'كيف تتحوّل الدراسة إلى عادة'),
+'gp.study': ('איך הופכים לימוד להרגל', 'How studying becomes a habit', 'Faire des révisions une habitude', 'Как учёба становится привычкой', 'كيف تتحوّل الدراسة إلى عادة'),
 'gp.time':   ('דחיינות: מאיפה מתחילים', 'Procrastination: where to start', 'Procrastination : par où commencer', 'Прокрастинация: с чего начать', 'التسويف: من أين نبدأ'),
 'gp.goals':  ('איך מציבים מטרה שבאמת קורית', 'How to set a goal that actually happens', 'Fixer un objectif qui se réalise', 'Как поставить цель, которая случится', 'كيف تضع هدفاً يتحقّق فعلاً'),
 'gp.habits': ('איך מטרה הופכת להרגל', 'How a goal turns into a habit', 'Transformer un objectif en habitude', 'Как цель становится привычкой', 'كيف يتحوّل الهدف إلى عادة'),
@@ -221,11 +217,7 @@ CHAIN = {
                    'Un bon objectif commence par une étape faisable.',
                    'Хорошая цель начинается с шага, который можно сделать.',
                    'الهدف الجيد يبدأ بخطوة يمكن تنفيذها.'),
-'tip.goal.start': ('מ"אני רוצה" ל"אני עושה" — זה בדיוק המעבר.',
-                   'From "I want to" to "I am doing" — that is the whole shift.',
-                   'De « je veux » à « je fais » — c\'est exactement ça, le passage.',
-                   'От «хочу» к «делаю» — вот и весь переход.',
-                   'من «أريد» إلى «أفعل» — هذا هو الانتقال بالضبط.'),
+'tip.goal.start': ('מ"אני רוצה" ל"אני עושה" — זה בדיוק המעבר.', 'From "I want to" to "I am doing" — that is the whole shift.', 'De « je veux » à « je fais » — tout le changement est là.', 'От «хочу» к «делаю» — вот и весь переход.', 'من «أريد» إلى «أفعل» — هذا هو الانتقال بالضبط.'),
 'tip.goal.done':  ('זאת בדיוק פרואקטיביות: זיהית משהו שרצית לשנות, ופעלת.',
                    'That is exactly proactivity: you spotted something you wanted to change, and acted.',
                    'C\'est exactement ça, la proactivité : tu as repéré un truc à changer, et tu as agi.',
@@ -241,9 +233,5 @@ CHAIN = {
                   'Une série se construit en revenant. Chaque retour la renforce.',
                   'Серия строится на возвращении. Каждое возвращение делает её сильнее.',
                   'السلسلة تُبنى بالعودة. كل عودة تجعلها أقوى.'),
-'tip.lesson':     ('לדעת זה חצי. החצי השני הוא הדבר הקטן שתעשה{|י} עכשיו.',
-                   'Knowing is half of it. The other half is the small thing you do now.',
-                   'Savoir, c\'est la moitié. L\'autre moitié, c\'est le petit truc que tu fais maintenant.',
-                   'Знать — половина дела. Вторая половина — то маленькое, что ты сделаешь сейчас.',
-                   'المعرفة نصف الأمر. النصف الآخر هو الشيء الصغير الذي {ستفعله|ستفعلينه} الآن.'),
+'tip.lesson': ('לדעת זה חצי. החצי השני הוא הדבר הקטן שתעשה{|י} עכשיו.', 'Knowing is half of it. The other half is the small thing you do now.', "Savoir, c'est la moitié du chemin. L'autre moitié, c'est le petit truc que tu fais maintenant.", 'Знать — половина дела. Вторая половина — то маленькое, что ты сделаешь сейчас.', 'المعرفة نصف الأمر. النصف الآخر هو الشيء الصغير الذي {ستفعله|ستفعلينه} الآن.'),
 }

@@ -11,7 +11,7 @@ MEAN = {
 'mn.lab': ('בשביל מה', 'What for', 'Ce qui donne du sens', 'Ради чего', 'من أجل ماذا'),
 'mn.week':  ('השאלה של השבוע', 'This week\'s question', 'La question de la semaine', 'Вопрос недели', 'سؤال الأسبوع'),
 'mn.q1': ('מה נתת השבוע לעולם, גם משהו קטן?', 'What did you give the world this week, even something small?', "Qu'as-tu apporté au monde cette semaine, même une petite chose ?", 'Что ты дал{|а} миру на этой неделе, пусть даже мелочь?', 'ماذا {أعطيت|أعطيتِ} للعالم هذا الأسبوع، ولو شيئاً صغيراً؟'),
-'mn.q2': ('מה או מי ריגש אותך השבוע?', 'What or who moved you this week?', "Qui, ou qu'est-ce qui, t'a touché{|e} cette semaine ?", 'Что или кто тронул тебя на этой неделе?', 'ما أو من الذي أثّر فيك هذا الأسبوع؟'),
+'mn.q2': ('מה או מי ריגש אותך השבוע?', 'What or who moved you this week?', "Qui ou qu'est-ce qui t'a touché{|e} cette semaine ?", 'Что или кто тронул тебя на этой неделе?', 'ما أو من الذي أثّر فيك هذا الأسبوع؟'),
 'mn.q3':    ('איזו עמדה בחרת השבוע מול משהו שלא יכולת לשנות?', 'What stand did you choose this week toward something you could not change?', 'Quelle attitude as-tu choisie cette semaine face à ce que tu ne pouvais pas changer ?',
              'Какое отношение ты выбрал{|а} на этой неделе к тому, что не мог{|ла} изменить?', 'أيّ موقف {اخترت|اخترتِ} هذا الأسبوع أمام شيء لم تستطع تغييره؟'),
 'mn.k1':    ('לתת', 'Giving', 'Donner', 'Отдавать', 'العطاء'),
