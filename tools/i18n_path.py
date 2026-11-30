@@ -16,6 +16,6 @@ PATH = {
 'path.next': ('הצעד הבא: {s}', 'Next step: {s}', 'Prochain pas : {s}', 'Следующий шаг: {s}', 'الخطوة التالية: {s}'),
 'path.full': ('יום מלא! 🎉', 'A full day! 🎉', 'Journée complète ! 🎉', 'Полный день! 🎉', 'يوم مكتمل! 🎉'),
 'path.fullxp':('יום מלא! 🎉 +20 XP', 'A full day! 🎉 +20 XP', 'Journée complète ! 🎉 +20 XP', 'Полный день! 🎉 +20 XP', 'يوم مكتمل! 🎉 +20 XP'),
-'path.streak':('🔥 {n} ימים מלאים ברצף', '🔥 {n} full days in a row', '🔥 {n} journées complètes d\'affilée', '🔥 {n} полных дней подряд', '🔥 {n} أيام مكتملة متتالية'),
+'path.streak': ('🔥 {n} ימים מלאים ברצף', '🔥 {n} full days in a row', "🔥 {n} journées complètes d'affilée", '🔥 Полных дней подряд: {n}', '🔥 {n} أيام مكتملة متتالية'),
 'wk.full':   ('ימים מלאים', 'full days', 'journées complètes', 'полных дней', 'أيام مكتملة'),
 }
