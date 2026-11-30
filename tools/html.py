@@ -95,8 +95,8 @@ def practice_html():
     out = []
     groups = [('pause', ('stress', 'strong', 'sad')), ('choose', ('decide', 'lost', 'fear')),
               ('init', ('procr', 'energy', 'phone')), ('ahead', ('time', 'much', 'forget'))]
-    hard = ''.join(f'<div class="hd-g v-{v}"><span class="hd-gl" data-i18n="path.{v}"></span>' +
-                   ''.join(f'<button type="button" class="t3idea t3chip" data-hard="{k}"><span data-i18n="hd.{k}"></span></button>' for k in ks) + '</div>'
+    hard = ''.join(f'<details class="hd-g v-{v}"><summary><span data-i18n="path.{v}"></span><span class="hd-n numf">{len(ks)}</span>{i("chevron")}</summary><div class="hd-chips">' +
+                   ''.join(f'<button type="button" class="t3idea t3chip" data-hard="{k}"><span data-i18n="hd.{k}"></span></button>' for k in ks) + '</div></details>'
                    for v, ks in groups)
     have = ''.join(f'<button type="button" class="t3idea t3chip" data-tmh="{n}"><b class="numf">{n}</b> <span data-i18n="tm.min"></span></button>' for n in (2, 5, 10))
     out.append(f'<div class="tm-have"><span class="tm-l" data-i18n="tm.have"></span>{have}</div><div class="pr-list pr-tiles" id="timeBox" hidden></div>')
@@ -431,6 +431,13 @@ def build_body(logo):
  <div class="page" id="page-settings" role="tabpanel">
   <h2 class="ptitle" data-i18n="set.t"></h2><p class="psub" data-i18n="set.s"></p>
 
+  <section class="dash-box col-box" id="colorsBox">
+   <h3 class="boxh">🎨 <span data-i18n="col.t"></span></h3>
+   <p class="psub" data-i18n="col.s"></p>
+   <div class="col-sw">{''.join(f'<button type="button" class="colsw" data-set-accent="{a}"><i></i><span data-i18n="th.acc.{a}"></span></button>' for a in ('sage', 'ocean', 'plum', 'bloom', 'flame', 'mint'))}</div>
+   <div class="t3seg col-mode"><button type="button" data-set-theme="light">☀️ <span data-i18n="col.light"></span></button><button type="button" data-set-theme="dark">🌙 <span data-i18n="col.dark"></span></button></div>
+  </section>
+
   <section class="dash-box" id="settingsBox">
    <h3 class="boxh">{i("user")}<span data-i18n="pf.t"></span></h3>
    <p class="psub" data-i18n="pf.s"></p>
@@ -447,10 +454,6 @@ def build_body(logo):
    <div class="qlabel" data-i18n="n.o.2.gender"></div>
    <div class="opts" id="pfGender">
     {opt("pfg","m","user","o.iam.boy")}{opt("pfg","f","user","o.iam.girl")}{opt("pfg","n","compass","o.iam.na")}
-   </div>
-   <div class="qlabel" data-i18n="pf.look"></div>
-   <div class="lookrow">{''.join(f'<button class="accdot" data-set-accent="{a}" data-i18n-title="th.acc.{a}" aria-label="{a}"></button>' for a in ('sage', 'flame', 'bloom', 'mint'))}
-    <button class="modebtn" id="modeBtn" data-i18n-title="th.dark">{i("sun","ic-sun")}{i("moon","ic-moon")}</button>
    </div>
   </section>
 

@@ -79,4 +79,14 @@ TILES = {
 'trk.b.head2': ('מטרה ראשית נוספת', 'Another main goal', 'Un autre objectif principal', 'Ещё одна главная цель', 'هدف رئيسي آخر'),
 'trk.b.prev': ('ככה תיראה הטבלה:', 'This is how the table will look:', 'Voici à quoi ressemblera le tableau :', 'Так будет выглядеть таблица:', 'هكذا سيبدو الجدول:'),
 'rk.liked': ('👍 עזר לך', '👍 Helped you', '👍 T\'a aidé', '👍 Помогло тебе', '👍 ساعدك'),
+
+# ---- the app's colours ----
+'th.acc.ocean': ('ים', 'Ocean', 'Océan', 'Океан', 'محيط'),
+'th.acc.plum':  ('שזיף', 'Plum', 'Prune', 'Слива', 'برقوق'),
+'col.t':     ('צבעי האפליקציה', 'App colours', 'Couleurs de l\'appli', 'Цвета приложения', 'ألوان التطبيق'),
+'col.s':     ('בוחרים צבע ומצב תצוגה. השינוי מיידי.', 'Pick a colour and a display mode. It changes at once.', 'Choisis une couleur et un mode d\'affichage. Le changement est immédiat.',
+              'Выбери цвет и тему. Всё меняется сразу.', 'اختر لوناً ووضع عرض. يتغيّر فوراً.'),
+'col.light': ('בהיר', 'Light', 'Clair', 'Светлая', 'فاتح'),
+'col.dark':  ('כהה', 'Dark', 'Sombre', 'Тёмная', 'داكن'),
+'hd.for':    ('כלים בשבילך:', 'Tools for you:', 'Des outils pour toi :', 'Инструменты для тебя:', 'أدوات لك:'),
 }

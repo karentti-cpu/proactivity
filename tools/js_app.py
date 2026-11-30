@@ -24,7 +24,7 @@ var S={points:0,streak:0,chDone:false,tasks:[],missions:[],plan:{},goals:[],
 var CATS=[], uid=1;
 
 /* ================= theme ================= */
-var ACCENTS=['sage','flame','bloom','mint'];
+var ACCENTS=['sage','flame','bloom','mint','ocean','plum'];
 
 function activeTheme(){ return P.theme==='dark' ? 'dark' : 'light'; }
 
@@ -37,6 +37,7 @@ function applyTheme(){
   });
   var mb=document.getElementById('modeBtn');
   if(mb) mb.classList.toggle('is-light', activeTheme()==='light');
+  document.querySelectorAll('[data-set-theme]').forEach(function(b){ b.classList.toggle('on', b.dataset.setTheme===activeTheme()); });
   var meta=document.querySelector('meta[name="theme-color"]');
   if(meta) meta.setAttribute('content', activeTheme()==='light' ? '#FBF9F5' : '#14161C');
 }
@@ -89,6 +90,8 @@ function cssVar(name){
 document.addEventListener('click',function(e){
   var a=e.target.closest('[data-set-accent]');
   if(a){ setAccent(a.dataset.setAccent); return; }
+  var st=e.target.closest('[data-set-theme]');
+  if(st){ setTheme(st.dataset.setTheme); return; }
   var m=e.target.closest('#modeBtn');
   if(m){ setTheme(activeTheme()==='light' ? 'dark' : 'light'); }
 });

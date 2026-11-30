@@ -392,7 +392,10 @@ function renderHard(){
   document.querySelectorAll('[data-hard]').forEach(function(b){ b.classList.toggle('on', b.dataset.hard===hardOn); });
   if(!hardOn){ box.innerHTML=''; box.hidden=true; return; }
   box.hidden=false;
-  box.innerHTML=HARD[hardOn].map(function(a){ var L=pracLabel(a);
+  /* the tools open right under the difficulty that was chosen, inside its group */
+  var chip=document.querySelector('[data-hard="'+hardOn+'"]'), grp=chip && chip.closest('.hd-g');
+  if(grp){ grp.open=true; grp.appendChild(box); }
+  box.innerHTML='<p class="hd-for">'+esc(t('hd.for'))+'</p>'+HARD[hardOn].map(function(a){ var L=pracLabel(a);
     return '<button class="pr-item" data-prac="'+a+'">'+ic(L[0])+'<span><b>'+esc(L[1])+'</b>'+(L[2]?'<small>'+esc(L[2])+'</small>':'')+'</span>'+ic('chevron')+'</button>'; }).join('');
   box.querySelectorAll('[data-prac]').forEach(pracBind);
   addMinChips(box);

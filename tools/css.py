@@ -40,6 +40,12 @@ CSS = r"""
 :root[data-theme="dark"][data-accent="bloom"]{
   --acc:#FF7FB0; --acc-hi:#FF9BC3; --on-acc:#16050C; --acc-dim:rgba(255,127,176,.16);
 }
+:root[data-theme="dark"][data-accent="ocean"]{
+  --acc:#6AA8F0; --acc-hi:#8DBDF5; --on-acc:#06101C; --acc-dim:rgba(106,168,240,.16);
+}
+:root[data-theme="dark"][data-accent="plum"]{
+  --acc:#B98BEA; --acc-hi:#CDA8F2; --on-acc:#12081C; --acc-dim:rgba(185,139,234,.16);
+}
 :root[data-theme="dark"][data-accent="mint"]{
   --acc:#3DDCA8; --acc-hi:#63E8BC; --on-acc:#05130E; --acc-dim:rgba(61,220,168,.16);
 }
@@ -60,6 +66,12 @@ CSS = r"""
 }
 :root[data-theme="light"][data-accent="bloom"]{
   --acc:#BE1D67; --acc-hi:#9D1050; --on-acc:#FFFFFF; --acc-dim:rgba(190,29,103,.12);
+}
+:root[data-theme="light"][data-accent="ocean"]{
+  --acc:#2563A8; --acc-hi:#1B4C82; --on-acc:#FFFFFF; --acc-dim:rgba(37,99,168,.11);
+}
+:root[data-theme="light"][data-accent="plum"]{
+  --acc:#7A4FB0; --acc-hi:#5F3B8C; --on-acc:#FFFFFF; --acc-dim:rgba(122,79,176,.11);
 }
 :root[data-theme="light"][data-accent="mint"]{
   --acc:#0F7A5C; --acc-hi:#0B6249; --on-acc:#FFFFFF; --acc-dim:rgba(15,122,92,.12);
@@ -1276,7 +1288,6 @@ body.no-scroll{overflow:hidden;}
 .t3empty{text-align:center;padding:var(--s4) 0;color:var(--fg-2);}
 .t3empty p{margin-bottom:var(--s3);}
 @media(min-width:760px){
-  .t3seg{display:none;}
   .t3panes{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:start;}
   .t3pane{display:block !important;}
   .t3pane.pick{padding-inline-start:var(--s5);border-inline-start:1px solid var(--ink-2);}
@@ -2234,7 +2245,6 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 @keyframes vlflash{0%,40%{box-shadow:0 0 0 3px var(--acc);}100%{box-shadow:none;}}
 
 /* ---- a page for each step ---- */
-.st-verb{--vc:var(--acc);}
 .st-head{display:flex;align-items:center;gap:10px;margin:4px 0 6px;}
 .st-head .pr-ic{width:44px;height:44px;border-radius:14px;}
 .st-head .pr-ic svg{width:24px;height:24px;}
@@ -2402,4 +2412,43 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .head-acts .kmr-pill{position:static!important;display:grid!important;place-items:center;width:38px;height:38px;padding:0!important;border-radius:50%!important;
   font-size:0!important;background:var(--ink-1)!important;border:1px solid var(--ink-2)!important;box-shadow:none!important;}
 .head-acts .kmr-pill span{font-size:19px!important;line-height:1;}
+
+/* ---- the app's colours ---- */
+.col-sw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 10px;}
+.colsw{display:flex;align-items:center;gap:8px;padding:10px;border-radius:14px;border:2px solid var(--ink-2);background:var(--ink-1);font:inherit;font-weight:700;color:var(--fg);cursor:pointer;}
+.colsw i{width:26px;height:26px;border-radius:50%;flex:none;}
+.colsw[data-set-accent="sage"] i{background:#3D7B5E;}.colsw[data-set-accent="ocean"] i{background:#2563A8;}.colsw[data-set-accent="plum"] i{background:#7A4FB0;}
+.colsw[data-set-accent="bloom"] i{background:#BE1D67;}.colsw[data-set-accent="flame"] i{background:#C2410C;}.colsw[data-set-accent="mint"] i{background:#0F7A5C;}
+.colsw.on{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-dim);}
+.col-mode{margin:0;}
+.col-mode button.on{background:var(--acc);color:var(--on-acc);}
+/* ---- a back button that is easy to see ---- */
+.pr-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 var(--s3);padding:9px 16px 9px 12px;border-radius:var(--r-pill);
+  border:1.5px solid var(--acc);background:var(--acc-dim);color:var(--acc);font:inherit;font-weight:800;font-size:15px;cursor:pointer;}
+[dir=rtl] .pr-back{padding:9px 12px 9px 16px;}
+.pr-back svg{width:18px;height:18px;}
+/* ---- a tool's explanation stands out ---- */
+.tl2-why{font-size:15.5px;line-height:1.65;padding:12px 14px;border-inline-start:4px solid var(--vc,var(--acc));background:color-mix(in srgb,var(--vc,var(--acc)) 12%,transparent);color:var(--fg);}
+.tl2-why b{display:block;font-size:var(--t-sm);margin-bottom:2px;}
+.tl2-steps{font-size:15px;font-weight:600;}
+.tl2-sub{font-size:15px;color:var(--fg);font-weight:600;}
+/* ---- what is hard for me: groups that open, the difficulty in front ---- */
+.hd-g{display:block;border-inline-start:0;padding:0;margin:0 0 8px;border-radius:14px;background:var(--ink-1);border:1px solid color-mix(in srgb,var(--vc) 30%,var(--ink-2));}
+.hd-g>summary{display:flex;align-items:center;gap:8px;padding:11px 14px;cursor:pointer;list-style:none;font-weight:800;color:var(--vc);font-size:16px;}
+.hd-g>summary::-webkit-details-marker{display:none;}
+.hd-g>summary .hd-n{margin-inline-start:auto;font-size:var(--t-xs);color:var(--fg-3);font-weight:700;}
+.hd-g>summary svg{width:16px;height:16px;color:var(--fg-3);transform:rotate(90deg);transition:transform .2s;}
+.hd-g[open]>summary svg{transform:rotate(-90deg);}
+.hd-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px 12px;}
+.hd-g .t3chip{font-size:15.5px;font-weight:700;padding:9px 14px;border-style:solid;border-width:1.5px;background:color-mix(in srgb,var(--vc) 7%,var(--ink-1));}
+.pr-hard .hd-g .t3chip.on{background:var(--vc);border-color:var(--vc);color:#fff;}
+.hd-for{grid-column:1/-1;margin:0;font-weight:800;font-size:var(--t-sm);}
+#hardBox{margin:0 12px 12px;}
+/* ---- Today: with a step open, the next-step card steps back ---- */
+.nx-card.nx-quiet{padding:10px 12px;box-shadow:none;border-width:1px;opacity:.92;}
+.nx-card.nx-quiet .nx-ic{width:34px;height:34px;border-radius:10px;}
+.nx-card.nx-quiet .nx-ic svg{width:18px;height:18px;}
+.nx-card.nx-quiet .nx-t b{font-size:15px;}
+.nx-card.nx-quiet .nx-t span{display:none;}
+.nx-card.nx-quiet .nx-go{flex:0 0 auto;padding:7px 14px;font-size:var(--t-sm);}
 """
