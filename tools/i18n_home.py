@@ -24,12 +24,10 @@ HOME = {
 'n.hero.q3':     (' לבין ', ' and ', ' et ', ' и ', ' و'),
 'n.hero.q4':     ('אני עושה את זה', 'I am doing this', 'je le fais', 'я это делаю', 'أنا أفعل هذا'),
 'n.hero.q5':     ('.', '.', '.', '.', '.'),
-'n.hero.lead': ('הזמן שלך להתחיל.', 'Your time to start.', "C'est le moment de te lancer.", 'Пора начинать.', 'حان وقتك لتبدأ.'),
-'n.hero.sub2': ('כמה דקות ביום. צעד אחד קרוב יותר למי שרוצים להיות באמת.', 'A few minutes a day. One step closer to who you truly want to be.', 'Quelques minutes par jour. Un pas de plus vers la personne que tu veux vraiment être.', 'Несколько минут в день. На шаг ближе к тому, кем хочется быть на самом деле.', 'دقائق قليلة في اليوم. خطوة أقرب إلى من نريد أن نكون حقاً.'),
+'n.hero.lead': ('הזמן שלך להתחיל.', 'Your time to start.', "C'est le moment de te lancer.", 'Пора начинать.', 'حان وقتك {لتبدأ|لتبدئي}.'),
+'n.hero.sub2': ('כמה דקות ביום. צעד אחד קרוב יותר למי שרוצים להיות באמת.', 'A few minutes a day. One step closer to who you truly want to be.', 'Quelques minutes par jour. Un pas de plus vers la personne que tu veux vraiment être.', 'Несколько минут в день. На шаг ближе к тому, кем хочется быть на самом деле.', 'دقائق قليلة في اليوم. خطوة أقرب إلى من {تريد|تريدين} أن {تكون|تكوني} حقاً.'),
 'n.hero.who':    ('למבוגרים, לנוער ולילדים.', 'For adults, teens and children.', 'Pour les adultes, les ados et les enfants.', 'Для взрослых, подростков и детей.', 'للكبار والمراهقين والأطفال.'),
-'n.hero.s1':     ('דקה של שאלות — לדעת איפה עומדים', 'A minute of questions: see where you stand',
-                   'Une minute de questions : voir où tu en es', 'Минута вопросов — понять, где ты сейчас',
-                   'دقيقة من الأسئلة: لتعرف أين تقف'),
+'n.hero.s1': ('דקה של שאלות — לדעת איפה עומדים', 'A minute of questions: see where you stand', 'Une minute de questions : voir où tu en es', 'Минута вопросов — понять, где ты сейчас', 'دقيقة من الأسئلة: {لتعرف|لتعرفي} أين {تقف|تقفين}'),
 'n.hero.s2':     ('בוחרים מטרה אחת', 'Pick one goal', 'Choisir un objectif', 'Выбрать одну цель',
                    'اختيار هدف واحد'),
 'n.hero.s3':     ('כל יום — צעד אחד קטן', 'Every day: one small step', 'Chaque jour : un petit pas',
@@ -44,23 +42,19 @@ HOME = {
                   'بلا تسجيل · بلا بريد · كل شيء يبقى على جهازك'),
 
 # ================= LANDING: the one-line definition =================
-'n.def.t':       ('אז מה זה בעצם?', 'So what is it, actually?', 'Alors, c\'est quoi ?', 'Так что это, если по-простому?', 'إذاً، ما هذا فعلاً؟'),
-'n.def.b':       ('פרואקטיביות זה לשים לב מה אפשר לעשות — ולעשות את זה, ביוזמה שלך.',
-                  'Being proactive means noticing what you can do — and doing it, on your own initiative.',
-                  "Être proactif, c'est voir ce que tu peux faire — et le faire, de ta propre initiative.",
-                  'Проактивность — это заметить, что ты можешь сделать, — и сделать это по своей инициативе.',
-                  'المبادرة أن ترى ما يمكنك فعله — وتفعله، بمبادرتك.'),
+'n.def.t': ('אז מה זה בעצם?', 'So what is it, actually?', "Alors, c'est quoi ?", 'Так что это, если по-простому?', 'إذاً، ما هي المبادرة بالضبط؟'),
+'n.def.b': ('פרואקטיביות זה לשים לב מה אפשר לעשות — ולעשות את זה, ביוזמה שלך.', 'Being proactive means noticing what you can do — and doing it, on your own initiative.', "Être proactif, c'est voir ce que tu peux faire — et le faire, de ta propre initiative.", 'Проактивность — это заметить, что ты можешь сделать, — и сделать это по своей инициативе.', 'المبادرة أن {تلاحظ|تلاحظي} ما يمكنك فعله — {وتفعله|وتفعليه} من تلقاء نفسك.'),
 'n.def.re':      ('ריאקטיבי', 'Reactive', 'Réactif', 'Реактивно', 'ردّ فعل'),
 'n.def.pro':     ('פרואקטיבי', 'Proactive', 'Proactif', 'Проактивно', 'مبادرة'),
 
 # ---- eight real teen scenarios ----
 'n.sc.1.t':      ('דדליין בעוד שבוע', 'A deadline in a week', 'Une échéance dans une semaine', 'Дедлайн через неделю', 'موعد نهائي بعد أسبوع'),
 'n.sc.1.r': ('"יש עוד המון זמן."', '"There\'s loads of time."', "« J'ai plein de temps. »", '«Времени ещё полно».', '«ما زال هناك وقت طويل.»'),
-'n.sc.1.p': ('"20 דקות היום, ואין לחץ בסוף."', '"20 minutes today, and no last-minute panic."', "« 20 minutes aujourd'hui, et pas de panique à la fin. »", '«Сегодня 20 минут — и в конце никакой паники».', '«20 دقيقة اليوم، ولن أرتبك في النهاية.»'),
+'n.sc.1.p': ('"20 דקות היום, ואין לחץ בסוף."', '"20 minutes today, and no last-minute panic."', "« 20 minutes aujourd'hui, et pas de panique à la fin. »", '«Сегодня 20 минут — и в конце никакой паники».', '«20 دقيقة اليوم، ولن أتوتّر في اللحظة الأخيرة.»'),
 
-'n.sc.2.t':      ('אימון', 'Training', 'Entraînement', 'Тренировка', 'تمرين'),
+'n.sc.2.t': ('אימון', 'Training', 'Entraînement', 'Тренировка', 'الرياضة'),
 'n.sc.2.r': ('"אלך כשיהיה לי חשק."', '"I will go when I feel like it."', "« J'irai quand j'en aurai envie. »", '«Пойду, когда захочется».', '«سأذهب حين أرغب.»'),
-'n.sc.2.p': ('"שלישי וחמישי בשש. זה כבר סגור."', '"Tuesday and Thursday at six. Already decided."', "« Mardi et jeudi à six heures. C'est décidé. »", '«Вторник и четверг в шесть. Уже решено».', '«الثلاثاء والخميس السادسة. الأمر محسوم.»'),
+'n.sc.2.p': ('"שלישי וחמישי בשש. זה כבר סגור."', '"Tuesday and Thursday at six. Already decided."', "« Mardi et jeudi à six heures. C'est décidé. »", '«Вторник и четверг в шесть. Уже решено».', '«الثلاثاء والخميس في السادسة. الأمر محسوم.»'),
 
 
 
@@ -74,7 +68,7 @@ HOME = {
 'n.sc.8.r': ('"יום אחד זה יקרה."', '"One day it will happen."', '« Un jour ça arrivera. »', '«Однажды это случится».', '«يوماً ما سيحدث.»'),
 'n.sc.8.p': ('"כתבתי אותה, שמתי תאריך, התחלתי."', '"Wrote it down, set a date, started."', "« Je l'ai écrit, daté, commencé. »", '«Записал{|а}, поставил{|а} дату, начал{|а}».', '«كتبته، حدّدت تاريخاً، وبدأت.»'),
 
-'n.def.close': ('מספיק להזיז תחום אחד, ומשם זה מתפשט.', 'Change one area, and it spreads from there.', 'Faire bouger un domaine suffit — ça se propage ensuite.', 'Достаточно сдвинуть одну сферу — дальше это перекинется на остальные.', 'يكفي أن تحرّك مجالاً واحداً — ومنه ينتشر الأثر.'),
+'n.def.close': ('מספיק להזיז תחום אחד, ומשם זה מתפשט.', 'Change one area, and it spreads from there.', 'Faire bouger un domaine suffit — ça se propage ensuite.', 'Достаточно сдвинуть одну сферу — дальше это перекинется на остальные.', 'يكفي أن {تحرّك|تحرّكي} مجالاً واحداً — ومنه ينتشر الأثر.'),
 
 # ================= LANDING: how it works =================
 
@@ -84,7 +78,7 @@ HOME = {
                   'Alors, c\'est quoi ton premier pas ?',
                   'Так какой твой первый шаг?',
                   'إذاً ما خطوتك الأولى؟'),
-'n.fin.sub': ('דקה אחת, וברור איפה הדברים עומדים.', 'One minute, and you know where you stand.', 'Une minute, et tu sais où tu en es.', 'Одна минута — и ты поймёшь, где ты сейчас.', 'دقيقة واحدة، ويتّضح أين تقف الأمور.'),
+'n.fin.sub': ('דקה אחת, וברור איפה הדברים עומדים.', 'One minute, and you know where you stand.', 'Une minute, et tu sais où tu en es.', 'Одна минута — и ты поймёшь, где ты сейчас.', 'دقيقة واحدة، {وتعرف|وتعرفين} أين {تقف|تقفين}.'),
 
 # ================= ONBOARDING =================
 'n.o.1.t':       ('{ברוך הבא|ברוכה הבאה}. מכאן מתחילים.', 'Welcome. This is where it starts.', 'Bienvenue. C\'est ici que ça commence.', 'Добро пожаловать. Отсюда всё начинается.', '{أهلاً بك|أهلاً بكِ}. من هنا نبدأ.'),
@@ -93,12 +87,12 @@ HOME = {
                   'Trente secondes d\'explication, puis on démarre.',
                   'Тридцать секунд объяснений — и начинаем.',
                   'ثلاثون ثانية من الشرح، ثم نبدأ.'),
-'n.o.1.p1': ('נבדוק איך הדברים מתנהלים אצלך היום — 12 שאלות קצרות.', 'First we look at how you handle things now: 12 short questions.', "On regarde comment tu t'y prends aujourd'hui — 12 questions courtes.", 'Посмотрим, как ты справляешься сейчас — 12 коротких вопросов.', 'سنرى كيف تتصرّف اليوم — 12 سؤالاً قصيراً.'),
-'n.o.1.p2': ('{תקבל|תקבלי} תמונת מצב אישית, ברורה ומעודדת.', 'You will get a personal snapshot, clear and encouraging.', 'Tu obtiens un portrait perso, clair et encourageant.', 'Получишь личную картину — ясную и ободряющую.', 'ستحصل على صورة شخصية، واضحة ومشجّعة.'),
+'n.o.1.p1': ('נבדוק איך הדברים מתנהלים אצלך היום — 12 שאלות קצרות.', 'First we look at how you handle things now: 12 short questions.', "On regarde comment tu t'y prends aujourd'hui — 12 questions courtes.", 'Посмотрим, как ты справляешься сейчас — 12 коротких вопросов.', 'سنرى كيف {تتصرّف|تتصرّفين} اليوم — 12 سؤالاً قصيراً.'),
+'n.o.1.p2': ('{תקבל|תקבלי} תמונת מצב אישית, ברורה ומעודדת.', 'You will get a personal snapshot, clear and encouraging.', 'Tu obtiens un portrait perso, clair et encourageant.', 'Получишь личную картину — ясную и ободряющую.', '{ستحصل|ستحصلين} على لمحة عنك، واضحة ومشجّعة.'),
 'n.o.1.p3': ('ואז נתחיל בצעד אחד קטן. באמת אחד.', 'Then we start with one small step. Just one.', 'Puis on commence par un petit pas. Vraiment un seul.', 'А потом начнём с одного маленького шага. Правда одного.', 'ثم نبدأ بخطوة صغيرة واحدة. واحدة فعلاً.'),
-'n.o.1.go': ('יוצאים לדרך', "Let's go", "C'est parti", 'Поехали', 'ننطلق'),
+'n.o.1.go': ('יוצאים לדרך', "Let's go", "C'est parti", 'Поехали', 'لننطلق'),
 
-'n.o.2.t': ('קצת עליך', 'A bit about you', 'Faisons connaissance', 'Немного о тебе', 'قليلاً عنك'),
+'n.o.2.t': ('קצת עליך', 'A bit about you', 'Faisons connaissance', 'Немного о тебе', 'نبذة عنك'),
 'n.o.2.s': ('רק מה שבאמת עוזר להתאים לך את התוכן. אין הרשמה ואין מייל.', 'Only what helps us tailor the app to you. No sign-up, no email.', "Seulement ce qui aide vraiment à personnaliser. Pas d'inscription, pas d'e-mail.", 'Только то, что поможет подстроить приложение под тебя. Без регистрации и почты.', 'فقط ما يساعد فعلاً على التخصيص. بلا تسجيل ولا بريد.'),
 'n.o.2.name':    ('איך לקרוא לך?', 'What should we call you?', 'On t\'appelle comment ?', 'Как к тебе обращаться?', 'بماذا نناديك؟'),
 'n.o.2.nameph':  ('שם או כינוי (לא חובה)', 'Name or nickname (optional)', 'Prénom ou surnom (facultatif)', 'Имя или ник (необязательно)', 'اسم أو لقب (اختياري)'),
@@ -107,7 +101,7 @@ HOME = {
 'n.o.2.colorn':  ('אפשר להחליף בכל רגע למעלה.', 'You can switch it any time up top.', 'Tu peux en changer en haut à tout moment.', 'Можно поменять в любой момент наверху.', 'يمكنك تغييره في أي وقت من الأعلى.'),
 'n.o.2.privacy': ('לא מבקשים מייל, טלפון או כתובת. הכל נשמר במכשיר שלך בלבד.', 'We do not ask for email, phone or address. Everything stays in your browser only.', 'On ne demande ni e-mail, ni téléphone, ni adresse. Tout reste dans ton navigateur.', 'Мы не просим почту, телефон или адрес. Всё хранится только в твоём браузере.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً. كل شيء يبقى في متصفحك فقط.'),
 
-'n.o.3.t':       ('מה {אתה רוצה|את רוצה} לקדם?', 'What do you want to move forward?', 'Qu\'est-ce que tu veux faire avancer ?', 'Что хочешь продвинуть?', 'ما الذي {تريد|تريدين} دفعه إلى الأمام؟'),
+'n.o.3.t': ('מה {אתה רוצה|את רוצה} לקדם?', 'What do you want to move forward?', "Qu'est-ce que tu veux faire avancer ?", 'Что хочешь продвинуть?', 'في أي مجال {تريد|تريدين} أن {تتقدّم|تتقدّمي}؟'),
 'n.o.3.s':       ('{בחר|בחרי} כמה {שתרצה|שתרצי}. אפשר לשנות אחר כך.',
                   'Pick as many as you like. You can change this later.',
                   'Choisis-en autant que tu veux. Modifiable plus tard.',
@@ -125,21 +119,17 @@ HOME = {
                   'Choisis un domaine, réponds à trois questions, et obtiens un objectif qui découle de tes réponses.',
                   'Выбери область, ответь на три вопроса — и получи цель, которая следует из твоих ответов.',
                   '{اختر|اختاري} مجالاً، {أجب|أجيبي} على ثلاثة أسئلة، {واحصل|واحصلي} على هدف ينبع ممّا قلته.'),
-'n.o.5.ph': ('למשל: להשתפר בכדורסל', 'e.g. get better at basketball', 'ex. : progresser au basket', 'например: лучше играть в баскетбол', 'مثلاً: أتحسّن في كرة السلة'),
+'n.o.5.ph': ('למשל: להשתפר בכדורסל', 'e.g. get better at basketball', 'ex. : progresser au basket', 'например: лучше играть в баскетбол', 'مثلاً: التحسّن في كرة السلة'),
 'n.o.5.skip':    ('נמשיך, ונחזור לזה אחר כך',
                   'Carry on — we can come back to it',
                   'On continue — on y reviendra',
                   'Дальше — вернёмся к этому позже',
                   'لنكمل — ونعود إليه لاحقاً'),
 
-'n.o.6.t': ('רוצה גם תוכנית לגוף?', 'Want a body plan too?', 'Tu veux aussi un plan pour ton corps ?', 'Хочешь ещё план для тела?', 'تريد خطة للجسم أيضاً؟'),
-'n.o.6.s':       ('לא חובה. אפשר לדלג ולהגדיר את זה אחר כך בלשונית "גוף".',
-                  'Optional. You can skip and set it later in the Body tab.',
-                  'Facultatif. Tu peux passer et le régler plus tard dans l\'onglet Corps.',
-                  'Необязательно. Можно пропустить и настроить позже во вкладке «Тело».',
-                  'اختياري. يمكنك التخطي وضبطه لاحقاً في تبويب الجسم.'),
+'n.o.6.t': ('רוצה גם תוכנית לגוף?', 'Want a body plan too?', 'Tu veux aussi un plan pour ton corps ?', 'Хочешь ещё план для тела?', '{تريد|تريدين} خطة للجسم أيضاً؟'),
+'n.o.6.s': ('לא חובה. אפשר לדלג ולהגדיר את זה אחר כך בלשונית "גוף".', 'Optional. You can skip and set it later in the Body tab.', "Facultatif. Tu peux passer et le régler plus tard dans l'onglet Corps.", 'Необязательно. Можно пропустить и настроить позже во вкладке «Тело».', 'اختياري. يمكنك التخطي وضبطها لاحقاً في تبويب الجسم.'),
 'n.o.6.skip': ('לדלג', 'Skip', 'Passer', 'Пропустить', 'تخطّي'),
-'n.o.6.finish': ('סיימנו — נכנסים', "Done — let's go in", 'Terminé — on y va', 'Готово — заходим', 'انتهينا — ندخل'),
+'n.o.6.finish': ('סיימנו — נכנסים', "Done — let's go in", 'Terminé — on y va', 'Готово — заходим', 'انتهينا — لندخل'),
 
 # ================= NAV =================
 'n.tab.home':    ('היום', 'Today', 'Aujourd\'hui', 'Сегодня', 'اليوم'),
@@ -162,7 +152,7 @@ HOME = {
 't3.added': ('נוסף להיום ✓', 'Added to today ✓', 'Ajouté à ta journée ✓', 'Добавлено на сегодня ✓', 'أُضيف لليوم ✓'),
 't3.fromgoals':  ('לבחור גם מהמטרות שלי', 'Also choose from my goals', 'Choisir aussi parmi mes objectifs', 'Выбрать и из моих целей', 'الاختيار من أهدافي أيضاً'),
 't3.todo.h': ('רשימה קצרה של מה שעושים היום: כותבים, עושים ומסמנים. ככה לא שוכחים, ורואים שמתקדמים.', 'A short list of what you do today: write it, do it, tick it ✓. That way nothing slips, and you can see your progress.', "Une petite liste de ce que tu fais aujourd'hui : tu écris, tu fais, tu coches ✓. Rien ne s'oublie, et tu vois que tu avances.", 'Короткий список дел на сегодня: пишешь, делаешь, отмечаешь ✓. Так ничего не забывается, и видно, что ты движешься.', 'قائمة قصيرة بما {تفعله|تفعلينه} اليوم: {تكتب|تكتبين}، {تفعل|تفعلين}، {وتضع|وتضعين} علامة. هكذا لا يُنسى شيء، {وترى|وترين} أنك {تتقدّم|تتقدّمين}.'),
-'t3.goal.h': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב.', 'A goal is a target that matters to you over time. Every small step on the way counts.', "Un objectif, c'est un cap qui t'importe dans la durée. Chaque petit pas sur le chemin compte.", 'Цель — это ориентир, важный для тебя надолго. Каждый маленький шаг на пути важен.', 'الهدف غاية تهمّك على المدى الطويل. كل خطوة صغيرة مهمّة في الطريق.'),
+'t3.goal.h': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב.', 'A goal is a target that matters to you over time. Every small step on the way counts.', "Un objectif, c'est un cap qui t'importe dans la durée. Chaque petit pas sur le chemin compte.", 'Цель — это ориентир, важный для тебя надолго. Каждый маленький шаг на пути важен.', 'الهدف غاية تهمّك على المدى الطويل. كل خطوة صغيرة في الطريق تُحسب.'),
 'ws.t':          ('איך השבוע הולך', 'How the week is going', 'Comment va la semaine', 'Как идёт неделя', 'كيف يسير الأسبوع'),
 'ws.start':      ('השבוע רק מתחיל. הסימון הראשון הוא התחלה טובה.', 'The week is just starting. The first tick is a good start.',
                   'La semaine commence à peine. La première coche est un bon début.', 'Неделя только началась. Первая отметка — хорошее начало.',
@@ -173,23 +163,23 @@ HOME = {
 'ws.marks':      ('סימונים השבוע: {n}. כל אחד מהם הוא צעד אמיתי.', 'Ticks this week: {n}. Each one is a real step.',
                   'Coches cette semaine : {n}. Chacune est un vrai pas.', 'Отметок за неделю: {n}. Каждая — настоящий шаг.',
                   'علامات هذا الأسبوع: {n}. كل واحدة خطوة حقيقية.'),
-'ws.close': ('{m}: עוד {k} ליעד. כמעט שם!', '{m}: {k} more to the target. Almost there!', "{m} : encore {k} avant l'objectif. Tu y es presque !", '{m}: до цели осталось {k}. Почти получилось!', '{m}: {k} أخرى للهدف. اقتربت!'),
+'ws.close': ('{m}: עוד {k} ליעד. כמעט שם!', '{m}: {k} more to the target. Almost there!', "{m} : encore {k} avant l'objectif. Tu y es presque !", '{m}: до цели осталось {k}. Почти получилось!', '{m}: بقي {k} للوصول إلى الهدف. اقتربت!'),
 'ws.best': ('היום הכי חזק שלך: {d}, עם {n} סימונים.', 'Your strongest day: {d}, with {n} ticks.', 'Ta meilleure journée : {d}, avec {n} coches.', 'Твой самый сильный день: {d}, отметок: {n}.', 'أقوى أيامك: {d}، بـ{n} علامات.'),
 'ws.today': ('היום כבר סימנת {n}. יופי!', 'You have already ticked {n} today. Nice!', "Déjà {n} coche(s) aujourd'hui. Super !", 'Сегодня уже отмечено: {n}. Отлично!', 'اليوم {وضعت|وضعتِ} {n} علامات بالفعل. رائع!'),
-'ws.today0': ('היום עוד פתוח. גם סימון אחד הוא התקדמות.', 'Today is still open. Even one tick is progress.', "La journée n'est pas finie. Même une coche, c'est un progrès.", 'День ещё не закончился. Даже одна отметка — это шаг вперёд.', 'اليوم ما زال مفتوحاً. حتى علامة واحدة تقدّم.'),
+'ws.today0': ('היום עוד פתוח. גם סימון אחד הוא התקדמות.', 'Today is still open. Even one tick is progress.', "La journée n'est pas finie. Même une coche, c'est un progrès.", 'День ещё не закончился. Даже одна отметка — это шаг вперёд.', 'اليوم ما زال مفتوحاً. حتى علامة واحدة تُعدّ تقدّماً.'),
 't3.addgoals': ('להוסיף מהמטרות והרעיונות שלי', 'Add from my goals and ideas', 'Ajouter depuis mes objectifs ou les idées', 'Добавить из целей и идей', 'إضافة من أهدافي ومن الأفكار'),
 't3.moreideas':  ('עוד רעיונות', 'More ideas', 'Plus d\'idées', 'Ещё идеи', 'أفكار أخرى'),
 't3.pick.goals': ('המטרות שלי', 'My goals', 'Mes objectifs', 'Мои цели', 'أهدافي'),
 't3.pick.sug':   ('מטרות שאולי יתאימו לך', 'Goals that may suit you', 'Des objectifs qui pourraient te convenir', 'Цели, которые могут тебе подойти', 'أهداف قد تناسبك'),
 't3.other.ph':   ('משהו אחר, במילים שלך', 'Something else, in your own words', 'Autre chose, avec tes mots', 'Что-то другое, своими словами', 'شيء آخر، بكلماتك'),
-'t3.chosen':     ('בחרתי להיום', 'Chosen for today', 'Choisi pour aujourd\'hui', 'Выбрано на сегодня', 'اخترته لليوم'),
+'t3.chosen': ('בחרתי להיום', 'Chosen for today', "Choisi pour aujourd'hui", 'Выбрано на сегодня', 'مُختار لليوم'),
 't3.pickmore':   ('לבחור עוד להיום', 'Choose more for today', 'Choisir autre chose pour aujourd\'hui', 'Выбрать ещё на сегодня', 'اختيار المزيد لليوم'),
 't3.full':       ('עד 5 דברים ביום. אחד מספיק.', 'Up to 5 things a day. One is enough.', 'Jusqu\'à 5 choses par jour. Une suffit.', 'До 5 дел в день. Хватит и одного.', 'حتى 5 أشياء في اليوم. واحد يكفي.'),
 't3.forgoals':   ('בשביל המטרות', 'For my goals', 'Pour mes objectifs', 'Для моих целей', 'من أجل أهدافي'),
 't3.more':       ('עוד דברים חשובים', 'Other things that matter', 'Autres choses importantes', 'Другие важные дела', 'أشياء مهمة أخرى'),
 't3.nogoal':     ('להוסיף מטרה', 'Add a goal', 'Ajouter un objectif', 'Добавить цель', 'إضافة هدف'),
 't3.ph': ('דבר {n} לעשות היום', 'Something to do today {n}', "À faire aujourd'hui {n}", 'Дело на сегодня {n}', 'شيء لأفعله اليوم {n}'),
-'t3.mark': ('לסמן כבוצע', 'Mark as done', 'Marquer comme fait', 'Отметить как сделанное', 'وضع علامة كمنجز'),
+'t3.mark': ('לסמן כבוצע', 'Mark as done', 'Marquer comme fait', 'Отметить как сделанное', 'تحديد كمُنجَز'),
 't3.all':        ('כל מה שבחרת להיום בוצע. יום פרואקטיבי!', 'Everything you chose for today is done. A proactive day!',
                   'Tout ce que tu as choisi pour aujourd\'hui est fait. Une journée proactive !', 'Всё, что ты выбрал{|а} на сегодня, сделано. Проактивный день!',
                   'كل ما {اخترته|اخترتِه} لليوم أُنجز. يوم مبادر!'),
@@ -197,9 +187,9 @@ HOME = {
 'ev.s':          ('רגע קטן לעצור, לפני שהיום נגמר.', 'A small moment to pause before the day ends.',
                   'Un petit moment pour t\'arrêter avant la fin de la journée.', 'Короткая пауза, пока день не закончился.',
                   'لحظة صغيرة للتوقّف قبل أن ينتهي اليوم.'),
-'ev.f.energy': ('{מלא|מלאה} אנרגיה', 'Energised', "Plein{|e} d'énergie", 'Полон{|а} сил', 'مليء بالطاقة'),
-'ev.f.calm': ('{רגוע|רגועה}', 'Calm', 'Serein{|e}', 'Спокойно', 'هادئ'),
-'ev.f.proud': ('גאה בעצמי', 'Proud of myself', 'Fi{er|ère} de moi', 'Горжусь собой', 'فخور بنفسي'),
+'ev.f.energy': ('{מלא|מלאה} אנרגיה', 'Energised', "Plein{|e} d'énergie", 'Пол{он|на} сил', '{مليء|مليئة} بالطاقة'),
+'ev.f.calm': ('{רגוע|רגועה}', 'Calm', 'Serein{|e}', 'Спокойно', '{هادئ|هادئة}'),
+'ev.f.proud': ('גאה בעצמי', 'Proud of myself', 'Fi{er|ère} de moi', 'Горжусь собой', '{فخور|فخورة} بنفسي'),
 'ev.f.tired': ('{צריך|צריכה} מנוחה', 'Need a rest', 'Besoin de repos', 'Нужен отдых', 'بحاجة لراحة'),
 'ev.q':          ('מה למדת על עצמך היום?', 'What did you learn about yourself today?',
                   'Qu\'as-tu appris sur toi aujourd\'hui ?', 'Что ты узнал{|а} о себе сегодня?', 'ماذا {تعلّمت|تعلّمتِ} عن نفسك اليوم؟'),
@@ -248,7 +238,7 @@ HOME = {
 'wk.next':       ('השבוע הבא', 'Next week', 'Semaine suivante', 'Следующая неделя', 'الأسبوع التالي'),
 'wk.active':     ('ימים פעילים', 'active days', 'jours actifs', 'активных дней', 'أيام نشطة'),
 'wk.feel':       ('איך הרגשתי', 'How I felt', 'Comment je me sentais', 'Как я себя чувствовал{|а}', 'كيف شعرتُ'),
-'wk.tap': ('{לחץ|לחצי} על יום כדי לראות מה היה בו.', 'Tap a day to see what happened.', 'Touche un jour pour en voir le détail.', 'Нажми на день, чтобы увидеть, что в нём было.', '{اضغط|اضغطي} على يوم لترى ما كان فيه.'),
+'wk.tap': ('{לחץ|לחצי} על יום כדי לראות מה היה בו.', 'Tap a day to see what happened.', 'Touche un jour pour en voir le détail.', 'Нажми на день, чтобы увидеть, что в нём было.', '{اضغط|اضغطي} على يوم {لترى|لتري} ما كان فيه.'),
 'wk.d.today': ('היום עוד פתוח. כל צעד קטן נכנס לכאן.', 'Today is still open. Every small step lands here.', "La journée n'est pas finie. Chaque petit pas s'affiche ici.", 'День ещё не закончился. Каждый маленький шаг появится здесь.', 'اليوم ما زال مفتوحاً. كل خطوة صغيرة تظهر هنا.'),
 'wk.d.rest': ('יום של מנוחה. גם זה חלק מהדרך.', 'A day of rest. That is part of the journey too.', 'Un jour de repos. Ça fait aussi partie du chemin.', 'День отдыха. Это тоже часть пути.', 'يوم راحة. هذا أيضاً جزء من الطريق.'),
 'wk3.mk':        ('להפוך למטרה', 'Make it a goal', 'En faire un objectif', 'Сделать целью', 'اجعله هدفاً'),
@@ -275,7 +265,7 @@ HOME = {
 'mg.today':      ('הצעד של היום', 'Today\'s step', 'Le pas du jour', 'Шаг на сегодня', 'خطوة اليوم'),
 'mg.done': ('הצעד של היום בוצע. כל הכבוד!', "Today's step is done. Well done!", 'Le pas du jour est fait. Bravo !', 'Шаг на сегодня сделан. Молодец!', 'خطوة اليوم أُنجزت. أحسنت!'),
 'mg.nostep': ('{לחץ|לחצי} על „עריכה” {וכתוב|וכתבי} את הצעד הקטן של היום.', 'Tap "Edit" and write today\'s small step.', 'Appuie sur « Modifier » et écris le petit pas du jour.', 'Нажми «Изменить» и запиши маленький шаг на сегодня.', '{اضغط|اضغطي} "تعديل" {واكتب|واكتبي} خطوة اليوم الصغيرة.'),
-'d.start5': ('אני {מתחיל|מתחילה} עכשיו — 5 דקות', "I'll start with 5 minutes now", "Je m'y mets 5 minutes maintenant", 'Начинаю 5 минут прямо сейчас', 'سأبدأ 5 دقائق الآن'),
+'d.start5': ('אני {מתחיל|מתחילה} עכשיו — 5 דקות', "I'll start with 5 minutes now", "Je m'y mets 5 minutes maintenant", 'Начинаю 5 минут прямо сейчас', 'سأبدأ الآن لمدة 5 دقائق'),
 'd.mark': ('עשיתי את זה', 'Did it', "C'est fait", 'Сделал{|а}', 'فعلتها'),
 'd.running':     ('רץ · {t}', 'Running · {t}', 'En cours · {t}', 'Идёт · {t}', 'جارٍ · {t}'),
 'd.timeup': ('עברו חמש דקות. עשית את זה.', 'Five minutes are up. You did it.', "Cinq minutes écoulées. Bravo, c'est fait.", 'Пять минут прошло. Получилось!', 'انتهت الخمس دقائق. لقد فعلتها.'),
@@ -288,11 +278,7 @@ HOME = {
 
 # ================= TASKS PAGE =================
 'n.tk.t':        ('המשימות שלי', 'My tasks', 'Mes tâches', 'Мои задачи', 'مهامي'),
-'n.tk.s':        ('הכל אופציונלי. {תסמן|תסמני} מה שבאמת עשית.',
-                  'All optional. Tick what you actually did.',
-                  'Tout est facultatif. Coche ce que tu as vraiment fait.',
-                  'Всё по желанию. Отмечай то, что реально сделал{|а}.',
-                  'كل شيء اختياري. {علّم|علّمي} ما فعلته فعلاً.'),
+'n.tk.s': ('הכל אופציונלי. {תסמן|תסמני} מה שבאמת עשית.', 'All optional. Tick what you actually did.', 'Tout est facultatif. Coche ce que tu as vraiment fait.', 'Всё по желанию. Отмечай то, что реально сделал{|а}.', 'كل شيء اختياري. {علّم|علّمي} ما {أنجزته|أنجزتِه} فعلاً.'),
 
 # ================= GOAL LADDER =================
 'gl.goal':       ('מטרה', 'Goal', 'Objectif', 'Цель', 'الهدف'),
@@ -307,15 +293,11 @@ HOME = {
 
 # ================= PROGRESS PAGE =================
 'n.pg.t':        ('ההתקדמות שלי', 'My progress', 'Mes progrès', 'Мой прогресс', 'تقدّمي'),
-'n.pg.s': ('כאן רואים איך זה זז ומתקדם.', 'Here you can see how things are moving forward.', 'Ici, tu vois les choses avancer.', 'Здесь видно, как всё движется вперёд.', 'هنا ترى كيف يتقدّم الأمر.'),
+'n.pg.s': ('כאן רואים איך זה זז ומתקדם.', 'Here you can see how things are moving forward.', 'Ici, tu vois les choses avancer.', 'Здесь видно, как всё движется вперёд.', 'هنا {ترى|ترين} كيف {تتقدّم|تتقدّمين}.'),
 'n.pg.week': ('לוח המעקב השבועי', 'Weekly tracking board', 'Tableau de suivi hebdo', 'Недельный трекер', 'لوحة المتابعة الأسبوعية'),
 
 # ================= misc =================
-'n.empty.goals': ('כאן תופיע המטרה הראשונה שלך. {כתוב|כתבי} אחת ונפרק אותה ביחד.',
-                  'Your first goal will appear here. Write one and we will break it down together.',
-                  'Ton premier objectif apparaîtra ici. Écris-en un, on le découpe ensemble.',
-                  'Здесь появится твоя первая цель. Напиши её — разберём вместе.',
-                  'سيظهر هدفك الأول هنا. {اكتب|اكتبي} واحداً ولنقسّمه معاً.'),
+'n.empty.goals': ('כאן תופיע המטרה הראשונה שלך. {כתוב|כתבי} אחת ונפרק אותה ביחד.', 'Your first goal will appear here. Write one and we will break it down together.', 'Ton premier objectif apparaîtra ici. Écris-en un, on le découpe ensemble.', 'Здесь появится твоя первая цель. Напиши её — разберём вместе.', 'سيظهر هدفك الأول هنا. {اكتب|اكتبي} واحداً وسنقسّمه معاً.'),
 
 # ================= SEO (title + meta description per language) =================
 'seo.title':     ('Proacty — להפסיק לדחות ולהתחיל לעשות',
@@ -330,7 +312,7 @@ HOME = {
 # questionnaire adapting to what they typed.
 
 'pf.t':          ('הפרטים שלי', 'My details', 'Mes infos', 'Мои данные', 'بياناتي'),
-'pf.s': ('מה שמופיע כאן קובע אילו שאלות ואילו תוכניות {תקבל|תקבלי}, ואיך האפליקציה מדברת אליך.', 'What you put here decides which questions and which plans you get, and how the app speaks to you.', "Ce que tu mets ici détermine les questions et les plans que tu reçois, et la façon dont l'appli te parle.", 'То, что здесь указано, определяет, какие вопросы и какие планы ты получишь и как приложение к тебе обращается.', 'ما تكتبه هنا يحدّد الأسئلة والخطط التي تحصل عليها، وكيف يخاطبك الموقع.'),
+'pf.s': ('מה שמופיע כאן קובע אילו שאלות ואילו תוכניות {תקבל|תקבלי}, ואיך האפליקציה מדברת אליך.', 'What you put here decides which questions and which plans you get, and how the app speaks to you.', "Ce que tu mets ici détermine les questions et les plans que tu reçois, et la façon dont l'appli te parle.", 'То, что здесь указано, определяет, какие вопросы и какие планы ты получишь и как приложение к тебе обращается.', 'ما {تكتبه|تكتبينه} هنا يحدّد الأسئلة والخطط التي {تحصل|تحصلين} عليها، وكيف يخاطبك التطبيق.'),
 'n.o.2.gender': ('איך לפנות אליך?', 'How should we address you?', "Comment s'adresser à toi ?", 'В каком роде к тебе обращаться?', 'كيف نخاطبك؟'),
-'n.o.2.gendern': ('זה רק קובע איך האפליקציה מדברת אליך. אפשר לשנות מתי שבא לך.', 'This only sets how the app talks to you. Change it whenever you like.', "Ça définit seulement la façon dont l'appli te parle. Modifiable quand tu veux.", 'Это влияет только на то, как приложение к тебе обращается. Меняй когда захочешь.', 'هذا يحدد فقط كيف يخاطبك الموقع. غيّره متى شئت.'),
+'n.o.2.gendern': ('זה רק קובע איך האפליקציה מדברת אליך. אפשר לשנות מתי שבא לך.', 'This only sets how the app talks to you. Change it whenever you like.', "Ça définit seulement la façon dont l'appli te parle. Modifiable quand tu veux.", 'Это влияет только на то, как приложение к тебе обращается. Меняй когда захочешь.', 'هذا يحدد فقط كيف يخاطبك التطبيق. يمكنك تغييره متى شئت.'),
 }

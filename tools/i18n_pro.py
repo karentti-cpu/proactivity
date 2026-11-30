@@ -26,7 +26,7 @@ PRO = {
                    'График, который показывает, как менялся твой индекс проактивности — '
                    'от одной проверки к другой.',
                    'الرسم الذي يُظهر كيف تحرّك مؤشر المبادرة لديك مع الوقت، مراجعة بعد مراجعة.'),
-'pro.goalmax': ('בגרסה החינמית אפשר עד {n} יעדים פעילים. אפשר לסיים יעד קיים, או לפתוח את פרו.', 'The free plan allows {n} active targets. Finish one, or unlock Pro.', "{n} objectifs actifs, c'est le maximum en gratuit. Termines-en un, ou passe à Pro.", 'Максимум на бесплатном тарифе — активных целей: {n}. Заверши одну или открой Pro.', '{n} أهداف نشطة هي الحد الأقصى في النسخة المجانية. أنهِ هدفاً، أو افتح Pro.'),
+'pro.goalmax': ('בגרסה החינמית אפשר עד {n} יעדים פעילים. אפשר לסיים יעד קיים, או לפתוח את פרו.', 'The free plan allows {n} active targets. Finish one, or unlock Pro.', "{n} objectifs actifs, c'est le maximum en gratuit. Termines-en un, ou passe à Pro.", 'Максимум на бесплатном тарифе — активных целей: {n}. Заверши одну или открой Pro.', '{n} أهداف نشطة هي الحد الأقصى في النسخة المجانية. {أنهِ|أنهي} هدفاً، أو {افتح|افتحي} Pro.'),
 
 # ---------- state ----------
 'pro.state.pro':     ('פרו פעיל.', 'Pro is active.', 'Pro est actif.',
@@ -39,16 +39,15 @@ PRO = {
 
 # ---------- licence ----------
 'pro.lic.s': ('הקוד מגיע במייל אחרי התשלום. הוא מפעיל את פרו גם במכשיר אחר.', 'The key arrives by email after payment. It also unlocks Pro on other devices.', 'La clé arrive par e-mail après le paiement. Elle ouvre aussi Pro sur un autre appareil.', 'Ключ приходит на почту после оплаты. Он открывает Pro и на другом устройстве.', 'يصلك المفتاح بالبريد بعد الدفع. وهو يفتح Pro على جهاز آخر أيضاً.'),
-'pro.lic.ph': ('להדביק כאן את הקוד', 'Paste the key here', 'Colle la clé ici', 'Вставь ключ сюда', 'الصق المفتاح هنا'),
+'pro.lic.ph': ('להדביק כאן את הקוד', 'Paste the key here', 'Colle la clé ici', 'Вставь ключ сюда', '{الصق|الصقي} المفتاح هنا'),
 'pro.lic.go': ('להפעיל', 'Activate', 'Activer', 'Активировать', 'تفعيل'),
-'pro.lic.empty':  ('צריך להדביק קוד קודם.', 'Paste a key first.', 'Colle d\'abord une clé.',
-                   'Сначала вставь ключ.', 'الصق مفتاحاً أولاً.'),
-'pro.lic.checking': ('בודקים מול השרת…', 'Checking with the provider…', 'Vérification en cours…', 'Проверяем у провайдера…', 'جارٍ التحقق…'),
+'pro.lic.empty': ('צריך להדביק קוד קודם.', 'Paste a key first.', "Colle d'abord une clé.", 'Сначала вставь ключ.', '{الصق|الصقي} مفتاحاً أولاً.'),
+'pro.lic.checking': ('בודקים מול השרת…', 'Checking with the provider…', 'Vérification en cours…', 'Проверяем у провайдера…', 'جارٍ التحقق لدى مزوّد الدفع…'),
 'pro.lic.ok': ('פרו נפתח. תודה.', 'Pro is unlocked. Thank you.', 'Pro est ouvert. Merci.', 'Pro открыт. Спасибо.', 'تم فتح Pro. شكراً لك.'),
-'pro.lic.bad': ('הקוד לא התקבל. {בדוק|בדקי} אותו שוב, או {כתוב|כתבי} לי.', 'That key was not accepted. Check it, or write to me.', "Cette clé n'a pas été acceptée. Vérifie-la, ou écris-moi.", 'Ключ не принят. Проверь его или напиши мне.', 'لم يُقبل المفتاح. تحقّق منه، أو راسلني.'),
-'pro.lic.net': ('החיבור נח לרגע. ננסה שוב עוד רגע.', 'The connection is taking a break. Try again in a moment.', 'La connexion fait une pause. Réessaie dans un instant.', 'Связь прервалась. Попробуй ещё раз чуть позже.', 'الاتصال في استراحة قصيرة. حاول بعد قليل.'),
-'pro.lic.release': ('לשחרר את המכשיר הזה', 'Release this device', 'Libérer cet appareil', 'Отвязать это устройство', 'حرّر هذا الجهاز'),
-'pro.lic.released': ('המכשיר שוחרר.', 'Device released.', 'Appareil libéré.', 'Устройство отвязано.', 'تم تحرير الجهاز.'),
+'pro.lic.bad': ('הקוד לא התקבל. {בדוק|בדקי} אותו שוב, או {כתוב|כתבי} לי.', 'That key was not accepted. Check it, or write to me.', "Cette clé n'a pas été acceptée. Vérifie-la, ou écris-moi.", 'Ключ не принят. Проверь его или напиши мне.', 'لم يُقبل المفتاح. {تحقّق|تحقّقي} منه، أو {راسلني|راسليني}.'),
+'pro.lic.net': ('החיבור נח לרגע. ננסה שוב עוד רגע.', 'The connection is taking a break. Try again in a moment.', 'La connexion fait une pause. Réessaie dans un instant.', 'Связь прервалась. Попробуй ещё раз чуть позже.', 'الاتصال متوقف مؤقتاً. {حاول|حاولي} بعد قليل.'),
+'pro.lic.release': ('לשחרר את המכשיר הזה', 'Release this device', 'Libérer cet appareil', 'Отвязать это устройство', 'إلغاء ربط هذا الجهاز'),
+'pro.lic.released': ('המכשיר שוחרר.', 'Device released.', 'Appareil libéré.', 'Устройство отвязано.', 'تم إلغاء ربط الجهاز.'),
 'pro.portal':     ('לנהל את המנוי', 'Manage subscription', 'Gérer l\'abonnement',
                    'Управлять подпиской', 'إدارة الاشتراك'),
 
@@ -60,13 +59,13 @@ PRO = {
                    'Безопасная оплата', 'دفع آمن'),
 'pay.close':      ('סגירה', 'Close', 'Fermer', 'Закрыть', 'إغلاق'),
 'pay.load': ('טופס התשלום נטען…', 'Loading the payment form…', 'Chargement du formulaire de paiement…', 'Загружаем форму оплаты…', 'جارٍ تحميل نموذج الدفع…'),
-'pay.err': ('טופס התשלום לא נפתח. {בדוק|בדקי} את החיבור {ונסה|ונסי} שוב — ואם זה חוזר, {כתוב|כתבי} לי ואסדר את זה.', 'The payment form did not open. Check your connection and try again — and if it keeps happening, write to me and I will sort it out.', "Le formulaire de paiement ne s'est pas ouvert. Vérifie ta connexion et réessaie — et si ça continue, écris-moi et je m'en occupe.", 'Форма оплаты не открылась. Проверь соединение и попробуй снова — а если повторится, напиши мне, и я разберусь.', 'لم يُفتح نموذج الدفع. تحقّق من اتصالك وحاول مرة أخرى — وإن تكرّر ذلك فاكتب لي وسأتولّى الأمر.'),
-'pay.sec': ('הפרטים מוקלדים אצל Paddle, ספק התשלומים. הם לא עוברים דרך האפליקציה ולא נשמרים אצלי — גם לא מספר הכרטיס.', 'The details are typed into Paddle, the payment provider. They do not pass through the app and I never store them — not even the card number.', 'Les informations sont saisies chez Paddle, le prestataire de paiement. Elles ne passent pas par ce site et je ne les conserve jamais — numéro de carte compris.', 'Данные вводятся на стороне Paddle, платёжного провайдера. Они не проходят через приложение, и я их не храню — номер карты в том числе.', 'تُدخل البيانات لدى Paddle، مزوّد الدفع. هي لا تمرّ عبر هذا الموقع ولا أحفظها أبداً — ولا رقم البطاقة.'),
+'pay.err': ('טופס התשלום לא נפתח. {בדוק|בדקי} את החיבור {ונסה|ונסי} שוב — ואם זה חוזר, {כתוב|כתבי} לי ואסדר את זה.', 'The payment form did not open. Check your connection and try again — and if it keeps happening, write to me and I will sort it out.', "Le formulaire de paiement ne s'est pas ouvert. Vérifie ta connexion et réessaie — et si ça continue, écris-moi et je m'en occupe.", 'Форма оплаты не открылась. Проверь соединение и попробуй снова — а если повторится, напиши мне, и я разберусь.', 'لم يُفتح نموذج الدفع. {تحقّق|تحقّقي} من اتصالك {وحاول|وحاولي} مرة أخرى — وإن تكرّر ذلك {فاكتب|فاكتبي} لي وسأتولّى الأمر.'),
+'pay.sec': ('הפרטים מוקלדים אצל Paddle, ספק התשלומים. הם לא עוברים דרך האפליקציה ולא נשמרים אצלי — גם לא מספר הכרטיס.', 'The details are typed into Paddle, the payment provider. They do not pass through the app and I never store them — not even the card number.', 'Les informations sont saisies chez Paddle, le prestataire de paiement. Elles ne passent pas par ce site et je ne les conserve jamais — numéro de carte compris.', 'Данные вводятся на стороне Paddle, платёжного провайдера. Они не проходят через приложение, и я их не храню — номер карты в том числе.', 'تُدخل البيانات لدى Paddle، مزوّد الدفع. هي لا تمرّ عبر هذا الموقع ولا أحفظها أبداً — بما في ذلك رقم البطاقة.'),
 'pay.done.t': ('התשלום עבר. פרו פתוח.', 'Payment went through. Pro is unlocked.', 'Paiement effectué. Pro est ouvert.', 'Оплата прошла. Pro открыт.', 'تم الدفع. Pro مفتوح.'),
-'pay.done.s': ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. יש לך מנוי — לא התחייבות: אפשר לבטל מתי {שתרצה|שתרצי}.', 'Thank you. Everything is open on this device, and the receipt was sent to the email you entered. It is a subscription, not a commitment: cancel whenever you want.', "Merci. Tout est ouvert sur cet appareil, et le reçu a été envoyé à l'adresse que tu as saisie. C'est un abonnement sans engagement : tu peux annuler quand tu veux.", 'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. Это подписка, а не обязательство: отменить можно когда захочешь.', 'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. هذا اشتراك وليس التزاماً: يمكنك الإلغاء وقتما تريد.'),
+'pay.done.s': ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. יש לך מנוי — לא התחייבות: אפשר לבטל מתי {שתרצה|שתרצי}.', 'Thank you. Everything is open on this device, and the receipt was sent to the email you entered. It is a subscription, not a commitment: cancel whenever you want.', "Merci. Tout est ouvert sur cet appareil, et le reçu a été envoyé à l'adresse que tu as saisie. C'est un abonnement sans engagement : tu peux annuler quand tu veux.", 'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. Это подписка, а не обязательство: отменить можно когда захочешь.', 'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. هذا اشتراك وليس التزاماً: يمكنك الإلغاء متى شئت.'),
 'pay.ok': ('מעבר לאפליקציה', 'Take me to the app', "Aller dans l'appli", 'Открыть приложение', 'خذني إلى التطبيق'),
 # The honest version of the privacy promise, for when a card can be entered.
-'pay.privacy': ('לא מבקשים מייל, טלפון או כתובת, והכל נשמר במכשיר שלך בלבד. רק אם {תחליט|תחליטי} לשלם — הפרטים האלה נמסרים לספק התשלומים, לא לי.', 'We do not ask for email, phone or address, and everything stays in your browser only. Only if you choose to pay do those details go to the payment provider — not to me.', "On ne demande ni e-mail, ni téléphone, ni adresse, et tout reste dans ton navigateur. Ce n'est que si tu choisis de payer que ces informations vont au prestataire de paiement — pas à moi.", 'Мы не просим почту, телефон или адрес, и всё хранится только в твоём браузере. Только если ты решишь заплатить, эти данные уйдут платёжному провайдеру — не мне.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً، وكل شيء يبقى في متصفحك فقط. وفقط إن اخترت الدفع تنتقل تلك البيانات إلى مزوّد الدفع — لا إليّ.'),
+'pay.privacy': ('לא מבקשים מייל, טלפון או כתובת, והכל נשמר במכשיר שלך בלבד. רק אם {תחליט|תחליטי} לשלם — הפרטים האלה נמסרים לספק התשלומים, לא לי.', 'We do not ask for email, phone or address, and everything stays in your browser only. Only if you choose to pay do those details go to the payment provider — not to me.', "On ne demande ni e-mail, ni téléphone, ni adresse, et tout reste dans ton navigateur. Ce n'est que si tu choisis de payer que ces informations vont au prestataire de paiement — pas à moi.", 'Мы не просим почту, телефон или адрес, и всё хранится только в твоём браузере. Только если ты решишь заплатить, эти данные уйдут платёжному провайдеру — не мне.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً، وكل شيء يبقى في متصفحك فقط. ولا تنتقل هذه البيانات إلى مزوّد الدفع إلا إذا اخترت الدفع — لا إليّ.'),
 'pay.note': ('בלי הרשמה · הכל נשמר אצלך במכשיר · מייל רק אם {תבחר|תבחרי} לשלם', 'No sign-up · Everything stays on your device · Email only if you choose to pay', 'Sans inscription · Tout reste sur ton appareil · E-mail seulement si tu paies', 'Без регистрации · Всё остаётся на устройстве · Почта только при оплате', 'بلا تسجيل · كل شيء يبقى على جهازك · البريد فقط إن اخترت الدفع'),
 
 # ---------- backup ----------
@@ -88,19 +87,19 @@ PRO = {
                    'Objectifs : {g}\n\nTout ce qui est sur cet appareil sera remplacé.',
                    'Восстановить эту копию?\n\nИмя: {name}\nОчки: {pts}\nСерия: {sk}\nЦели: {g}\n\n'
                    'Всё, что сейчас на устройстве, будет заменено.',
-                   'استعادة هذه النسخة؟\n\nالاسم: {name}\nالنقاط: {pts}\nالتتابع: {sk}\nالأهداف: {g}\n\n'
+                   'استعادة هذه النسخة؟\n\nالاسم: {name}\nالنقاط: {pts}\nالسلسلة: {sk}\nالأهداف: {g}\n\n'
                    'سيُستبدل كل ما هو موجود على هذا الجهاز.'),
-'bk.full': ('האחסון במכשיר מלא. כדאי לשמור גיבוי ולפנות מקום.', 'Device storage is full. Save a backup and free some space.', 'Le stockage est plein. Enregistre une sauvegarde et libère de la place.', 'Память устройства заполнена. Сохрани копию и освободи место.', 'مساحة التخزين ممتلئة. احفظ نسخة احتياطية وأفرغ بعض المساحة.'),
+'bk.full': ('האחסון במכשיר מלא. כדאי לשמור גיבוי ולפנות מקום.', 'Device storage is full. Save a backup and free some space.', 'Le stockage est plein. Enregistre une sauvegarde et libère de la place.', 'Память устройства заполнена. Сохрани копию и освободи место.', 'مساحة التخزين ممتلئة. {احفظ|احفظي} نسخة احتياطية {وأفرغ|وأفرغي} بعض المساحة.'),
 
 # ---------- calendar ----------
 'cal.add': ('להוסיף ליומן', 'Add to calendar', 'Ajouter au calendrier', 'Добавить в календарь', 'أضف إلى التقويم'),
-'cal.done': ('הקובץ ירד. {פתח|פתחי} אותו, והוא יתווסף ליומן.', 'File downloaded. Open it to add this to your calendar.', "Le fichier est téléchargé. Ouvre-le et ton calendrier l'ajoutera.", 'Файл скачан. Открой его — календарь добавит событие.', 'تم تنزيل الملف. افتحه وسيضيفه التقويم.'),
+'cal.done': ('הקובץ ירד. {פתח|פתחי} אותו, והוא יתווסף ליומן.', 'File downloaded. Open it to add this to your calendar.', "Le fichier est téléchargé. Ouvre-le et ton calendrier l'ajoutera.", 'Файл скачан. Открой его — календарь добавит событие.', 'تم تنزيل الملف. {افتحه|افتحيه} وسيضيفه التقويم.'),
 'cal.time':       ('שעת התזכורת', 'Reminder time', 'Heure du rappel',
                    'Время напоминания', 'وقت التذكير'),
 'cal.time.h': ('השעה שתיכנס ליומן כשמוסיפים יעד.', 'The time added to your calendar when you add a target.', "L'heure inscrite au calendrier quand tu ajoutes un objectif.", 'Час, который попадёт в календарь при добавлении цели.', 'الساعة التي تُسجَّل في التقويم عند إضافة هدف.'),
 
 # ---------- install ----------
-'pwa.t': ('אפשר להתקין את זה כאפליקציה במסך הבית.', 'You can install this as an app on your home screen.', "Tu peux l'installer comme une appli sur ton écran d'accueil.", 'Это можно установить как приложение на домашний экран.', 'يمكنك تثبيت هذا كتطبيق على الشاشة الرئيسية.'),
+'pwa.t': ('אפשר להתקין את זה כאפליקציה במסך הבית.', 'You can install this as an app on your home screen.', "Tu peux l'installer comme une appli sur ton écran d'accueil.", 'Это можно установить как приложение на домашний экран.', 'يمكنك تثبيت التطبيق على الشاشة الرئيسية.'),
 'pwa.go': ('להתקין', 'Install', 'Installer', 'Установить', 'ثبّت'),
 'pwa.no':         ('אחר כך',
                   'Later',
@@ -109,15 +108,11 @@ PRO = {
                   'لاحقاً'),
 'pwa.box':        ('הוספה למסך הבית', 'Add to home screen', 'Ajouter à l\'écran d\'accueil',
                    'На домашний экран', 'إضافة إلى الشاشة الرئيسية'),
-'pwa.ios': ('באייפון: לחצ{|י} על כפתור השיתוף ⬆️ בתחתית Safari, ואז "הוספה למסך הבית".', 'On iPhone: tap the Share button ⬆️ at the bottom of Safari, then "Add to Home Screen".', "Sur iPhone : touche le bouton Partager ⬆️ en bas de Safari, puis « Sur l'écran d'accueil ».", 'На iPhone: нажми кнопку «Поделиться» ⬆️ внизу Safari, затем «На экран „Домой“».', 'على iPhone: اضغط زر المشاركة ⬆️ أسفل Safari، ثم "إضافة إلى الشاشة الرئيسية".'),
-'pwa.other':      ('פת{ח|חי} את תפריט הדפדפן (⋮) ובח{ר|רי} "התקנת אפליקציה" או "הוספה למסך הבית".',
-                   'Open the browser menu (⋮) and choose "Install app" or "Add to Home screen".',
-                   'Ouvre le menu du navigateur (⋮) et choisis « Installer l\'application » ou « Ajouter à l\'écran d\'accueil ».',
-                   'Открой меню браузера (⋮) и выбери «Установить приложение» или «Добавить на главный экран».',
-                   'افتح قائمة المتصفح (⋮) واختر "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".'),
+'pwa.ios': ('באייפון: לחצ{|י} על כפתור השיתוף ⬆️ בתחתית Safari, ואז "הוספה למסך הבית".', 'On iPhone: tap the Share button ⬆️ at the bottom of Safari, then "Add to Home Screen".', "Sur iPhone : touche le bouton Partager ⬆️ en bas de Safari, puis « Sur l'écran d'accueil ».", 'На iPhone: нажми кнопку «Поделиться» ⬆️ внизу Safari, затем «На экран „Домой“».', 'على iPhone: {اضغط|اضغطي} زر المشاركة ⬆️ أسفل Safari، ثم "إضافة إلى الشاشة الرئيسية".'),
+'pwa.other': ('פת{ח|חי} את תפריט הדפדפן (⋮) ובח{ר|רי} "התקנת אפליקציה" או "הוספה למסך הבית".', 'Open the browser menu (⋮) and choose "Install app" or "Add to Home screen".', "Ouvre le menu du navigateur (⋮) et choisis « Installer l'application » ou « Ajouter à l'écran d'accueil ».", 'Открой меню браузера (⋮) и выбери «Установить приложение» или «Добавить на главный экран».', '{افتح|افتحي} قائمة المتصفح (⋮) {واختر|واختاري} "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".'),
 
 # ---------- the trend ----------
-'tr.sec': ('איך זה זז', 'How it has changed', 'Ton évolution', 'Как это менялось', 'كيف تحرّك الأمر'),
+'tr.sec': ('איך זה זז', 'How it has changed', 'Ton évolution', 'Как это менялось', 'كيف تغيّر مع الوقت'),
 'tr.t':           ('מדד הפרואקטיביות', 'Proactivity score', 'Indice de proactivité',
                    'Индекс проактивности', 'مؤشر المبادرة'),
 'tr.none':        ('אחרי השאלון השני יופיע כאן גרף ההתקדמות שלך.',
@@ -125,7 +120,7 @@ PRO = {
                   'Après ton deuxième bilan, ton graphique de progrès apparaîtra ici.',
                   'После второй проверки здесь появится график твоего прогресса.',
                   'بعد المراجعة الثانية سيظهر هنا رسم تقدّمك.'),
-'tr.one': ('בינתיים יש שאלון אחד. עוד אחד בעוד חודש, ויופיע כאן קו.', 'One check-in so far. Another in a month and there will be a line here.', "Un seul bilan pour l'instant. Refais-le dans un mois pour voir apparaître une courbe.", 'Пока одна проверка. Ещё одна через месяц — и здесь будет линия.', 'هناك مراجعة واحدة حتى الآن. واحدة أخرى بعد شهر وسيظهر خط هنا.'),
+'tr.one': ('בינתיים יש שאלון אחד. עוד אחד בעוד חודש, ויופיע כאן קו.', 'One check-in so far. Another in a month and there will be a line here.', "Un seul bilan pour l'instant. Refais-le dans un mois pour voir apparaître une courbe.", 'Пока одна проверка. Ещё одна через месяц — и здесь будет линия.', 'هناك مراجعة واحدة حتى الآن. بعد مراجعة أخرى خلال شهر سيظهر هنا خط.'),
 'tr.retake':      ('לענות על השאלון שוב', 'Take the check-in again', 'Refaire le bilan',
                    'Пройти проверку заново', 'أعد المراجعة'),
 'tr.since':       ('מאז {d}', 'Since {d}', 'Depuis le {d}', 'С {d}', 'منذ {d}'),
@@ -149,7 +144,7 @@ PRO = {
 't.gdone': ('היעד הושלם ונשמר.', 'Target completed and saved.', 'Objectif terminé. Il est conservé.', 'Цель достигнута. Она сохранена.', 'اكتمل الهدف. تم حفظه.'),
 
 # ---------- streak ----------
-'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Fais une chose aujourd'hui et ta série de {n} jours continue !", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم ويستمر تتابع الـ{n}!'),
+'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Fais une chose aujourd'hui et ta série de {n} jours continue !", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم لتستمرّ سلسلة الـ{n} يوماً!'),
 # ---------- the check-in: age, multi-select, the two closing questions ----------
 'qz.age.q': ('{בן כמה אתה|בת כמה את}?', 'How old are you?', 'Quel âge as-tu ?', 'Сколько тебе лет?', 'كم عمرك؟'),
 'qz.age.s':       ('כדי שהשאלות יהיו על החיים שלך ולא על חיים של מישהו אחר.',
@@ -160,7 +155,7 @@ PRO = {
 'qz.next':        ('המשך', 'Continue', 'Continuer', 'Дальше', 'متابعة'),
 'qz.multi':       ('אפשר לבחור כמה', 'You can pick more than one', 'Tu peux en choisir plusieurs',
                    'Можно выбрать несколько', 'يمكنك اختيار أكثر من واحد'),
-'qz.p.areas': ('באילו תחומים {אתה רוצה|את רוצה} להשתפר?', 'Which areas do you want to work on?', 'Dans quels domaines veux-tu progresser ?', 'В каких областях ты хочешь продвинуться?', 'في أي المجالات تريد أن تتحسّن؟'),
+'qz.p.areas': ('באילו תחומים {אתה רוצה|את רוצה} להשתפר?', 'Which areas do you want to work on?', 'Dans quels domaines veux-tu progresser ?', 'В каких областях ты хочешь продвинуться?', 'في أي المجالات {تريد|تريدين} أن {تتحسّن|تتحسّني}؟'),
 'qz.p.blocks':    ('מה הכי מעכב אותך?',
                    'What gets in your way most?',
                    'Qu\'est-ce qui te freine le plus ?',

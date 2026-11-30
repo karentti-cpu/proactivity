@@ -28,17 +28,17 @@ CONTENT = {
 # ---------- daily challenges ----------
 
 # ---------- easy/hard traits ----------
-'tr.wake':   ('לקום בזמן', 'Waking up on time', 'Se lever à l\'heure', 'Вставать вовремя', 'الاستيقاظ في الوقت'),
+'tr.wake': ('לקום בזמן', 'Waking up on time', "Se lever à l'heure", 'Вставать вовремя', 'الاستيقاظ في الموعد'),
 'tr.hw':     ('שיעורי בית', 'Homework', 'Devoirs', 'Домашка', 'الواجبات'),
 'tr.eat':    ('לאכול בריא', 'Eating well', 'Manger sainement', 'Питаться правильно', 'الأكل الصحي'),
 'tr.train':  ('להתאמן', 'Training', 'S\'entraîner', 'Тренироваться', 'التمرين'),
 'tr.social': ('חברים', 'Friendships', 'Les amis', 'Общаться с друзьями', 'الصداقات'),
-'tr.sleep': ('לישון בזמן', 'Going to bed on time', "Dormir à l'heure", 'Ложиться вовремя', 'النوم في الوقت'),
+'tr.sleep': ('לישון בזמן', 'Going to bed on time', "Dormir à l'heure", 'Ложиться вовремя', 'النوم في الموعد'),
 'tr.save':   ('לחסוך', 'Saving money', 'Économiser', 'Копить', 'الادخار'),
 'tr.read':   ('לקרוא', 'Reading', 'Lire', 'Читать', 'القراءة'),
 'tr.time':   ('לנהל זמן', 'Managing time', 'Gérer le temps', 'Управлять временем', 'إدارة الوقت'),
 'tr.init':   ('ליזום', 'Taking initiative', 'Prendre l\'initiative', 'Проявлять инициативу', 'المبادرة'),
-'tr.groom':  ('טיפוח', 'Grooming', 'Le soin de soi', 'Уход за собой', 'العناية بالنفس'),
+'tr.groom': ('טיפוח', 'Grooming', 'Le soin de soi', 'Уход за собой', 'العناية الشخصية'),
 'tr.water':  ('לשתות מים', 'Drinking water', 'Boire de l\'eau', 'Пить воду', 'شرب الماء'),
 
 # ---------- theories ----------
@@ -48,7 +48,7 @@ CONTENT = {
 'th.1.h': ('הצלחות קטנות וחוזרות בונות את האמונה הזאת.', 'Small, repeated wins are what build that belief.', 'De petites réussites répétées construisent cette croyance.', 'Эту веру укрепляют маленькие повторяющиеся победы.', 'الانتصارات الصغيرة المتكررة تبني هذا الإيمان.'),
 'th.1.f': ('הוכחה בתמונה על כל משימה', 'Photo proof on every task', 'Preuve photo sur chaque tâche', 'Фотодоказательство для каждой задачи', 'إثبات بالصورة لكل مهمة'),
 
-'th.2.n': ('הכוונה עצמית', 'Self-determination', 'Autodétermination', 'Самодетерминация', 'تقرير المصير'),
+'th.2.n': ('הכוונה עצמית', 'Self-determination', 'Autodétermination', 'Самодетерминация', 'تقرير الذات'),
 'th.2.a': ('דיסי וריאן', 'Deci & Ryan', 'Deci et Ryan', 'Деси и Райан', 'ديسي وريان'),
 'th.2.p': ('מוטיבציה מחזיקה כשיש אוטונומיה, מסוגלות ושייכות.', 'Motivation lasts when there is autonomy, competence and relatedness.', 'La motivation dure quand il y a autonomie, compétence et appartenance.', 'Мотивация сохраняется, когда есть автономия, компетентность и связь с другими.', 'الدافعية تدوم مع الاستقلالية والكفاءة والانتماء.'),
 'th.2.h': ('{אתה|את} בחרת הכל בעצמך.',
@@ -78,7 +78,7 @@ CONTENT = {
 
 'th.6.n': ('מיקוד רגולטורי', 'Regulatory focus', 'Focus régulateur', 'Регуляторный фокус', 'التركيز التنظيمي'),
 'th.6.a': ('טורי היגינס', 'Tory Higgins', 'Tory Higgins', 'Тори Хиггинс', 'توري هيغينز'),
-'th.6.p': ('מסגור של רווח מייצר יותר פעולה ממסגור של הימנעות.', 'Framing things as gains produces more action than framing them as avoidance.', 'Viser des gains fait plus agir que chercher à éviter.', 'Когда цель сформулирована как выигрыш, а не как избегание, люди действуют активнее.', 'التأطير كمكسب يُنتج فعلاً أكثر من التأطير كتجنّب.'),
+'th.6.p': ('מסגור של רווח מייצר יותר פעולה ממסגור של הימנעות.', 'Framing things as gains produces more action than framing them as avoidance.', 'Viser des gains fait plus agir que chercher à éviter.', 'Когда цель сформулирована как выигрыш, а не как избегание, люди действуют активнее.', 'عرض الأمور كمكاسب يدفع إلى الفعل أكثر من عرضها كأمور يجب تجنّبها.'),
 'th.6.h': ('כאן דברים רק נפתחים ומתקדמים.', 'Here, things only open up and move forward.', "Ici, tout s'ouvre et avance.", 'Здесь всё только открывается и движется вперёд.', 'هنا كل شيء ينفتح ويتقدّم.'),
 'th.6.f': ('הניסוח בכל מסך והיעדר קנסות', 'The wording everywhere, and no penalties', 'La formulation partout, sans pénalités', 'Формулировки везде и отсутствие штрафов', 'الصياغة في كل مكان وغياب العقوبات'),
 
@@ -95,10 +95,6 @@ CONTENT = {
            'Des objectifs précis et exigeants améliorent la performance.',
            'Конкретные и трудные цели дают более высокий результат.',
            'الأهداف المحددة والصعبة تُنتج أداءً أعلى.'),
-'th.8.h': ('"להשתפר באנגלית" הופך ל-"10 דקות אוצר מילים".',
-           '"Get better at English" becomes "10 minutes of vocabulary".',
-           '« Progresser en anglais » devient « 10 minutes de vocabulaire ».',
-           '«Подтянуть английский» превращается в «10 минут лексики».',
-           '«تحسين الإنجليزية» تصبح «10 دقائق مفردات».'),
+'th.8.h': ('"להשתפר באנגלית" הופך ל-"10 דקות אוצר מילים".', '"Get better at English" becomes "10 minutes of vocabulary".', '« Progresser en anglais » devient « 10 minutes de vocabulaire ».', '«Подтянуть английский» превращается в «10 минут лексики».', '«تحسين الإنجليزية» يصبح «10 دقائق مفردات».'),
 'th.8.f': ('פירוק אוטומטי של מטרות לצעדים', 'Automatic breakdown of goals into steps', 'Découpage automatique des objectifs', 'Автоматическая разбивка целей на шаги', 'التقسيم التلقائي للأهداف إلى خطوات'),
 }

@@ -9,7 +9,7 @@ TILES = {
              'Comment ? Quatre petits pas par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.',
              'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
 'tr.0.t':   ('מה זה Proacty?', 'What is Proacty?', 'Qu\'est-ce que Proacty ?', 'Что такое Proacty?', 'ما هو Proacty؟'),
-'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرّ. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
+'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
 
 # ---- I have … minutes ----
 'tm.have':  ('יש לי:', 'I have:', 'J\'ai :', 'У меня есть:', 'لديّ:'),
@@ -35,7 +35,7 @@ TILES = {
 'ms.taste': ('🍵 טעם', '🍵 Taste', '🍵 Le goût', '🍵 Вкус', '🍵 التذوّق'),
 'ms.eye':   ('👀 ראייה', '👀 Sight', '👀 La vue', '👀 Зрение', '👀 النظر'),
 'ms.ear.i': ('לעצום עיניים ולהקשיב לכל הצלילים, מהרחוק ביותר ועד הקרוב ביותר. רק לשמוע, בלי לשפוט.', 'Close your eyes and listen to every sound, from the farthest to the nearest. Just listen, without judging.', 'Fermer les yeux et écouter tous les sons, du plus lointain au plus proche. Juste entendre, sans juger.', 'Закрыть глаза и слушать все звуки, от самого далёкого до самого близкого. Просто слышать, не оценивая.', 'أغمض عينيك واستمع إلى كل الأصوات، من الأبعد إلى الأقرب. استمع فقط دون حكم.'),
-'ms.feet.i': ('להרגיש את כפות הרגליים על הרצפה: החום, הלחץ, המגע. אחר כך את הידיים, ואת הגב על הכיסא.', 'Feel your feet on the floor: the warmth, the pressure, the contact. Then your hands, and your back against the chair.', 'Sentir les pieds sur le sol : la chaleur, la pression, le contact. Puis les mains, et le dos contre la chaise.', 'Почувствовать стопы на полу: тепло, давление, касание. Потом — ладони и то, как спина касается стула.', 'اشعر بقدميك على الأرض: الدفء، الضغط، اللمس. ثم يديك، وظهرك على الكرسي.'),
+'ms.feet.i': ('להרגיש את כפות הרגליים על הרצפה: החום, הלחץ, המגע. אחר כך את הידיים, ואת הגב על הכיסא.', 'Feel your feet on the floor: the warmth, the pressure, the contact. Then your hands, and your back against the chair.', 'Sentir les pieds sur le sol : la chaleur, la pression, le contact. Puis les mains, et le dos contre la chaise.', 'Почувствовать стопы на полу: тепло, давление, касание. Потом — ладони и то, как спина касается стула.', 'اشعر بقدميك على الأرض: الدفء، الضغط، التلامس. ثم بيديك، وبظهرك على الكرسي.'),
 'ms.taste.i':('לקחת ביס קטן או לגימה, ולטעום לאט מאוד: הטעם, המרקם, החום. כאילו טועמים בפעם הראשונה.',
              'Take a small bite or sip, and taste very slowly: the flavour, the texture, the temperature. As if tasting it for the first time.',
              'Prendre une petite bouchée ou une gorgée, et goûter très lentement : la saveur, la texture, la température. Comme pour la première fois.',
@@ -49,9 +49,9 @@ TILES = {
 
 # ---- tables: building and ticking ----
 'trk.mode.build': ('בנייה', 'Build', 'Construire', 'Создание', 'بناء'),
-'trk.mode.mark': ('סימון', 'Tick', 'Cocher', 'Отметки', 'تعليم'),
+'trk.mode.mark': ('סימון', 'Tick', 'Cocher', 'Отметки', 'تأشير'),
 'trk.b.title': ('מה בניתי עד עכשיו:', 'What I have built so far:', "Ce que j'ai construit jusqu'ici :", 'Что я уже составил{|а}:', 'ما بنيته حتى الآن:'),
-'trk.b.empty': ('עוד אין כלום. מתחילים במטרה ראשית, ומתחתיה כותבים יעדים קטנים שמסמנים כל יום.', 'Nothing yet. Start with a main goal, then write small targets under it to tick every day.', "Rien pour l'instant. Commence par un objectif principal, puis écris dessous de petites cibles à cocher chaque jour.", 'Пока пусто. Начни с главной цели, а под ней запиши маленькие шаги, которые будешь отмечать каждый день.', 'لا شيء بعد. ابدأ بهدف رئيسي، ثم اكتب تحته أهدافاً صغيرة تعلّمها كل يوم.'),
+'trk.b.empty': ('עוד אין כלום. מתחילים במטרה ראשית, ומתחתיה כותבים יעדים קטנים שמסמנים כל יום.', 'Nothing yet. Start with a main goal, then write small targets under it to tick every day.', "Rien pour l'instant. Commence par un objectif principal, puis écris dessous de petites cibles à cocher chaque jour.", 'Пока пусто. Начни с главной цели, а под ней запиши маленькие шаги, которые будешь отмечать каждый день.', 'لا شيء بعد. ابدأ بهدف رئيسي، ثم اكتب تحته أهدافاً صغيرة تضع عليها ✓ كل يوم.'),
 'trk.b.head':     ('מטרה ראשית', 'Main goal', 'Objectif principal', 'Главная цель', 'الهدف الرئيسي'),
 'trk.b.head.ph':  ('למשל: יותר תנועה', 'For example: more movement', 'Par exemple : bouger plus', 'Например: больше движения', 'مثلاً: حركة أكثر'),
 'trk.b.sub':      ('יעד קונקרטי מתחתיה: מה, כמה, מתי', 'A concrete target under it: what, how much, when', 'Une cible concrète dessous : quoi, combien, quand', 'Конкретный шаг под ней: что, сколько, когда', 'هدف ملموس تحته: ماذا، كم، متى'),

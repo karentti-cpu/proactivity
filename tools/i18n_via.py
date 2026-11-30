@@ -49,7 +49,7 @@ VIA = {
 'v.forg.m':  ('לסלוח, ולתת הזדמנות נוספת', 'Forgiving, and giving another chance', 'Pardonner et donner une autre chance', 'Прощать и давать ещё один шанс', 'المسامحة ومنح فرصة أخرى'),
 'v.humil':   ('ענווה', 'Humility', 'Humilité', 'Скромность', 'التواضع'),
 'v.humil.m': ('לתת להישגים לדבר בעד עצמם', 'Letting achievements speak for themselves', 'Laisser les réussites parler d\'elles-mêmes', 'Позволять достижениям говорить за себя', 'ترك الإنجازات تتحدّث عن نفسها'),
-'v.prud':    ('זהירות', 'Prudence', 'Prudence', 'Благоразумие', 'الحصافة'),
+'v.prud': ('זהירות', 'Prudence', 'Prudence', 'Благоразумие', 'التروّي'),
 'v.prud.m':  ('לחשוב לפני שעושים, ולא לקחת סיכונים מיותרים', 'Thinking before acting, avoiding needless risks', 'Réfléchir avant d\'agir, éviter les risques inutiles', 'Думать, прежде чем делать, и не рисковать зря', 'التفكير قبل الفعل وتجنّب المخاطر غير اللازمة'),
 'v.selfr':   ('ויסות עצמי', 'Self-regulation', 'Maîtrise de soi', 'Самоконтроль', 'ضبط النفس'),
 'v.selfr.m': ('לנהל את הרגשות וההרגלים שלי', 'Managing my feelings and habits', 'Gérer mes émotions et mes habitudes', 'Управлять своими чувствами и привычками', 'إدارة مشاعري وعاداتي'),
