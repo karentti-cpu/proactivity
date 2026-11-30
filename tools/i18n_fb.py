@@ -5,14 +5,12 @@ app's address on printed sheets. Order of tuple values: he, en, fr, ru, ar
 
 FB = {
 'fb.t':      ('יש לי הערה', 'I have feedback', 'J\'ai un retour', 'У меня есть отзыв', 'لديّ ملاحظة'),
-'fb.more':   ('מה עבד, מה לא ברור, מה חסר', 'What worked, what was unclear, what is missing', 'Ce qui marche, ce qui n\'est pas clair, ce qui manque',
-              'Что работает, что непонятно, чего не хватает', 'ما الذي نجح، وما غير الواضح، وما الناقص'),
+'fb.more': ('מה עבד, מה לא ברור, מה חסר', "What worked, what was unclear, what's missing", "Ce qui marche, ce qui n'est pas clair, ce qui manque", 'Что работает, что непонятно, чего не хватает', 'ما الذي نجح، وما غير الواضح، وما الناقص'),
 'fb.q': ('מה דעתך על האפליקציה?', 'How are you finding the app?', "Comment trouves-tu l'appli ?", 'Как тебе приложение?', 'ما رأيك في التطبيق؟'),
 'fb.r1': ('😍 אהבתי', '😍 Love it', "😍 J'adore", '😍 Нравится', '😍 أحبّه'),
-'fb.r2':     ('🙂 בסדר', '🙂 It is fine', '🙂 Ça va', '🙂 Нормально', '🙂 جيد'),
+'fb.r2': ('🙂 בסדר', "🙂 It's fine", '🙂 Ça va', '🙂 Нормально', '🙂 جيد'),
 'fb.r3':     ('😕 לא ברור לי', '😕 Not clear to me', '😕 Pas clair', '😕 Непонятно', '😕 غير واضح لي'),
-'fb.ph':     ('מה עבד? מה לא ברור? מה חסר?', 'What worked? What was unclear? What is missing?', 'Qu\'est-ce qui marche ? Qu\'est-ce qui n\'est pas clair ? Qu\'est-ce qui manque ?',
-              'Что работает? Что непонятно? Чего не хватает?', 'ما الذي نجح؟ ما غير الواضح؟ ما الناقص؟'),
+'fb.ph': ('מה עבד? מה לא ברור? מה חסר?', "What worked? What was unclear? What's missing?", "Qu'est-ce qui marche ? Qu'est-ce qui n'est pas clair ? Qu'est-ce qui manque ?", 'Что работает? Что непонятно? Чего не хватает?', 'ما الذي نجح؟ ما غير الواضح؟ ما الناقص؟'),
 'fb.stats': ('לצרף נתוני שימוש אנונימיים (רק מספרים, בלי שמות ובלי תוכן)', 'Attach anonymous usage stats (numbers only, no names or content)', "Joindre des chiffres d'utilisation anonymes (seulement des chiffres, sans noms ni contenu)", 'Приложить анонимную статистику (только цифры, без имён и текстов)', 'إرفاق أرقام استخدام مجهولة (أرقام فقط، بلا أسماء ولا محتوى)'),
 'fb.stats.h':('מה יצורף:', 'What will be attached:', 'Ce qui sera joint :', 'Что будет приложено:', 'ما سيُرفق:'),
 'fb.send': ('לשלוח במייל', 'Send by email', 'Envoyer par e-mail', 'Отправить по почте', '{أرسل|أرسلي} بالبريد'),

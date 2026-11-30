@@ -36,7 +36,7 @@ APP = {
 'o.2.custom':    ('תחום משלך', 'Your own area', 'Ton propre domaine', 'Своё направление', 'مجال خاص بك'),
 'o.2.custom.ph': ('משהו שלא ברשימה...', 'Something not on the list…', "Quelque chose qui n'y est pas…", 'Что-то, чего нет в списке…', 'شيء ليس في القائمة…'),
 
-'o.3.t':         ('מה קל ומה קשה?', 'What is easy, what is hard?', 'Facile ou difficile ?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
+'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", 'Facile ou difficile ?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
 
 'o.time.15':     ('15 דקות', '15 minutes', '15 minutes', '15 минут', '15 دقيقة'),
 'o.time.30':     ('30 דקות', '30 minutes', '30 minutes', '30 минут', '30 دقيقة'),
@@ -56,7 +56,7 @@ APP = {
 'o.9.built2': ('תוכנית אימונים ל-7 ימים', 'A 7-day training plan', 'Un programme sportif de 7 jours', 'План тренировок на 7 дней', 'خطة تمارين لسبعة أيام'),
 'o.9.built3': ('{n} מטרות מפורקות לצעדים', '{n} goals broken into steps', '{n} objectifs découpés en étapes', 'Целей, разбитых на шаги: {n}', '{n} أهداف مقسّمة إلى خطوات'),
 'o.9.later':     ('אולי אחר כך', 'Maybe later', 'Plus tard', 'Может быть, позже', 'ربما لاحقاً'),
-'o.9.laternote': ('תקופת הניסיון שלך התחילה. אפשר לשדרג מתי שתרצה{|י}.', 'You are on the free trial. Upgrade whenever you like.', "Ta période d'essai est en cours. Tu pourras passer à l'offre payante quand tu veux.", 'Ты на пробном периоде. Перейти на полную версию можно в любой момент.', 'أنت الآن في الفترة التجريبية. يمكنك الترقية متى شئت.'),
+'o.9.laternote': ('תקופת הניסיון שלך התחילה. אפשר לשדרג מתי שתרצה{|י}.', "You're on the free trial. Upgrade whenever you like.", "Ta période d'essai est en cours. Tu pourras passer à l'offre payante quand tu veux.", 'Ты на пробном периоде. Перейти на полную версию можно в любой момент.', 'أنت الآن في الفترة التجريبية. يمكنك الترقية متى شئت.'),
 
 # ---------- checkout stub ----------
 

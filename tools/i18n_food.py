@@ -113,7 +113,7 @@ FOOD = {
 
 'r.oatmeal.n':  ('דייסת שיבולת שועל', 'Warm oatmeal', 'Porridge d\'avoine', 'Овсяная каша', 'عصيدة شوفان'),
 'r.oatmeal.1': ('מבשלים שיבולת שועל בחלב או מים כחמש דקות.', 'Cook oats in milk or water for about five minutes.', "Fais cuire les flocons dans du lait ou de l'eau, environ cinq minutes.", 'Свари овсянку на молоке или воде около пяти минут.', 'نطبخ الشوفان بالحليب أو الماء نحو خمس دقائق.'),
-'r.oatmeal.2': ('מערבבים מדי פעם, כדי שלא יידבק.', 'Stir now and then so it does not stick.', 'Remue de temps en temps.', 'Помешивай, чтобы не пригорело.', 'نحرّك بين الحين والآخر كي لا يلتصق.'),
+'r.oatmeal.2': ('מערבבים מדי פעם, כדי שלא יידבק.', "Stir now and then so it doesn't stick.", 'Remue de temps en temps.', 'Помешивай, чтобы не пригорело.', 'نحرّك بين الحين والآخر كي لا يلتصق.'),
 'r.oatmeal.3':  ('מוסיפים בננה, אגוזים או דבש למעלה.', 'Top with banana, nuts or honey.',
                  'Garnis de banane, noix ou miel.', 'Добавь сверху банан, орехи или мёд.',
                  'نضيف الموز أو المكسرات أو العسل فوقها.'),
@@ -207,7 +207,7 @@ FOOD = {
                    'Фруктовый смузи', 'سموذي فواكه'),
 'r.fruitsmooth.1': ('שמים בננה, פירות יער וחלב או יוגורט בבלנדר.', 'Put banana, berries and milk or yoghurt in a blender.', 'Mets banane, fruits rouges et lait ou yaourt dans le blender.', 'Положи в блендер банан, ягоды и молоко или йогурт.', 'نضع الموز والتوت والحليب أو الزبادي في الخلاط.'),
 'r.fruitsmooth.2': ('טוחנים עד לקבלת מרקם חלק.', 'Blend until smooth.', "Mixe jusqu'à consistance lisse.", 'Взбей до однородности.', 'نخلط حتى يصبح ناعماً.'),
-'r.fruitsmooth.3': ('אם סמיך מדי, מוסיפים עוד נוזל.', 'If it is too thick, add more liquid.', "Si c'est trop épais, ajoute du liquide.", 'Слишком густо — добавь ещё жидкости.', 'إن كان كثيفاً جداً، نضيف قليلاً من السائل.'),
+'r.fruitsmooth.3': ('אם סמיך מדי, מוסיפים עוד נוזל.', "If it's too thick, add more liquid.", "Si c'est trop épais, ajoute du liquide.", 'Слишком густо — добавь ещё жидкости.', 'إن كان كثيفاً جداً، نضيف قليلاً من السائل.'),
 
 'r.roastveg.n': ('ירקות בתנור', 'Roasted vegetables', 'Légumes rôtis',
                  'Овощи из духовки', 'خضار في الفرن'),

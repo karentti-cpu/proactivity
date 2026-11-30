@@ -18,7 +18,7 @@ CONTENT = {
 # ---------- insights ----------
 'in.1.t': ('כל הוכחה ש{אתה|את} מעלה מחזקת את האמונה ש{אתה מסוגל|את מסוגלת}.', 'Every bit of proof you add strengthens your belief that you can do it.', 'Chaque preuve renforce ta conviction que tu en es capable.', 'Каждое доказательство укрепляет веру в то, что ты можешь.', 'كل إثبات {تسجّله|تسجّلينه} يقوّي إيمانك {بأنك قادر|بأنكِ قادرة}.'),
 'in.1.s': ('בנדורה', 'Bandura', 'Bandura', 'Бандура', 'باندورا'),
-'in.2.t': ('{אתה|את} בחרת כל דבר כאן. זו בדיוק יוזמה.', 'You chose everything here. That is exactly what initiative is.', "Tu as tout choisi ici. C'est ça, l'initiative.", 'Здесь ты всё выбрал{|а} сам{|а}. Это и есть инициатива.', '{أنت|أنتِ} اخترت كل شيء هنا. هذه هي المبادرة بالضبط.'),
+'in.2.t': ('{אתה|את} בחרת כל דבר כאן. זו בדיוק יוזמה.', "You chose everything here. That's exactly what initiative is.", "Tu as tout choisi ici. C'est ça, l'initiative.", 'Здесь ты всё выбрал{|а} сам{|а}. Это и есть инициатива.', '{أنت|أنتِ} اخترت كل شيء هنا. هذه هي المبادرة بالضبط.'),
 'in.2.s': ('דיסי וריאן', 'Deci & Ryan', 'Deci et Ryan', 'Деси и Райан', 'ديسي وريان'),
 'in.3.t': ('כל יום הוא התחלה חדשה. ממשיכים מכאן.', 'Every day is a fresh start. Carry on from here.', "Chaque jour est un nouveau départ. On repart d'ici.", 'Каждый день — новое начало. Продолжаем отсюда.', 'كل يوم بداية جديدة. نكمل من هنا.'),
 'in.3.s': ('דואק', 'Dweck', 'Dweck', 'Двек', 'دويك'),
@@ -50,7 +50,7 @@ CONTENT = {
 
 'th.2.n': ('הכוונה עצמית', 'Self-determination', 'Autodétermination', 'Самодетерминация', 'تقرير الذات'),
 'th.2.a': ('דיסי וריאן', 'Deci & Ryan', 'Deci et Ryan', 'Деси и Райан', 'ديسي وريان'),
-'th.2.p': ('מוטיבציה מחזיקה כשיש אוטונומיה, מסוגלות ושייכות.', 'Motivation lasts when there is autonomy, competence and relatedness.', 'La motivation dure quand il y a autonomie, compétence et appartenance.', 'Мотивация сохраняется, когда есть автономия, компетентность и связь с другими.', 'الدافعية تدوم مع الاستقلالية والكفاءة والانتماء.'),
+'th.2.p': ('מוטיבציה מחזיקה כשיש אוטונומיה, מסוגלות ושייכות.', "Motivation lasts when there's autonomy, competence and relatedness.", 'La motivation dure quand il y a autonomie, compétence et appartenance.', 'Мотивация сохраняется, когда есть автономия, компетентность и связь с другими.', 'الدافعية تدوم مع الاستقلالية والكفاءة والانتماء.'),
 'th.2.h': ('{אתה|את} בחרת הכל בעצמך.',
                   'You chose all of it yourself.',
                   'Tu as tout choisi toi-même.',
@@ -60,7 +60,7 @@ CONTENT = {
 
 'th.3.n': ('הרחבה ובנייה', 'Broaden and build', 'Élargir et construire', 'Расширение и построение', 'التوسيع والبناء'),
 'th.3.a': ('ברברה פרדריקסון', 'Barbara Fredrickson', 'Barbara Fredrickson', 'Барбара Фредриксон', 'باربرا فريدريكسون'),
-'th.3.p': ('רגשות חיוביים מרחיבים את טווח הפעולה ובונים משאבים.', 'Positive emotion widens what you are willing to try and builds resources.', "Les émotions positives élargissent le champ d'action.", 'Положительные эмоции расширяют круг того, что хочется попробовать, и помогают накапливать ресурсы.', 'المشاعر الإيجابية توسّع نطاق الفعل وتبني الموارد.'),
+'th.3.p': ('רגשות חיוביים מרחיבים את טווח הפעולה ובונים משאבים.', "Positive emotion widens what you're willing to try and builds resources.", "Les émotions positives élargissent le champ d'action.", 'Положительные эмоции расширяют круг того, что хочется попробовать, и помогают накапливать ресурсы.', 'المشاعر الإيجابية توسّع نطاق الفعل وتبني الموارد.'),
 'th.3.h': ('כל השלמה מזינה את הבאה אחריה.', 'Each completion feeds the next one.', 'Chaque réussite nourrit la suivante.', 'Каждая выполненная задача подпитывает следующую.', 'كل إنجاز يغذّي الذي يليه.'),
 'th.3.f': ('אתגר יומי ומשוב מיידי', 'Daily challenge and instant feedback', 'Défi quotidien et retour immédiat', 'Ежедневный вызов и мгновенный отклик', 'تحدٍ يومي وتغذية راجعة فورية'),
 
@@ -73,7 +73,7 @@ CONTENT = {
 'th.5.n': ('מיקוד שליטה', 'Locus of control', 'Locus de contrôle', 'Локус контроля', 'مركز التحكم'),
 'th.5.a': ('ג׳וליאן רוטר', 'Julian Rotter', 'Julian Rotter', 'Джулиан Роттер', 'جوليان روتر'),
 'th.5.p': ('מי שרואה קשר בין הפעולות שלו לתוצאות, פועל יותר.', 'People who see a link between their actions and outcomes take more action.', 'Ceux qui relient leurs actes aux résultats agissent davantage.', 'Те, кто видит связь между своими действиями и результатом, действуют активнее.', 'من يرى الصلة بين أفعاله والنتائج، يتصرف أكثر.'),
-'th.5.h': ('המעגל מראה בדיוק מה {אתה שולט|את שולטת} בו.', 'The ring shows exactly what is in your control.', 'Le cercle montre ce que tu contrôles.', 'Круг показывает ровно то, что в твоём контроле.', 'الدائرة تُظهر بالضبط ما {تتحكّم|تتحكّمين} به.'),
+'th.5.h': ('המעגל מראה בדיוק מה {אתה שולט|את שולטת} בו.', "The ring shows exactly what's in your control.", 'Le cercle montre ce que tu contrôles.', 'Круг показывает ровно то, что в твоём контроле.', 'الدائرة تُظهر بالضبط ما {تتحكّم|تتحكّمين} به.'),
 'th.5.f': ('מעגל היום והקטגוריות', 'The daily ring and the categories', 'Le cercle du jour et les catégories', 'Круг дня и категории', 'دائرة اليوم والفئات'),
 
 'th.6.n': ('מיקוד רגולטורי', 'Regulatory focus', 'Focus régulateur', 'Регуляторный фокус', 'التركيز التنظيمي'),

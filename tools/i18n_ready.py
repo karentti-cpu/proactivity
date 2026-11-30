@@ -61,7 +61,7 @@ READY = {
 # ---------- people ----------
 'rg.25.t': ('להכיר חברים חדשים', 'Make new friends', 'Me faire de nouveaux amis', 'Найти новых друзей', 'التعرّف على أصدقاء جدد'),
 'rg.25.d': ('לדבר עם מישהו חדש', 'Talk to someone new', 'Parler à quelqu\'un de nouveau', 'Поговорить с кем-то новым', 'التحدّث مع شخص جديد'),
-'rg.25.n': ('להגיד שלום למישהו שעוד לא דיברתי איתו', 'Say hi to someone I have not talked to yet', 'Dire bonjour à quelqu\'un à qui je n\'ai pas encore parlé', 'Поздороваться с тем, с кем ещё не говорил{|а}', 'إلقاء التحية على شخص لم أتحدّث معه بعد'),
+'rg.25.n': ('להגיד שלום למישהו שעוד לא דיברתי איתו', "Say hi to someone I haven't talked to yet", "Dire bonjour à quelqu'un à qui je n'ai pas encore parlé", 'Поздороваться с тем, с кем ещё не говорил{|а}', 'إلقاء التحية على شخص لم أتحدّث معه بعد'),
 'rg.26.t': ('לעזור לאחרים', 'Help others', 'Aider les autres', 'Помогать другим', 'مساعدة الآخرين'),
 'rg.26.d': ('דבר טוב אחד למישהו', 'One good thing for someone', "Une bonne action pour quelqu'un", 'Одно доброе дело для кого-то', 'عمل طيب واحد لشخص ما'),
 'rg.26.n': ('לשאול מישהו קרוב אם צריך עזרה', 'Ask someone close if they need help', 'Demander à un proche s\'il a besoin d\'aide', 'Спросить близкого, нужна ли помощь', 'سؤال شخص قريب إن كان يحتاج مساعدة'),

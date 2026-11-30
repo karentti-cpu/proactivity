@@ -15,12 +15,12 @@ DEC = {
 # ---- shared by the decision tools ----
 'dc.a':      ('אפשרות א', 'Option A', 'Option A', 'Вариант А', 'الخيار أ'),
 'dc.b':      ('אפשרות ב', 'Option B', 'Option B', 'Вариант Б', 'الخيار ب'),
-'dc.what': ('על מה ההחלטה?', 'What is the decision about?', 'Sur quoi porte la décision ?', 'О чём решение?', 'ما موضوع القرار؟'),
+'dc.what': ('על מה ההחלטה?', "What's the decision about?", 'Sur quoi porte la décision ?', 'О чём решение?', 'ما موضوع القرار؟'),
 'dc.step':   ('הצעד הראשון אחרי ההחלטה', 'The first step after deciding', 'Le premier pas après la décision', 'Первый шаг после решения', 'الخطوة الأولى بعد القرار'),
 'dc.lean': ('כרגע הכף נוטה לטובת: {o}', 'Right now leaning towards: {o}', "Pour l'instant, je penche pour : {o}", 'Сейчас склоняюсь к: {o}', 'أميل الآن إلى: {o}'),
 'dc.even': ('תיקו. אולי שווה לנסות כלי נוסף.', "It's a tie. Maybe try another tool.", 'À égalité. Essaie peut-être un autre outil.', 'Поровну. Может, попробуешь другой инструмент?', 'تعادل. ربما {تجرّب|تجرّبين} أداة أخرى.'),
 'dc.done':   ('סיימתי', 'Done', 'Terminé', 'Готово', 'انتهيت'),
-'dc.ok': ('יפה! בחרת, וזה כבר צעד.', 'Well done! You chose, and that is already a step.', "Bravo ! Tu as choisi, et c'est déjà un pas.", 'Отлично! Ты выбрал{|а} — это уже шаг.', 'أحسنت! اخترت، وهذه خطوة بحدّ ذاتها.'),
+'dc.ok': ('יפה! בחרת, וזה כבר צעד.', "Well done! You chose, and that's already a step.", "Bravo ! Tu as choisi, et c'est déjà un pas.", 'Отлично! Ты выбрал{|а} — это уже шаг.', 'أحسنت! اخترت، وهذه خطوة بحدّ ذاتها.'),
 'dc.ex.k':   ('לדוגמה: באיזה חוג לבחור, כדורגל או ציור?', 'For example: which club, football or art?', 'Par exemple : quelle activité, foot ou dessin ?',
               'Например: какой кружок выбрать, футбол или рисование?', 'مثلاً: أيّ نشاط أختار، كرة القدم أم الرسم؟'),
 'dc.ex.t':   ('לדוגמה: איזו מגמה לבחור?', 'For example: which subject track to choose?', 'Par exemple : quelle spécialité choisir ?',
@@ -31,7 +31,7 @@ DEC = {
 # ---- pros and cons, with weight ----
 'tl2.pros.t': ('שקילת בעד ונגד', 'Weighted pros and cons', 'Pour et contre pondérés', 'Взвешенные «за» и «против»', 'الموازنة بين الإيجابيات والسلبيات'),
 'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', 'Voir quelle option pèse le plus', 'Увидеть, какой вариант весомее', '{انظر|انظري} أيّ خيار يرجح'),
-'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', 'When it is all in your head, everything looks the same size. Writing it down with a weight shows what really matters.', "Quand tout reste dans la tête, tout paraît de la même taille. En l'écrivant avec un poids, on voit ce qui compte vraiment.", 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'حين يبقى كل شيء في الرأس يبدو كله بالحجم نفسه. الكتابة مع وزن تُظهر ما يهمّ حقاً.'),
+'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', "When it's all in your head, everything looks the same size. Writing it down with a weight shows what really matters.", "Quand tout reste dans la tête, tout paraît de la même taille. En l'écrivant avec un poids, on voit ce qui compte vraiment.", 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'حين يبقى كل شيء في الرأس يبدو كله بالحجم نفسه. الكتابة مع وزن تُظهر ما يهمّ حقاً.'),
 'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chacune : les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
 'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Touche le poids pour le changer : 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
@@ -54,7 +54,7 @@ DEC = {
 # ---- what would I tell a friend ----
 'tl2.friend.t': ('מה הייתי אומר{|ת} לחבר?', 'What would I tell a friend?', 'Que dirais-je à un ami ?', 'Что я сказал{|а} бы другу?', 'ماذا كنت سأقول لصديق؟'),
 'tl2.friend.s': ('לראות את המצב מבחוץ', 'See the situation from the outside', "Voir la situation de l'extérieur", 'Посмотреть со стороны', '{انظر|انظري} إلى الموقف من الخارج'),
-'tl2.friend.w': ('לאחרים קל לנו לתת עצה ברורה וחמה. כשמסתכלים על עצמנו מבחוץ, העצה הזו מגיעה גם אלינו.', 'It is easy to give others clear, warm advice. When we look at ourselves from the outside, that advice reaches us too.', "Il est facile de donner aux autres un conseil clair et chaleureux. Quand on se regarde de l'extérieur, on peut aussi se l'appliquer.", 'Другим легко дать ясный и тёплый совет. Когда смотришь на себя со стороны, этот совет доходит и до тебя.', 'من السهل أن نعطي الآخرين نصيحة واضحة ودافئة. حين ننظر إلى أنفسنا من الخارج تصلنا هذه النصيحة أيضاً.'),
+'tl2.friend.w': ('לאחרים קל לנו לתת עצה ברורה וחמה. כשמסתכלים על עצמנו מבחוץ, העצה הזו מגיעה גם אלינו.', "It's easy to give others clear, warm advice. When we look at ourselves from the outside, that advice reaches us too.", "Il est facile de donner aux autres un conseil clair et chaleureux. Quand on se regarde de l'extérieur, on peut aussi se l'appliquer.", 'Другим легко дать ясный и тёплый совет. Когда смотришь на себя со стороны, этот совет доходит и до тебя.', 'من السهل أن نعطي الآخرين نصيحة واضحة ودافئة. حين ننظر إلى أنفسنا من الخارج تصلنا هذه النصيحة أيضاً.'),
 'tl2.friend.1': ('לתאר את המצב כאילו הוא של חבר טוב', "Describe the situation as if it were a good friend's", "Décrire la situation comme si c'était celle d'un bon ami", 'Описать ситуацию так, будто это случилось с хорошим другом', '{صِف|صِفي} الموقف كأنه لصديق عزيز'),
 'tl2.friend.2': ('לכתוב: מה הייתי אומר{|ת} לו?', 'Write: what would I tell them?', 'Écrire : que lui dirais-je ?', 'Написать: что бы я ему сказал{|а}?', '{اكتب|اكتبي}: ماذا كنت سأقول له؟'),
 'tl2.friend.3': ('לקרוא את זה לעצמי', 'Read it to myself', 'Me le relire', 'Прочитать это себе', '{اقرأه|اقرئيه} لنفسك'),
@@ -64,18 +64,16 @@ DEC = {
 # ---- by my values ----
 'tl2.vfit.t': ('לפי הערכים שלי', 'By my values', 'Selon mes valeurs', 'По моим ценностям', 'حسب قيمي'),
 'tl2.vfit.s': ('איזו אפשרות מתאימה למה שחשוב לי', 'Which option fits what matters to me', 'Quelle option correspond à ce qui compte pour moi', 'Какой вариант соответствует тому, что для меня важно', 'أيّ خيار يناسب ما يهمّني'),
-'tl2.vfit.w': ('החלטה שמתאימה לערכים שלי היא החלטה שאפשר לעמוד מאחוריה, גם כשקשה.', 'A decision that fits my values is one I can stand behind, even when it is hard.', "Une décision fidèle à mes valeurs, je peux l'assumer, même quand c'est dur.", 'Решение, которое соответствует моим ценностям, можно отстаивать, даже когда трудно.', 'القرار المنسجم مع قيمي قرار أستطيع التمسّك به حتى حين يصعب.'),
+'tl2.vfit.w': ('החלטה שמתאימה לערכים שלי היא החלטה שאפשר לעמוד מאחוריה, גם כשקשה.', "A decision that fits my values is one I can stand behind, even when it's hard.", "Une décision fidèle à mes valeurs, je peux l'assumer, même quand c'est dur.", 'Решение, которое соответствует моим ценностям, можно отстаивать, даже когда трудно.', 'القرار المنسجم مع قيمي قرار أستطيع التمسّك به حتى حين يصعب.'),
 'tl2.vfit.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which option fits it?', 'Pour chacune de mes valeurs : quelle option lui correspond ?', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
 'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See where most of the values point', 'Voir vers où pointent la plupart des valeurs', 'Посмотреть, куда указывает большинство ценностей', '{انظر|انظري} إلى أين تشير معظم القيم'),
-'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים והחוזקות שלי”.', 'You have not chosen values yet. You can choose them in My values and strengths.', "Tu n'as pas encore choisi de valeurs. Tu peux le faire dans Mes valeurs et mes forces.", 'Ты ещё не выбрал{|а} ценности. Их можно выбрать в разделе «Мои ценности и сильные стороны».', 'لم {تختر|تختاري} قيماً بعد. يمكنك اختيارها في «قيمي ونقاط قوّتي».'),
+'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים והחוזקות שלי”.', "You haven't chosen values yet. You can choose them in My values and strengths.", "Tu n'as pas encore choisi de valeurs. Tu peux le faire dans Mes valeurs et mes forces.", 'Ты ещё не выбрал{|а} ценности. Их можно выбрать в разделе «Мои ценности и сильные стороны».', 'لم {تختر|تختاري} قيماً بعد. يمكنك اختيارها في «قيمي ونقاط قوّتي».'),
 
 # ---- the coin ----
 'tl2.coin.t': ('🪙 הטלת מטבע', '🪙 Toss a coin', '🪙 Pile ou face', '🪙 Монетка', '🪙 رمي عملة'),
 'tl2.coin.s': ('לא התשובה חשובה, אלא מה הרגשת', 'What matters is how you feel, not the result', "Ce n'est pas la réponse qui compte, mais ce que tu ressens", 'Важен не ответ, а то, что ты почувствовал{|а}', 'ليس الجواب المهم، بل ما شعرت به'),
-'tl2.coin.w': ('ברגע שהמטבע נופל, הלב כבר יודע אם הוא שמח או מאוכזב. זו התשובה האמיתית.', 'The moment the coin lands, your heart already knows if it is glad or disappointed. That is the real answer.',
-               'Dès que la pièce tombe, le cœur sait déjà s\'il est content ou déçu. C\'est la vraie réponse.', 'Как только монетка падает, сердце уже знает, радо оно или разочаровано. Это и есть ответ.',
-               'لحظة سقوط العملة يعرف القلب إن كان مسروراً أو خائب الأمل. هذا هو الجواب الحقيقي.'),
+'tl2.coin.w': ('ברגע שהמטבע נופל, הלב כבר יודע אם הוא שמח או מאוכזב. זו התשובה האמיתית.', "The moment the coin lands, your heart already knows if it's glad or disappointed. That's the real answer.", "Dès que la pièce tombe, le cœur sait déjà s'il est content ou déçu. C'est la vraie réponse.", 'Как только монетка падает, сердце уже знает, радо оно или разочаровано. Это и есть ответ.', 'لحظة سقوط العملة يعرف القلب إن كان مسروراً أو خائب الأمل. هذا هو الجواب الحقيقي.'),
 'tl2.coin.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.coin.2': ('להטיל את המטבע', 'Toss the coin', 'Lancer la pièce', 'Подбросить монетку', '{ارمِ|ارمي} العملة'),
 'tl2.coin.3': ('לשים לב: הקלה או אכזבה?', 'Notice: relief or disappointment?', 'Remarquer : soulagement ou déception ?', 'Заметить: облегчение или разочарование?', '{لاحظ|لاحظي}: ارتياح أم خيبة؟'),
@@ -84,7 +82,7 @@ DEC = {
 'tl2.coin.feel': ('מה הרגשת?', 'What did you feel?', "Qu'as-tu ressenti ?", 'Что ты почувствовал{|а}?', 'بماذا شعرت؟'),
 'tl2.coin.rel':  ('😌 הקלה', '😌 Relief', '😌 Soulagement', '😌 Облегчение', '😌 ارتياح'),
 'tl2.coin.dis':  ('😕 אכזבה', '😕 Disappointment', '😕 Déception', '😕 Разочарование', '😕 خيبة'),
-'tl2.coin.rel.t':('כנראה זו הבחירה שלך: {o}.', 'That is probably your choice: {o}.', 'C\'est sans doute ton choix : {o}.', 'Похоже, это твой выбор: {o}.', 'على الأرجح هذا اختيارك: {o}.'),
+'tl2.coin.rel.t': ('כנראה זו הבחירה שלך: {o}.', "That's probably your choice: {o}.", "C'est sans doute ton choix : {o}.", 'Похоже, это твой выбор: {o}.', 'على الأرجح هذا اختيارك: {o}.'),
 'tl2.coin.dis.t': ('כנראה בלב רצית את השנייה: {o}.', 'Deep down you probably wanted the other one: {o}.', "Au fond, tu voulais sans doute l'autre : {o}.", 'В глубине души ты, наверное, хотел{|а} другое: {o}.', 'في أعماقك، على الأرجح أردت الخيار الآخر: {o}.'),
 
 # ---- good enough ----
@@ -111,7 +109,7 @@ DEC = {
 'tl2.draft.t': ('גרסה ראשונה מספיקה', 'A first draft is enough', 'Un premier jet suffit', 'Хватит черновика', 'تكفي نسخة أولى'),
 'tl2.draft.s': ('לעשות גרסה „לא מושלמת” בכוונה', 'Make an “imperfect” version on purpose', 'Faire exprès une version « imparfaite »', 'Нарочно сделать «неидеальную» версию', '{اصنع|اصنعي} نسخة «غير مثالية» عن قصد'),
 'tl2.draft.w': ('הפחד מכישלון מחכה לגרסה מושלמת, ולכן לא מתחילים. גרסה ראשונה רק צריכה להיות קיימת. משפרים אחר כך.', 'Fear of failing waits for a perfect version, so we never start. A first draft only has to exist. You improve it later.', "La peur d'échouer attend une version parfaite, alors on ne commence pas. Un premier jet doit seulement exister. On l'améliore après.", 'Страх неудачи ждёт идеальной версии, поэтому мы не начинаем. Черновик должен просто быть. Улучшать — потом.', 'الخوف من الفشل ينتظر نسخة مثالية، فلا نبدأ. النسخة الأولى يكفي أن توجد. نحسّنها لاحقاً.'),
-'tl2.draft.1': ('לבחור את הדבר שמפחיד להתחיל', 'Pick the thing you are scared to start', "Choisir la chose qu'on a peur de commencer", 'Выбрать дело, которое страшно начинать', '{اختر|اختاري} الشيء الذي {تخاف|تخافين} أن {تبدأه|تبدئيه}'),
-'tl2.draft.2': ('10 דקות: לעשות גרסה ראשונה, גם אם היא לא טובה', '10 minutes: make a first version, even if it is not good', "10 minutes : faire une première version, même si elle n'est pas bonne", '10 минут: сделать первую версию, даже если она плохая', '10 دقائق: {اصنع|اصنعي} نسخة أولى ولو لم تكن جيدة'),
-'tl2.draft.3': ('לומר לעצמי: „התחלתי. זה מה שחשוב.”', 'Tell yourself: “I started. That is what counts.”', "Me dire : « J'ai commencé. C'est ça qui compte. »", 'Сказать себе: «Я начал{|а}. Это главное».', '{قل|قولي} لنفسك: «بدأت. هذا هو المهم.»'),
+'tl2.draft.1': ('לבחור את הדבר שמפחיד להתחיל', "Pick the thing you're scared to start", "Choisir la chose qu'on a peur de commencer", 'Выбрать дело, которое страшно начинать', '{اختر|اختاري} الشيء الذي {تخاف|تخافين} أن {تبدأه|تبدئيه}'),
+'tl2.draft.2': ('10 דקות: לעשות גרסה ראשונה, גם אם היא לא טובה', "10 minutes: make a first version, even if it isn't good", "10 minutes : faire une première version, même si elle n'est pas bonne", '10 минут: сделать первую версию, даже если она плохая', '10 دقائق: {اصنع|اصنعي} نسخة أولى ولو لم تكن جيدة'),
+'tl2.draft.3': ('לומר לעצמי: „התחלתי. זה מה שחשוב.”', "Tell yourself: “I started. That's what counts.”", "Me dire : « J'ai commencé. C'est ça qui compte. »", 'Сказать себе: «Я начал{|а}. Это главное».', '{قل|قولي} لنفسك: «بدأت. هذا هو المهم.»'),
 }

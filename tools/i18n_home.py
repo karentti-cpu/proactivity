@@ -22,7 +22,7 @@ HOME = {
                   'الفرق بين النجاح والفشل هو المسافة بين '),
 'n.hero.q2':     ('מישהו צריך לעשות את זה', 'somebody should do this', 'quelqu\'un devrait le faire', 'кто-то должен это сделать', 'يجب على أحدهم أن يفعل هذا'),
 'n.hero.q3':     (' לבין ', ' and ', ' et ', ' и ', ' و'),
-'n.hero.q4':     ('אני עושה את זה', 'I am doing this', 'je le fais', 'я это делаю', 'أنا أفعل هذا'),
+'n.hero.q4': ('אני עושה את זה', "I'm doing this", 'je le fais', 'я это делаю', 'أنا أفعل هذا'),
 'n.hero.q5':     ('.', '.', '.', '.', '.'),
 'n.hero.lead': ('הזמן שלך להתחיל.', 'Your time to start.', "C'est le moment de te lancer.", 'Пора начинать.', 'حان وقتك {لتبدأ|لتبدئي}.'),
 'n.hero.sub2': ('כמה דקות ביום. צעד אחד קרוב יותר למי שרוצים להיות באמת.', 'A few minutes a day. One step closer to who you truly want to be.', 'Quelques minutes par jour. Un pas de plus vers la personne que tu veux vraiment être.', 'Несколько минут в день. На шаг ближе к тому, кем хочется быть на самом деле.', 'دقائق قليلة في اليوم. خطوة أقرب إلى من {تريد|تريدين} أن {تكون|تكوني} حقاً.'),
@@ -53,7 +53,7 @@ HOME = {
 'n.sc.1.p': ('"20 דקות היום, ואין לחץ בסוף."', '"20 minutes today, and no last-minute panic."', "« 20 minutes aujourd'hui, et pas de panique à la fin. »", '«Сегодня 20 минут — и в конце никакой паники».', '«20 دقيقة اليوم، ولن أتوتّر في اللحظة الأخيرة.»'),
 
 'n.sc.2.t': ('אימון', 'Training', 'Entraînement', 'Тренировка', 'الرياضة'),
-'n.sc.2.r': ('"אלך כשיהיה לי חשק."', '"I will go when I feel like it."', "« J'irai quand j'en aurai envie. »", '«Пойду, когда захочется».', '«سأذهب حين أرغب.»'),
+'n.sc.2.r': ('"אלך כשיהיה לי חשק."', '"I\'ll go when I feel like it."', "« J'irai quand j'en aurai envie. »", '«Пойду, когда захочется».', '«سأذهب حين أرغب.»'),
 'n.sc.2.p': ('"שלישי וחמישי בשש. זה כבר סגור."', '"Tuesday and Thursday at six. Already decided."', "« Mardi et jeudi à six heures. C'est décidé. »", '«Вторник и четверг в шесть. Уже решено».', '«الثلاثاء والخميس في السادسة. الأمر محسوم.»'),
 
 
@@ -73,11 +73,7 @@ HOME = {
 # ================= LANDING: how it works =================
 
 
-'n.fin.t':       ('אז מה הצעד הראשון שלך?',
-                  'So what is your first step?',
-                  'Alors, c\'est quoi ton premier pas ?',
-                  'Так какой твой первый шаг?',
-                  'إذاً ما خطوتك الأولى؟'),
+'n.fin.t': ('אז מה הצעד הראשון שלך?', "So what's your first step?", "Alors, c'est quoi ton premier pas ?", 'Так какой твой первый шаг?', 'إذاً ما خطوتك الأولى؟'),
 'n.fin.sub': ('דקה אחת, וברור איפה הדברים עומדים.', 'One minute, and you know where you stand.', 'Une minute, et tu sais où tu en es.', 'Одна минута — и ты поймёшь, где ты сейчас.', 'دقيقة واحدة، {وتعرف|وتعرفين} أين {تقف|تقفين}.'),
 
 # ================= ONBOARDING =================
@@ -88,7 +84,7 @@ HOME = {
                   'Тридцать секунд объяснений — и начинаем.',
                   'ثلاثون ثانية من الشرح، ثم نبدأ.'),
 'n.o.1.p1': ('נבדוק איך הדברים מתנהלים אצלך היום — 12 שאלות קצרות.', 'First we look at how you handle things now: 12 short questions.', "On regarde comment tu t'y prends aujourd'hui — 12 questions courtes.", 'Посмотрим, как ты справляешься сейчас — 12 коротких вопросов.', 'سنرى كيف {تتصرّف|تتصرّفين} اليوم — 12 سؤالاً قصيراً.'),
-'n.o.1.p2': ('{תקבל|תקבלי} תמונת מצב אישית, ברורה ומעודדת.', 'You will get a personal snapshot, clear and encouraging.', 'Tu obtiens un portrait perso, clair et encourageant.', 'Получишь личную картину — ясную и ободряющую.', '{ستحصل|ستحصلين} على لمحة عنك، واضحة ومشجّعة.'),
+'n.o.1.p2': ('{תקבל|תקבלי} תמונת מצב אישית, ברורה ומעודדת.', "You'll get a personal snapshot, clear and encouraging.", 'Tu obtiens un portrait perso, clair et encourageant.', 'Получишь личную картину — ясную и ободряющую.', '{ستحصل|ستحصلين} على لمحة عنك، واضحة ومشجّعة.'),
 'n.o.1.p3': ('ואז נתחיל בצעד אחד קטן. באמת אחד.', 'Then we start with one small step. Just one.', 'Puis on commence par un petit pas. Vraiment un seul.', 'А потом начнём с одного маленького шага. Правда одного.', 'ثم نبدأ بخطوة صغيرة واحدة. واحدة فعلاً.'),
 'n.o.1.go': ('יוצאים לדרך', "Let's go", "C'est parti", 'Поехали', 'لننطلق'),
 
@@ -99,7 +95,7 @@ HOME = {
 'n.o.2.age':     ('{בן|בת} כמה {אתה|את}?', 'How old are you?', 'Tu as quel âge ?', 'Сколько тебе лет?', 'كم عمرك؟'),
 'n.o.2.color': ('איזה צבע מתאים לך?', 'Which colour suits you?', 'Quelle couleur te plaît ?', 'Какой цвет тебе подходит?', 'أي لون يناسبك؟'),
 'n.o.2.colorn':  ('אפשר להחליף בכל רגע למעלה.', 'You can switch it any time up top.', 'Tu peux en changer en haut à tout moment.', 'Можно поменять в любой момент наверху.', 'يمكنك تغييره في أي وقت من الأعلى.'),
-'n.o.2.privacy': ('לא מבקשים מייל, טלפון או כתובת. הכל נשמר במכשיר שלך בלבד.', 'We do not ask for email, phone or address. Everything stays in your browser only.', 'On ne demande ni e-mail, ni téléphone, ni adresse. Tout reste dans ton navigateur.', 'Мы не просим почту, телефон или адрес. Всё хранится только в твоём браузере.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً. كل شيء يبقى في متصفحك فقط.'),
+'n.o.2.privacy': ('לא מבקשים מייל, טלפון או כתובת. הכל נשמר במכשיר שלך בלבד.', "We don't ask for email, phone or address. Everything stays in your browser only.", 'On ne demande ni e-mail, ni téléphone, ni adresse. Tout reste dans ton navigateur.', 'Мы не просим почту, телефон или адрес. Всё хранится только в твоём браузере.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً. كل شيء يبقى في متصفحك فقط.'),
 
 'n.o.3.t': ('מה {אתה רוצה|את רוצה} לקדם?', 'What do you want to move forward?', "Qu'est-ce que tu veux faire avancer ?", 'Что хочешь продвинуть?', 'في أي مجال {تريد|تريدين} أن {تتقدّم|تتقدّمي}؟'),
 'n.o.3.s':       ('{בחר|בחרי} כמה {שתרצה|שתרצי}. אפשר לשנות אחר כך.',
@@ -228,11 +224,7 @@ HOME = {
                   'Здесь день за днём соберётся твоя неделя — из «Моего дня» на главной.',
                   'هنا يُبنى أسبوعك يوماً بعد يوم، من "يومي" في الصفحة الرئيسية.'),
 'wk3.fix':       ('לדייק את המטרה', 'Sharpen the goal', 'Ajuster l\'objectif', 'Уточнить цель', 'ضبط الهدف'),
-'wk3.idea':      ('"{x}" חוזר אצלך שוב ושוב. אולי זו מטרה?',
-                  '"{x}" keeps coming back. Maybe it is a goal?',
-                  '« {x} » revient sans cesse. Et si c\'était un objectif ?',
-                  '«{x}» повторяется снова и снова. Может, это цель?',
-                  '"{x}" يتكرّر لديك مراراً. ربما هو هدف؟'),
+'wk3.idea': ('"{x}" חוזר אצלך שוב ושוב. אולי זו מטרה?', '"{x}" keeps coming back. Maybe it\'s a goal?', "« {x} » revient sans cesse. Et si c'était un objectif ?", '«{x}» повторяется снова и снова. Может, это цель?', '"{x}" يتكرّر لديك مراراً. ربما هو هدف؟'),
 'wk.this':       ('השבוע', 'This week', 'Cette semaine', 'Эта неделя', 'هذا الأسبوع'),
 'wk.prev':       ('השבוע הקודם', 'Previous week', 'Semaine précédente', 'Прошлая неделя', 'الأسبوع السابق'),
 'wk.next':       ('השבוע הבא', 'Next week', 'Semaine suivante', 'Следующая неделя', 'الأسبوع التالي'),
@@ -240,7 +232,7 @@ HOME = {
 'wk.feel':       ('איך הרגשתי', 'How I felt', 'Comment je me sentais', 'Как я себя чувствовал{|а}', 'كيف شعرتُ'),
 'wk.tap': ('{לחץ|לחצי} על יום כדי לראות מה היה בו.', 'Tap a day to see what happened.', 'Touche un jour pour en voir le détail.', 'Нажми на день, чтобы увидеть, что в нём было.', '{اضغط|اضغطي} على يوم {لترى|لتري} ما كان فيه.'),
 'wk.d.today': ('היום עוד פתוח. כל צעד קטן נכנס לכאן.', 'Today is still open. Every small step lands here.', "La journée n'est pas finie. Chaque petit pas s'affiche ici.", 'День ещё не закончился. Каждый маленький шаг появится здесь.', 'اليوم ما زال مفتوحاً. كل خطوة صغيرة تظهر هنا.'),
-'wk.d.rest': ('יום של מנוחה. גם זה חלק מהדרך.', 'A day of rest. That is part of the journey too.', 'Un jour de repos. Ça fait aussi partie du chemin.', 'День отдыха. Это тоже часть пути.', 'يوم راحة. هذا أيضاً جزء من الطريق.'),
+'wk.d.rest': ('יום של מנוחה. גם זה חלק מהדרך.', "A day of rest. That's part of the journey too.", 'Un jour de repos. Ça fait aussi partie du chemin.', 'День отдыха. Это тоже часть пути.', 'يوم راحة. هذا أيضاً جزء من الطريق.'),
 'wk3.mk':        ('להפוך למטרה', 'Make it a goal', 'En faire un objectif', 'Сделать целью', 'اجعله هدفاً'),
 'mg.t':          ('המטרה שלי', 'My goal', 'Mon objectif', 'Моя цель', 'هدفي'),
 'mg.s':          ('בחר{|י} תחום, או {כתוב|כתבי} מטרה במילים שלך.',
@@ -273,7 +265,7 @@ HOME = {
 # ---- streak, the forgiving version ----
 'd.sk.0':        ('היום מתחיל רצף חדש.', 'Today starts a new streak.', 'Aujourd\'hui commence une nouvelle série.', 'Сегодня начинается новая серия.', 'اليوم تبدأ سلسلة جديدة.'),
 'd.sk.1': ('יום ראשון ברצף. יפה.', 'One day in. Nice.', 'Premier jour. Bien joué.', 'Первый день. Хорошо.', 'اليوم الأول. جميل.'),
-'d.sk.n': ('{n} ימים ברצף. זו כבר תנופה.', '{n} days in a row. That is momentum.', "{n} jours d'affilée. Tu prends de l'élan.", 'Дней подряд: {n}. Это уже разгон.', '{n} أيام متتالية. هذا زخم حقيقي.'),
+'d.sk.n': ('{n} ימים ברצף. זו כבר תנופה.', "{n} days in a row. That's momentum.", "{n} jours d'affilée. Tu prends de l'élan.", 'Дней подряд: {n}. Это уже разгон.', '{n} أيام متتالية. هذا زخم حقيقي.'),
 'd.sk.miss': ('היום הוא יום חדש. ממשיכים מכאן.', 'Today is a new day. Carry on from here.', "Aujourd'hui est un nouveau jour. On repart de là.", 'Сегодня новый день. Продолжаем!', 'اليوم يوم جديد. نكمل من هنا.'),
 
 # ================= TASKS PAGE =================
@@ -297,7 +289,7 @@ HOME = {
 'n.pg.week': ('לוח המעקב השבועי', 'Weekly tracking board', 'Tableau de suivi hebdo', 'Недельный трекер', 'لوحة المتابعة الأسبوعية'),
 
 # ================= misc =================
-'n.empty.goals': ('כאן תופיע המטרה הראשונה שלך. {כתוב|כתבי} אחת ונפרק אותה ביחד.', 'Your first goal will appear here. Write one and we will break it down together.', 'Ton premier objectif apparaîtra ici. Écris-en un, on le découpe ensemble.', 'Здесь появится твоя первая цель. Напиши её — разберём вместе.', 'سيظهر هدفك الأول هنا. {اكتب|اكتبي} واحداً وسنقسّمه معاً.'),
+'n.empty.goals': ('כאן תופיע המטרה הראשונה שלך. {כתוב|כתבי} אחת ונפרק אותה ביחד.', "Your first goal will appear here. Write one and we'll break it down together.", 'Ton premier objectif apparaîtra ici. Écris-en un, on le découpe ensemble.', 'Здесь появится твоя первая цель. Напиши её — разберём вместе.', 'سيظهر هدفك الأول هنا. {اكتب|اكتبي} واحداً وسنقسّمه معاً.'),
 
 # ================= SEO (title + meta description per language) =================
 'seo.title':     ('Proacty — להפסיק לדחות ולהתחיל לעשות',

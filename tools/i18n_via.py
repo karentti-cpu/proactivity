@@ -28,7 +28,7 @@ VIA = {
 'v.brave':   ('אומץ', 'Bravery', 'Bravoure', 'Храбрость', 'الشجاعة'),
 'v.brave.m': ('לא לברוח מאתגר, מקושי או מפחד', 'Not shrinking from challenge, difficulty or fear', 'Ne pas fuir le défi, la difficulté ou la peur', 'Не отступать перед трудностью или страхом', 'عدم الهروب من التحدّي أو الصعوبة أو الخوف'),
 'v.perse':   ('התמדה', 'Perseverance', 'Persévérance', 'Настойчивость', 'المثابرة'),
-'v.perse.m': ('לסיים את מה שהתחלתי, גם כשקשה', 'Finishing what I start, even when it is hard', 'Finir ce que je commence, même quand c\'est dur', 'Доводить начатое до конца, даже когда трудно', 'إنهاء ما بدأته حتى حين يصعب'),
+'v.perse.m': ('לסיים את מה שהתחלתי, גם כשקשה', "Finishing what I start, even when it's hard", "Finir ce que je commence, même quand c'est dur", 'Доводить начатое до конца, даже когда трудно', 'إنهاء ما بدأته حتى حين يصعب'),
 'v.honest':  ('יושרה', 'Honesty', 'Honnêteté', 'Честность', 'النزاهة'),
 'v.honest.m': ('לומר אמת ולהיות נאמן{|ה} לעצמי', 'Speaking the truth and being true to myself', 'Dire la vérité et être fidèle à moi-même', 'Говорить правду и быть верным себе', 'قول الحقيقة والصدق مع نفسي'),
 'v.zest':    ('להט', 'Zest', 'Enthousiasme', 'Энтузиазм', 'الحماس'),

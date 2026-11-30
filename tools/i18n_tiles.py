@@ -8,7 +8,7 @@ TILES = {
 'pu.how':   ('איך? ארבעה צעדים קטנים ביום, וכלים לרגעים שקשה בהם.', 'How? Four small steps a day, and tools for the hard moments.',
              'Comment ? Quatre petits pas par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.',
              'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
-'tr.0.t':   ('מה זה Proacty?', 'What is Proacty?', 'Qu\'est-ce que Proacty ?', 'Что такое Proacty?', 'ما هو Proacty؟'),
+'tr.0.t': ('מה זה Proacty?', "What's Proacty?", "Qu'est-ce que Proacty ?", 'Что такое Proacty?', 'ما هو Proacty؟'),
 'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
 
 # ---- I have … minutes ----
