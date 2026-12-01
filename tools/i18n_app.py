@@ -10,15 +10,11 @@ APP = {
 'o.age':         ('גיל', 'Age', 'Âge', 'Возраст', 'العمر'),
 'o.age.ph':      ('הגיל שלך', 'Your age', 'Ton âge', 'Твой возраст', 'عمرك'),
 'o.iam':        ('אני', 'I am', 'Je suis', 'Я', 'أنا'),
-'t.pickgnd': ('{בחר|בחרי} איך לפנות אליך — זה לוקח שנייה', 'Choose how the app should address you — it only takes a second', "Choisis comment s'adresser à toi — ça prend une seconde", 'Выбери, как к тебе обращаться, — это займёт секунду', '{اختر|اختاري} كيف نخاطبك — الأمر لا يستغرق سوى ثانية'),
+'t.pickgnd': ('{בחר|בחרי} איך לפנות אליך — זה לוקח שנייה', 'Choose how the app should address you — it only takes a second', "Choisis comment l'appli s'adresse à toi — c'est l'affaire d'une seconde", 'Выбери, как к тебе обращаться, — это займёт секунду', '{اختر|اختاري} كيف نخاطبك — الأمر لا يستغرق سوى ثانية'),
 'o.iam.boy':    ('בלשון זכר', 'Masculine form', 'Au masculin', 'В мужском роде', 'بصيغة المذكّر'),
 'o.iam.girl':   ('בלשון נקבה', 'Feminine form', 'Au féminin', 'В женском роде', 'بصيغة المؤنّث'),
 'o.iam.na':     ('ללא העדפה', 'No preference', 'Sans préférence', 'Без предпочтений', 'بلا تفضيل'),
-'o.iam.note':   ('זה רק קובע את צבע ברירת המחדל. אפשר לשנות אותו בכל רגע למעלה.',
-                 'This only sets your default colour. You can change it any time up top.',
-                 'Cela ne fixe que ta couleur par défaut. Modifiable à tout moment en haut.',
-                 'Это задаёт только цвет по умолчанию. Его можно сменить в любой момент сверху.',
-                 'هذا يحدد لونك الافتراضي فقط. يمكنك تغييره في أي وقت من الأعلى.'),
+'o.iam.note': ('זה רק קובע את צבע ברירת המחדל. אפשר לשנות אותו בכל רגע למעלה.', 'This only sets your default colour. You can change it any time up top.', "Cela définit seulement ta couleur par défaut, modifiable à tout moment en haut de l'écran.", 'Это задаёт только цвет по умолчанию. Его можно сменить в любой момент сверху.', 'هذا يحدد لونك الافتراضي فقط. يمكنك تغييره في أي وقت من الأعلى.'),
 
 'th.light':     ('מצב בהיר', 'Light mode', 'Mode clair', 'Светлая тема', 'الوضع الفاتح'),
 'th.dark':      ('מצב כהה', 'Dark mode', 'Mode sombre', 'Тёмная тема', 'الوضع الداكن'),
@@ -28,13 +24,9 @@ APP = {
 'th.acc.mint':  ('מנטה', 'Mint', 'Menthe', 'Мята', 'نعناع'),
 
 'o.2.t': ('מה מעניין אותך?', 'What are you into?', "Qu'est-ce qui t'intéresse\xa0?", 'Что тебе интересно?', 'ما الذي يهمك؟'),
-'o.2.s':         ('{בחר|בחרי} תחומים, {והוסף|והוסיפי} משלך אם חסר משהו.',
-                  'Pick your areas, and add your own if something is missing.',
-                  'Choisis tes domaines, et ajoute les tiens si besoin.',
-                  'Выбери направления и добавь свои, если чего-то не хватает.',
-                  '{اختر|اختاري} مجالاتك، {وأضف|وأضيفي} ما ينقص.'),
+'o.2.s': ('{בחר|בחרי} תחומים, {והוסף|והוסיפי} משלך אם חסר משהו.', 'Pick your areas, and add your own if something is missing.', "Choisis tes domaines, et ajoutes-en d'autres s'il en manque.", 'Выбери направления и добавь свои, если чего-то не хватает.', '{اختر|اختاري} مجالاتك، {وأضف|وأضيفي} ما ينقص.'),
 'o.2.custom':    ('תחום משלך', 'Your own area', 'Ton propre domaine', 'Своё направление', 'مجال خاص بك'),
-'o.2.custom.ph': ('משהו שלא ברשימה...', 'Something not on the list…', "Quelque chose qui n'y est pas…", 'Что-то, чего нет в списке…', 'شيء ليس في القائمة…'),
+'o.2.custom.ph': ('משהו שלא ברשימה...', 'Something not on the list…', 'Un domaine absent de la liste…', 'Что-то, чего нет в списке…', 'شيء ليس في القائمة…'),
 
 'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", 'Facile ou difficile\xa0?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
 
@@ -51,12 +43,12 @@ APP = {
 
 # ---------- paywall (onboarding step 9) ----------
 'o.9.t':         ('התוכנית שלך מוכנה', 'Your plan is ready', 'Ton plan est prêt', 'Твой план готов', 'خطتك جاهزة'),
-'o.9.s': ('בנינו אותה לפי מה שאמרת על הזמן והמטרות שלך. 14 הימים הראשונים חינם.', 'Built from what you said about your time and your goals. The first 14 days are free.', 'Construit à partir de ce que tu as dit sur ton temps et tes objectifs. Les 14 premiers jours sont gratuits.', 'Составлен с учётом того, что ты рассказал{|а} о своём времени и целях. Первые 14 дней — бесплатно.', 'بُنيت بناءً على ما {قلته|قلتِه} عن وقتك وأهدافك. أول 14 يوماً مجاناً.'),
+'o.9.s': ('בנינו אותה לפי מה שאמרת על הזמן והמטרות שלך. 14 הימים הראשונים חינם.', 'Built from what you said about your time and your goals. The first 14 days are free.', "Conçu d'après ton temps disponible et tes objectifs. Les 14 premiers jours sont offerts.", 'Составлен с учётом того, что ты рассказал{|а} о своём времени и целях. Первые 14 дней — бесплатно.', 'بُنيت بناءً على ما {قلته|قلتِه} عن وقتك وأهدافك. أول 14 يوماً مجاناً.'),
 'o.9.built1': ('{n} קטגוריות יומיות', '{n} daily categories', '{n} catégories quotidiennes', 'Ежедневных категорий: {n}', '{n} فئات يومية'),
 'o.9.built2': ('תוכנית אימונים ל-7 ימים', 'A 7-day training plan', 'Un programme sportif de 7 jours', 'План тренировок на 7 дней', 'خطة تمارين لسبعة أيام'),
 'o.9.built3': ('{n} מטרות מפורקות לצעדים', '{n} goals broken into steps', '{n} objectifs découpés en étapes', 'Целей, разбитых на шаги: {n}', '{n} أهداف مقسّمة إلى خطوات'),
 'o.9.later':     ('אולי אחר כך', 'Maybe later', 'Plus tard', 'Может быть, позже', 'ربما لاحقاً'),
-'o.9.laternote': ('תקופת הניסיון שלך התחילה. אפשר לשדרג מתי שתרצה{|י}.', "You're on the free trial. Upgrade whenever you like.", "Ta période d'essai est en cours. Tu pourras passer à l'offre payante quand tu veux.", 'Ты на пробном периоде. Перейти на полную версию можно в любой момент.', 'أنت الآن في الفترة التجريبية. يمكنك الترقية متى شئت.'),
+'o.9.laternote': ('תקופת הניסיון שלך התחילה. אפשר לשדרג מתי שתרצה{|י}.', "You're on the free trial. Upgrade whenever you like.", "Tu es en période d'essai gratuit. Passe à l'offre payante quand tu veux.", 'Ты на пробном периоде. Перейти на полную версию можно в любой момент.', 'أنت الآن في الفترة التجريبية. يمكنك الترقية متى شئت.'),
 
 # ---------- checkout stub ----------
 
@@ -76,7 +68,7 @@ APP = {
 
 # ---------- home ----------
 'h.ring.t': ('המעגל של היום', "Today's ring", "L'anneau du jour", 'Круг дня', 'دائرة اليوم'),
-'h.ring.s': ('כל משימה נסגרת בתמונה, וכל תמונה היא הוכחה שעשית. ממשיכים צעד אחר צעד.', 'Every task ends with a photo — proof that you did it. Keep going, step by step.', "Chaque tâche se valide par une photo — la preuve que tu l'as faite. Pas à pas.", 'Каждая задача закрывается фото — доказательством, что ты это сделал{|а}. Шаг за шагом.', 'كل مهمة تُغلق بصورة — دليل على أنك {فعلتها|فعلتِها}. خطوة بخطوة.'),
+'h.ring.s': ('כל משימה נסגרת בתמונה, וכל תמונה היא הוכחה שעשית. ממשיכים צעד אחר צעד.', 'Every task ends with a photo — proof that you did it. Keep going, step by step.', "Chaque tâche se valide par une photo, preuve que tu l'as accomplie. Continue, pas à pas.", 'Каждая задача закрывается фото — доказательством, что ты это сделал{|а}. Шаг за шагом.', 'كل مهمة تُغلق بصورة — دليل على أنك {فعلتها|فعلتِها}. خطوة بخطوة.'),
 'h.done':        ('הושלם', 'Done', 'Fait', 'Готово', 'مكتمل'),
 'h.streak':      ('רצף', 'Streak', 'Série', 'Серия', 'سلسلة'),
 'h.points':      ('XP', 'XP', 'XP', 'XP', 'XP'),
@@ -92,13 +84,13 @@ APP = {
 
 # ---------- goals ----------
 'g.t':           ('המטרות שלי', 'My goals', 'Mes objectifs', 'Мои цели', 'أهدافي'),
-'g.s': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב.', 'A goal is a target that matters to you over time. Every small step on the way counts.', "Un objectif, c'est un cap important pour toi, sur la durée. Chaque petit pas sur le chemin compte.", 'Цель — это то, что важно для тебя в долгосрочной перспективе. Каждый маленький шаг на пути к ней имеет значение.', 'الهدف غاية تهمّك على المدى الطويل، وكل خطوة صغيرة في الطريق إليه تُحتسب.'),
+'g.s': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב.', 'A goal is a target that matters to you over time. Every small step on the way counts.', "Un objectif, c'est un cap qui t'importe sur la durée. Chaque petit pas pour l'atteindre compte.", 'Цель — это то, что важно для тебя в долгосрочной перспективе. Каждый маленький шаг на пути к ней имеет значение.', 'الهدف غاية تهمّك على المدى الطويل، وكل خطوة صغيرة في الطريق إليه تُحتسب.'),
 'g.new.ph':      ('מטרה חדשה', 'A new goal', 'Nouvel objectif', 'Новая цель', 'هدف جديد'),
 'g.step.ph':     ('צעד משלך', 'Your own step', 'Ton étape', 'Свой шаг', 'خطوة خاصة بك'),
 
 # ---------- week ----------
 'w.t':           ('הטבלה השבועית', 'The weekly grid', 'Le tableau de la semaine', 'Недельная таблица', 'الجدول الأسبوعي'),
-'w.s': ('{סמן|סמני} כל יום שבו עשית את זה. היעד הוא מספר ימים בשבוע, לא כל יום — וכל סימון מוסיף XP.', 'Mark every day you did it. The target is a number of days a week, not every day — and every mark adds XP.', "Coche chaque jour où tu l'as fait. L'objectif est un nombre de jours par semaine, pas tous les jours — et chaque coche rapporte des XP.", 'Отмечай каждый день, когда получилось. Цель — определённое число дней в неделю, а не каждый день, и каждая отметка даёт XP.', '{ضع|ضعي} علامة على كل يوم {نفّذتها|نفّذتِها} فيه. الهدف عدد أيام في الأسبوع، لا كل يوم — وكل علامة تضيف XP.'),
+'w.s': ('{סמן|סמני} כל יום שבו עשית את זה. היעד הוא מספר ימים בשבוע, לא כל יום — וכל סימון מוסיף XP.', 'Mark every day you did it. The target is a number of days a week, not every day — and every mark adds XP.', "Coche chaque jour où tu l'as fait. Le but\xa0: un certain nombre de jours par semaine, pas tous les jours — et chaque coche rapporte des XP.", 'Отмечай каждый день, когда получилось. Цель — определённое число дней в неделю, а не каждый день, и каждая отметка даёт XP.', '{ضع|ضعي} علامة على كل يوم {نفّذتها|نفّذتِها} فيه. الهدف عدد أيام في الأسبوع، لا كل يوم — وكل علامة تضيف XP.'),
 'w.met':         ('הושגו', 'Met', 'Atteints', 'Достигнуто', 'تحقق'),
 'w.reset':       ('שבוע חדש', 'New week', 'Nouvelle semaine', 'Новая неделя', 'أسبوع جديد'),
 'w.col.mission': ('משימה', 'Mission', 'Mission', 'Задача', 'مهمة'),
@@ -127,7 +119,7 @@ APP = {
 
 # ---------- why it works ----------
 'y.t':           ('למה זה עובד', 'Why this works', 'Pourquoi ça marche', 'Почему это работает', 'لماذا ينجح هذا'),
-'y.s': ('כל מנגנון באפליקציה נשען על מחקר קיים. הנה הפירוט.', 'Every mechanism in the app is based on research. Here is each one and what it rests on.', 'Chaque mécanisme repose sur la recherche. Voici lesquels, et sur quelles études.', 'Каждый механизм здесь опирается на научные исследования. Вот что на чём основано.', 'كل آلية هنا تستند إلى بحث قائم. إليك الآليات والأبحاث التي تستند إليها.'),
+'y.s': ('כל מנגנון באפליקציה נשען על מחקר קיים. הנה הפירוט.', 'Every mechanism in the app is based on research. Here is each one and what it rests on.', "Chaque mécanisme de l'appli s'appuie sur la recherche. Les voici, avec leurs fondements.", 'Каждый механизм здесь опирается на научные исследования. Вот что на чём основано.', 'كل آلية هنا تستند إلى بحث قائم. إليك الآليات والأبحاث التي تستند إليها.'),
 'y.where': ('איפה באפליקציה', 'Where in the app', "Où dans l'appli", 'Где в приложении', 'أين في التطبيق'),
 
 # ---------- camera ----------
@@ -148,7 +140,7 @@ APP = {
 # ---------- praise (random on completion) ----------
 'p.1': ('זה נחשב.', 'That counts.', 'Ça compte.', 'Засчитано.', 'هذا يُحتسب.'),
 'p.2': ('עוד אחד בכיס.', 'One more in the bag.', 'Un de plus.', 'Ещё один в копилку.', 'واحدة أخرى أُنجزت.'),
-'p.3': ('ככה בונים רצף.', 'This is how a streak gets built.', "C'est comme ça qu'on bâtit une série.", 'Так и строится серия.', 'هكذا تُبنى السلسلة.'),
+'p.3': ('ככה בונים רצף.', 'This is how a streak gets built.', "C'est ainsi qu'une série se construit.", 'Так и строится серия.', 'هكذا تُبنى السلسلة.'),
 'p.4': ('החלטת, ועשית.', 'You decided, and you did it.', "Tu as décidé, et tu l'as fait.", 'Решил{|а} — и сделал{|а}.', '{قررت|قررتِ}، {وفعلت|وفعلتِ}.'),
 'p.5': ('קטן, אבל אמיתי.', 'Small, but real.', 'Petit, mais réel.', 'Маленький, но настоящий шаг.', 'صغير، لكنه حقيقي.'),
 }

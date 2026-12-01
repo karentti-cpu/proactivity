@@ -8,24 +8,12 @@ to work for anyone, which is why few of them carry one.
 PRO = {
 
 # ---------- the tier ----------
-'pro.lock.t':     ('זה נמצא בפרו',
-                   'This one is in Pro',
-                   'Ça fait partie de Pro',
-                   'Это входит в Pro',
-                   'هذه الميزة ضمن Pro'),
-'pro.lock.cta':   ('לראות מה יש בפרו', 'See what Pro includes', 'Voir ce que Pro contient',
-                   'Посмотреть, что входит в Pro', 'اطّلع على ما يشمله Pro'),
+'pro.lock.t': ('זה נמצא בפרו', 'This one is in Pro', 'Disponible avec Pro', 'Это входит в Pro', 'هذه الميزة ضمن Pro'),
+'pro.lock.cta': ('לראות מה יש בפרו', 'See what Pro includes', "Découvrir ce qu'offre Pro", 'Посмотреть, что входит в Pro', 'اطّلع على ما يشمله Pro'),
 'pro.have':       ('יש לי כבר קוד', 'I already have a key', 'J\'ai déjà une clé',
                    'У меня уже есть ключ', 'لديّ مفتاح بالفعل'),
 'pro.f.body': ('לשונית „גוף” — תוכנית אימונים שנבנית לפי מה שאמרת, שגרת טיפוח לפי סוג עור, והמקרר שמציע מתכון ממה שיש בבית.', 'The Body tab — a workout plan built from what you told it, a skincare routine by skin type, and the fridge that suggests a recipe from what you already have.', "L'onglet Corps — un programme sportif construit à partir de tes réponses, une routine de soins selon ton type de peau, et le frigo qui propose une recette avec ce que tu as.", 'Вкладка «Тело» — план тренировок, собранный из твоих ответов, уход за кожей по её типу и холодильник, который предлагает рецепт из того, что уже есть дома.', 'تبويب الجسم — خطة تمارين تُبنى ممّا قلته، وروتين عناية حسب نوع البشرة، والثلاجة التي تقترح وصفة مما هو موجود في البيت.'),
-'pro.f.trend':    ('הגרף שמראה איך מדד הפרואקטיביות שלך זז לאורך הזמן, שאלון אחרי שאלון.',
-                   'The chart that shows how your proactivity score has moved over time, '
-                   'check-in after check-in.',
-                   'Le graphique qui montre comment ton indice de proactivité a bougé dans le temps, '
-                   'bilan après bilan.',
-                   'График, который показывает, как менялся твой индекс проактивности — '
-                   'от одной проверки к другой.',
-                   'الرسم الذي يُظهر كيف تحرّك مؤشر المبادرة لديك مع الوقت، مراجعة بعد مراجعة.'),
+'pro.f.trend': ('הגרף שמראה איך מדד הפרואקטיביות שלך זז לאורך הזמן, שאלון אחרי שאלון.', 'The chart that shows how your proactivity score has moved over time, check-in after check-in.', "Le graphique qui retrace l'évolution de ton indice de proactivité, bilan après bilan.", 'График, который показывает, как менялся твой индекс проактивности — от одной проверки к другой.', 'الرسم الذي يُظهر كيف تحرّك مؤشر المبادرة لديك مع الوقت، مراجعة بعد مراجعة.'),
 'pro.goalmax': ('בגרסה החינמית אפשר עד {n} יעדים פעילים. אפשר לסיים יעד קיים, או לפתוח את פרו.', 'The free plan allows {n} active targets. Finish one, or unlock Pro.', "{n} objectifs actifs, c'est le maximum en gratuit. Termines-en un, ou passe à Pro.", 'Максимум на бесплатном тарифе — активных целей: {n}. Заверши одну или открой Pro.', '{n} أهداف نشطة هي الحد الأقصى في النسخة المجانية. {أنهِ|أنهي} هدفاً، أو {افتح|افتحي} Pro.'),
 
 # ---------- state ----------
@@ -38,12 +26,12 @@ PRO = {
 'pro.state.free': ('התוכנית החינמית. הליבה נשארת פתוחה תמיד.', 'The free plan. The core always stays open.', "L'offre gratuite. L'essentiel reste toujours accessible.", 'Бесплатный тариф. Основа всегда открыта.', 'الخطة المجانية. الأساس يبقى مفتوحاً دائماً.'),
 
 # ---------- licence ----------
-'pro.lic.s': ('הקוד מגיע במייל אחרי התשלום. הוא מפעיל את פרו גם במכשיר אחר.', 'The key arrives by email after payment. It also unlocks Pro on other devices.', 'La clé arrive par e-mail après le paiement. Elle ouvre aussi Pro sur un autre appareil.', 'Ключ приходит на почту после оплаты. Он открывает Pro и на другом устройстве.', 'يصلك المفتاح بالبريد بعد الدفع. وهو يفتح Pro على جهاز آخر أيضاً.'),
+'pro.lic.s': ('הקוד מגיע במייל אחרי התשלום. הוא מפעיל את פרו גם במכשיר אחר.', 'The key arrives by email after payment. It also unlocks Pro on other devices.', 'La clé arrive par e-mail après le paiement. Elle débloque aussi Pro sur tes autres appareils.', 'Ключ приходит на почту после оплаты. Он открывает Pro и на другом устройстве.', 'يصلك المفتاح بالبريد بعد الدفع. وهو يفتح Pro على جهاز آخر أيضاً.'),
 'pro.lic.ph': ('להדביק כאן את הקוד', 'Paste the key here', 'Colle la clé ici', 'Вставь ключ сюда', '{الصق|الصقي} المفتاح هنا'),
 'pro.lic.go': ('להפעיל', 'Activate', 'Activer', 'Активировать', 'تفعيل'),
 'pro.lic.empty': ('צריך להדביק קוד קודם.', 'Paste a key first.', "Colle d'abord une clé.", 'Сначала вставь ключ.', '{الصق|الصقي} مفتاحاً أولاً.'),
 'pro.lic.checking': ('בודקים מול השרת…', 'Checking with the provider…', 'Vérification en cours…', 'Проверяем у провайдера…', 'جارٍ التحقق لدى مزوّد الدفع…'),
-'pro.lic.ok': ('פרו נפתח. תודה.', 'Pro is unlocked. Thank you.', 'Pro est ouvert. Merci.', 'Pro открыт. Спасибо.', 'تم فتح Pro. شكراً لك.'),
+'pro.lic.ok': ('פרו נפתח. תודה.', 'Pro is unlocked. Thank you.', 'Pro est débloqué. Merci\xa0!', 'Pro открыт. Спасибо.', 'تم فتح Pro. شكراً لك.'),
 'pro.lic.bad': ('הקוד לא התקבל. {בדוק|בדקי} אותו שוב, או {כתוב|כתבי} לי.', "That key wasn't accepted. Check it, or write to me.", "Cette clé n'a pas été acceptée. Vérifie-la, ou écris-moi.", 'Ключ не принят. Проверь его или напиши мне.', 'لم يُقبل المفتاح. {تحقّق|تحقّقي} منه، أو {راسلني|راسليني}.'),
 'pro.lic.net': ('החיבור נח לרגע. ננסה שוב עוד רגע.', 'The connection is taking a break. Try again in a moment.', 'La connexion fait une pause. Réessaie dans un instant.', 'Связь прервалась. Попробуй ещё раз чуть позже.', 'الاتصال متوقف مؤقتاً. {حاول|حاولي} بعد قليل.'),
 'pro.lic.release': ('לשחרר את המכשיר הזה', 'Release this device', 'Libérer cet appareil', 'Отвязать это устройство', 'إلغاء ربط هذا الجهاز'),
@@ -60,9 +48,9 @@ PRO = {
 'pay.close':      ('סגירה', 'Close', 'Fermer', 'Закрыть', 'إغلاق'),
 'pay.load': ('טופס התשלום נטען…', 'Loading the payment form…', 'Chargement du formulaire de paiement…', 'Загружаем форму оплаты…', 'جارٍ تحميل نموذج الدفع…'),
 'pay.err': ('טופס התשלום לא נפתח. {בדוק|בדקי} את החיבור {ונסה|ונסי} שוב — ואם זה חוזר, {כתוב|כתבי} לי ואסדר את זה.', "The payment form didn't open. Check your connection and try again — and if it keeps happening, write to me and I'll sort it out.", "Le formulaire de paiement ne s'est pas ouvert. Vérifie ta connexion et réessaie — et si ça continue, écris-moi et je m'en occupe.", 'Форма оплаты не открылась. Проверь соединение и попробуй снова — а если повторится, напиши мне, и я разберусь.', 'لم يُفتح نموذج الدفع. {تحقّق|تحقّقي} من اتصالك {وحاول|وحاولي} مرة أخرى — وإن تكرّر ذلك {فاكتب|فاكتبي} لي وسأتولّى الأمر.'),
-'pay.sec': ('הפרטים מוקלדים אצל Paddle, ספק התשלומים. הם לא עוברים דרך האפליקציה ולא נשמרים אצלי — גם לא מספר הכרטיס.', "The details are typed into Paddle, the payment provider. They don't pass through the app and I never store them — not even the card number.", 'Les informations sont saisies chez Paddle, le prestataire de paiement. Elles ne passent pas par ce site et je ne les conserve jamais — numéro de carte compris.', 'Данные вводятся на стороне Paddle, платёжного провайдера. Они не проходят через приложение, и я их не храню — номер карты в том числе.', 'تُدخل البيانات لدى Paddle، مزوّد الدفع. هي لا تمرّ عبر هذا الموقع ولا أحفظها أبداً — بما في ذلك رقم البطاقة.'),
-'pay.done.t': ('התשלום עבר. פרו פתוח.', 'Payment went through. Pro is unlocked.', 'Paiement effectué. Pro est ouvert.', 'Оплата прошла. Pro открыт.', 'تم الدفع. Pro مفتوح.'),
-'pay.done.s': ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. יש לך מנוי — לא התחייבות: אפשר לבטל מתי {שתרצה|שתרצי}.', "Thank you. Everything is open on this device, and the receipt was sent to the email you entered. It's a subscription, not a commitment: cancel whenever you want.", "Merci. Tout est ouvert sur cet appareil, et le reçu a été envoyé à l'adresse que tu as saisie. C'est un abonnement sans engagement\xa0: tu peux annuler quand tu veux.", 'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. Это подписка, а не обязательство: отменить можно когда захочешь.', 'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. هذا اشتراك وليس التزاماً: يمكنك الإلغاء متى شئت.'),
+'pay.sec': ('הפרטים מוקלדים אצל Paddle, ספק התשלומים. הם לא עוברים דרך האפליקציה ולא נשמרים אצלי — גם לא מספר הכרטיס.', "The details are typed into Paddle, the payment provider. They don't pass through the app and I never store them — not even the card number.", "Les informations sont saisies chez Paddle, le prestataire de paiement. Elles ne passent pas par l'appli et je ne les conserve jamais — pas même le numéro de carte.", 'Данные вводятся на стороне Paddle, платёжного провайдера. Они не проходят через приложение, и я их не храню — номер карты в том числе.', 'تُدخل البيانات لدى Paddle، مزوّد الدفع. هي لا تمرّ عبر هذا الموقع ولا أحفظها أبداً — بما في ذلك رقم البطاقة.'),
+'pay.done.t': ('התשלום עבר. פרו פתוח.', 'Payment went through. Pro is unlocked.', 'Paiement effectué. Pro est débloqué.', 'Оплата прошла. Pro открыт.', 'تم الدفع. Pro مفتوح.'),
+'pay.done.s': ('תודה. הכל פתוח במכשיר הזה, והקבלה נשלחה למייל שהזנת. יש לך מנוי — לא התחייבות: אפשר לבטל מתי {שתרצה|שתרצי}.', "Thank you. Everything is open on this device, and the receipt was sent to the email you entered. It's a subscription, not a commitment: cancel whenever you want.", "Merci. Tout est débloqué sur cet appareil, et le reçu a été envoyé à l'adresse saisie. Abonnement sans engagement\xa0: tu peux résilier quand tu veux.", 'Спасибо. На этом устройстве открыто всё, а чек ушёл на указанную почту. Это подписка, а не обязательство: отменить можно когда захочешь.', 'شكراً لك. كل شيء مفتوح على هذا الجهاز، وأُرسلت الفاتورة إلى البريد الذي أدخلته. هذا اشتراك وليس التزاماً: يمكنك الإلغاء متى شئت.'),
 'pay.ok': ('מעבר לאפליקציה', 'Take me to the app', "Aller dans l'appli", 'Открыть приложение', 'خذني إلى التطبيق'),
 # The honest version of the privacy promise, for when a card can be entered.
 'pay.privacy': ('לא מבקשים מייל, טלפון או כתובת, והכל נשמר במכשיר שלך בלבד. רק אם {תחליט|תחליטי} לשלם — הפרטים האלה נמסרים לספק התשלומים, לא לי.', "We don't ask for email, phone or address, and everything stays in your browser only. Only if you choose to pay do those details go to the payment provider — not to me.", "On ne demande ni e-mail, ni téléphone, ni adresse, et tout reste dans ton navigateur. Ce n'est que si tu choisis de payer que ces informations vont au prestataire de paiement — pas à moi.", 'Мы не просим почту, телефон или адрес, и всё хранится только в твоём браузере. Только если ты решишь заплатить, эти данные уйдут платёжному провайдеру — не мне.', 'لا نطلب بريداً ولا هاتفاً ولا عنواناً، وكل شيء يبقى في متصفحك فقط. ولا تنتقل هذه البيانات إلى مزوّد الدفع إلا إذا اخترت الدفع — لا إليّ.'),
@@ -71,17 +59,17 @@ PRO = {
 # ---------- backup ----------
 'bk.t':           ('גיבוי ושחזור', 'Backup and restore', 'Sauvegarde et restauration',
                    'Резервная копия', 'نسخة احتياطية واستعادة'),
-'bk.s': ('הכל נשמר רק במכשיר הזה. קובץ גיבוי אחד הוא ההבדל בין "החלפתי טלפון" ל"איבדתי חצי שנה". חינם, תמיד.', 'Everything lives on this device only. One backup file is the difference between "I changed phones" and "I lost six months". Free, always.', "Tout est stocké sur cet appareil uniquement. Un fichier de sauvegarde, c'est la différence entre «\xa0j'ai changé de téléphone\xa0» et «\xa0j'ai perdu six mois\xa0». Gratuit, toujours.", 'Всё хранится только на этом устройстве. Один файл копии решает, будет ли это «я сменил{|а} телефон» или «я потерял{|а} полгода». Бесплатно, всегда.', 'كل شيء محفوظ على هذا الجهاز فقط. ملف نسخة احتياطية واحد هو الفرق بين «غيّرت الهاتف» و«فقدت ستة أشهر». مجاناً، دائماً.'),
+'bk.s': ('הכל נשמר רק במכשיר הזה. קובץ גיבוי אחד הוא ההבדל בין "החלפתי טלפון" ל"איבדתי חצי שנה". חינם, תמיד.', 'Everything lives on this device only. One backup file is the difference between "I changed phones" and "I lost six months". Free, always.', "Tout est stocké uniquement sur cet appareil. Un simple fichier de sauvegarde fait la différence entre «\xa0j'ai changé de téléphone\xa0» et «\xa0j'ai perdu six mois\xa0». Gratuit, pour toujours.", 'Всё хранится только на этом устройстве. Один файл копии решает, будет ли это «я сменил{|а} телефон» или «я потерял{|а} полгода». Бесплатно, всегда.', 'كل شيء محفوظ على هذا الجهاز فقط. ملف نسخة احتياطية واحد هو الفرق بين «غيّرت الهاتف» و«فقدت ستة أشهر». مجاناً، دائماً.'),
 'bk.export': ('לשמור קובץ גיבוי', 'Save a backup', 'Enregistrer une sauvegarde', 'Сохранить копию', 'احفظ نسخة احتياطية'),
 'bk.import': ('לשחזר מקובץ', 'Restore from a file', 'Restaurer depuis un fichier', 'Восстановить из файла', 'استعد من ملف'),
-'bk.done': ('הגיבוי ירד למכשיר.', 'Backup saved to your device.', 'La sauvegarde a été téléchargée.', 'Копия скачана.', 'تم تنزيل النسخة الاحتياطية.'),
+'bk.done': ('הגיבוי ירד למכשיר.', 'Backup saved to your device.', 'Sauvegarde enregistrée sur ton appareil.', 'Копия скачана.', 'تم تنزيل النسخة الاحتياطية.'),
 'bk.bad': ('זה לא קובץ גיבוי של Proacty.', "That's not a Proacty backup file.", "Ce n'est pas un fichier de sauvegarde Proacty.", 'Это не файл резервной копии Proacty.', 'هذا ليس ملف نسخة احتياطية لـ Proacty.'),
 'bk.confirm': ('לשחזר את הגיבוי הזה?\n\nשם: {name}\nנקודות: {pts}\nרצף: {sk}\nיעדים: {g}\n\nכל מה שיש עכשיו במכשיר יוחלף.', 'Restore this backup?\n\nName: {name}\nPoints: {pts}\nStreak: {sk}\nTargets: {g}\n\nEverything currently on this device will be replaced.', 'Restaurer cette sauvegarde\xa0?\n\nNom\xa0: {name}\nPoints\xa0: {pts}\nSérie\xa0: {sk}\nObjectifs\xa0: {g}\n\nTout ce qui est sur cet appareil sera remplacé.', 'Восстановить эту копию?\n\nИмя: {name}\nОчки: {pts}\nСерия: {sk}\nЦели: {g}\n\nВсё, что сейчас на устройстве, будет заменено.', 'استعادة هذه النسخة؟\n\nالاسم: {name}\nالنقاط: {pts}\nالسلسلة: {sk}\nالأهداف: {g}\n\nسيُستبدل كل ما هو موجود على هذا الجهاز.'),
-'bk.full': ('האחסון במכשיר מלא. כדאי לשמור גיבוי ולפנות מקום.', 'Device storage is full. Save a backup and free some space.', 'Le stockage est plein. Enregistre une sauvegarde et libère de la place.', 'Память устройства заполнена. Сохрани копию и освободи место.', 'مساحة التخزين ممتلئة. {احفظ|احفظي} نسخة احتياطية {وأفرغ|وأفرغي} بعض المساحة.'),
+'bk.full': ('האחסון במכשיר מלא. כדאי לשמור גיבוי ולפנות מקום.', 'Device storage is full. Save a backup and free some space.', "La mémoire de l'appareil est pleine. Fais une sauvegarde, puis libère de la place.", 'Память устройства заполнена. Сохрани копию и освободи место.', 'مساحة التخزين ممتلئة. {احفظ|احفظي} نسخة احتياطية {وأفرغ|وأفرغي} بعض المساحة.'),
 
 # ---------- calendar ----------
 'cal.add': ('להוסיף ליומן', 'Add to calendar', 'Ajouter au calendrier', 'Добавить в календарь', 'أضف إلى التقويم'),
-'cal.done': ('הקובץ ירד. {פתח|פתחי} אותו, והוא יתווסף ליומן.', 'File downloaded. Open it to add this to your calendar.', "Le fichier est téléchargé. Ouvre-le et ton calendrier l'ajoutera.", 'Файл скачан. Открой его — календарь добавит событие.', 'تم تنزيل الملف. {افتحه|افتحيه} وسيضيفه التقويم.'),
+'cal.done': ('הקובץ ירד. {פתח|פתחי} אותו, והוא יתווסף ליומן.', 'File downloaded. Open it to add this to your calendar.', "Fichier téléchargé. Ouvre-le pour l'ajouter à ton calendrier.", 'Файл скачан. Открой его — календарь добавит событие.', 'تم تنزيل الملف. {افتحه|افتحيه} وسيضيفه التقويم.'),
 'cal.time':       ('שעת התזכורת', 'Reminder time', 'Heure du rappel',
                    'Время напоминания', 'وقت التذكير'),
 'cal.time.h': ('השעה שתיכנס ליומן כשמוסיפים יעד.', 'The time added to your calendar when you add a target.', "L'heure inscrite au calendrier quand tu ajoutes un objectif.", 'Час, который попадёт в календарь при добавлении цели.', 'الساعة التي تُسجَّل في التقويم عند إضافة هدف.'),
@@ -126,13 +114,12 @@ PRO = {
 'gc.done':        ('הושלם ב־{d}', 'Completed {d}', 'Terminé le {d}',
                    'Завершено {d}', 'اكتمل في {d}'),
 'gc.reopen':      ('לפתוח מחדש', 'Reopen', 'Rouvrir', 'Открыть снова', 'أعد فتحه'),
-'t.gpaused': ('היעד בהפסקה, שמור ומחכה לך.', 'The target is on a break, saved and waiting for you.', "L'objectif est en pause\xa0: il est gardé et t'attend.", 'Цель на паузе — сохранена и ждёт тебя.', 'الهدف في استراحة، محفوظ وبانتظارك.'),
-'t.gresumed':     ('חזרנו ליעד הזה.', 'Back on this target.', 'De retour sur cet objectif.',
-                   'Возвращаемся к этой цели.', 'عدنا إلى هذا الهدف.'),
-'t.gdone': ('היעד הושלם ונשמר.', 'Target completed and saved.', 'Objectif terminé. Il est conservé.', 'Цель достигнута. Она сохранена.', 'اكتمل الهدف. تم حفظه.'),
+'t.gpaused': ('היעד בהפסקה, שמור ומחכה לך.', 'The target is on a break, saved and waiting for you.', "L'objectif est en pause\xa0: il est sauvegardé et t'attend.", 'Цель на паузе — сохранена и ждёт тебя.', 'الهدف في استراحة، محفوظ وبانتظارك.'),
+'t.gresumed': ('חזרנו ליעד הזה.', 'Back on this target.', 'Objectif repris.', 'Возвращаемся к этой цели.', 'عدنا إلى هذا الهدف.'),
+'t.gdone': ('היעד הושלם ונשמר.', 'Target completed and saved.', 'Objectif atteint et conservé.', 'Цель достигнута. Она сохранена.', 'اكتمل الهدف. تم حفظه.'),
 
 # ---------- streak ----------
-'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Fais une chose aujourd'hui et ta série de {n} jours continue\xa0!", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم لتستمرّ سلسلة الـ{n} يوماً!'),
+'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Fais une chose aujourd'hui pour prolonger ta série de {n} jours\xa0!", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم لتستمرّ سلسلة الـ{n} يوماً!'),
 # ---------- the check-in: age, multi-select, the two closing questions ----------
 'qz.age.q': ('{בן כמה אתה|בת כמה את}?', 'How old are you?', 'Quel âge as-tu\xa0?', 'Сколько тебе лет?', 'كم عمرك؟'),
 'qz.age.s':       ('כדי שהשאלות יהיו על החיים שלך ולא על חיים של מישהו אחר.',
@@ -145,5 +132,5 @@ PRO = {
                    'Можно выбрать несколько', 'يمكنك اختيار أكثر من واحد'),
 'qz.p.areas': ('באילו תחומים {אתה רוצה|את רוצה} להשתפר?', 'Which areas do you want to work on?', 'Dans quels domaines veux-tu progresser\xa0?', 'В каких областях ты хочешь продвинуться?', 'في أي المجالات {تريد|تريدين} أن {تتحسّن|تتحسّني}؟'),
 'qz.p.blocks': ('מה הכי מעכב אותך?', 'What gets in your way most?', "Qu'est-ce qui te freine le plus\xa0?", 'Что мешает тебе больше всего?', 'ما الذي يعيقك أكثر؟'),
-'gc.fromquiz': ('סימנו לפי מה שאמרת בשאלון — אפשר לבחור אחרת.', 'Pre-selected from your check-in answers — you can change them.', "Présélectionné d'après ton bilan — tu peux choisir autrement.", 'Отмечено по твоим ответам — можно выбрать иначе.', 'مُعلَّم بحسب ما قلته في المراجعة — يمكنك الاختيار بشكل مختلف.'),
+'gc.fromquiz': ('סימנו לפי מה שאמרת בשאלון — אפשר לבחור אחרת.', 'Pre-selected from your check-in answers — you can change them.', "Présélection d'après ton bilan — libre à toi de la modifier.", 'Отмечено по твоим ответам — можно выбрать иначе.', 'مُعلَّم بحسب ما قلته في المراجعة — يمكنك الاختيار بشكل مختلف.'),
 }

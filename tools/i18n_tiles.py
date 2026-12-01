@@ -5,7 +5,7 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 TILES = {
-'pu.how': ('איך? ארבעה צעדים קטנים ביום, וכלים לרגעים שקשה בהם.', 'How? Four small steps a day, and tools for the hard moments.', 'Comment\xa0? Quatre petits pas par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.', 'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
+'pu.how': ('איך? ארבעה צעדים קטנים ביום, וכלים לרגעים שקשה בהם.', 'How? Four small steps a day, and tools for the hard moments.', 'Comment\xa0? Quatre petites étapes par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.', 'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
 'tr.0.t': ('מה זה Proacty?', "What's Proacty?", "Qu'est-ce que Proacty\xa0?", 'Что такое Proacty?', 'ما هو Proacty؟'),
 'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
 
@@ -38,17 +38,17 @@ TILES = {
 'ms.eye.i': ('לבחור חפץ אחד ולהתבונן בו כאילו רואים אותו בפעם הראשונה: הצבעים, הצורה, האור, הצל.', 'Pick one object and look at it as if seeing it for the first time: the colours, the shape, the light, the shadow.', "Choisir un objet et le regarder comme pour la première fois\xa0: les couleurs, la forme, la lumière, l'ombre.", 'Выбрать один предмет и смотреть на него, будто видишь впервые: цвета, форму, свет, тень.', 'اختر شيئاً واحداً وتأمّله كأنك تراه أول مرة: الألوان، الشكل، الضوء، الظل.'),
 'tm.min': ('דקות', 'min', 'min', 'мин', 'دقائق'),
 'pr.tools': ('כלים', 'Tools', 'Outils', 'Инструменты', 'أدوات'),
-'pr.games.s': ('משחקים קצרים לתרגול הצעד, בכיף', 'Short, fun games to practise this step', "De petits jeux pour s'entraîner à cette étape, en s'amusant", 'Короткие игры для этого шага, для удовольствия', 'ألعاب قصيرة لتمرين هذه الخطوة بمتعة'),
+'pr.games.s': ('משחקים קצרים לתרגול הצעד, בכיף', 'Short, fun games to practise this step', "De petits jeux pour travailler cette étape en s'amusant", 'Короткие игры для этого шага, для удовольствия', 'ألعاب قصيرة لتمرين هذه الخطوة بمتعة'),
 'pr.game':  ('משחק', 'Game', 'Jeu', 'Игра', 'لعبة'),
 
 # ---- tables: building and ticking ----
 'trk.mode.build': ('בנייה', 'Build', 'Construire', 'Создание', 'بناء'),
 'trk.mode.mark': ('סימון', 'Tick', 'Cocher', 'Отметки', 'تأشير'),
 'trk.b.title': ('מה בניתי עד עכשיו:', 'What I have built so far:', "Ce que j'ai construit jusqu'ici\xa0:", 'Что я уже составил{|а}:', 'ما بنيته حتى الآن:'),
-'trk.b.empty': ('עוד אין כלום. מתחילים במטרה ראשית, ומתחתיה כותבים יעדים קטנים שמסמנים כל יום.', 'Nothing yet. Start with a main goal, then write small targets under it to tick every day.', "Rien pour l'instant. Commence par un objectif principal, puis écris dessous de petites cibles à cocher chaque jour.", 'Пока пусто. Начни с главной цели, а под ней запиши маленькие шаги, которые будешь отмечать каждый день.', 'لا شيء بعد. ابدأ بهدف رئيسي، ثم اكتب تحته أهدافاً صغيرة تضع عليها ✓ كل يوم.'),
+'trk.b.empty': ('עוד אין כלום. מתחילים במטרה ראשית, ומתחתיה כותבים יעדים קטנים שמסמנים כל יום.', 'Nothing yet. Start with a main goal, then write small targets under it to tick every day.', "Rien pour l'instant. Commence par un objectif principal, puis ajoute en dessous de petites cibles à cocher chaque jour.", 'Пока пусто. Начни с главной цели, а под ней запиши маленькие шаги, которые будешь отмечать каждый день.', 'لا شيء بعد. ابدأ بهدف رئيسي، ثم اكتب تحته أهدافاً صغيرة تضع عليها ✓ كل يوم.'),
 'trk.b.head':     ('מטרה ראשית', 'Main goal', 'Objectif principal', 'Главная цель', 'الهدف الرئيسي'),
 'trk.b.head.ph': ('למשל: יותר תנועה', 'For example: more movement', 'Par exemple\xa0: bouger plus', 'Например: больше движения', 'مثلاً: حركة أكثر'),
-'trk.b.sub': ('יעד קונקרטי מתחתיה: מה, כמה, מתי', 'A concrete target under it: what, how much, when', 'Une cible concrète dessous\xa0: quoi, combien, quand', 'Конкретный шаг под ней: что, сколько, когда', 'هدف ملموس تحته: ماذا، كم، متى'),
+'trk.b.sub': ('יעד קונקרטי מתחתיה: מה, כמה, מתי', 'A concrete target under it: what, how much, when', 'En dessous, une cible concrète\xa0: quoi, combien, quand', 'Конкретный шаг под ней: что, сколько, когда', 'هدف ملموس تحته: ماذا، كم، متى'),
 'trk.b.done': ('סיימתי, לטבלה', 'Done, go to the table', 'Terminé, voir le tableau', 'Готово, к таблице', 'انتهيت، إلى الجدول'),
 'trk.b.edit':     ('לערוך את הטבלה', 'Edit the table', 'Modifier le tableau', 'Изменить таблицу', 'عدّل الجدول'),
 'trk.b.head2': ('מטרה ראשית נוספת', 'Another main goal', 'Un autre objectif principal', 'Ещё одна главная цель', 'هدف رئيسي آخر'),

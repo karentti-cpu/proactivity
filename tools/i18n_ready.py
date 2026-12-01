@@ -16,12 +16,12 @@ READY = {
 'rgc.money': ('כסף וסדר', 'Money and organisation', 'Argent et rangement', 'Деньги и порядок', 'المال والتنظيم'),
 'rgc.calm':   ('רגש ושקט', 'Feelings and calm', 'Émotions et calme', 'Чувства и спокойствие', 'المشاعر والهدوء'),
 'rgc.create': ('יצירה ותחביבים', 'Creativity and hobbies', 'Création et loisirs', 'Творчество и хобби', 'الإبداع والهوايات'),
-'rgc.why': ('נבחרו לפי הגיל, השאלון והבחירות שלך', 'Picked based on your age, your check-in and your choices', 'Sélectionnés selon ton âge, ton questionnaire et tes choix', 'Подобраны по возрасту, опросу и твоему выбору', 'مختارة حسب عمرك واستبيانك واختياراتك'),
+'rgc.why': ('נבחרו לפי הגיל, השאלון והבחירות שלך', 'Picked based on your age, your check-in and your choices', "Sélectionnés d'après ton âge, ton bilan et tes choix", 'Подобраны по возрасту, опросу и твоему выбору', 'مختارة حسب عمرك واستبيانك واختياراتك'),
 
 # ---------- body and health ----------
 'rg.13.t': ('לשחק יותר בחוץ', 'Play outside more', 'Jouer plus dehors', 'Больше играть на улице', 'اللعب في الخارج أكثر'),
 'rg.13.d': ('חצי שעה בחוץ, עם כדור או אופניים', 'Half an hour outside, with a ball or a bike', 'Une demi-heure dehors, avec un ballon ou un vélo', 'Полчаса на улице, с мячом или велосипедом', 'نصف ساعة في الخارج، مع كرة أو دراجة'),
-'rg.13.n': ('לשלוח הודעה לחבר ולקבוע', 'Message a friend and set a time', 'Envoyer un message à un ami pour se retrouver', 'Написать другу и договориться о времени', 'مراسلة صديق وتحديد موعد'),
+'rg.13.n': ('לשלוח הודעה לחבר ולקבוע', 'Message a friend and set a time', 'Proposer à un ami de se voir', 'Написать другу и договориться о времени', 'مراسلة صديق وتحديد موعد'),
 'rg.14.t': ('לשתות יותר מים', 'Drink more water', 'Boire plus d\'eau', 'Пить больше воды', 'شرب المزيد من الماء'),
 'rg.14.d': ('8 כוסות מים', '8 glasses of water', '8 verres d\'eau', '8 стаканов воды', '8 أكواب ماء'),
 'rg.14.n': ('למלא בקבוק ולשים אותו לידי', 'Fill a bottle and keep it nearby', 'Remplir une bouteille et la garder près de soi', 'Наполнить бутылку и поставить рядом', 'ملء زجاجة ووضعها بالقرب منك'),
@@ -36,7 +36,7 @@ READY = {
 'rg.17.n': ('לפרוס מזרן ליד המיטה', 'Lay a mat by the bed', 'Poser un tapis près du lit', 'Постелить коврик у кровати', 'فرش سجادة تمارين بجانب السرير'),
 'rg.18.t': ('ארוחת בוקר לפני בית הספר', 'Breakfast before school', 'Petit-déjeuner avant l\'école', 'Завтрак перед школой', 'فطور قبل المدرسة'),
 'rg.18.d': ('לאכול משהו קטן בבוקר', 'Eat something small in the morning', 'Manger un petit quelque chose le matin', 'Съесть что-нибудь утром', 'أكل شيء صغير في الصباح'),
-'rg.18.n': ('להכין בערב משהו לבוקר', 'In the evening, get something ready for the morning', 'Préparer ce soir quelque chose pour le matin', 'Вечером приготовить что-то на утро', 'تحضير شيء للصباح من المساء'),
+'rg.18.n': ('להכין בערב משהו לבוקר', 'In the evening, get something ready for the morning', 'Préparer ce soir de quoi manger le matin', 'Вечером приготовить что-то на утро', 'تحضير شيء للصباح من المساء'),
 
 # ---------- study and work ----------
 'rg.19.t': ('להגיש שיעורי בית בזמן', 'Hand in homework on time', 'Rendre les devoirs à temps', 'Сдавать домашку вовремя', 'تسليم الواجبات في وقتها'),
@@ -52,7 +52,7 @@ READY = {
 'rg.22.d': ('המשימה החשובה ראשונה בבוקר', 'The most important task first thing', 'La tâche importante en début de journée', 'Главная задача — с утра', 'المهمة الأهم أول الصباح'),
 'rg.22.n': ('לכתוב מה המשימה החשובה של מחר', "Write down tomorrow's important task", 'Écrire la tâche importante de demain', 'Записать главную задачу на завтра', 'كتابة أهم مهمة للغد'),
 'rg.23.t': ('ללמוד שפה חדשה', 'Learn a new language', 'Apprendre une nouvelle langue', 'Выучить новый язык', 'تعلّم لغة جديدة'),
-'rg.23.d': ('15 דקות בשפה החדשה', '15 minutes in the new language', '15 minutes de pratique de la langue', '15 минут на новом языке', '15 دقيقة باللغة الجديدة'),
+'rg.23.d': ('15 דקות בשפה החדשה', '15 minutes in the new language', '15 minutes de pratique', '15 минут на новом языке', '15 دقيقة باللغة الجديدة'),
 'rg.23.n': ('להוריד אפליקציה או לבחור ספר', 'Download an app or pick a book', 'Télécharger une appli ou choisir un livre', 'Скачать приложение или выбрать книгу', 'تنزيل تطبيق أو اختيار كتاب'),
 'rg.24.t': ('לעדכן קורות חיים', 'Update my CV', 'Mettre à jour mon CV', 'Обновить резюме', 'تحديث سيرتي الذاتية'),
 'rg.24.d': ('חצי שעה על קורות החיים', 'Half an hour on the CV', 'Une demi-heure sur le CV', 'Полчаса над резюме', 'نصف ساعة على السيرة الذاتية'),
@@ -106,7 +106,7 @@ READY = {
 'rg.38.d': ('3 שורות על היום', '3 lines about the day', '3 lignes sur la journée', '3 строки о дне', '3 أسطر عن اليوم'),
 'rg.38.n': ('לפתוח מחברת ולכתוב תאריך', 'Open a notebook and write the date', 'Ouvrir un carnet et écrire la date', 'Открыть тетрадь и написать дату', 'فتح دفتر وكتابة التاريخ'),
 'rg.39.t': ('להגיב ברוגע', 'Respond calmly', 'Réagir calmement', 'Реагировать спокойно', 'الردّ بهدوء'),
-'rg.39.d': ('לעצור לנשימה לפני תגובה', 'Pause for a breath before reacting', 'Faire une pause respiration avant de réagir', 'Сделать вдох, прежде чем реагировать', 'التوقّف لنفَس قبل الردّ'),
+'rg.39.d': ('לעצור לנשימה לפני תגובה', 'Pause for a breath before reacting', 'Respirer un moment avant de réagir', 'Сделать вдох, прежде чем реагировать', 'التوقّف لنفَس قبل الردّ'),
 'rg.39.n': ('לבחור מילה שתזכיר לי לעצור', 'Pick a word to remind me to pause', 'Choisir un mot qui me rappelle de m\'arrêter', 'Выбрать слово, которое напомнит остановиться', 'اختيار كلمة تذكّرني بالتوقّف'),
 'rg.40.t': ('לשים לב לדברים הטובים', 'Notice the good things', 'Remarquer les bonnes choses', 'Замечать хорошее', 'ملاحظة الأشياء الجيدة'),
 'rg.40.d': ('לכתוב 3 דברים טובים מהיום', 'Write 3 good things from today', 'Écrire 3 bonnes choses de la journée', 'Записать 3 хороших момента дня', 'كتابة 3 أشياء جيدة من اليوم'),

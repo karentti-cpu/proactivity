@@ -17,9 +17,9 @@ PLAN = {
 # Six fitness bands, a different split from the check-in's four (a 14-year-old
 # and a 16-year-old want the same questions but not the same training load).
 'wo.n.a13': ('משקל גוף בלבד בשלב הזה. חימום הוא חובה.', "Bodyweight only at this age. The warm-up isn't optional.", "Poids du corps uniquement à cet âge. L'échauffement n'est pas facultatif.", 'В этом возрасте — только с собственным весом. Разминка обязательна.', 'وزن الجسم فقط في هذا العمر. الإحماء ليس اختيارياً.'),
-'wo.n.a15': ('אפשר להוסיף גומיות התנגדות. קודם חמש דקות חימום.', 'Resistance bands are fine now. Five minutes of warm-up first.', "Les élastiques sont adaptés maintenant. D'abord cinq minutes d'échauffement.", 'Можно добавить резинки. Пять минут разминки перед началом.', 'يمكن إضافة أشرطة المقاومة. خمس دقائق إحماء أولاً.'),
+'wo.n.a15': ('אפשר להוסיף גומיות התנגדות. קודם חמש דקות חימום.', 'Resistance bands are fine now. Five minutes of warm-up first.', "Les élastiques sont désormais possibles. Commence par cinq minutes d'échauffement.", 'Можно добавить резинки. Пять минут разминки перед началом.', 'يمكن إضافة أشرطة المقاومة. خمس دقائق إحماء أولاً.'),
 'wo.n.a18': ('אפשר משקולות. חימום לפני ושחרור אחרי, בלי לדלג.', 'Weights are fine. Warm up before and cool down after, no skipping.', 'Tu peux utiliser des poids. Échauffement avant, retour au calme après, sans exception.', 'Можно с весами. Разминка до и заминка после — без пропусков.', 'يمكن استخدام الأوزان. إحماء قبل وتهدئة بعد، دون تخطي.'),
-'wo.n.a30': ('חימום ארוך יותר משתלם עכשיו. איכות תנועה לפני משקל.', 'A longer warm-up pays off now. Movement quality before load.', 'Un échauffement plus long vaut le coup. La qualité avant la charge.', 'Теперь стоит разминаться дольше. Качество движения важнее веса.', 'الإحماء الأطول مفيد الآن. جودة الحركة قبل الوزن.'),
+'wo.n.a30': ('חימום ארוך יותר משתלם עכשיו. איכות תנועה לפני משקל.', 'A longer warm-up pays off now. Movement quality before load.', 'À cet âge, un échauffement plus long porte ses fruits. La qualité du geste avant la charge.', 'Теперь стоит разминаться дольше. Качество движения важнее веса.', 'الإحماء الأطول مفيد الآن. جودة الحركة قبل الوزن.'),
 'wo.n.a50': ('קצב נוח, בלי קפיצות. קביעות עדיפה על עצימות.', 'Comfortable pace, no jumping. Consistent beats intense.', "Rythme confortable, sans sauts. La régularité prime sur l'intensité.", 'Комфортный темп, без прыжков. Регулярно лучше, чем интенсивно.', 'إيقاع مريح، بلا قفز. الانتظام أفضل من الشدة.'),
 'wo.n.a65': ('שיווי משקל וניידות קודם. אם משהו כואב — עוצרים.', 'Balance and mobility first. If something hurts, stop.', "Équilibre et mobilité d'abord. Si ça fait mal, on s'arrête.", 'Сначала равновесие и подвижность. Если больно — остановись.', 'التوازن والحركة أولاً. إذا آلمك شيء — {توقّف|توقّفي}.'),
 
@@ -52,7 +52,7 @@ PLAN = {
 # ---------- workout: day subtitles ----------
 'wo.s.rest': ('מנוחה בין סטים: {r}.', 'Rest between sets: {r}.', 'Repos entre séries\xa0: {r}.', 'Отдых между подходами: {r}.', 'راحة بين المجموعات: {r}.'),
 'wo.s.3030':   ('30 שניות עבודה, 30 שניות מנוחה.', '30 seconds on, 30 seconds off.', '30 secondes d\'effort, 30 de repos.', '30 секунд работы, 30 отдыха.', '30 ثانية عمل، 30 ثانية راحة.'),
-'wo.s.light':  ('יום קליל. מתיחות והתאוששות בלבד.', 'An easy day. Stretching and recovery only.', 'Journée légère. Étirements et récupération.', 'Лёгкий день. Только растяжка и восстановление.', 'يوم خفيف. إطالة وتعافٍ فقط.'),
+'wo.s.light': ('יום קליל. מתיחות והתאוששות בלבד.', 'An easy day. Stretching and recovery only.', 'Journée légère\xa0: étirements et récupération, rien de plus.', 'Лёгкий день. Только растяжка и восстановление.', 'يوم خفيف. إطالة وتعافٍ فقط.'),
 'wo.s.hold30': ('מחזיקים כל מתיחה 30 שניות.', 'Hold every stretch for 30 seconds.', 'Tiens chaque étirement 30 secondes.', 'Удерживай каждое положение 30 секунд.', '{ثبّت|ثبّتي} كل إطالة 30 ثانية.'),
 'wo.s.easy':   ('קליל ונעים.', 'Easy and pleasant.', 'Simple et agréable.', 'Легко и приятно.', 'خفيف ولطيف.'),
 
@@ -128,7 +128,7 @@ PLAN = {
 
 # ---------- workout: exercise cues ----------
 'cue.shwidth':  ('ידיים ברוחב כתפיים', 'Hands at shoulder width', 'Mains à largeur d\'épaules', 'Руки на ширине плеч', 'اليدان بعرض الكتفين'),
-'cue.triceps': ('העומס על הטרייספס', 'The triceps do the work', 'Le travail porte sur les triceps', 'Нагрузка на трицепс', 'الحمل على العضلة الثلاثية'),
+'cue.triceps': ('העומס על הטרייספס', 'The triceps do the work', 'Ce sont les triceps qui travaillent', 'Нагрузка на трицепс', 'الحمل على العضلة الثلاثية'),
 'cue.straight': ('גוף בקו ישר', 'Body in one straight line', 'Corps en ligne droite', 'Тело по прямой линии', 'الجسم في خط مستقيم'),
 'cue.deep': ('עמוק, גב ישר', 'Go deep, keep your back straight', 'Descends bas, dos droit', 'Глубоко, спина прямая', '{انزل|انزلي} عميقاً مع إبقاء الظهر مستقيماً'),
 'cue.weight':   ('5–15 ק״ג', '5–15 kg', '5–15 kg', '5–15 кг', '5–15 كغ'),
@@ -138,7 +138,7 @@ PLAN = {
 'cue.armsout':  ('ידיים ישרות הצידה', 'Arms straight out to the sides', 'Bras tendus sur les côtés', 'Руки прямо в стороны', 'الذراعان مستقيمتان جانباً'),
 'cue.thumbsup': ('אגודלים כלפי מעלה', 'Thumbs facing up', 'Pouces vers le haut', 'Большие пальцы вверх', 'الإبهامان لأعلى'),
 'cue.kneechest':('ידיים על הרצפה, ברכיים לחזה', 'Hands on the floor, knees to chest', 'Mains au sol, genoux vers la poitrine', 'Руки на полу, колени к груди', 'اليدان على الأرض والركبتان للصدر'),
-'cue.hips': ('דחיפה מהאגן, לא מהגב', 'Drive from the hips, not the back', 'Pousse depuis les hanches, pas le dos', 'Работают бёдра, а не спина', '{ادفع|ادفعي} من الوركين لا من الظهر'),
+'cue.hips': ('דחיפה מהאגן, לא מהגב', 'Drive from the hips, not the back', 'Le mouvement part des hanches, pas du dos', 'Работают бёдра, а не спина', '{ادفع|ادفعي} من الوركين لا من الظهر'),
 'cue.comfort': ('קצב נוח שאפשר לדבר בו', 'A pace you can talk at', 'Une allure qui te permet de parler', 'Темп, при котором можно говорить', 'وتيرة يمكنك التحدث خلالها'),
 'cue.rest60': ('מנוחה 60 שניות בין ספרינטים', '60 seconds rest between sprints', '60 secondes de repos entre les sprints', '60 секунд отдыха между спринтами', '60 ثانية راحة بين جولات العدو'),
 'cue.steady':   ('קצב קבוע לאורך כל הזמן', 'One steady pace throughout', 'Une allure constante', 'Постоянный темп на всю дистанцию', 'وتيرة ثابتة طوال الوقت'),
@@ -219,18 +219,18 @@ PLAN = {
 'gm.code.4': ('לקרוא מאמר טכני', 'Read a technical article', 'Lire un article technique', 'Прочитать техническую статью', 'قراءة مقال تقني'),
 'gm.time.1': ('לבחור שלוש משימות בבוקר', 'Pick three tasks in the morning', 'Choisir trois tâches le matin', 'Утром выбрать три задачи', 'اختيار ثلاث مهام صباحاً'),
 'gm.time.2': ('לעבוד בבלוקים של 25 דקות', 'Work in 25-minute blocks', 'Travailler par blocs de 25 minutes', 'Работать блоками по 25 минут', 'العمل في فترات من 25 دقيقة'),
-'gm.time.3': ('סיכום קצר בסוף היום', 'A short review at the end of the day', 'Un bilan court en fin de journée', 'Короткий разбор в конце дня', 'مراجعة قصيرة في نهاية اليوم'),
+'gm.time.3': ('סיכום קצר בסוף היום', 'A short review at the end of the day', 'Un court bilan en fin de journée', 'Короткий разбор в конце дня', 'مراجعة قصيرة في نهاية اليوم'),
 'gm.soc.1': ('לשלוח הודעה לחבר', 'Message a friend', 'Écrire à un ami', 'Написать другу', 'مراسلة صديق'),
 'gm.soc.2': ('להציע פעילות משותפת', 'Suggest doing something together', 'Proposer une activité', 'Предложить что-то сделать вместе', 'اقتراح نشاط مشترك'),
 'gm.soc.3': ('לפתוח שיחה עם מישהו חדש', 'Start a conversation with someone new', "Engager la conversation avec quelqu'un de nouveau", 'Заговорить с кем-то новым', 'بدء محادثة مع شخص جديد'),
 'gm.heal.1':('ארוחת בוקר עם פירות', 'Breakfast with fruit', 'Petit-déjeuner avec des fruits', 'Завтрак с фруктами', 'فطور مع فاكهة'),
 'gm.heal.2':('שש כוסות מים', 'Six glasses of water', 'Six verres d\'eau', 'Шесть стаканов воды', 'ستة أكواب ماء'),
-'gm.heal.3': ('להחליף חטיף אחד במשהו בריא', 'Swap one snack for something healthier', 'Remplacer un snack par un plus sain', 'Заменить один перекус на полезный', 'استبدال وجبة خفيفة بأخرى صحية'),
+'gm.heal.3': ('להחליף חטיף אחד במשהו בריא', 'Swap one snack for something healthier', 'Remplacer un en-cas par une option plus saine', 'Заменить один перекус на полезный', 'استبدال وجبة خفيفة بأخرى صحية'),
 'gm.slp.1': ('לכבות מסכים 30 דקות לפני השינה', 'Screens off 30 minutes before bed', 'Écrans éteints 30 min avant le coucher', 'Выключить экраны за 30 минут до сна', 'إطفاء الشاشات قبل النوم بـ30 دقيقة'),
 'gm.slp.2': ('לישון לפני 23:00', 'Asleep before 11pm', 'Dormir avant 23 h', 'Заснуть до 23:00', 'النوم قبل الساعة 11 مساءً'),
 'gm.slp.3': ('שגרת ערב קבועה', 'A fixed evening routine', 'Une routine du soir fixe', 'Постоянный вечерний ритуал', 'روتين مسائي ثابت'),
-'gm.def.1': ('הצעד הראשון, הקטן ביותר', 'The first, smallest step', 'La première étape, la plus petite', 'Первый, самый маленький шаг', 'الخطوة الأولى والأصغر'),
-'gm.def.2': ('עשר דקות על זה כל יום', 'Ten minutes on it every day', 'Dix minutes chaque jour', 'Десять минут на это каждый день', 'عشر دقائق عليه كل يوم'),
+'gm.def.1': ('הצעד הראשון, הקטן ביותר', 'The first, smallest step', 'Le tout premier pas, le plus petit', 'Первый, самый маленький шаг', 'الخطوة الأولى والأصغر'),
+'gm.def.2': ('עשר דקות על זה כל יום', 'Ten minutes on it every day', 'Y consacrer dix minutes par jour', 'Десять минут на это каждый день', 'عشر دقائق عليه كل يوم'),
 'gm.def.3': ('ללמוד דבר אחד חדש', 'Learn one new thing', 'Apprendre quelque chose de nouveau', 'Узнать одну новую вещь', 'تعلّم شيئاً جديداً'),
 'gm.def.4': ('לתרגל את מה שלמדת', 'Practise what you learned', 'Pratiquer ce que tu as appris', 'Отработать выученное', 'ممارسة ما تعلّمته'),
 
