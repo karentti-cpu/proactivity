@@ -23,7 +23,7 @@ KIDS = {
 'kid.note': ('הסימונים שייכים ל{n}. הליווי שלך הוא כבר יוזמה 💛', 'These ticks belong to {n}. Supporting them is already taking initiative 💛', 'Les cases cochées appartiennent à {n}. Ton soutien est déjà une initiative 💛', 'Отметки ставит {n}. Твоя поддержка — уже инициатива 💛', 'العلامات تخصّ {n}. دعمك مبادرة بحدّ ذاته 💛'),
 'trk.addrow':('שורה', 'Row', 'Ligne', 'Строка', 'سطر'),
 'trk.ideas': ('רעיונות:', 'Ideas:', 'Idées :', 'Идеи:', 'أفكار:'),
-'trk.edit.h': ('לוחצים על שם השורה כדי לשנות אותו', 'Tap a row name to change it', "Touche le nom d'une ligne pour le changer", 'Нажми на название строки, чтобы изменить', '{اضغط|اضغطي} على اسم السطر لتغييره'),
+'trk.edit.h': ('לוחצים על שם השורה כדי לשנות אותו', 'Tap a row name to change it', "Appuie sur le nom d'une ligne pour le changer", 'Нажми на название строки, чтобы изменить', '{اضغط|اضغطي} على اسم السطر لتغييره'),
 'trk.empty': ('הטבלה ריקה. מוסיפים שורה ראשונה:', 'The table is empty. Add a first row:', 'Le tableau est vide. Ajoute une première ligne :', 'Таблица пуста. Добавь первую строку:', 'الجدول فارغ. {أضف|أضيفي} أول سطر:'),
 'trk.printb':('להדפיס', 'Print', 'Imprimer', 'Печать', 'اطبع'),
 'trk.designb':('לעצב', 'Design', 'Personnaliser', 'Оформить', 'صمّم'),

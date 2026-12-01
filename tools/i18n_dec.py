@@ -34,7 +34,7 @@ DEC = {
 'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', "When it's all in your head, everything looks the same size. Writing it down with a weight shows what really matters.", "Quand tout reste dans la tête, tout paraît de la même taille. En l'écrivant avec un poids, on voit ce qui compte vraiment.", 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'حين يبقى كل شيء في الرأس يبدو كله بالحجم نفسه. الكتابة مع وزن تُظهر ما يهمّ حقاً.'),
 'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chacune : les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
-'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Touche le poids pour le changer : 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
+'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Appuie sur le poids pour le changer : 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
 'tl2.pros.pro': ('בעד…', 'For…', 'Pour…', 'За…', 'إيجابية…'),
 'tl2.pros.con': ('נגד…', 'Against…', 'Contre…', 'Против…', 'سلبية…'),
 

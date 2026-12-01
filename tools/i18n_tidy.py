@@ -11,11 +11,9 @@ TIDY = {
 
 
 # ---- Today: the next step, at the top ----
-'nx.lab':    ('הצעד הבא', 'Next step', 'Prochain pas', 'Следующий шаг', 'الخطوة التالية'),
+'nx.lab':    ('הצעד הבא', 'Next step', 'Prochaine étape', 'Следующий шаг', 'الخطوة التالية'),
 'nx.go':     ('להתחיל', 'Start', 'Commencer', 'Начать', 'ابدأ'),
-'nx.pause':  ('נשימה של דקה, ורגע לעצמי לפני שהיום מתחיל', 'A minute of breathing, a moment for yourself before the day begins',
-              'Une minute de respiration, un moment pour soi avant que la journée commence', 'Минута дыхания и миг для себя, прежде чем начнётся день',
-              'دقيقة تنفّس ولحظة لنفسك قبل أن يبدأ اليوم'),
+'nx.pause': ('נשימה של דקה, ורגע לעצמי לפני שהיום מתחיל', 'A minute of breathing, a moment for yourself before the day begins', 'Une minute de respiration, un moment pour soi avant de commencer la journée', 'Минута дыхания и миг для себя, прежде чем начнётся день', 'دقيقة تنفّس ولحظة لنفسك قبل أن يبدأ اليوم'),
 'nx.choose': ('לבחור איך אני רוצה להיות היום', 'Choose how you want to be today', "Choisir comment tu veux être aujourd'hui", 'Выбрать, каким быть сегодня', '{اختر|اختاري} كيف {تريد|تريدين} أن {تكون|تكوني} اليوم'),
 'nx.init': ('לבחור דבר אחד ליזום היום, בלי שיבקשו', 'Pick one thing to start today, without being asked', "Choisir une chose à entreprendre aujourd'hui, de ta propre initiative", 'Выбрать одно дело, которое начнёшь сам{|а}, без просьб', '{اختر|اختاري} شيئاً واحداً {تبادر|تبادرين} به اليوم دون أن يطلبه منك أحد'),
 'nx.ahead':  ('לתכנן צעד אחד קטן למחר', 'Plan one small step for tomorrow', 'Prévoir un petit pas pour demain', 'Запланировать один маленький шаг на завтра',

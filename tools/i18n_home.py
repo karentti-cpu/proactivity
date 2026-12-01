@@ -230,7 +230,7 @@ HOME = {
 'wk.next':       ('השבוע הבא', 'Next week', 'Semaine suivante', 'Следующая неделя', 'الأسبوع التالي'),
 'wk.active':     ('ימים פעילים', 'active days', 'jours actifs', 'активных дней', 'أيام نشطة'),
 'wk.feel':       ('איך הרגשתי', 'How I felt', 'Comment je me sentais', 'Как я себя чувствовал{|а}', 'كيف شعرتُ'),
-'wk.tap': ('{לחץ|לחצי} על יום כדי לראות מה היה בו.', 'Tap a day to see what happened.', 'Touche un jour pour en voir le détail.', 'Нажми на день, чтобы увидеть, что в нём было.', '{اضغط|اضغطي} على يوم {لترى|لتري} ما كان فيه.'),
+'wk.tap': ('{לחץ|לחצי} על יום כדי לראות מה היה בו.', 'Tap a day to see what happened.', 'Appuie sur un jour pour en voir le détail.', 'Нажми на день, чтобы увидеть, что в нём было.', '{اضغط|اضغطي} على يوم {لترى|لتري} ما كان فيه.'),
 'wk.d.today': ('היום עוד פתוח. כל צעד קטן נכנס לכאן.', 'Today is still open. Every small step lands here.', "La journée n'est pas finie. Chaque petit pas s'affiche ici.", 'День ещё не закончился. Каждый маленький шаг появится здесь.', 'اليوم ما زال مفتوحاً. كل خطوة صغيرة تظهر هنا.'),
 'wk.d.rest': ('יום של מנוחה. גם זה חלק מהדרך.', "A day of rest. That's part of the journey too.", 'Un jour de repos. Ça fait aussi partie du chemin.', 'День отдыха. Это тоже часть пути.', 'يوم راحة. هذا أيضاً جزء من الطريق.'),
 'wk3.mk':        ('להפוך למטרה', 'Make it a goal', 'En faire un objectif', 'Сделать целью', 'اجعله هدفاً'),
