@@ -104,7 +104,7 @@ REG = {
 'path.wp.choose.1': ('לבחור כוונה ליום: איך אני רוצה להיות היום', 'Choose an intention: how I want to be today', "Choisir une intention\xa0: comment je veux être aujourd'hui", 'Выбрать намерение: каким я хочу быть сегодня', 'أختار نيّة: كيف أريد أن أكون اليوم'),
 'path.wp.choose.2': ('לחבר אותה לערכים שלי ולמי שאני רוצה להיות', 'Connect it to my values and who I want to be', 'La relier à mes valeurs et à la personne que je veux être', 'Связать его с моими ценностями и с тем, кем хочу быть', 'أربطها بقيمي وبمن أريد أن أكون'),
 'path.wp.choose.3':('לבחור, ולא רק להגיב', 'Choose, rather than just react', 'Choisir, plutôt que seulement réagir', 'Выбирать, а не только реагировать', 'أختار، لا أكتفي بردّ الفعل'),
-'path.wp.init.1': ('לבחור דבר אחד ליזום היום, בלי שיבקשו', 'Pick one thing to start today, without being asked', "Choisir une chose à lancer aujourd'hui, sans qu'on me le demande", 'Выбрать одно дело, которое начну сам{|а}, без чужих просьб', 'أختار شيئاً واحداً أبادر به اليوم دون أن يُطلب مني'),
+'path.wp.init.1': ('לבחור דבר אחד ליזום היום, בלי שיבקשו', 'Pick one thing to start today, without being asked', "Lancer une action aujourd'hui, de ma propre initiative", 'Выбрать одно дело, которое начну сам{|а}, без чужих просьб', 'أختار شيئاً واحداً أبادر به اليوم دون أن يُطلب مني'),
 'path.wp.init.2':  ('לנסח אותו במילים שלי', 'Put it in my own words', 'Le formuler avec mes mots', 'Сформулировать своими словами', 'أصوغه بكلماتي'),
 'path.wp.init.3':  ('להכניס ל„היום שלי”, ולסמן ✓ כשעשיתי', 'Add it to My day, and tick ✓ when done', 'L\'ajouter à Ma journée, et cocher ✓ une fois fait',
                     'Добавить в «Мой день» и отметить ✓, когда сделано', 'أضيفه إلى «يومي» وأضع ✓ عند الإنجاز'),
