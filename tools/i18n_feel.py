@@ -4,12 +4,12 @@ situations to name the feeling in. Order of tuple values: he, en, fr, ru, ar
 """
 
 FEEL = {
-'gm.feel':   ('איזה רגש זה?', 'Which feeling is it?', 'Quelle émotion est-ce ?', 'Какое это чувство?', 'أيّ شعور هذا؟'),
+'gm.feel': ('איזה רגש זה?', 'Which feeling is it?', 'Quelle émotion est-ce\xa0?', 'Какое это чувство?', 'أيّ شعور هذا؟'),
 'gm.feel.s': ('לזהות את הרגש ולתת לו שם', 'Recognise the feeling and name it', 'Reconnaître l\'émotion et la nommer', 'Узнать чувство и назвать его', 'التعرّف على الشعور وتسميته'),
-'gm.q.feel': ('מה מרגישים כאן?', "What's the feeling here?", "Qu'est-ce qu'on ressent ici ?", 'Что чувствуешь в этой ситуации?', 'بماذا نشعر هنا؟'),
-'gm.fe.ok':  ('בדיוק! {f}: {m}', 'Exactly! {f}: {m}', 'Exactement ! {f} : {m}', 'Точно! {f}: {m}', 'بالضبط! {f}: {m}'),
-'gm.fe.x': ('קרוב. „{p}” דומה, אבל כאן זה {f}: {m}', "Close. “{p}” is similar, but here it's {f}: {m}", "Presque. « {p} » est proche, mais ici c'est {f} : {m}", 'Близко. «{p}» похоже, но здесь это {f}: {m}', 'قريب. «{p}» يشبهه، لكنه هنا {f}: {m}'),
-'gm.fe.x2': ('לא בדיוק. כאן זה {f}: {m}', "Not quite. Here it's {f}: {m}", "Pas tout à fait. Ici c'est {f} : {m}", 'Не совсем. Здесь это {f}: {m}', 'ليس تماماً. إنه هنا {f}: {m}'),
+'gm.q.feel': ('מה מרגישים כאן?', "What's the feeling here?", "Qu'est-ce qu'on ressent ici\xa0?", 'Что чувствуешь в этой ситуации?', 'بماذا نشعر هنا؟'),
+'gm.fe.ok': ('בדיוק! {f}: {m}', 'Exactly! {f}: {m}', 'Exactement\xa0! {f}\xa0: {m}', 'Точно! {f}: {m}', 'بالضبط! {f}: {m}'),
+'gm.fe.x': ('קרוב. „{p}” דומה, אבל כאן זה {f}: {m}', "Close. “{p}” is similar, but here it's {f}: {m}", "Presque. «\xa0{p}\xa0» est proche, mais ici c'est {f}\xa0: {m}", 'Близко. «{p}» похоже, но здесь это {f}: {m}', 'قريب. «{p}» يشبهه، لكنه هنا {f}: {m}'),
+'gm.fe.x2': ('לא בדיוק. כאן זה {f}: {m}', "Not quite. Here it's {f}: {m}", "Pas tout à fait. Ici c'est {f}\xa0: {m}", 'Не совсем. Здесь это {f}: {m}', 'ليس تماماً. إنه هنا {f}: {m}'),
 'gm.dict':   ('מילון הרגשות', 'The feelings dictionary', 'Le dictionnaire des émotions', 'Словарь чувств', 'قاموس المشاعر'),
 'gm.dict.s': ('20 רגשות, ומה כל אחד אומר', '20 feelings, and what each one means', '20 émotions, et ce que chacune veut dire', '20 чувств и что каждое значит', '20 شعوراً، وماذا يعني كلّ منها'),
 
@@ -74,11 +74,8 @@ FEEL = {
 'gm.fl.18': ('המחשב קורס בפעם הרביעית, רגע לפני שסיימת.', 'The computer crashes for the fourth time, just before you finish.', "L'ordinateur plante pour la quatrième fois, juste avant la fin.", 'Компьютер зависает в четвёртый раз — когда ты почти закончил{|а}.', 'الحاسوب يتعطّل للمرة الرابعة، قبل أن تنهي بلحظة.'),
 'gm.fl.19': ('מישהו קרוב העיר הערה פוגעת על המראה שלך.', 'Someone close made a hurtful remark about your looks.', 'Un proche a fait une remarque blessante sur ton apparence.', 'Близкий человек обидно высказался о твоей внешности.', 'شخص قريب أبدى ملاحظة جارحة عن مظهرك.'),
 'gm.fl.20': ('הציון יצא נמוך ממה שקיווית, למרות שהתכוננת.', 'Your grade was lower than you hoped, even though you prepared.', "La note est plus basse que ce que tu espérais, alors que tu t'étais préparé{|e}.", 'Оценка ниже, чем ты надеял{ся|ась}, хотя ты готовил{ся|ась}.', 'جاءت العلامة أقلّ ممّا تمنّيت رغم أنك استعددت.'),
-'gm.fl.21': ('הלחיים בוערות ובא להיעלם, עם מחשבה: „משהו בי לא בסדר”.', 'Cheeks burning, wanting to disappear, thinking: “something is wrong with me”.',
-             'Les joues brûlent, envie de disparaître, avec la pensée : « quelque chose cloche chez moi ».', 'Щёки горят, хочется исчезнуть, и мысль: «со мной что-то не так».',
-             'الخدّان يحترقان والرغبة في الاختفاء، مع فكرة: «هناك شيء خاطئ فيّ».'),
-'gm.fl.22': ('הבטן מתכווצת, והראש חוזר שוב ושוב: „ומה אם…?”', 'Your stomach tightens and your mind keeps repeating: “what if…?”',
-             'Le ventre se serre et la tête répète sans cesse : « et si… ? »', 'Живот сжимается, а в голове крутится: «а что, если…?»', 'المعدة تنقبض والرأس يكرّر: «وماذا لو…؟»'),
-'gm.fl.23': ('הכתפיים משתחררות והנשימה מתארכת: השבוע הקשה נגמר, והכל הסתדר.', 'Shoulders drop and breathing slows: the hard week is over, and it all worked out.', "Les épaules se relâchent, la respiration s'allonge : la semaine difficile est finie, et tout s'est arrangé.", 'Плечи опускаются, дыхание выравнивается: трудная неделя позади, всё обошлось.', 'الكتفان يرتخيان والنَّفَس يطول: انتهى الأسبوع الصعب، وكل شيء على ما يرام.'),
+'gm.fl.21': ('הלחיים בוערות ובא להיעלם, עם מחשבה: „משהו בי לא בסדר”.', 'Cheeks burning, wanting to disappear, thinking: “something is wrong with me”.', 'Les joues brûlent, envie de disparaître, avec la pensée\xa0: «\xa0quelque chose cloche chez moi\xa0».', 'Щёки горят, хочется исчезнуть, и мысль: «со мной что-то не так».', 'الخدّان يحترقان والرغبة في الاختفاء، مع فكرة: «هناك شيء خاطئ فيّ».'),
+'gm.fl.22': ('הבטן מתכווצת, והראש חוזר שוב ושוב: „ומה אם…?”', 'Your stomach tightens and your mind keeps repeating: “what if…?”', 'Le ventre se serre et la tête répète sans cesse\xa0: «\xa0et si…\xa0?\xa0»', 'Живот сжимается, а в голове крутится: «а что, если…?»', 'المعدة تنقبض والرأس يكرّر: «وماذا لو…؟»'),
+'gm.fl.23': ('הכתפיים משתחררות והנשימה מתארכת: השבוע הקשה נגמר, והכל הסתדר.', 'Shoulders drop and breathing slows: the hard week is over, and it all worked out.', "Les épaules se relâchent, la respiration s'allonge\xa0: la semaine difficile est finie, et tout s'est arrangé.", 'Плечи опускаются, дыхание выравнивается: трудная неделя позади, всё обошлось.', 'الكتفان يرتخيان والنَّفَس يطول: انتهى الأسبوع الصعب، وكل شيء على ما يرام.'),
 'gm.fl.24': ('מסיבה מלאה באנשים, ובכל זאת אף אחד לא באמת איתך.', 'A party full of people, and still no one is really with you.', "Une fête pleine de monde, et pourtant personne n'est vraiment avec toi.", 'На вечеринке полно людей, а рядом по-настоящему никого нет.', 'حفلة مليئة بالناس، ومع ذلك لا أحد معك حقاً.'),
 }

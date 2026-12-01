@@ -50,7 +50,7 @@ PLAN = {
 'wo.d.rest':   ('מנוחה פעילה', 'Active rest', 'Repos actif', 'Активный отдых', 'راحة نشطة'),
 
 # ---------- workout: day subtitles ----------
-'wo.s.rest':   ('מנוחה בין סטים: {r}.', 'Rest between sets: {r}.', 'Repos entre séries : {r}.', 'Отдых между подходами: {r}.', 'راحة بين المجموعات: {r}.'),
+'wo.s.rest': ('מנוחה בין סטים: {r}.', 'Rest between sets: {r}.', 'Repos entre séries\xa0: {r}.', 'Отдых между подходами: {r}.', 'راحة بين المجموعات: {r}.'),
 'wo.s.3030':   ('30 שניות עבודה, 30 שניות מנוחה.', '30 seconds on, 30 seconds off.', '30 secondes d\'effort, 30 de repos.', '30 секунд работы, 30 отдыха.', '30 ثانية عمل، 30 ثانية راحة.'),
 'wo.s.light':  ('יום קליל. מתיחות והתאוששות בלבד.', 'An easy day. Stretching and recovery only.', 'Journée légère. Étirements et récupération.', 'Лёгкий день. Только растяжка и восстановление.', 'يوم خفيف. إطالة وتعافٍ فقط.'),
 'wo.s.hold30': ('מחזיקים כל מתיחה 30 שניות.', 'Hold every stretch for 30 seconds.', 'Tiens chaque étirement 30 secondes.', 'Удерживай каждое положение 30 секунд.', '{ثبّت|ثبّتي} كل إطالة 30 ثانية.'),
@@ -172,8 +172,8 @@ PLAN = {
 'sk.s.morning':   ('ניקוי, לחות, הגנה מהשמש.', 'Cleanse, moisturise, protect.', 'Nettoyer, hydrater, protéger.', 'Очищение, увлажнение, защита.', 'تنظيف، ترطيب، حماية.'),
 'sk.s.evening':   ('ניקוי כפול ואז לחות.', 'Double cleanse, then moisturise.', 'Double nettoyage, puis hydratation.', 'Двойное очищение, затем увлажнение.', 'تنظيف مزدوج ثم ترطيب.'),
 'sk.s.weekly':    ('טיפול מותאם לעור {type}.', 'A treatment for {type} skin.', 'Un soin pour peau {type}.', 'Уход для кожи: {type}.', 'علاج لبشرة {type}.'),
-'sk.i.cleanse':   ('ניקוי: {x}', 'Cleanse: {x}', 'Nettoyage : {x}', 'Очищение: {x}', 'تنظيف: {x}'),
-'sk.i.moist':     ('לחות: {x}', 'Moisturise: {x}', 'Hydratation : {x}', 'Увлажнение: {x}', 'ترطيب: {x}'),
+'sk.i.cleanse': ('ניקוי: {x}', 'Cleanse: {x}', 'Nettoyage\xa0: {x}', 'Очищение: {x}', 'تنظيف: {x}'),
+'sk.i.moist': ('לחות: {x}', 'Moisturise: {x}', 'Hydratation\xa0: {x}', 'Увлажнение: {x}', 'ترطيب: {x}'),
 'sk.i.spf':       ('הגנה SPF 30 ומעלה', 'SPF 30 or higher', 'SPF 30 minimum', 'SPF 30 и выше', 'واقٍ شمسي SPF 30 فأعلى'),
 'sk.i.micellar':  ('מים מיסלריים', 'Micellar water', 'Eau micellaire', 'Мицеллярная вода', 'ماء ميسيلار'),
 'sk.i.mask.oily': ('מסכת חימר, 10 דקות', 'Clay mask, 10 minutes', 'Masque à l\'argile, 10 minutes', 'Глиняная маска, 10 минут', 'قناع طيني، 10 دقائق'),

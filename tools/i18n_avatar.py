@@ -21,9 +21,8 @@ AVATAR = {
 'av.max': ('הרף העליון. מכאן רק ממשיכים לצבור.', 'The top tier. From here you only keep building.', "Le palier ultime. À partir d'ici, on continue d'accumuler.", 'Высшая ступень. Дальше — только расти.', 'أعلى مرتبة. من هنا {تواصل|تواصلين} البناء فقط.'),
 'av.lvlup':    ('רמה {n}. ממשיכים לעלות.', 'Level {n}. Keep climbing.', 'Niveau {n}. On continue de monter.',
                 'Уровень {n}. Продолжаем подъём.', 'المستوى {n}. نواصل الصعود.'),
-'av.rankup': ('הדמות שלך התפתחה: {x}', 'Your avatar has evolved: {x}', 'Ton avatar a évolué : {x}', 'Новое звание аватара: {x}', 'تطوّرت شخصيتك: {x}'),
-'av.aria':     ('הדמות שלך: {x}, רמה {n}', 'Your avatar: {x}, level {n}', 'Ton avatar : {x}, niveau {n}',
-                'Твой аватар: {x}, уровень {n}', 'شخصيتك: {x}، المستوى {n}'),
+'av.rankup': ('הדמות שלך התפתחה: {x}', 'Your avatar has evolved: {x}', 'Ton avatar a évolué\xa0: {x}', 'Новое звание аватара: {x}', 'تطوّرت شخصيتك: {x}'),
+'av.aria': ('הדמות שלך: {x}, רמה {n}', 'Your avatar: {x}, level {n}', 'Ton avatar\xa0: {x}, niveau {n}', 'Твой аватар: {x}, уровень {n}', 'شخصيتك: {x}، المستوى {n}'),
 
 # ---------- the four ranks ----------
 'av.r1': ('{הטירון|הטירונית}', 'The Rookie', "L'Initié", 'Новичок', '{المبتدئ|المبتدئة}'),
@@ -45,7 +44,7 @@ AVATAR = {
 'inv.share': ('לשתף', 'Share', 'Partager', 'Поделиться', '{شارك|شاركي}'),
 'inv.copied':   ('הקישור הועתק', 'Link copied', 'Lien copié', 'Ссылка скопирована', 'تم نسخ الرابط'),
 'inv.share.msg': ('הצטרפו אליי ל-Proacty — אפליקציה שהופכת כוונות לפעולות. {url}', 'Join me on Proacty — the app that turns intentions into action. {url}', "Rejoins-moi sur Proacty — l'appli qui transforme les intentions en actions. {url}", 'Присоединяйся ко мне в Proacty — приложении, которое превращает намерения в действия. {url}', 'انضموا إليّ في Proacty — التطبيق الذي يحوّل النوايا إلى أفعال. {url}'),
-'inv.how.t':    ('איך זה עובד?', 'How does it work?', 'Comment ça marche ?', 'Как это работает?', 'كيف يعمل؟'),
+'inv.how.t': ('איך זה עובד?', 'How does it work?', 'Comment ça marche\xa0?', 'Как это работает?', 'كيف يعمل؟'),
 'inv.how':      ('החבר נכנס דרך הקישור ומסיים את ההרשמה. בסיום מופיע אצלו קוד אישור קצר, והוא שולח לך אותו. '
                  '{הדבק|הדביקי} אותו כאן — וה-XP נזקף מיד. הכל נשאר במכשיר, בלי שרת ובלי חשבון.',
                  'Your friend opens the link and finishes signing up. At the end they see a short confirmation code and send it to you. '
@@ -60,7 +59,7 @@ AVATAR = {
                  'Код подтверждения от друга', 'رمز تأكيد من صديق'),
 'inv.redeem': ('להפעיל', 'Redeem', 'Valider', 'Активировать', 'تفعيل'),
 'inv.ok': ('+{n} XP. חבר הצטרף בזכותך.', '+{n} XP. A friend joined because of you.', "+{n} XP. Un ami s'est inscrit grâce à toi.", '+{n} XP. Друг присоединился благодаря тебе.', '+{n} XP. انضم صديق بفضلك.'),
-'inv.bad': ('כמעט! {ודא|ודאי} שהחבר נרשם דרך הקישור שלך, ו{נסה|נסי} שוב.', 'Almost! Make sure your friend signed up through your link, then try again.', "Pas tout à fait ! Vérifie que ton ami s'est inscrit via ton lien, puis réessaie.", 'Почти! Убедись, что друг зарегистрировался по твоей ссылке, и попробуй ещё раз.', 'اقتربت! {تأكّد|تأكّدي} أن صديقك سجّل عبر رابطك، ثم {حاول|حاولي} مجدداً.'),
+'inv.bad': ('כמעט! {ודא|ודאי} שהחבר נרשם דרך הקישור שלך, ו{נסה|נסי} שוב.', 'Almost! Make sure your friend signed up through your link, then try again.', "Pas tout à fait\xa0! Vérifie que ton ami s'est inscrit via ton lien, puis réessaie.", 'Почти! Убедись, что друг зарегистрировался по твоей ссылке, и попробуй ещё раз.', 'اقتربت! {تأكّد|تأكّدي} أن صديقك سجّل عبر رابطك، ثم {حاول|حاولي} مجدداً.'),
 'inv.dup': ('הקוד הזה כבר הופעל.', 'This code has already been redeemed.', 'Ce code a déjà été utilisé.', 'Этот код уже активирован.', 'استُخدم هذا الرمز من قبل.'),
 'inv.self': ('זה הקוד שלך. הוא מיועד לחברים.', "That's your own code. It's for friends.", "C'est ton propre code. Il est destiné à tes amis.", 'Это твой собственный код. Он для друзей.', 'هذا رمزك أنت، وهو مخصّص للأصدقاء.'),
 'inv.count': ('{n} חברים הצטרפו דרכך', '{n} friends joined through you', '{n} amis se sont inscrits grâce à toi', 'Через тебя присоединились: {n}', 'انضم {n} من الأصدقاء بدعوة منك'),
@@ -68,6 +67,6 @@ AVATAR = {
 'inv.from.s': ('מי שהזמין אותך מקבל +{n} XP ברגע שהקוד הזה מגיע אליו. {שלח|שלחי} לו אותו.', 'Whoever invited you gets +{n} XP the moment this code reaches them. Send it to them.', "La personne qui t'a invité{|e} reçoit +{n} XP dès que ce code lui parvient. Envoie-le-lui.", 'Тот, кто тебя пригласил, получит +{n} XP, как только этот код дойдёт до него. Отправь ему код.', 'من دعاك يحصل على +{n} XP بمجرد وصول هذا الرمز إليه. {أرسله|أرسليه} له.'),
 'inv.from.send': ('לשלוח את הקוד', 'Send the code', 'Envoyer le code', 'Отправить код', '{أرسل|أرسلي} الرمز'),
 'inv.from.done':('נשלח', 'Sent', 'Envoyé', 'Отправлено', 'تم الإرسال'),
-'inv.msg': ('הצטרפתי ל-Proacty דרך ההזמנה שלך. קוד האישור: {c}', 'I joined Proacty through your invite. Confirmation code: {c}', "J'ai rejoint Proacty via ton invitation. Code de confirmation : {c}", 'Я присоединил{ся|ась} к Proacty по твоему приглашению. Код подтверждения: {c}', 'انضممت إلى Proacty عبر دعوتك. رمز التأكيد: {c}'),
+'inv.msg': ('הצטרפתי ל-Proacty דרך ההזמנה שלך. קוד האישור: {c}', 'I joined Proacty through your invite. Confirmation code: {c}', "J'ai rejoint Proacty via ton invitation. Code de confirmation\xa0: {c}", 'Я присоединил{ся|ась} к Proacty по твоему приглашению. Код подтверждения: {c}', 'انضممت إلى Proacty عبر دعوتك. رمز التأكيد: {c}'),
 'inv.code.copied':('הקוד הועתק', 'Code copied', 'Code copié', 'Код скопирован', 'تم نسخ الرمز'),
 }

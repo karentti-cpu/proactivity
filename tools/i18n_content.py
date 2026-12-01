@@ -85,7 +85,7 @@ CONTENT = {
 'th.7.n': ('חשיבת צמיחה', 'Growth mindset', 'État d\'esprit de développement', 'Установка на рост', 'عقلية النمو'),
 'th.7.a': ('קרול דואק', 'Carol Dweck', 'Carol Dweck', 'Кэрол Двек', 'كارول دويك'),
 'th.7.p': ('יכולת נתפסת כמשהו שמתפתח, לא כמשהו קבוע.', 'Ability is treated as something that develops, not something fixed.', "La capacité se développe, elle n'est pas figée.", 'Способности рассматриваются как то, что развивается, а не дано раз и навсегда.', 'القدرة تُعامَل كشيء يتطور، لا كشيء ثابت.'),
-'th.7.h': ('"עדיין לא" במקום "לא {מסוגל|מסוגלת}".', '"Not yet" instead of "cannot".', "« Pas encore » plutôt que « je n'y arrive pas ».", '«Пока нет» вместо «не могу».', '«ليس بعد» بدل «لست {قادراً|قادرة}».'),
+'th.7.h': ('"עדיין לא" במקום "לא {מסוגל|מסוגלת}".', '"Not yet" instead of "cannot".', "«\xa0Pas encore\xa0» plutôt que «\xa0je n'y arrive pas\xa0».", '«Пока нет» вместо «не могу».', '«ليس بعد» بدل «لست {قادراً|قادرة}».'),
 'th.7.f': ('שלבים, רמות ואיפוס שבועי בלי עונש', 'Stages, levels and a weekly reset with no penalty', 'Étapes, niveaux et remise à zéro sans pénalité', 'Этапы, уровни и еженедельный сброс без штрафа', 'مراحل ومستويات وإعادة ضبط أسبوعية بلا عقاب'),
 
 'th.8.n': ('הגדרת מטרות', 'Goal setting', 'Fixation d\'objectifs', 'Постановка целей', 'تحديد الأهداف'),
@@ -95,6 +95,6 @@ CONTENT = {
            'Des objectifs précis et exigeants améliorent la performance.',
            'Конкретные и трудные цели дают более высокий результат.',
            'الأهداف المحددة والصعبة تُنتج أداءً أعلى.'),
-'th.8.h': ('"להשתפר באנגלית" הופך ל-"10 דקות אוצר מילים".', '"Get better at English" becomes "10 minutes of vocabulary".', '« Progresser en anglais » devient « 10 minutes de vocabulaire ».', '«Подтянуть английский» превращается в «10 минут лексики».', '«تحسين الإنجليزية» يصبح «10 دقائق مفردات».'),
+'th.8.h': ('"להשתפר באנגלית" הופך ל-"10 דקות אוצר מילים".', '"Get better at English" becomes "10 minutes of vocabulary".', '«\xa0Progresser en anglais\xa0» devient «\xa010 minutes de vocabulaire\xa0».', '«Подтянуть английский» превращается в «10 минут лексики».', '«تحسين الإنجليزية» يصبح «10 دقائق مفردات».'),
 'th.8.f': ('פירוק אוטומטי של מטרות לצעדים', 'Automatic breakdown of goals into steps', 'Découpage automatique des objectifs', 'Автоматическая разбивка целей на шаги', 'التقسيم التلقائي للأهداف إلى خطوات'),
 }

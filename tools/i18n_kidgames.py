@@ -4,7 +4,7 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 KIDGAMES = {
-'gm.who':    ('מי משחק?', 'Who is playing?', 'Qui joue ?', 'Кто играет?', 'من يلعب؟'),
+'gm.who': ('מי משחק?', 'Who is playing?', 'Qui joue\xa0?', 'Кто играет?', 'من يلعب؟'),
 'gm.me':     ('אני', 'Me', 'Moi', 'Я', 'أنا'),
 'gm.other':  ('מישהו אחר', 'Someone else', 'Quelqu\'un d\'autre', 'Кто-то другой', 'شخص آخر'),
 'gm.b.k':    ('ילדים', 'Children', 'Enfants', 'Дети', 'أطفال'),
@@ -14,7 +14,7 @@ KIDGAMES = {
               'Les questions sont adaptées à {n}. La progression est gardée à part.', 'Вопросы подобраны для: {n}. Прогресс хранится отдельно.',
               'الأسئلة مناسبة لـ{n}. يُحفظ التقدّم بشكل منفصل.'),
 'gm.for.g': ('השאלות מותאמות לגיל שבחרת, ושום דבר לא נשמר.', 'Questions suit the age you chose, and nothing is saved.', "Les questions sont adaptées à l'âge choisi, et rien n'est enregistré.", 'Вопросы подобраны по выбранному возрасту и не сохраняются.', 'الأسئلة مناسبة للعمر الذي اخترته، ولا يُحفظ شيء.'),
-'kid.agefor':('הגיל של {n}:', '{n}\'s age:', 'Âge de {n} :', 'Возраст ({n}):', 'عمر {n}:'),
+'kid.agefor': ('הגיל של {n}:', "{n}'s age:", 'Âge de {n}\xa0:', 'Возраст ({n}):', 'عمر {n}:'),
 'gm.playing': ('משחקים בשביל {n} ⭐', 'Playing for {n} ⭐', 'On joue pour {n} ⭐', 'Играем за: {n} ⭐', 'اللعب باسم {n} ⭐'),
 'gm.end.o': ('{n} מתוך {t} בחירות טובות 🎉', '{n} of {t} good choices 🎉', '{n} bons choix sur {t} 🎉', 'Хороший выбор: {n} из {t} 🎉', '{n} من {t} اختيارات جيدة 🎉'),
 
@@ -32,12 +32,11 @@ KIDGAMES = {
 'gm.circle.k12': ('{מה אני אומר לעצמי כשאני לא מצליח|מה אני אומרת לעצמי כשאני לא מצליחה}', "What I tell myself when something doesn't work", "Ce que je me dis quand je n'y arrive pas", 'Что я говорю себе, когда не получается', 'ماذا أقول لنفسي حين لا أنجح'),
 
 'gm.react.k1.q': ('חבר לקח לך את הכדור בלי לשאול.', 'A friend took your ball without asking.', 'Un copain a pris ton ballon sans demander.', 'Друг взял твой мяч без спроса.', 'صديق أخذ كرتك دون أن يسأل.'),
-'gm.react.k1.a': ('{אומר|אומרת} לו: „עוד לא סיימתי, תחזיר בבקשה”', "Tell him: “I'm not done yet, please give it back”", "Lui dire : « Je n'ai pas fini, rends-le s'il te plaît »", 'Сказать: «Я ещё не закончил{|а}, верни, пожалуйста»', 'أقول له: «لم أنتهِ بعد، أعدها من فضلك»'),
+'gm.react.k1.a': ('{אומר|אומרת} לו: „עוד לא סיימתי, תחזיר בבקשה”', "Tell him: “I'm not done yet, please give it back”", "Lui dire\xa0: «\xa0Je n'ai pas fini, rends-le s'il te plaît\xa0»", 'Сказать: «Я ещё не закончил{|а}, верни, пожалуйста»', 'أقول له: «لم أنتهِ بعد، أعدها من فضلك»'),
 'gm.react.k1.b': ('{חוטף|חוטפת} בחזרה {וצועק|וצועקת}', 'Grab it back and shout', 'L\'arracher et crier', 'Вырвать мяч и закричать', 'أنتزعها وأصرخ'),
 'gm.react.k1.c': ('{הולך|הולכת} לבכות בצד', 'Go and cry on my own', 'Aller pleurer dans un coin', 'Уйти плакать в сторонку', 'أذهب لأبكي وحدي'),
 'gm.react.k2.q': ('הפסדת במשחק.', 'You lost the game.', 'Tu as perdu la partie.', 'Ты проиграл{|а} в игре.', '{خسرت|خسرتِ} اللعبة.'),
-'gm.react.k2.a': ('{אומר|אומרת} „משחק טוב” {ומבקש|ומבקשת} עוד סיבוב', 'Say “good game” and ask for another round', 'Dire « bien joué » et demander une autre partie',
-                  'Сказать «хорошая игра» и попросить ещё раунд', 'أقول «لعبة جيدة» وأطلب جولة أخرى'),
+'gm.react.k2.a': ('{אומר|אומרת} „משחק טוב” {ומבקש|ומבקשת} עוד סיבוב', 'Say “good game” and ask for another round', 'Dire «\xa0bien joué\xa0» et demander une autre partie', 'Сказать «хорошая игра» и попросить ещё раунд', 'أقول «لعبة جيدة» وأطلب جولة أخرى'),
 'gm.react.k2.b': ('{זורק|זורקת} את הקלפים בכעס', 'Throw the cards down in anger', 'Jeter les cartes, en colère', 'Со злостью бросить карты', 'أرمي الأوراق بغضب'),
 'gm.react.k2.c': ('{מחליט|מחליטה} לא לשחק יותר אף פעם', 'Decide never to play again', 'Décider de ne plus jamais jouer', 'Решить больше никогда не играть', 'أقرّر ألّا ألعب مجدداً أبداً'),
 'gm.react.k3.q': ('אמא אומרת שנגמר הזמן מול המסך.', 'Mum says screen time is over.', 'Maman dit que le temps d\'écran est fini.', 'Мама говорит, что время у экрана закончилось.', 'أمّي تقول إن وقت الشاشة انتهى.'),

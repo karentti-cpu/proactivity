@@ -27,7 +27,7 @@ APP = {
 'th.acc.bloom': ('פריחה', 'Bloom', 'Éclat', 'Цветение', 'إزهار'),
 'th.acc.mint':  ('מנטה', 'Mint', 'Menthe', 'Мята', 'نعناع'),
 
-'o.2.t':         ('מה מעניין אותך?', 'What are you into?', 'Qu\'est-ce qui t\'intéresse ?', 'Что тебе интересно?', 'ما الذي يهمك؟'),
+'o.2.t': ('מה מעניין אותך?', 'What are you into?', "Qu'est-ce qui t'intéresse\xa0?", 'Что тебе интересно?', 'ما الذي يهمك؟'),
 'o.2.s':         ('{בחר|בחרי} תחומים, {והוסף|והוסיפי} משלך אם חסר משהו.',
                   'Pick your areas, and add your own if something is missing.',
                   'Choisis tes domaines, et ajoute les tiens si besoin.',
@@ -36,7 +36,7 @@ APP = {
 'o.2.custom':    ('תחום משלך', 'Your own area', 'Ton propre domaine', 'Своё направление', 'مجال خاص بك'),
 'o.2.custom.ph': ('משהו שלא ברשימה...', 'Something not on the list…', "Quelque chose qui n'y est pas…", 'Что-то, чего нет в списке…', 'شيء ليس في القائمة…'),
 
-'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", 'Facile ou difficile ?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
+'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", 'Facile ou difficile\xa0?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
 
 'o.time.15':     ('15 דקות', '15 minutes', '15 minutes', '15 минут', '15 دقيقة'),
 'o.time.30':     ('30 דקות', '30 minutes', '30 minutes', '30 минут', '30 دقيقة'),
@@ -115,7 +115,7 @@ APP = {
 'w.st.going':    ('בתהליך', 'In progress', 'En cours', 'В процессе', 'قيد التنفيذ'),
 'w.st.none': ('מוכן להתחלה', 'Ready to start', 'À démarrer', 'Готово к старту', 'جاهزة للبدء'),
 'w.rev.t':       ('סיכום שבוע', 'Week review', 'Bilan de la semaine', 'Итоги недели', 'مراجعة الأسبوع'),
-'w.rev.s': ('כמה יעדים נסגרו השבוע? בדיקה אחת, ותמונה ברורה.', 'How many targets did you hit this week? One quick check, a clear picture.', "Combien d'objectifs atteints cette semaine ? Un coup d'œil, et tout est clair.", 'Сколько целей выполнено за неделю? Один взгляд — и картина ясна.', 'كم هدفاً تحقّق هذا الأسبوع؟ نظرة واحدة، وصورة واضحة.'),
+'w.rev.s': ('כמה יעדים נסגרו השבוע? בדיקה אחת, ותמונה ברורה.', 'How many targets did you hit this week? One quick check, a clear picture.', "Combien d'objectifs atteints cette semaine\xa0? Un coup d'œil, et tout est clair.", 'Сколько целей выполнено за неделю? Один взгляд — и картина ясна.', 'كم هدفاً تحقّق هذا الأسبوع؟ نظرة واحدة، وصورة واضحة.'),
 'w.rev.btn': ('לסכם את השבוע', 'Review the week', 'Faire le bilan', 'Подвести итоги', '{راجع|راجعي} الأسبوع'),
 'w.rev.perfect': ('שבוע מושלם.', 'A perfect week.', 'Une semaine parfaite.', 'Идеальная неделя.', 'أسبوع مثالي.'),
 'w.rev.strong':  ('שבוע חזק.', 'A strong week.', 'Une bonne semaine.', 'Сильная неделя.', 'أسبوع قوي.'),
@@ -136,7 +136,7 @@ APP = {
 # ---------- toasts ----------
 't.agerange': ('{כתוב|כתבי} גיל כדי להמשיך', 'Enter an age to continue', 'Indique ton âge pour continuer', 'Укажи возраст, чтобы продолжить', '{أدخل|أدخلي} العمر للمتابعة'),
 't.pickarea':    ('{בחר|בחרי} לפחות תחום אחד', 'Pick at least one area', 'Choisis au moins un domaine', 'Выбери хотя бы одно направление', '{اختر|اختاري} مجالاً واحداً على الأقل'),
-'t.added':       ('נוסף: {x}', 'Added: {x}', 'Ajouté : {x}', 'Добавлено: {x}', 'أُضيف: {x}'),
+'t.added': ('נוסף: {x}', 'Added: {x}', 'Ajouté\xa0: {x}', 'Добавлено: {x}', 'أُضيف: {x}'),
 't.goaladded': ('המטרה נוספה ופורקה לצעדים', 'Goal added and broken into steps', 'Objectif ajouté et découpé en étapes', 'Цель добавлена и разбита на шаги', 'أُضيف الهدف وقُسّم إلى خطوات'),
 't.writegoal':   ('{כתוב|כתבי} מטרה קודם', 'Write a goal first', 'Écris d\'abord un objectif', 'Сначала напиши цель', '{اكتب|اكتبي} هدفاً أولاً'),
 't.newweek':     ('שבוע חדש התחיל', 'A new week has started', 'Nouvelle semaine lancée', 'Началась новая неделя', 'بدأ أسبوع جديد'),

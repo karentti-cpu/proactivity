@@ -11,7 +11,7 @@ REG = {
 
 # ---- \u20665\u20114\u20113\u20112\u20111\u2069 ----
 'tl2.ground.t': ('חיבור להווה דרך החושים', 'Grounding through the senses (\u20665‑4‑3‑2‑1\u2069)', 'Ancrage par les sens (\u20665‑4‑3‑2‑1\u2069)', 'Заземление через органы чувств (\u20665‑4‑3‑2‑1\u2069)', 'التأريض عبر الحواس (\u20665‑4‑3‑2‑1\u2069)'),
-'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, back to the here and now', '\u20665‑4‑3‑2‑1\u2069 : sens après sens, ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: по органам чувств — в «здесь и сейчас»', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، عودة إلى هنا والآن'),
+'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, back to the here and now', '\u20665‑4‑3‑2‑1\u2069\xa0: sens après sens, ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: по органам чувств — в «здесь и сейчас»', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، عودة إلى هنا والآن'),
 'tl2.ground.w': ('תרגיל קרקוע מוכר: כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.', "Quand une émotion t'emporte, ton esprit file vers l'avant ou l'arrière. Les sens le ramènent au présent, et le corps se calme.", 'Когда чувство захлёстывает, мысли бегут вперёд или назад. Ощущения возвращают в настоящее, и тело успокаивается.', 'حين يجرفك الشعور، يسبقك ذهنك إلى ما سيأتي أو يعود إلى ما مضى. الحواس تعيده إلى الحاضر، فيهدأ الجسم.'),
 'tl2.ground.1': ('לעבור חוש אחרי חוש, לאט', 'Go sense by sense, slowly', "Passer d'un sens à l'autre, lentement", 'Медленно, по одному органу чувств за раз', '{انتقل|انتقلي} من حاسّة إلى أخرى ببطء'),
 'tl2.ground.2': ('לומר בלב, או בקול, כל דבר שמוצאים', 'Name each thing you find, silently or out loud', 'Nommer chaque chose trouvée, dans ta tête ou à voix haute', 'Называть каждую найденную вещь — про себя или вслух', '{سمِّ|سمّي} كل شيء {تجده|تجدينه}، في سرّك أو بصوت عالٍ'),
@@ -21,7 +21,7 @@ REG = {
 'tl2.g.3': ('3 דברים שאני שומע{|ת}', '3 things I can hear', '3 choses que j\'entends', '3 звука, которые я слышу', '3 أشياء أسمعها'),
 'tl2.g.2': ('2 דברים שאני מריח{|ה}', '2 things I can smell', '2 choses que je sens', '2 запаха, которые я чувствую', 'شيئان أشمّهما'),
 'tl2.g.1': ('דבר אחד שאני טועם{|ת}, או נשימה עמוקה', '1 thing I can taste, or one deep breath', '1 chose que je goûte, ou une grande respiration', '1 вкус, который я чувствую, или один глубокий вдох', 'شيء واحد أتذوّقه، أو نفَس عميق'),
-'tl2.g.h': ('להרגיש את האוויר, את הבגד, את הכיסא. אין תשובה לא נכונה.', "You can touch the air, your clothes, the chair. There's no wrong answer.", "L'air, tes vêtements, la chaise : il n'y a pas de mauvaise réponse.", 'Воздух, одежда, стул — неправильных ответов нет.', 'الهواء، الملابس، الكرسي: لا توجد إجابة خاطئة.'),
+'tl2.g.h': ('להרגיש את האוויר, את הבגד, את הכיסא. אין תשובה לא נכונה.', "You can touch the air, your clothes, the chair. There's no wrong answer.", "L'air, tes vêtements, la chaise\xa0: il n'y a pas de mauvaise réponse.", 'Воздух, одежда, стул — неправильных ответов нет.', 'الهواء، الملابس، الكرسي: لا توجد إجابة خاطئة.'),
 
 # ---- STOP ----
 'tl2.stop.t': ('עצור (STOP, קשיבות)', 'STOP (mindfulness)', 'STOP (pleine conscience)', 'СТОП (осознанность)', 'قِف (STOP، اليقظة الذهنية)'),
@@ -35,9 +35,9 @@ REG = {
 'tl2.stop.p2': ('נושמים', 'Take a breath', 'Respire', 'Вдох', '{تنفّس|تنفّسي}'),
 'tl2.stop.b2': ('שאיפה מהאף, ונשיפה ארוכה ואיטית מהפה.', 'Breathe in through your nose, then out long and slow through your mouth.', 'Inspirer par le nez, et expirer longuement et lentement par la bouche.', 'Вдох носом и длинный медленный выдох ртом.', 'شهيق من الأنف، وزفير طويل وبطيء من الفم.'),
 'tl2.stop.p3': ('שמים לב', 'Observe', 'Observe', 'Замечаем', '{لاحِظ|لاحِظي}'),
-'tl2.stop.b3': ('מה קורה בגוף? איזה רגש יש פה? מה המחשבה שרצה בראש?', "What's happening in your body? What feeling is there? What thought is running through your head?", 'Que se passe-t-il dans le corps ? Quelle émotion est là ? Quelle pensée tourne en boucle ?', 'Что происходит в теле? Какое это чувство? Какая мысль крутится?', 'ماذا يحدث في جسمك؟ أيّ شعور حاضر الآن؟ أيّ فكرة تتسارع في رأسك؟'),
+'tl2.stop.b3': ('מה קורה בגוף? איזה רגש יש פה? מה המחשבה שרצה בראש?', "What's happening in your body? What feeling is there? What thought is running through your head?", 'Que se passe-t-il dans le corps\xa0? Quelle émotion est là\xa0? Quelle pensée tourne en boucle\xa0?', 'Что происходит в теле? Какое это чувство? Какая мысль крутится?', 'ماذا يحدث في جسمك؟ أيّ شعور حاضر الآن؟ أيّ فكرة تتسارع في رأسك؟'),
 'tl2.stop.p4': ('ממשיכים מבחירה', 'Proceed by choice', 'Continue par choix', 'Действуем осознанно', '{تابع|تابعي} باختيارك'),
-'tl2.stop.b4': ('מה התגובה שאני רוצה לבחור עכשיו, כזו שאהיה גאה בה אחר כך?', "Which response do I want to choose now, one I'll be proud of later?", 'Quelle réaction je veux choisir maintenant, une dont je serai fier{|e} plus tard ?', 'Какую реакцию я хочу выбрать сейчас — такую, которой потом буду гордиться?', 'ما الردّ الذي أريد أن أختاره الآن، ردّاً أفخر به لاحقاً؟'),
+'tl2.stop.b4': ('מה התגובה שאני רוצה לבחור עכשיו, כזו שאהיה גאה בה אחר כך?', "Which response do I want to choose now, one I'll be proud of later?", 'Quelle réaction je veux choisir maintenant, une dont je serai fier{|e} plus tard\xa0?', 'Какую реакцию я хочу выбрать сейчас — такую, которой потом буду гордиться?', 'ما الردّ الذي أريد أن أختاره الآن، ردّاً أفخر به لاحقاً؟'),
 
 # ---- name the feeling ----
 'tl2.name.t': ('לתת שם לרגש', 'Name it to tame it', "Nommer l'émotion", 'Назвать чувство', '{سمِّ|سمّي} الشعور'),
@@ -46,7 +46,7 @@ REG = {
 'tl2.name.1': ('לבחור את הרגש הכי קרוב', 'Pick the closest feeling', "Choisir l'émotion la plus proche", 'Выбрать самое близкое чувство', '{اختر|اختاري} الشعور الأقرب'),
 'tl2.name.2': ('לקרוא את המשפט לאט, בלב או בקול', 'Read the sentence slowly, silently or out loud', 'Lire la phrase lentement, dans ta tête ou à voix haute', 'Медленно прочитать фразу — про себя или вслух', '{اقرأ|اقرئي} الجملة ببطء، في سرّك أو بصوت عالٍ'),
 'tl2.name.3': ('לשים לב מה השתנה, גם אם רק קצת', 'Notice what changed, even a little', 'Remarquer ce qui a changé, même un peu', 'Заметить, что изменилось, хоть немного', '{لاحظ|لاحظي} ما تغيّر ولو قليلاً'),
-'tl2.name.say': ('אני מרגיש{|ה} {f}. זה בסדר להרגיש ככה. רגשות באים והולכים, ואני בוחר{|ת} מה לעשות.', "I feel {f}. It's okay to feel this way. Feelings come and go, and I choose what to do.", "Ce que je ressens : {f}. C'est normal de ressentir ça. Les émotions vont et viennent, et je choisis quoi faire.", 'Я чувствую: {f}. Это нормально. Чувства приходят и уходят, а что делать — выбираю я.', 'أشعر بـ{f}. لا بأس أن أشعر هكذا. المشاعر تأتي وتذهب، وأنا أختار ماذا أفعل.'),
+'tl2.name.say': ('אני מרגיש{|ה} {f}. זה בסדר להרגיש ככה. רגשות באים והולכים, ואני בוחר{|ת} מה לעשות.', "I feel {f}. It's okay to feel this way. Feelings come and go, and I choose what to do.", "Ce que je ressens\xa0: {f}. C'est normal de ressentir ça. Les émotions vont et viennent, et je choisis quoi faire.", 'Я чувствую: {f}. Это нормально. Чувства приходят и уходят, а что делать — выбираю я.', 'أشعر بـ{f}. لا بأس أن أشعر هكذا. المشاعر تأتي وتذهب، وأنا أختار ماذا أفعل.'),
 
 # ---- move ----
 'tl2.move.t': ('לזוז דקה', 'Move for a minute', 'Bouger une minute', 'Подвигаться минуту', '{تحرّك|تحرّكي} لمدة دقيقة'),
@@ -59,8 +59,8 @@ REG = {
 # ---- the feelings thermometer ----
 'tl2.therm.t': ('מדחום רגשות', 'Feelings thermometer', 'Thermomètre des émotions', 'Термометр чувств', 'مقياس المشاعر'),
 'tl2.therm.s': ('כמה חזק הרגש עכשיו, מ־1 עד 5', 'How strong is the feeling now, from 1 to 5', "L'intensité de l'émotion maintenant, de 1 à 5", 'Насколько сильно чувство сейчас, от 1 до 5', 'ما قوّة الشعور الآن من 1 إلى 5'),
-'tl2.therm.w': ('כשיודעים כמה חזק הרגש, יודעים מה צריך: לפעמים מספיקה נשימה, ולפעמים קודם צריך להירגע.', 'Knowing how strong the feeling is tells you what you need: sometimes a breath is enough, sometimes you need to calm down first.', "Connaître l'intensité de l'émotion t'indique ce dont tu as besoin : parfois une respiration suffit, parfois il faut d'abord se calmer.", 'Зная силу чувства, понимаешь, что нужно: иногда хватит вдоха, а иногда сначала надо успокоиться.', 'معرفة قوّة الشعور تخبرك بما يلزمك: أحياناً يكفي نفَس، وأحياناً يلزم الهدوء أولاً.'),
-'tl2.therm.1': ('לבדוק בגוף: כמה חזק זה עכשיו?', 'Check your body: how strong is it now?', 'Écouter son corps : quelle intensité maintenant ?', 'Прислушаться к телу: насколько сильно чувство сейчас?', '{افحص|افحصي} جسمك: ما قوّة الشعور الآن؟'),
+'tl2.therm.w': ('כשיודעים כמה חזק הרגש, יודעים מה צריך: לפעמים מספיקה נשימה, ולפעמים קודם צריך להירגע.', 'Knowing how strong the feeling is tells you what you need: sometimes a breath is enough, sometimes you need to calm down first.', "Connaître l'intensité de l'émotion t'indique ce dont tu as besoin\xa0: parfois une respiration suffit, parfois il faut d'abord se calmer.", 'Зная силу чувства, понимаешь, что нужно: иногда хватит вдоха, а иногда сначала надо успокоиться.', 'معرفة قوّة الشعور تخبرك بما يلزمك: أحياناً يكفي نفَس، وأحياناً يلزم الهدوء أولاً.'),
+'tl2.therm.1': ('לבדוק בגוף: כמה חזק זה עכשיו?', 'Check your body: how strong is it now?', 'Écouter son corps\xa0: quelle intensité maintenant\xa0?', 'Прислушаться к телу: насколько сильно чувство сейчас?', '{افحص|افحصي} جسمك: ما قوّة الشعور الآن؟'),
 'tl2.therm.2': ('לבחור מספר', 'Choose a number', 'Choisir un chiffre', 'Выбрать число', '{اختر|اختاري} رقماً'),
 'tl2.therm.3': ('לעשות את מה שמוצע', "Do what's suggested", 'Faire ce qui est proposé', 'Сделать то, что предложено', '{افعل|افعلي} ما يُقترح عليك'),
 'tl2.therm.l1': ('רגוע', 'Calm', 'Calme', 'Спокойно', 'هادئ'),
@@ -80,7 +80,7 @@ REG = {
 'tl2.calmbox.w': ('ברגע סוער קשה לחשוב מה עוזר. כשזה כבר כתוב, רק בוחרים.', "In a stormy moment it's hard to think of what helps. When it's already written down, you just pick.", "Dans un moment agité, difficile de penser à ce qui aide. Quand c'est déjà écrit, il suffit de choisir.", 'В бурю трудно вспомнить, что помогает. Когда это уже записано, остаётся только выбрать.', 'في لحظة عاصفة يصعب التفكير فيما يساعد. حين يكون مكتوباً مسبقاً، يكفي أن {تختار|تختاري}.'),
 'tl2.calmbox.1': ('לבחור כמה דברים שעוזרים לי, או לכתוב משלי', 'Pick a few things that help me, or write my own', "Choisir quelques choses qui m'aident, ou écrire les miennes", 'Выбрать несколько вещей, которые помогают, или написать свои', '{اختر|اختاري} بضعة أشياء تساعدك، أو {اكتب|اكتبي} أشياءك الخاصة'),
 'tl2.calmbox.2': ('הקופסה נשמרת כאן', 'The box is saved here', 'La boîte est enregistrée ici', 'Коробка сохраняется здесь', 'يُحفظ الصندوق هنا'),
-'tl2.calmbox.3': ('ברגע קשה: לפתוח ולבחור אחד', 'In a hard moment: open it and pick one', "Dans un moment difficile : l'ouvrir et en choisir une", 'В трудную минуту — открыть и выбрать одно', 'في لحظة صعبة: {افتحه|افتحيه} {واختر|واختاري} شيئاً'),
+'tl2.calmbox.3': ('ברגע קשה: לפתוח ולבחור אחד', 'In a hard moment: open it and pick one', "Dans un moment difficile\xa0: l'ouvrir et en choisir une", 'В трудную минуту — открыть и выбрать одно', 'في لحظة صعبة: {افتحه|افتحيه} {واختر|واختاري} شيئاً'),
 'tl2.calmbox.mine': ('הקופסה שלי', 'My box', 'Ma boîte', 'Моя коробка', 'صندوقي'),
 'tl2.calmbox.ph':   ('משהו שעוזר לי להירגע…', 'Something that helps me calm down…', 'Quelque chose qui m\'aide à me calmer…', 'Что-то, что помогает мне успокоиться…', 'شيء يساعدني على الهدوء…'),
 'tl2.calmbox.empty': ('עוד ריקה. אפשר לבחור מההצעות או לכתוב משהו משלך.', 'Still empty. Pick from the ideas or write your own.', 'Encore vide. Choisis parmi les idées ou écris les tiennes.', 'Пока пусто. Выбери из идей или напиши своё.', 'ما زال فارغاً. {اختر|اختاري} من الأفكار أو {اكتب|اكتبي} فكرتك.'),
@@ -98,12 +98,10 @@ REG = {
 'path.w.choose': ('כוונה ליום', 'the day\'s intention', 'l\'intention du jour', 'намерение дня', 'نيّة اليوم'),
 'path.w.init': ('צעד בלי שיבקשו', 'a step no one asked for', 'une initiative', 'шаг по своей инициативе', 'خطوة دون طلب'),
 'path.w.ahead': ('צעד למחר', 'a step for tomorrow', 'préparer demain', 'шаг на завтра', 'خطوة للغد'),
-'path.wp.pause.1': ('ארבע נשימות: שאיפה מהאף, נשיפה ארוכה ואיטית מהפה', 'Four breaths: in through the nose, out long and slow through the mouth',
-                    'Quatre respirations : inspirer par le nez, expirer longuement par la bouche', 'Четыре вдоха: вдох носом, длинный медленный выдох ртом', 'أربعة أنفاس: شهيق من الأنف وزفير طويل بطيء من الفم'),
+'path.wp.pause.1': ('ארבע נשימות: שאיפה מהאף, נשיפה ארוכה ואיטית מהפה', 'Four breaths: in through the nose, out long and slow through the mouth', 'Quatre respirations\xa0: inspirer par le nez, expirer longuement par la bouche', 'Четыре вдоха: вдох носом, длинный медленный выдох ртом', 'أربعة أنفاس: شهيق من الأنف وزفير طويل بطيء من الفم'),
 'path.wp.pause.2': ('לבדוק איך אני מרגיש{|ה}, ולתת לרגש שם', 'Check how I feel, and name the feeling', "Voir comment je me sens, et nommer l'émotion", 'Проверить, что я чувствую, и назвать это чувство', 'أتفقّد شعوري وأسمّيه'),
 'path.wp.pause.3': ('רגע של שקט לפני שהיום מתחיל, ולפני שמגיבים', 'A quiet moment before the day starts, and before reacting', 'Un moment calme avant de commencer la journée, et avant de réagir', 'Миг тишины перед началом дня и перед реакцией', 'لحظة هدوء قبل أن يبدأ اليوم وقبل أن أردّ'),
-'path.wp.choose.1':('לבחור כוונה ליום: איך אני רוצה להיות היום', 'Choose an intention: how I want to be today', 'Choisir une intention : comment je veux être aujourd\'hui',
-                    'Выбрать намерение: каким я хочу быть сегодня', 'أختار نيّة: كيف أريد أن أكون اليوم'),
+'path.wp.choose.1': ('לבחור כוונה ליום: איך אני רוצה להיות היום', 'Choose an intention: how I want to be today', "Choisir une intention\xa0: comment je veux être aujourd'hui", 'Выбрать намерение: каким я хочу быть сегодня', 'أختار نيّة: كيف أريد أن أكون اليوم'),
 'path.wp.choose.2':('לחבר אותה לערכים שלי ולמי שאני רוצה להיות', 'Connect it to my values and who I want to be', 'La relier à mes valeurs et à qui je veux être',
                     'Связать его с моими ценностями и с тем, кем хочу быть', 'أربطها بقيمي وبمن أريد أن أكون'),
 'path.wp.choose.3':('לבחור, ולא רק להגיב', 'Choose, rather than just react', 'Choisir, plutôt que seulement réagir', 'Выбирать, а не только реагировать', 'أختار، لا أكتفي بردّ الفعل'),
@@ -111,10 +109,10 @@ REG = {
 'path.wp.init.2':  ('לנסח אותו במילים שלי', 'Put it in my own words', 'Le formuler avec mes mots', 'Сформулировать своими словами', 'أصوغه بكلماتي'),
 'path.wp.init.3':  ('להכניס ל„היום שלי”, ולסמן ✓ כשעשיתי', 'Add it to My day, and tick ✓ when done', 'L\'ajouter à Ma journée, et cocher ✓ une fois fait',
                     'Добавить в «Мой день» и отметить ✓, когда сделано', 'أضيفه إلى «يومي» وأضع ✓ عند الإنجاز'),
-'path.wp.ahead.1': ('בערב: לראות מה הלך טוב היום', 'In the evening: see what went well today', 'Le soir : voir ce qui s\'est bien passé', 'Вечером: увидеть, что сегодня получилось', 'في المساء: أرى ما نجح اليوم'),
+'path.wp.ahead.1': ('בערב: לראות מה הלך טוב היום', 'In the evening: see what went well today', "Le soir\xa0: voir ce qui s'est bien passé", 'Вечером: увидеть, что сегодня получилось', 'في المساء: أرى ما نجح اليوم'),
 'path.wp.ahead.2': ('לתכנן צעד אחד קטן למחר', 'Plan one small step for tomorrow', 'Prévoir un petit pas pour demain', 'Запланировать один маленький шаг на завтра', 'أخطّط لخطوة صغيرة واحدة للغد'),
 'path.wp.ahead.3': ('לתת לו שעה, כדי שזה באמת יקרה', 'Give it a time, so it really happens', 'Lui donner une heure, pour que ça arrive vraiment', 'Назначить время, чтобы шаг точно был сделан', 'أحدّد لها موعداً كي تحدث فعلاً'),
-'path.go.step': ('להתחיל: {s}', 'Start: {s}', 'Commencer : {s}', 'Начать: {s}', '{ابدأ|ابدئي}: {s}'),
+'path.go.step': ('להתחיל: {s}', 'Start: {s}', 'Commencer\xa0: {s}', 'Начать: {s}', '{ابدأ|ابدئي}: {s}'),
 'path.tools': ('כלים לצעד הזה', 'Tools for this step', 'Outils pour cette étape', 'Инструменты для этого шага', 'أدوات لهذه الخطوة'),
 
 # ---- my values: chosen by me, and changeable ----
@@ -124,5 +122,5 @@ REG = {
                  'Это твой выбор. Его можно изменить в любой момент.', 'اختيارك. يمكنك تغييره في أي وقت.'),
 'vis.vl.none': ('עוד לא בחרת. עד 5 ערכים שהכי חשובים לך.', 'Not chosen yet. Up to 5 values that matter most to you.', "Pas encore choisies. Jusqu'à 5 valeurs qui comptent le plus pour toi.", 'Пока не выбраны. До 5 самых важных для тебя ценностей.', 'لم {تختر|تختاري} بعد. حتى 5 قيم هي الأهم بالنسبة لك.'),
 'vis.vl.pick': ('לבחור', 'Choose', 'Choisir', 'Выбрать', '{اختر|اختاري}'),
-'vl.choice': ('הבחירה כאן שלך: לוחצים כדי להוסיף או להוריד, ואפשר לשנות בכל רגע.', 'The choice here is yours: tap to add or remove, and change it any time.', "Ici, c'est toi qui choisis : appuie pour ajouter ou retirer, et change quand tu veux.", 'Выбор здесь за тобой: нажимай, чтобы добавить или убрать, и меняй когда угодно.', 'الاختيار هنا لك: {اضغط|اضغطي} للإضافة أو الإزالة، {وغيّر|وغيّري} متى شئت.'),
+'vl.choice': ('הבחירה כאן שלך: לוחצים כדי להוסיף או להוריד, ואפשר לשנות בכל רגע.', 'The choice here is yours: tap to add or remove, and change it any time.', "Ici, c'est toi qui choisis\xa0: appuie pour ajouter ou retirer, et change quand tu veux.", 'Выбор здесь за тобой: нажимай, чтобы добавить или убрать, и меняй когда угодно.', 'الاختيار هنا لك: {اضغط|اضغطي} للإضافة أو الإزالة، {وغيّر|وغيّري} متى شئت.'),
 }
