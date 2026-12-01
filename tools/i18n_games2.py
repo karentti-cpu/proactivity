@@ -100,7 +100,7 @@ GAMES2 = {
 'gm.step.7.q': ('רוצה ללמוד משהו חדש', 'I want to learn something new', "Envie d'apprendre quelque chose de nouveau", 'Хочется научиться чему-то новому', 'أريد أن أتعلّم شيئاً جديداً'),
 'gm.step.7.a': ('לבחור סרטון היכרות אחד ולצפות בו היום', 'Pick one intro video and watch it today', 'Choisir une vidéo d\'introduction et la regarder aujourd\'hui', 'Выбрать одно вводное видео и посмотреть его сегодня', 'اختيار فيديو تعريفي واحد ومشاهدته اليوم'),
 'gm.step.7.b': ('להירשם לקורס של שנה', 'Sign up for a year-long course', 'S\'inscrire à une formation d\'un an', 'Записаться на годовой курс', 'التسجيل في دورة لمدة سنة'),
-'gm.step.7.c': ('לחפש משהו מעניין ללמוד', 'Look for something interesting to learn', "Chercher quelque chose d'intéressant à apprendre", 'Поискать, чему бы интересному научиться', 'البحث عن شيء مثير لتعلّمه'),
+'gm.step.7.c': ('לחפש משהו מעניין ללמוד', 'Look for something interesting to learn', 'Chercher un sujet intéressant à découvrir', 'Поискать, чему бы интересному научиться', 'البحث عن شيء مثير لتعلّمه'),
 'gm.step.7.d': ('לחכות שיהיה יותר שקט בחיים', 'Wait until life is calmer', 'Attendre une période plus calme', 'Ждать, пока в жизни станет поспокойнее', 'انتظار أن تهدأ الحياة'),
 'gm.step.8.q': ('ויכוחים חוזרים בבית על אותו נושא', 'The same argument keeps coming back at home', 'La même dispute revient sans cesse à la maison', 'Дома снова и снова один и тот же спор', 'الجدال نفسه يتكرّر في البيت'),
 'gm.step.8.a': ('לבחור רגע רגוע ולשאול: מה חשוב לך בזה?', 'Pick a calm moment and ask: what matters to you in this?', "Choisir un moment calme et demander\xa0: qu'est-ce qui compte pour toi là-dedans\xa0?", 'Выбрать спокойный момент и спросить: что для тебя здесь важно?', 'اختيار لحظة هادئة والسؤال: ما المهم لك في هذا؟'),
@@ -159,11 +159,11 @@ GAMES2 = {
 'gm.flip.18.d': ('אסרב רק כשממש אין לי ברירה', "I'll refuse only when I really have no choice", "Je ne refuserai qu'en dernier recours", 'Откажу, только если совсем не будет выхода', 'سأرفض فقط عندما لا يكون لديّ خيار حقاً'),
 
 # ---------- a moment before reacting: a fourth answer, and harder situations ----------
-'gm.react.t7.d': ('{אומר|אומרת} שיש לי משהו אחר, כדי לא להסביר', "Say I have something else on, so I don't have to explain", "Dire que j'ai autre chose de prévu, pour ne pas avoir à me justifier", 'Говорю, что у меня дела, чтобы не объяснять', 'أقول إن لديّ أمراً آخر كي لا أضطرّ إلى الشرح'),
+'gm.react.t7.d': ('{אומר|אומרת} שיש לי משהו אחר, כדי לא להסביר', "Say I have something else on, so I don't have to explain", 'Dire que je suis déjà pris{|e}, pour ne pas avoir à me justifier', 'Говорю, что у меня дела, чтобы не объяснять', 'أقول إن لديّ أمراً آخر كي لا أضطرّ إلى الشرح'),
 'gm.react.t8.d': ('{משאיר|משאירה} את זה למבוגרים, שיראו לבד', 'Leave it to the adults to notice', "Compter sur les adultes pour s'en apercevoir", 'Оставляю это взрослым — пусть сами заметят', 'أترك الأمر للكبار ليلاحظوا وحدهم'),
-'gm.react.t9.q': ('בקבוצת החברים מתכננים משהו בלעדיך.', 'Your group of friends is planning something without you.', 'Ton groupe d\'amis prévoit quelque chose sans toi.', 'Друзья планируют что-то без тебя.', 'مجموعة أصدقائك تخطّط لشيء من دونك.'),
+'gm.react.t9.q': ('בקבוצת החברים מתכננים משהו בלעדיך.', 'Your group of friends is planning something without you.', "Ton groupe d'amis organise une sortie sans toi.", 'Друзья планируют что-то без тебя.', 'مجموعة أصدقائك تخطّط لشيء من دونك.'),
 'gm.react.t9.a': ('{שואל|שואלת} בפשטות אם אפשר להצטרף', 'Just ask if I can join', 'Demander simplement si je peux venir', 'Просто спрашиваю, можно ли присоединиться', 'أسأل ببساطة إن كان يمكنني الانضمام'),
-'gm.react.t9.b': ('{כותב|כותבת} משהו עוקצני בקבוצה', 'Post something sarcastic in the group', 'Écrire un truc piquant dans le groupe', 'Пишу что-то колкое в чат', 'أكتب شيئاً لاذعاً في المجموعة'),
+'gm.react.t9.b': ('{כותב|כותבת} משהו עוקצני בקבוצה', 'Post something sarcastic in the group', 'Écrire un message sarcastique dans le groupe', 'Пишу что-то колкое в чат', 'أكتب شيئاً لاذعاً في المجموعة'),
 'gm.react.t9.c': ('{מתרחק|מתרחקת} מכולם בשקט', 'Quietly pull away from everyone', 'Prendre discrètement mes distances avec tout le monde', 'Тихо отдаляюсь от всех', 'أبتعد عن الجميع بصمت'),
 'gm.react.t9.d': ('{מעמיד|מעמידה} פנים שלא אכפת לי', "Pretend I don't care", "Faire comme si ça m'était égal", 'Делаю вид, что мне всё равно', 'أتظاهر بأنني لا أهتمّ'),
 'gm.react.t10.q':('חבר טוב מבקש להעתיק ממך שיעורי בית.', 'A good friend asks to copy your homework.', 'Un bon ami veut copier tes devoirs.', 'Хороший друг просит списать домашку.', 'صديق مقرّب يطلب نسخ واجبك.'),

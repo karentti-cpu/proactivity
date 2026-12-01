@@ -79,7 +79,7 @@ READY = {
 'rg.30.n': ('להחליט עם מי לנסות היום', 'Decide who to try it with today', 'Décider avec qui essayer aujourd\'hui', 'Решить, с кем попробовать сегодня', 'تحديد مع من سأجرّب اليوم'),
 
 # ---------- money and order ----------
-'rg.31.t': ('לחסוך למשהו שאני רוצה', 'Save for something I want', 'Économiser pour quelque chose que je veux', 'Накопить на то, что хочу', 'الادّخار لشيء أريده'),
+'rg.31.t': ('לחסוך למשהו שאני רוצה', 'Save for something I want', 'Économiser pour un achat qui me tient à cœur', 'Накопить на то, что хочу', 'الادّخار لشيء أريده'),
 'rg.31.d': ('לשים סכום קטן בצד', 'Put a small amount aside', 'Mettre une petite somme de côté', 'Отложить небольшую сумму', 'وضع مبلغ صغير جانباً'),
 'rg.31.n': ('לכתוב כמה זה עולה ועד מתי', 'Write down what it costs and by when', 'Noter combien ça coûte et pour quand', 'Записать, сколько стоит и к какому сроку', 'كتابة ثمنه ومتى أريده'),
 'rg.32.t': ('חדר מסודר', 'A tidy room', 'Une chambre rangée', 'Порядок в комнате', 'غرفة مرتّبة'),
@@ -96,7 +96,7 @@ READY = {
 'rg.35.n': ('לפנות מקום אחד קטן', 'Clear one small spot', 'Dégager un petit coin', 'Разобрать один маленький уголок', 'إخلاء مكان صغير واحد'),
 'rg.36.t': ('לתכנן את השבוע מראש', 'Plan the week ahead', 'Planifier la semaine à venir', 'Планировать неделю заранее', 'التخطيط للأسبوع مسبقاً'),
 'rg.36.d': ('10 דקות תכנון לשבוע', '10 minutes planning the week', '10 minutes pour planifier la semaine', '10 минут планирования недели', '10 دقائق للتخطيط للأسبوع'),
-'rg.36.n': ('לכתוב 3 דברים חשובים לשבוע', 'Write 3 important things for the week', 'Écrire 3 choses importantes pour la semaine', 'Записать 3 важных дела на неделю', 'كتابة 3 أشياء مهمة للأسبوع'),
+'rg.36.n': ('לכתוב 3 דברים חשובים לשבוע', 'Write 3 important things for the week', 'Noter 3 priorités pour la semaine', 'Записать 3 важных дела на неделю', 'كتابة 3 أشياء مهمة للأسبوع'),
 
 # ---------- feelings and calm ----------
 'rg.37.t': ('לנשום ולהירגע', 'Breathe and calm down', 'Respirer et se calmer', 'Дышать и успокаиваться', 'التنفّس والهدوء'),
@@ -124,8 +124,8 @@ READY = {
 'rg.43.n': ('להוציא את הכלי ולכוון אותו', 'Take out the instrument and tune it', 'Sortir l\'instrument et l\'accorder', 'Достать инструмент и настроить', 'إخراج الآلة وضبطها'),
 'rg.44.t': ('לצייר או לצלם', 'Draw or take photos', 'Dessiner ou photographier', 'Рисовать или фотографировать', 'الرسم أو التصوير'),
 'rg.44.d': ('ציור או צילום אחד', 'One drawing or photo', 'Un dessin ou une photo', 'Один рисунок или снимок', 'رسمة أو صورة واحدة'),
-'rg.44.n': ('לבחור דבר אחד לצייר או לצלם', 'Pick one thing to draw or photograph', 'Choisir une chose à dessiner ou photographier', 'Выбрать, что нарисовать или снять', 'اختيار شيء واحد لرسمه أو تصويره'),
-'rg.45.t': ('לבשל דברים חדשים', 'Cook new things', 'Cuisiner de nouvelles choses', 'Готовить новое', 'طهي أشياء جديدة'),
+'rg.44.n': ('לבחור דבר אחד לצייר או לצלם', 'Pick one thing to draw or photograph', 'Trouver un sujet à dessiner ou à photographier', 'Выбрать, что нарисовать или снять', 'اختيار شيء واحد لرسمه أو تصويره'),
+'rg.45.t': ('לבשל דברים חדשים', 'Cook new things', 'Tester de nouvelles recettes', 'Готовить новое', 'طهي أشياء جديدة'),
 'rg.45.d': ('לבשל מתכון אחד', 'Cook one recipe', 'Préparer une recette', 'Приготовить один рецепт', 'طهي وصفة واحدة'),
 'rg.45.n': ('לבחור מתכון', 'Pick a recipe', 'Choisir une recette', 'Выбрать рецепт', 'اختيار وصفة'),
 'rg.46.t': ('ללמוד לתכנת', 'Learn to code', 'Apprendre à coder', 'Научиться программировать', 'تعلّم البرمجة'),

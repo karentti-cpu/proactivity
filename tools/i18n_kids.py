@@ -59,5 +59,5 @@ KIDS = {
 'kh.15': ('לקרוא 20 דקות', 'Read for 20 minutes', 'Lire 20 minutes', 'Читать 20 минут', 'القراءة 20 دقيقة'),
 'kh.16': ('להכין שיעורים בלי תזכורת', 'Homework without a reminder', 'Devoirs sans rappel', 'Уроки без напоминаний', 'الواجبات دون تذكير'),
 'kh.17': ('לישון 8 שעות', 'Sleep 8 hours', 'Dormir 8 heures', 'Спать 8 часов', 'النوم 8 ساعات'),
-'kh.18': ('לתרגל משהו חדש', 'Practise something new', "S'entraîner à quelque chose de nouveau", 'Осваивать что-то новое', 'التدرّب على شيء جديد'),
+'kh.18': ('לתרגל משהו חדש', 'Practise something new', "S'exercer à une nouvelle compétence", 'Осваивать что-то новое', 'التدرّب على شيء جديد'),
 }

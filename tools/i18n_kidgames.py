@@ -52,6 +52,6 @@ KIDGAMES = {
 'gm.react.k6.q': ('אח קטן הרס את מגדל הלגו שבנית.', 'A little brother knocked down the Lego tower you built.', 'Ton petit frère a cassé la tour de Lego que tu as construite.',
                   'Младший брат сломал башню из лего, которую ты построил{|а}.', 'أخ صغير هدم برج الليغو الذي بنيته.'),
 'gm.react.k6.a': ('{נושם עמוק ומראה|נושמת עמוק ומראה} לו איך בונים ביחד', 'Breathe deeply and show him how to build together', 'Respirer à fond et lui montrer comment construire ensemble', 'Глубоко вдохнуть и показать, как строить вместе', 'أتنفّس بعمق وأريه كيف نبني معاً'),
-'gm.react.k6.b': ('{הורס|הורסת} לו משהו בחזרה', 'Break something of his back', 'Lui casser quelque chose en retour', 'Сломать что-нибудь у него в ответ', 'أكسر له شيئاً بالمقابل'),
+'gm.react.k6.b': ('{הורס|הורסת} לו משהו בחזרה', 'Break something of his back', 'Lui casser un jouet en retour', 'Сломать что-нибудь у него в ответ', 'أكسر له شيئاً بالمقابل'),
 'gm.react.k6.c': ('{צועק|צועקת} שהוא הכי מעצבן בעולם', 'Shout that he is the most annoying person in the world', "Crier qu'il est le plus énervant du monde", 'Закричать, что он самый вредный на свете', 'أصرخ أنه أكثر شخص مزعج في العالم'),
 }

@@ -20,7 +20,7 @@ VIA = {
 'v.curio':   ('סקרנות', 'Curiosity', 'Curiosité', 'Любознательность', 'الفضول'),
 'v.curio.m': ('עניין בכל מה שסביב, ואהבה לגלות', 'Interest in everything around you, and a love of discovery', "S'intéresser à tout, aimer découvrir", 'Интерес ко всему вокруг и любовь к открытиям', 'الاهتمام بكل ما حولي وحبّ الاكتشاف'),
 'v.judg':    ('שיקול דעת', 'Judgment', 'Jugement', 'Здравомыслие', 'حسن التقدير'),
-'v.judg.m':  ('לבחון דברים מכל הצדדים לפני שמחליטים', 'Looking at things from all sides before deciding', 'Examiner les choses sous tous les angles avant de décider', 'Рассматривать всё со всех сторон, прежде чем решать', 'النظر إلى الأمور من كل الجوانب قبل القرار'),
+'v.judg.m': ('לבחון דברים מכל הצדדים לפני שמחליטים', 'Looking at things from all sides before deciding', 'Examiner une question sous tous les angles avant de décider', 'Рассматривать всё со всех сторон, прежде чем решать', 'النظر إلى الأمور من كل الجوانب قبل القرار'),
 'v.lovel':   ('אהבת למידה', 'Love of learning', 'Amour de l\'apprentissage', 'Любовь к учению', 'حبّ التعلّم'),
 'v.lovel.m': ('ליהנות מלמידה של מיומנויות וידע חדשים', 'Enjoying learning new skills and knowledge', 'Aimer apprendre, acquérir savoirs et savoir-faire', 'Получать удовольствие от новых знаний и навыков', 'الاستمتاع بتعلّم مهارات ومعارف جديدة'),
 'v.persp': ('פרספקטיבה', 'Perspective', 'Perspective', 'Широкий взгляд', 'المنظور'),

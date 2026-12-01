@@ -91,11 +91,7 @@ PRO = {
 'tr.sec': ('איך זה זז', 'How it has changed', 'Ton évolution', 'Как это менялось', 'كيف تغيّر مع الوقت'),
 'tr.t':           ('מדד הפרואקטיביות', 'Proactivity score', 'Indice de proactivité',
                    'Индекс проактивности', 'مؤشر المبادرة'),
-'tr.none':        ('אחרי השאלון השני יופיע כאן גרף ההתקדמות שלך.',
-                  'After your second check-in, your progress chart will appear here.',
-                  'Après ton deuxième bilan, ton graphique de progrès apparaîtra ici.',
-                  'После второй проверки здесь появится график твоего прогресса.',
-                  'بعد المراجعة الثانية سيظهر هنا رسم تقدّمك.'),
+'tr.none': ('אחרי השאלון השני יופיע כאן גרף ההתקדמות שלך.', 'After your second check-in, your progress chart will appear here.', 'Ta courbe de progression apparaîtra ici après ton deuxième bilan.', 'После второй проверки здесь появится график твоего прогресса.', 'بعد المراجعة الثانية سيظهر هنا رسم تقدّمك.'),
 'tr.one': ('בינתיים יש שאלון אחד. עוד אחד בעוד חודש, ויופיע כאן קו.', 'One check-in so far. Another in a month and there will be a line here.', "Un seul bilan pour l'instant. Refais-le dans un mois pour voir apparaître une courbe.", 'Пока одна проверка. Ещё одна через месяц — и здесь будет линия.', 'هناك مراجعة واحدة حتى الآن. بعد مراجعة أخرى خلال شهر سيظهر هنا خط.'),
 'tr.retake':      ('לענות על השאלון שוב', 'Take the check-in again', 'Refaire le bilan',
                    'Пройти проверку заново', 'أعد المراجعة'),
@@ -119,7 +115,7 @@ PRO = {
 't.gdone': ('היעד הושלם ונשמר.', 'Target completed and saved.', 'Objectif atteint et conservé.', 'Цель достигнута. Она сохранена.', 'اكتمل الهدف. تم حفظه.'),
 
 # ---------- streak ----------
-'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Fais une chose aujourd'hui pour prolonger ta série de {n} jours\xa0!", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم لتستمرّ سلسلة الـ{n} يوماً!'),
+'d.sk.rescue': ('{עשה|עשי} דבר אחד היום, והרצף שלך של {n} ימים ממשיך!', 'Do one thing today and your {n}-day streak keeps going!', "Une seule action aujourd'hui, et ta série de {n} jours continue\xa0!", 'Сделай сегодня одно дело — и твоя серия ({n} дн.) продолжится!', '{افعل|افعلي} شيئاً واحداً اليوم لتستمرّ سلسلة الـ{n} يوماً!'),
 # ---------- the check-in: age, multi-select, the two closing questions ----------
 'qz.age.q': ('{בן כמה אתה|בת כמה את}?', 'How old are you?', 'Quel âge as-tu\xa0?', 'Сколько тебе лет?', 'كم عمرك؟'),
 'qz.age.s':       ('כדי שהשאלות יהיו על החיים שלך ולא על חיים של מישהו אחר.',

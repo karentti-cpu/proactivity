@@ -29,16 +29,16 @@ CONTENT = {
 
 # ---------- easy/hard traits ----------
 'tr.wake': ('לקום בזמן', 'Waking up on time', "Se lever à l'heure", 'Вставать вовремя', 'الاستيقاظ في الموعد'),
-'tr.hw':     ('שיעורי בית', 'Homework', 'Devoirs', 'Домашка', 'الواجبات'),
+'tr.hw': ('שיעורי בית', 'Homework', 'Faire ses devoirs', 'Домашка', 'الواجبات'),
 'tr.eat':    ('לאכול בריא', 'Eating well', 'Manger sainement', 'Питаться правильно', 'الأكل الصحي'),
 'tr.train':  ('להתאמן', 'Training', 'S\'entraîner', 'Тренироваться', 'التمرين'),
-'tr.social': ('חברים', 'Friendships', 'Les amis', 'Общаться с друзьями', 'الصداقات'),
-'tr.sleep': ('לישון בזמן', 'Going to bed on time', "Dormir à l'heure", 'Ложиться вовремя', 'النوم في الموعد'),
+'tr.social': ('חברים', 'Friendships', 'Cultiver ses amitiés', 'Общаться с друзьями', 'الصداقات'),
+'tr.sleep': ('לישון בזמן', 'Going to bed on time', "Se coucher à l'heure", 'Ложиться вовремя', 'النوم في الموعد'),
 'tr.save':   ('לחסוך', 'Saving money', 'Économiser', 'Копить', 'الادخار'),
 'tr.read':   ('לקרוא', 'Reading', 'Lire', 'Читать', 'القراءة'),
-'tr.time':   ('לנהל זמן', 'Managing time', 'Gérer le temps', 'Управлять временем', 'إدارة الوقت'),
-'tr.init':   ('ליזום', 'Taking initiative', 'Prendre l\'initiative', 'Проявлять инициативу', 'المبادرة'),
-'tr.groom': ('טיפוח', 'Grooming', 'Le soin de soi', 'Уход за собой', 'العناية الشخصية'),
+'tr.time': ('לנהל זמן', 'Managing time', 'Gérer son temps', 'Управлять временем', 'إدارة الوقت'),
+'tr.init': ('ליזום', 'Taking initiative', 'Prendre des initiatives', 'Проявлять инициативу', 'المبادرة'),
+'tr.groom': ('טיפוח', 'Grooming', 'Prendre soin de soi', 'Уход за собой', 'العناية الشخصية'),
 'tr.water':  ('לשתות מים', 'Drinking water', 'Boire de l\'eau', 'Пить воду', 'شرب الماء'),
 
 # ---------- theories ----------

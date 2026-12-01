@@ -115,7 +115,7 @@ CHAIN = {
 'gk.habits.6': ('פחות טלפון', 'Less phone', 'Moins de téléphone', 'Меньше времени в телефоне', 'استخدام أقل للهاتف'),
 
 'gk.init.1': ('להגיד מה אני {חושב|חושבת}', 'Speaking up', 'Dire ce que je pense', 'Высказываться', 'التعبير عن رأيي'),
-'gk.init.2': ('להתחיל בלי שיבקשו', 'Starting without being asked', "Commencer sans qu'on me le demande", 'Действовать, не дожидаясь просьбы', 'البدء دون أن يُطلب مني'),
+'gk.init.2': ('להתחיל בלי שיבקשו', 'Starting without being asked', 'Commencer de ma propre initiative', 'Действовать, не дожидаясь просьбы', 'البدء دون أن يُطلب مني'),
 'gk.init.3': ('לפנות לאנשים', 'Reaching out to people', 'Aller vers les gens', 'Обращаться к людям', 'التواصل مع الناس'),
 'gk.init.4': ('לנסות משהו חדש', 'Trying something new', 'Essayer quelque chose de nouveau', 'Пробовать новое', 'تجربة شيء جديد'),
 'gk.init.5': ('להוביל', 'Taking the lead', 'Prendre les choses en main', 'Вести за собой', 'أخذ زمام المبادرة'),

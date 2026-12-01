@@ -35,12 +35,12 @@ MINI = {
 'sp.first': ('האימון הראשון מחכה לך, והוא קצר במיוחד.', "Your first workout is waiting, and it's extra short.", "Ta première séance t'attend — et elle est toute courte.", 'Первая тренировка ждёт тебя — и она совсем короткая.', 'تمرينك الأول بانتظارك، وهو قصير جداً.'),
 
 # ---------- sport: pick ----------
-'sp.pick.t': ('מה בא לך היום?', 'What do you feel like today?', "Tu as envie de quoi aujourd'hui\xa0?", 'Чего хочется сегодня?', 'ما الذي {ترغب|ترغبين} فيه اليوم؟'),
-'sp.pick.s': ('כל אימון בנוי לזמן שיש לך. אפשר לעצור באמצע.', 'Every workout fits the time you have. You can stop partway.', "Chaque séance s'adapte au temps que tu as. Tu peux t'arrêter en route.", 'Каждая тренировка рассчитана на твоё время. Можно остановиться в любой момент.', 'كل تمرين يناسب وقتك المتاح. يمكنك التوقف في المنتصف.'),
+'sp.pick.t': ('מה בא לך היום?', 'What do you feel like today?', "De quoi as-tu envie aujourd'hui\xa0?", 'Чего хочется сегодня?', 'ما الذي {ترغب|ترغبين} فيه اليوم؟'),
+'sp.pick.s': ('כל אימון בנוי לזמן שיש לך. אפשר לעצור באמצע.', 'Every workout fits the time you have. You can stop partway.', "Chaque séance s'adapte au temps dont tu disposes. Tu peux t'arrêter en cours de route.", 'Каждая тренировка рассчитана на твоё время. Можно остановиться в любой момент.', 'كل تمرين يناسب وقتك المتاح. يمكنك التوقف في المنتصف.'),
 'sp.w.general': ('אימון כללי', 'Full body', 'Corps entier', 'Всё тело', 'كامل الجسم'),
 'sp.w.strength':('כוח', 'Strength', 'Force', 'Сила', 'القوة'),
 'sp.w.core':    ('ליבה', 'Core', 'Gainage', 'Кор', 'الجذع'),
-'sp.w.flex':    ('גמישות', 'Mobility', 'Souplesse', 'Гибкость', 'المرونة'),
+'sp.w.flex': ('גמישות', 'Mobility', 'Mobilité', 'Гибкость', 'المرونة'),
 'sp.w.short':   ('אימון קצר', 'Quick session', 'Séance express', 'Быстрая тренировка', 'تمرين سريع'),
 'sp.meta': ('{n} תרגילים · {min} דקות', '{n} exercises · {min} min', '{n} exercices · {min} min', 'Упражнений: {n} · {min} мин', '{n} تمارين · {min} دقيقة'),
 
@@ -52,10 +52,10 @@ MINI = {
 'sp.skip': ('לדלג על המנוחה', 'Skip the rest', 'Passer le repos', 'Пропустить отдых', 'تخطَّ الراحة'),
 'sp.next': ('הבא: {x}', 'Next: {x}', 'Ensuite\xa0: {x}', 'Далее: {x}', 'التالي: {x}'),
 'sp.quit': ('לעצור את האימון', 'Stop the workout', 'Arrêter la séance', 'Остановить тренировку', 'أوقف التمرين'),
-'sp.safe': ('אם משהו כואב, {עצור|עצרי}. זה לא אמור לכאוב.', "If something hurts, stop. It isn't supposed to hurt.", 'Si tu as mal, arrête. Ça ne doit jamais faire mal.', 'Если что-то болит — остановись. Болеть не должно.', 'إن {شعرت|شعرتِ} بألم، {توقّف|توقّفي}. ليس من المفترض أن يؤلم.'),
+'sp.safe': ('אם משהו כואב, {עצור|עצרי}. זה לא אמור לכאוב.', "If something hurts, stop. It isn't supposed to hurt.", 'Si tu as mal, arrête\xa0: un exercice ne doit jamais faire mal.', 'Если что-то болит — остановись. Болеть не должно.', 'إن {شعرت|شعرتِ} بألم، {توقّف|توقّفي}. ليس من المفترض أن يؤلم.'),
 
 # ---------- sport: done ----------
-'sp.done.t':    ('סיימת', 'You finished', 'Terminé', 'Готово', 'أنهيت'),
+'sp.done.t': ('סיימת', 'You finished', 'Séance terminée', 'Готово', 'أنهيت'),
 'sp.done.n': ('{n} תרגילים', '{n} exercises', '{n} exercices', 'Упражнений: {n}', '{n} تمارين'),
 'sp.done.m': ('{min} דקות', '{min} minutes', '{min} minutes', 'Минут: {min}', '{min} دقيقة'),
 'sp.done.save': ('חזרה למסך הראשי', 'Back to the main screen', "Retour à l'accueil", 'Вернуться в начало', 'العودة للبداية'),

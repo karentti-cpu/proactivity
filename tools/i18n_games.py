@@ -110,9 +110,7 @@ GAMES = {
 'gm.flip.10.c':('אין טעם להשתנות', 'No point changing', 'Inutile de changer', 'Нет смысла меняться', 'لا فائدة من التغيير'),
 
 # ---------- a moment before reacting (teens; .a chooses, .b reacts, .c goes quiet) ----------
-'gm.react.t1.q': ('חבר כתב עליך משהו מעליב בקבוצה.', 'A friend wrote something insulting about you in the group chat.',
-                  'Un ami a écrit quelque chose de vexant sur toi dans le groupe.', 'Друг написал о тебе что-то обидное в общем чате.',
-                  'كتب صديق عنك شيئاً مسيئاً في المجموعة.'),
+'gm.react.t1.q': ('חבר כתב עליך משהו מעליב בקבוצה.', 'A friend wrote something insulting about you in the group chat.', 'Un ami a écrit un message vexant sur toi dans le groupe.', 'Друг написал о тебе что-то обидное в общем чате.', 'كتب صديق عنك شيئاً مسيئاً في المجموعة.'),
 'gm.react.t1.a': ('{עוצר|עוצרת}, {נושם|נושמת}, וכותב{|ת} לו בפרטי מה הרגשתי', 'I pause, breathe, and message him privately to say how I felt', "Je m'arrête, je respire, et je lui écris en privé ce que j'ai ressenti", 'Останавливаюсь, дышу и пишу ему в личку, что почувствовал{|а}', 'أتوقّف، أتنفّس، وأكتب له على الخاص ما شعرت به'),
 'gm.react.t1.b': ('עונה לו מיד בקבוצה, בעצבים', 'I answer him right away in the group, angry', 'Je lui réponds tout de suite dans le groupe, énervé{|e}',
                   'Сразу отвечаю ему в чате со злостью', 'أردّ عليه فوراً في المجموعة بغضب'),

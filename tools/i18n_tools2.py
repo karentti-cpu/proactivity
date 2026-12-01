@@ -7,7 +7,7 @@ Order of tuple values: he, en, fr, ru, ar
 TOOLS2 = {
 # ---- what is hard for me now ----
 'hd.t': ('מה קשה לי עכשיו?', "What's hard for me right now?", "Qu'est-ce qui me pèse en ce moment\xa0?", 'Что мне сейчас трудно?', 'ما الذي يصعب عليّ الآن؟'),
-'hd.s': ('בוחרים, ומקבלים כלים שמתאימים בדיוק לזה.', 'Pick one, and get tools made for exactly that.', 'Choisis-en une, et reçois des outils taillés sur mesure.', 'Выбери — и получи инструменты именно для этого.', 'اختر واحداً، واحصل على أدوات تناسبه تماماً.'),
+'hd.s': ('בוחרים, ומקבלים כלים שמתאימים בדיוק לזה.', 'Pick one, and get tools made for exactly that.', 'Choisis une difficulté, et découvre des outils conçus pour elle.', 'Выбери — и получи инструменты именно для этого.', 'اختر واحداً، واحصل على أدوات تناسبه تماماً.'),
 'hd.procr': ('😩 אני דוחה דברים', '😩 I procrastinate', '😩 Je procrastine', '😩 Прокрастинирую', '😩 أؤجّل الأمور'),
 'hd.time':   ('⏰ אין לי זמן', '⏰ I have no time', '⏰ Je n\'ai pas le temps', '⏰ Нет времени', '⏰ ليس لديّ وقت'),
 'hd.much': ('🌪️ יותר מדי על הראש', '🌪️ Too much on my plate', "🌪️ J'en ai trop sur les bras", '🌪️ Слишком много всего', '🌪️ لديّ أعباء كثيرة جداً'),
@@ -23,25 +23,25 @@ TOOLS2 = {
 'tl2.pause':  ('השהיה', 'Pause', 'Pause', 'Пауза', 'إيقاف مؤقّت'),
 'tl2.resume': ('להמשיך', 'Resume', 'Reprendre', 'Продолжить', 'تابِع'),
 'tl2.reset':  ('מההתחלה', 'Restart', 'Recommencer', 'Сначала', 'من البداية'),
-'tl2.what': ('על מה עובדים? (לא חובה)', 'What are you working on? (optional)', 'Sur quoi tu travailles\xa0? (facultatif)', 'Над чем работаешь? (необязательно)', 'على ماذا {تعمل|تعملين}؟ (اختياري)'),
+'tl2.what': ('על מה עובדים? (לא חובה)', 'What are you working on? (optional)', 'Sur quoi travailles-tu\xa0? (facultatif)', 'Над чем работаешь? (необязательно)', 'على ماذا {تعمل|تعملين}؟ (اختياري)'),
 'tl2.timeup': ('הזמן נגמר! עשית צעד 🎉', 'Time is up! You took a step 🎉', 'Temps écoulé\xa0! Tu as fait un pas 🎉', 'Время вышло! Ты сделал{|а} шаг 🎉', 'انتهى الوقت! خطوت خطوة 🎉'),
 'tl2.more5':  ('עוד 5 דקות', '5 more minutes', '5 minutes de plus', 'Ещё 5 минут', '5 دقائق أخرى'),
 'tl2.helped': ('זה עזר לך?', 'Did it help?', "Ça t'a aidé{|e}\xa0?", 'Это помогло?', 'هل ساعدك ذلك؟'),
 'tl2.yes': ('👍 עזר לי', '👍 It helped', "👍 Ça m'a aidé{|e}", '👍 Помогло', '👍 ساعدني'),
 'tl2.no':     ('👎 פחות', '👎 Not really', '👎 Pas vraiment', '👎 Не очень', '👎 ليس كثيراً'),
-'tl2.thanks': ('תודה! ככה האפליקציה לומדת מה עוזר לך.', 'Thanks! This is how the app learns what helps you.', "Merci\xa0! C'est comme ça que l'appli apprend ce qui t'aide.", 'Спасибо! Так приложение узнаёт, что тебе помогает.', 'شكراً! هكذا يتعلّم التطبيق ما يساعدك.'),
+'tl2.thanks': ('תודה! ככה האפליקציה לומדת מה עוזר לך.', 'Thanks! This is how the app learns what helps you.', "Merci\xa0! Ainsi, l'appli apprend ce qui t'aide.", 'Спасибо! Так приложение узнаёт, что тебе помогает.', 'شكراً! هكذا يتعلّم التطبيق ما يساعدك.'),
 'tl2.finish': ('סיום', 'Done', 'Terminer', 'Готово', 'إنهاء'),
 'tl2.toDay':  ('להוסיף ל„היום שלי”', 'Add to My day', 'Ajouter à Ma journée', 'Добавить в «Мой день»', 'أضف إلى «يومي»'),
 'tl2.added':  ('נכנס ל„היום שלי” ✓', 'Added to My day ✓', 'Ajouté à Ma journée ✓', 'Добавлено в «Мой день» ✓', 'أُضيف إلى «يومي» ✓'),
 'tl2.ex':     ('דוגמה', 'Example', 'Exemple', 'Пример', 'مثال'),
-'tl2.empty': ('עוד אין כלום ב„היום שלי”. אפשר לכתוב כאן:', 'Nothing in My day yet. You can write here:', "Rien dans Ma journée pour l'instant. Tu peux écrire ici\xa0:", 'В «Моём дне» пока пусто. Можно написать здесь:', 'لا شيء في «يومي» بعد. يمكنك الكتابة هنا:'),
+'tl2.empty': ('עוד אין כלום ב„היום שלי”. אפשר לכתוב כאן:', 'Nothing in My day yet. You can write here:', 'Ma journée est encore vide. Écris ta tâche ici\xa0:', 'В «Моём дне» пока пусто. Можно написать здесь:', 'لا شيء في «يومي» بعد. يمكنك الكتابة هنا:'),
 'tl2.go':     ('לכלי', 'Open the tool', 'Ouvrir l\'outil', 'Открыть', 'افتح الأداة'),
 
 # ---- 5 minutes only ----
 'tl2.five.t': ('5 דקות בלבד', 'Just 5 minutes', 'Juste 5 minutes', 'Всего 5 минут', '5 دقائق فقط'),
 'tl2.five.s': ('טיימר קצר, ואז מותר להפסיק', 'A short timer, then you can stop', "Un court minuteur, puis libre à toi d'arrêter", 'Короткий таймер — потом можно остановиться', 'مؤقّت قصير، ثم يمكنك التوقّف'),
 'tl2.five.w': ('הכי קשה זה להתחיל. אחרי 5 דקות כבר נמצאים בתוך זה, ובדרך כלל ממשיכים.', "Starting is the hardest part. After 5 minutes you're already in it, and usually you keep going.", "Le plus dur, c'est de commencer. Au bout de 5 minutes, tu es dans le bain, et souvent, tu continues.", 'Труднее всего начать. Через 5 минут ты уже внутри и обычно продолжаешь.', 'أصعب شيء هو البدء. بعد 5 دقائق تكون قد دخلت فيه، وغالباً تستمر.'),
-'tl2.five.1': ('לבחור דבר אחד שדוחים כבר זמן מה', 'Pick one thing you have been putting off', 'Choisir une chose que tu repousses', 'Выбрать одно отложенное дело', 'اختر شيئاً واحداً تؤجّله منذ مدة'),
+'tl2.five.1': ('לבחור דבר אחד שדוחים כבר זמן מה', 'Pick one thing you have been putting off', 'Choisir une tâche que tu repousses', 'Выбрать одно отложенное дело', 'اختر شيئاً واحداً تؤجّله منذ مدة'),
 'tl2.five.2': ('להפעיל טיימר ולעבוד רק עליו', 'Start the timer and work only on it', 'Lancer le minuteur et ne faire que ça', 'Запустить таймер и заниматься только этим', 'شغّل المؤقّت واعمل عليه فقط'),
 'tl2.five.3': ('כשהוא נגמר, להחליט אם להמשיך. שתי התשובות בסדר.', 'When it ends, decide whether to go on. Both answers are fine.', 'À la sonnerie, décider de continuer ou non. Les deux choix sont bons.', 'Когда закончится — решить, продолжать ли. Оба варианта нормальны.', 'عندما ينتهي، قرّر هل تكمل أم لا. كلا الخيارين جيد.'),
 'tl2.five.ex.k': ('לפתוח את הילקוט ולהתחיל את שיעורי הבית בחשבון', 'Open your school bag and start the maths homework', 'Ouvrir ton cartable et commencer les devoirs de maths',
@@ -55,7 +55,7 @@ TOOLS2 = {
 'tl2.tiny.w': ('משימה גדולה מפחידה, וקל לדחות אותה. צעד קטן וברור כבר לא מפחיד.', 'A big task is scary and easy to put off. A small, clear step is not.', 'Une grande tâche intimide, et on la repousse. Un petit pas clair, beaucoup moins.', 'Большая задача пугает, и её легко отложить. Маленький понятный шаг — нет.', 'المهمة الكبيرة مخيفة ويسهل تأجيلها. أما الخطوة الصغيرة الواضحة فلا.'),
 'tl2.tiny.1': ('לכתוב את המשימה הגדולה', 'Write the big task', 'Écrire la grande tâche', 'Записать большую задачу', 'اكتب المهمة الكبيرة'),
 'tl2.tiny.2': ('לשאול: מה הדבר הראשון שאפשר לעשות ב־2 דקות?', "Ask: what's the first thing I can do in 2 minutes?", 'Se demander\xa0: que puis-je faire en premier, en 2 minutes\xa0?', 'Спросить себя: что можно сделать первым делом за 2 минуты?', 'اسأل نفسك: ما أول شيء يمكنني فعله في دقيقتين؟'),
-'tl2.tiny.3': ('להכניס את הצעד הקטן ל„היום שלי”', 'Put the small step in My day', 'Mettre le petit pas dans Ma journée', 'Добавить маленький шаг в «Мой день»', 'ضع الخطوة الصغيرة في «يومي»'),
+'tl2.tiny.3': ('להכניס את הצעד הקטן ל„היום שלי”', 'Put the small step in My day', 'Ajouter ce petit pas à Ma journée', 'Добавить маленький шаг в «Мой день»', 'ضع الخطوة الصغيرة في «يومي»'),
 'tl2.tiny.ex.k': ('„לסדר את החדר” ← „להרים את הבגדים מהרצפה”', '“Tidy my room” → “pick the clothes up off the floor”', '«\xa0Ranger ma chambre\xa0» → «\xa0ramasser les vêtements par terre\xa0»', '«Убрать комнату» → «поднять одежду с пола»', '«ترتيب الغرفة» ← «رفع الملابس عن الأرض»'),
 'tl2.tiny.ex.t': ('„לכתוב עבודה” ← „לפתוח קובץ ולכתוב כותרת”', '“Write the essay” → “open a file and write the title”', '«\xa0Écrire la rédaction\xa0» → «\xa0ouvrir un fichier et écrire le titre\xa0»', '«Написать работу» → «открыть файл и написать заголовок»', '«كتابة البحث» ← «فتح ملف وكتابة العنوان»'),
 'tl2.tiny.ex.a': ('„לעשות סדר בניירת” ← „לאסוף את כל המכתבים לערימה אחת”', '“Sort the paperwork” → “gather all the letters into one pile”', '«\xa0Trier les papiers\xa0» → «\xa0réunir tout le courrier en une pile\xa0»', '«Разобрать бумаги» → «собрать все письма в одну стопку»', '«ترتيب الأوراق» ← «جمع كل الرسائل في كومة واحدة»'),
@@ -65,8 +65,8 @@ TOOLS2 = {
 # ---- the 2-minute rule ----
 'tl2.two.t': ('כלל 2 הדקות (דייוויד אלן)', 'The 2-minute rule (David Allen)', 'La règle des 2 minutes (David Allen)', 'Правило двух минут (Дэвид Аллен)', 'قاعدة الدقيقتين (ديفيد ألن)'),
 'tl2.two.s': ('מה שלוקח פחות מ־2 דקות, עושים עכשיו', 'If it takes under 2 minutes, do it now', 'Si ça prend moins de 2 minutes, fais-le maintenant', 'Если дело займёт меньше двух минут — сделай сразу', 'ما يستغرق أقل من دقيقتين، افعله الآن'),
-'tl2.two.w': ('דברים קטנים שנדחים מצטברים ומכבידים. כשסוגרים אותם מיד, הראש משתחרר.', 'Small things left undone pile up and weigh on you. Dealing with them straight away clears your head.', "Les petites choses qui attendent s'accumulent et finissent par peser. Les régler tout de suite libère l'esprit.", 'Мелочи, которые ждут, копятся и давят. Если закрыть их сразу, голова освобождается.', 'الأشياء الصغيرة المؤجّلة تتراكم وتُثقل عليك. إنهاؤها فوراً يريح ذهنك.'),
-'tl2.two.1': ('למצוא דבר אחד שלוקח פחות משתי דקות', 'Find one thing that takes less than two minutes', 'Trouver une chose qui prend moins de deux minutes', 'Найти одно дело, которое займёт меньше двух минут', 'ابحث عن شيء يستغرق أقل من دقيقتين'),
+'tl2.two.w': ('דברים קטנים שנדחים מצטברים ומכבידים. כשסוגרים אותם מיד, הראש משתחרר.', 'Small things left undone pile up and weigh on you. Dealing with them straight away clears your head.', "Les petites tâches en attente s'accumulent et finissent par peser. Les régler tout de suite libère l'esprit.", 'Мелочи, которые ждут, копятся и давят. Если закрыть их сразу, голова освобождается.', 'الأشياء الصغيرة المؤجّلة تتراكم وتُثقل عليك. إنهاؤها فوراً يريح ذهنك.'),
+'tl2.two.1': ('למצוא דבר אחד שלוקח פחות משתי דקות', 'Find one thing that takes less than two minutes', 'Trouver une tâche qui prend moins de deux minutes', 'Найти одно дело, которое займёт меньше двух минут', 'ابحث عن شيء يستغرق أقل من دقيقتين'),
 'tl2.two.2': ('לעשות אותו עכשיו, עם הטיימר', 'Do it now, with the timer', 'Le faire maintenant, avec le minuteur', 'Сделать его сейчас, с таймером', 'افعله الآن مع المؤقّت'),
 'tl2.two.3': ('ליהנות מה־✓, ולחפש עוד אחד אם בא לך', 'Enjoy the ✓, and find another if you feel like it', "Savourer le ✓, et enchaîner sur une autre si le cœur t'en dit", 'Порадоваться ✓ и найти ещё одно, если хочется', 'استمتع بـ✓، وابحث عن آخر إن أردت'),
 'tl2.two.ex.k': ('להכניס את הצלחת לכיור, לתלות את המעיל', 'Put your plate in the sink, hang up your coat', 'Mettre ton assiette dans l\'évier, accrocher ton manteau',
@@ -82,13 +82,13 @@ TOOLS2 = {
 'tl2.frog.w': ('לפי בריאן טרייסי („Eat That Frog”): כשהמשימה הקשה ביותר מאחוריך, כל השאר נראה קל יותר, והיא לא מעיקה עליך כל היום.', "From Brian Tracy's “Eat That Frog”: once the hardest task is behind you, the rest feels easier, and it no longer weighs on you all day.", "D'après Brian Tracy («\xa0Avalez le crapaud\xa0!\xa0»)\xa0: une fois la tâche la plus difficile derrière toi, le reste paraît plus facile, et elle ne pèse plus sur ta journée.", 'По Брайану Трейси («Съешьте лягушку!»): когда самое трудное позади, остальное даётся легче и не давит весь день.', 'بحسب براين تريسي («كُل الضفدع»): حين تنجز المهمة الأصعب أولاً يبدو الباقي أسهل، ولا يبقى همّها معك طوال اليوم.'),
 'tl2.frog.1': ('לבחור מ„היום שלי” את הדבר הכי קשה', 'Choose the hardest thing in My day', 'Repérer la tâche la plus dure dans Ma journée', 'Выбрать в «Моём дне» самое трудное', 'اختر أصعب شيء في «يومي»'),
 'tl2.frog.2': ('לעשות אותו ראשון, לפני הכל', 'Do it first, before anything else', 'La faire avant toute autre chose', 'Сделать его первым, до всего остального', 'افعله أولاً قبل أي شيء'),
-'tl2.frog.3': ('לסמן ✓ ולהרגיש את ההקלה', 'Tick it ✓ and feel the relief', 'Cocher ✓ et sentir le soulagement', 'Отметить ✓ и почувствовать облегчение', 'ضع ✓ واشعر بالارتياح'),
+'tl2.frog.3': ('לסמן ✓ ולהרגיש את ההקלה', 'Tick it ✓ and feel the relief', 'Cocher ✓ et savourer le soulagement', 'Отметить ✓ и почувствовать облегчение', 'ضع ✓ واشعر بالارتياح'),
 'tl2.frog.pick': ('זו הצפרדע', 'This is the frog', "C'est le crapaud", 'Это лягушка', 'هذا هو الضفدع'),
 'tl2.frog.ok': ('🐸 עברה לראש „היום שלי”', '🐸 Moved to the top of My day', '🐸 Placé en haut de Ma journée', '🐸 Перенесено в начало «Моего дня»', '🐸 نُقل إلى أعلى «يومي»'),
 
 # ---- what is stopping me ----
 'tl2.stuck.t': ('מה עוצר אותי?', "What's stopping me?", "Qu'est-ce qui me bloque\xa0?", 'Что меня останавливает?', 'ما الذي يمنعني؟'),
-'tl2.stuck.s': ('לזהות את הסיבה ולקבל טיפ מותאם', 'Name the reason and get a matching tip', "Nommer la raison, recevoir l'astuce qui va avec", 'Назвать причину и получить подходящий совет', 'حدّد السبب واحصل على نصيحة مناسبة'),
+'tl2.stuck.s': ('לזהות את הסיבה ולקבל טיפ מותאם', 'Name the reason and get a matching tip', "Identifier le frein, recevoir l'astuce adaptée", 'Назвать причину и получить подходящий совет', 'حدّد السبب واحصل على نصيحة مناسبة'),
 'tl2.stuck.w': ('דחייה היא לא עצלות. בדרך כלל יש סיבה, וכשיודעים אותה קל יותר להתחיל.', "Putting things off isn't laziness. There's usually a reason, and knowing it makes starting easier.", "Remettre à plus tard, ce n'est pas de la paresse. Il y a souvent une raison, et la connaître aide à commencer.", 'Откладывание — не лень. Обычно есть причина, и когда её знаешь, начать легче.', 'التأجيل ليس كسلاً. غالباً هناك سبب، ومعرفته تسهّل البدء.'),
 'tl2.stuck.q': ('מה הכי מתאים עכשיו?', 'What fits best right now?', "Qu'est-ce qui correspond le mieux à ta situation\xa0?", 'Что сейчас ближе всего?', 'ما الأقرب إلى حالك الآن؟'),
 'tl2.r.bore': ('😴 משעמם', "😴 It's boring", "😴 C'est ennuyeux", '😴 Скучно', '😴 مملّ'),
@@ -108,7 +108,7 @@ TOOLS2 = {
 'tl2.ifthen.t': ('תכנון אם–אז (כוונות יישום)', 'If–then planning (implementation intentions)', 'Si…, alors… (intention de mise en œuvre)', 'Если…, то… (намерения реализации)', 'خطة «إذا… فـ…» (نوايا التنفيذ)'),
 'tl2.ifthen.s': ('להחליט מראש מתי ואיפה', 'Decide in advance when and where', 'Décider à l\'avance quand et où', 'Заранее решить, когда и где', 'قرّر مسبقاً متى وأين'),
 'tl2.ifthen.w': ('לפי מחקריו של פיטר גולוויצר, החלטה מראש על „מתי” ו„איפה” מגדילה מאוד את הסיכוי לעשות את הדבר. „כוונות יישום” הן מהכלים הנחקרים ביותר בפסיכולוגיה של המוטיבציה.', "Peter Gollwitzer's research shows that deciding in advance “when” and “where” makes action far more likely. Implementation intentions are among the best-researched tools in the psychology of motivation.", "Selon les travaux de Peter Gollwitzer, préciser à l'avance «\xa0quand\xa0» et «\xa0où\xa0» augmente nettement les chances de passer à l'action. C'est l'un des outils les mieux étudiés en psychologie de la motivation.", 'Исследования Питера Голльвитцера показывают: кто заранее решает «когда» и «где», действует гораздо чаще. «Намерения реализации» — один из самых изученных инструментов психологии мотивации.', 'تُظهر أبحاث بيتر غولفيتسر أن تحديد «متى» و«أين» مسبقاً يزيد كثيراً من احتمال التنفيذ. و«نوايا التنفيذ» من أكثر أدوات علم نفس الدافعية دراسةً.'),
-'tl2.ifthen.1': ('לבחור דבר אחד שרוצים לעשות היום', 'Pick one thing you want to do today', 'Choisir une chose à faire aujourd\'hui', 'Выбрать одно дело на сегодня', 'اختر شيئاً واحداً تريد فعله اليوم'),
+'tl2.ifthen.1': ('לבחור דבר אחד שרוצים לעשות היום', 'Pick one thing you want to do today', "Définir une action pour aujourd'hui", 'Выбрать одно дело на сегодня', 'اختر شيئاً واحداً تريد فعله اليوم'),
 'tl2.ifthen.2': ('לבחור שעה', 'Choose a time', 'Choisir une heure', 'Выбрать время', 'اختر وقتاً'),
 'tl2.ifthen.3': ('התוכנית נכנסת ל„היום שלי”, עם השעה', 'The plan goes into My day, with the time', "Le plan s'ajoute à Ma journée, avec l'heure", 'План с указанным временем попадает в «Мой день»', 'تدخل الخطة إلى «يومي» مع وقتها'),
 'tl2.ifthen.ex.k': ('אם סיימתי לאכול צהריים, אז אני פותח{|ת} את שיעורי הבית', 'If I have finished lunch, then I open my homework', "Si j'ai fini de déjeuner, alors je me mets à mes devoirs", 'Если я пообедал{|а}, то открываю домашку', 'إذا أنهيت الغداء، فسأفتح واجبي'),
@@ -119,9 +119,9 @@ TOOLS2 = {
 
 # ---- today's top three ----
 'tl2.top3.t': ('שלושת החשובים של היום', "Today's top three", 'Les trois priorités du jour', 'Три главных дела дня', 'أهم ثلاثة أشياء اليوم'),
-'tl2.top3.s': ('שלושה דברים שאם יקרו, היום יהיה טוב', 'Three things that would make today a good day', 'Trois choses pour réussir ta journée', 'Три дела, которые сделают день хорошим', 'ثلاثة أشياء تجعل يومك جيداً'),
+'tl2.top3.s': ('שלושה דברים שאם יקרו, היום יהיה טוב', 'Three things that would make today a good day', 'Trois priorités pour réussir ta journée', 'Три дела, которые сделают день хорошим', 'ثلاثة أشياء تجعل يومك جيداً'),
 'tl2.top3.w': ('כשהכל נראה חשוב, שום דבר לא זז. שלושה דברים ברורים נותנים כיוון ליום.', 'When everything looks important, nothing moves. Three clear things give the day a direction.', "Quand tout paraît important, rien n'avance. Trois priorités claires donnent un cap à la journée.", 'Когда всё кажется важным, ничего не движется. Три ясных дела задают дню направление.', 'حين يبدو كل شيء مهماً لا يتحرّك شيء. ثلاثة أشياء واضحة تعطي اليوم اتجاهاً.'),
-'tl2.top3.1': ('לכתוב שלושה דברים חשובים להיום', 'Write three important things for today', 'Écrire trois choses importantes pour aujourd\'hui', 'Записать три важных дела на сегодня', 'اكتب ثلاثة أشياء مهمة لليوم'),
+'tl2.top3.1': ('לכתוב שלושה דברים חשובים להיום', 'Write three important things for today', "Noter trois priorités pour aujourd'hui", 'Записать три важных дела на сегодня', 'اكتب ثلاثة أشياء مهمة لليوم'),
 'tl2.top3.2': ('הכי חשוב ראשון', 'Most important first', 'La plus importante en premier', 'Самое важное — первым', 'الأهم أولاً'),
 'tl2.top3.3': ('הם נכנסים ל„היום שלי” ומסומנים ⭐', 'They go into My day marked ⭐', "Elles s'ajoutent à Ma journée, marquées d'une ⭐", 'Они попадают в «Мой день» с ⭐', 'تدخل إلى «يومي» مع ⭐'),
 
@@ -139,9 +139,9 @@ TOOLS2 = {
 
 # ---- important or urgent ----
 'tl2.matrix.t': ('חשוב או דחוף? (מטריצת אייזנהאואר)', 'Important or urgent? (Eisenhower matrix)', "Important ou urgent\xa0? (matrice d'Eisenhower)", 'Важно или срочно? (матрица Эйзенхауэра)', 'مهم أم عاجل؟ (مصفوفة أيزنهاور)'),
-'tl2.matrix.s': ('למיין את „היום שלי” לארבע קבוצות', 'Sort My day into four groups', 'Classer Ma journée en quatre catégories', 'Разложить «Мой день» на четыре группы', 'قسّم «يومي» إلى أربع مجموعات'),
+'tl2.matrix.s': ('למיין את „היום שלי” לארבע קבוצות', 'Sort My day into four groups', 'Répartir les tâches de Ma journée en quatre catégories', 'Разложить «Мой день» на четыре группы', 'قسّم «يومي» إلى أربع مجموعات'),
 'tl2.matrix.w': ('לא כל דבר דחוף הוא חשוב. ככה רואים מה לעשות עכשיו, מה לתכנן, ומה אפשר לשחרר.', 'Not everything urgent is important. This shows what to do now, what to plan, and what you can let go.', "Tout ce qui est urgent n'est pas important. La matrice montre quoi faire tout de suite, quoi planifier, et quoi laisser tomber.", 'Не всё срочное важно. Так видно, что делать сейчас, что запланировать, а что можно отпустить.', 'ليس كل عاجل مهماً. هكذا ترى ما تفعله الآن، وما تخطّط له، وما يمكن تركه.'),
-'tl2.matrix.1': ('לכל דבר: חשוב? דחוף?', 'For each thing: important? urgent?', 'Pour chaque chose\xa0: important\xa0? urgent\xa0?', 'Для каждого дела: важно? срочно?', 'لكل شيء: مهم؟ عاجل؟'),
+'tl2.matrix.1': ('לכל דבר: חשוב? דחוף?', 'For each thing: important? urgent?', 'Pour chaque tâche\xa0: importante\xa0? urgente\xa0?', 'Для каждого дела: важно? срочно?', 'لكل شيء: مهم؟ عاجل؟'),
 'tl2.matrix.2': ('חשוב ודחוף: עכשיו. רק חשוב: לתת לו שעה.', 'Important and urgent: now. Only important: give it a time.', 'Important et urgent\xa0: tout de suite. Important seulement\xa0: lui donner une heure.', 'Важно и срочно — сейчас. Только важно — назначить время.', 'مهم وعاجل: الآن. مهم فقط: حدّد له وقتاً.'),
 'tl2.matrix.3': ('רק דחוף: בקצרה, או לבקש עזרה. לא זה ולא זה: אפשר לוותר.', 'Only urgent: keep it short, or ask for help. Neither: you can let it go.', "Urgent seulement\xa0: faire vite, ou demander de l'aide. Ni l'un ni l'autre\xa0: tu peux laisser tomber.", 'Только срочно — сделать быстро или попросить помощи. Ни то ни другое — можно отпустить.', 'عاجل فقط: أنجزه بسرعة أو اطلب مساعدة. لا هذا ولا ذاك: يمكنك تركه.'),
 'tl2.q.1': ('🔥 עכשיו', '🔥 Now', '🔥 Maintenant', '🔥 Сейчас', '🔥 الآن'),
@@ -151,10 +151,10 @@ TOOLS2 = {
 
 # ---- time blocks ----
 'tl2.blocks.t': ('משבצות זמן', 'Time blocks', 'Créneaux horaires', 'Блоки времени', 'فترات زمنية'),
-'tl2.blocks.s': ('לתת שעה לכל דבר ב„היום שלי”', 'Give each thing in My day a time', 'Donner une heure à chaque chose de Ma journée', 'Назначить время каждому делу в «Моём дне»', 'حدّد لكل شيء في «يومي» وقتاً'),
+'tl2.blocks.s': ('לתת שעה לכל דבר ב„היום שלי”', 'Give each thing in My day a time', 'Donner une heure à chaque tâche de Ma journée', 'Назначить время каждому делу в «Моём дне»', 'حدّد لكل شيء في «يومي» وقتاً'),
 'tl2.blocks.w': ('דבר שיש לו שעה קורה הרבה יותר מדבר שמחכה ל„מתי שיהיה זמן”.', "A thing with a time happens far more often than one waiting for “whenever there's time”.", "Ce qui a son heure se fait bien plus souvent que ce qui attend «\xa0quand j'aurai le temps\xa0».", 'Дело, у которого есть время, выполняется гораздо чаще, чем то, что ждёт «когда будет время».', 'الشيء الذي له وقت محدّد يحدث أكثر بكثير من شيء ينتظر «حين يتوفّر الوقت».'),
 'tl2.blocks.1': ('לעבור על „היום שלי”', 'Go over My day', 'Parcourir Ma journée', 'Пройтись по «Моему дню»', 'راجع «يومي»'),
-'tl2.blocks.2': ('לתת לכל דבר שעה, גם משוערת', 'Give each thing a time, even a rough one', 'Donner une heure à chaque chose, même approximative', 'Назначить каждому делу время, хотя бы примерное', 'حدّد لكل شيء وقتاً ولو تقريبياً'),
+'tl2.blocks.2': ('לתת לכל דבר שעה, גם משוערת', 'Give each thing a time, even a rough one', 'Donner une heure à chaque tâche, même approximative', 'Назначить каждому делу время, хотя бы примерное', 'حدّد لكل شيء وقتاً ولو تقريبياً'),
 'tl2.blocks.3': ('להשאיר רווחים: לא צריך לתכנן כל דקה', 'Leave gaps: not every minute is planned', 'Laisser des marges\xa0: pas besoin de tout prévoir à la minute', 'Оставить промежутки: не каждая минута расписана', 'اترك فراغات: ليست كل دقيقة مخطّطة'),
 
 # ---- the week's big rocks ----
@@ -162,8 +162,8 @@ TOOLS2 = {
 'tl2.rocks.s': ('שלושה דברים גדולים לשבוע הזה', 'Three big things for this week', 'Trois grands chantiers pour cette semaine', 'Три больших дела на эту неделю', 'ثلاثة أشياء كبيرة لهذا الأسبوع'),
 'tl2.rocks.w': ('קודם שמים בצנצנת את האבנים הגדולות, ורק אחר כך את החול. אחרת לא נשאר להן מקום. (סטיבן קובי)', "Put the big rocks in the jar first, then the sand. Otherwise there's no room left for them. (Stephen Covey)", "On met d'abord les gros cailloux dans le bocal, puis le sable. Sinon, il n'y a plus de place pour eux. (Stephen Covey)", 'Сначала в банку кладут большие камни, потом песок. Иначе для них не останется места. (Стивен Кови)', 'ضع الحجارة الكبيرة في الوعاء أولاً ثم الرمل، وإلا فلن يبقى لها مكان. (ستيفن كوفي)'),
 'tl2.rocks.1': ('לחשוב: מה הכי חשוב לי השבוע?', 'Think: what matters most to me this week?', "Réfléchir\xa0: qu'est-ce qui compte le plus cette semaine\xa0?", 'Подумать: что для меня важнее всего на этой неделе?', 'فكّر: ما الأهم لي هذا الأسبوع؟'),
-'tl2.rocks.2': ('לכתוב עד שלושה דברים', 'Write up to three things', 'Écrire jusqu\'à trois choses', 'Записать до трёх дел', 'اكتب حتى ثلاثة أشياء'),
-'tl2.rocks.3': ('כל יום, להכניס צעד מאחד מהם ל„היום שלי”', 'Each day, put a step from one of them in My day', "Chaque jour, ajouter à Ma journée un pas vers l'une d'elles", 'Каждый день добавлять в «Мой день» шаг к одному из них', 'كل يوم، ضع خطوة من أحدها في «يومي»'),
+'tl2.rocks.2': ('לכתוב עד שלושה דברים', 'Write up to three things', "Noter jusqu'à trois priorités", 'Записать до трёх дел', 'اكتب حتى ثلاثة أشياء'),
+'tl2.rocks.3': ('כל יום, להכניס צעד מאחד מהם ל„היום שלי”', 'Each day, put a step from one of them in My day', "Chaque jour, ajouter à Ma journée un pas vers l'un de ces chantiers", 'Каждый день добавлять в «Мой день» шаг к одному из них', 'كل يوم، ضع خطوة من أحدها في «يومي»'),
 'tl2.rocks.ph': ('אבן גדולה {n}', 'Big rock {n}', 'Gros caillou {n}', 'Большой камень {n}', 'حجر كبير {n}'),
 'tl2.rocks.today': ('צעד להיום', 'A step for today', 'Un pas pour aujourd\'hui', 'Шаг на сегодня', 'خطوة لليوم'),
 

@@ -62,7 +62,7 @@ QBANDS = {
                'Зависит от того, интересна ли тема',
                'يعتمد على ما إذا كان الموضوع يهمني'),
 
-'qz.a13.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} להשיג. איך הוא נראה כרגע?', "There's something you want to achieve. What does it look like right now?", 'Il y a un truc que tu veux réussir. Tu en es où\xa0?', 'Есть что-то, чего ты хочешь достичь. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تحقيقه. ما وضعه الآن؟'),
+'qz.a13.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} להשיג. איך הוא נראה כרגע?', "There's something you want to achieve. What does it look like right now?", 'Il y a un objectif que tu veux atteindre. Tu en es où\xa0?', 'Есть что-то, чего ты хочешь достичь. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تحقيقه. ما وضعه الآن؟'),
 'qz.a13.3.a': ('כתוב אצלי, עם תאריך יעד',
                'Written down, with a deadline',
                'Écrit quelque part, avec une date',
@@ -122,7 +122,7 @@ QBANDS = {
                'يحتاج الأمر لعدة تذكيرات'),
 'qz.a13.6.d': ('בדרך כלל מישהו אחר עושה את זה', 'Usually someone else ends up doing it', "En général, quelqu'un d'autre s'en charge", 'Обычно это делает кто-то другой', 'عادةً يقوم بها شخص آخر'),
 
-'qz.a13.7.q': ('פעם אחרונה שהתחלת לעשות משהו כל יום — כמה זמן החזקת?', 'Last time you started doing something every day — how long did it last?', 'Le dernier truc que tu as voulu faire chaque jour\xa0: ça a tenu combien de temps\xa0?', 'В последний раз, когда ты начинал{|а} что-то делать каждый день, — надолго ли тебя хватило?', 'آخر مرة بدأت فيها {تفعل|تفعلين} شيئاً كل يوم — كم استمرّ ذلك؟'),
+'qz.a13.7.q': ('פעם אחרונה שהתחלת לעשות משהו כל יום — כמה זמן החזקת?', 'Last time you started doing something every day — how long did it last?', 'La dernière habitude que tu as voulu prendre\xa0: ça a tenu combien de temps\xa0?', 'В последний раз, когда ты начинал{|а} что-то делать каждый день, — надолго ли тебя хватило?', 'آخر مرة بدأت فيها {تفعل|تفعلين} شيئاً كل يوم — كم استمرّ ذلك؟'),
 'qz.a13.7.a': ('חודש ומעלה, זה עדיין איתי', "A month or more, it's still with me", 'Un mois ou plus — et je continue', 'Месяц и больше, я до сих пор это делаю', 'شهر أو أكثر، وما زلت أفعله'),
 'qz.a13.7.b': ('כמה שבועות', 'A few weeks', 'Quelques semaines', 'Несколько недель', 'بضعة أسابيع'),
 'qz.a13.7.c': ('כמה ימים', 'A few days', 'Quelques jours', 'Несколько дней', 'بضعة أيام'),
@@ -137,7 +137,7 @@ QBANDS = {
 'qz.a13.8.c': ('מגלה תוך כדי', 'I find out as I go', 'Je découvre au fur et à mesure', 'Разбираюсь по ходу дела', 'أكتشفه أثناء اليوم'),
 'qz.a13.8.d': ('כמעט כלום', 'Almost none of it', 'Presque rien', 'Почти ничего', 'لا شيء تقريباً'),
 
-'qz.a13.9.q': ('נכשלת במשהו שהשקעת בו. איפה {אתה|את} יומיים אחרי?', 'You failed at something you put work into. Where are you two days later?', "Tu as raté un truc dans lequel tu t'étais investi{|e}. Tu en es où deux jours après\xa0?", 'У тебя не получилось то, во что ты вложил{|а} много сил. Что ты делаешь два дня спустя?', 'أخفقت في شيء بذلت فيه جهداً. ماذا {تفعل|تفعلين} بعد يومين؟'),
+'qz.a13.9.q': ('נכשלת במשהו שהשקעת בו. איפה {אתה|את} יומיים אחרי?', 'You failed at something you put work into. Where are you two days later?', "Tu as échoué dans un projet où tu t'étais investi{|e}. Tu en es où deux jours après\xa0?", 'У тебя не получилось то, во что ты вложил{|а} много сил. Что ты делаешь два дня спустя?', 'أخفقت في شيء بذلت فيه جهداً. ماذا {تفعل|تفعلين} بعد يومين؟'),
 'qz.a13.9.a': ('כבר מנסה שוב, בדרך אחרת',
                'Already trying again, differently',
                'Je réessaie déjà, autrement',
@@ -184,7 +184,7 @@ QBANDS = {
 'qz.a18.2.c': ('{שותק|שותקת} ומקווה שלא יפנו אליי', 'I stay quiet and hope nobody turns to me', "Je me fais discr{et|ète} en espérant qu'on m'oublie", 'Молчу и надеюсь, что ко мне не обратятся', 'ألتزم الصمت وآمل ألّا يلجؤوا إليّ'),
 'qz.a18.2.d': ('תלוי כמה זה קרוב למה שמעניין אותי', "Depends how close it's to what interests me", "Ça dépend si le sujet m'intéresse", 'Зависит от того, насколько это близко к тому, что мне интересно', 'يعتمد على قربه ممّا يهمّني'),
 
-'qz.a18.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} להשיג השנה. איך הוא נראה כרגע?', "There's something you want to achieve this year. What does it look like now?", 'Il y a quelque chose que tu veux réussir cette année. Où en es-tu\xa0?', 'Есть что-то, чего ты хочешь добиться в этом году. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تحقيقه هذا العام. ما وضعه الآن؟'),
+'qz.a18.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} להשיג השנה. איך הוא נראה כרגע?', "There's something you want to achieve this year. What does it look like now?", 'Il y a un objectif que tu veux atteindre cette année. Où en es-tu\xa0?', 'Есть что-то, чего ты хочешь добиться в этом году. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تحقيقه هذا العام. ما وضعه الآن؟'),
 'qz.a18.3.a': ('כתוב, עם תאריך ועם צעד ראשון',
                'Written down, with a date and a first step',
                'Écrit, avec une date et une première étape',
@@ -291,7 +291,7 @@ QBANDS = {
                'Зависит от того, сколько времени это займёт',
                'يعتمد على الوقت الذي سيتطلّبه مني'),
 
-'qz.a30.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} לשנות בשנה הקרובה. איך הוא נראה כרגע?', "There's something you want to change this year. What does it look like now?", 'Il y a quelque chose que tu veux changer cette année. Où en es-tu\xa0?', 'Есть что-то, что ты хочешь изменить в этом году. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تغييره هذا العام. ما وضعه الآن؟'),
+'qz.a30.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} לשנות בשנה הקרובה. איך הוא נראה כרגע?', "There's something you want to change this year. What does it look like now?", 'Il y a un aspect de ta vie que tu veux changer cette année. Où en es-tu\xa0?', 'Есть что-то, что ты хочешь изменить в этом году. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تغييره هذا العام. ما وضعه الآن؟'),
 'qz.a30.3.a': ('כתוב, עם תאריך ועם צעד ראשון',
                'Written down, with a date and a first step',
                'Écrit, avec une date et une première étape',
@@ -398,7 +398,7 @@ QBANDS = {
                'Зависит от того, сколько у меня сейчас сил и времени',
                'يعتمد على طاقتي ووقتي الآن'),
 
-'qz.a50.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} לעשות ועדיין לא עשית. איך הוא נראה כרגע?', "There's something you want to do and haven't done yet. What does it look like now?", "Il y a quelque chose que tu as envie de faire, sans l'avoir encore fait. Où en es-tu\xa0?", 'Есть что-то, что ты хочешь сделать и ещё не сделал{|а}. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} فعله ولم {تفعله|تفعليه} بعد. ما وضعه الآن؟'),
+'qz.a50.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} לעשות ועדיין לא עשית. איך הוא נראה כרגע?', "There's something you want to do and haven't done yet. What does it look like now?", "Il y a un projet qui te tient à cœur, mais que tu n'as pas encore lancé. Où en es-tu\xa0?", 'Есть что-то, что ты хочешь сделать и ещё не сделал{|а}. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} فعله ولم {تفعله|تفعليه} بعد. ما وضعه الآن؟'),
 'qz.a50.3.a': ('כתוב, עם תאריך ועם צעד ראשון',
                'Written down, with a date and a first step',
                'Écrit, avec une date et une première étape',
@@ -530,7 +530,7 @@ QBANDS = {
 'qz.a18.12.c': ('למה בכלל לתכנן משהו', 'Why plan anything at all', 'À quoi bon prévoir quoi que ce soit\xa0?', 'Зачем вообще что-то планировать', 'لماذا أخطّط لأي شيء أصلاً'),
 'qz.a18.12.d': ('{מתבאס|מתבאסת} קצת, ואז רואה מה הלאה', "I feel down for a bit, then see what's next", 'Je suis déçu{|e} un moment, puis je passe à la suite', 'Немного расстраиваюсь, потом смотрю, что дальше', 'أنزعج قليلاً، ثم أرى ما الخطوة التالية'),
 
-'qz.a30.11.q': ('בבית או בעבודה מישהו אומר משהו שפוגע בך. מה בדרך כלל קורה?', 'At home or at work, someone says something that hurts you. What usually happens?', "À la maison ou au travail, quelqu'un dit quelque chose qui te blesse. Comment réagis-tu, en général\xa0?", 'Дома или на работе кто-то говорит что-то обидное. Что обычно происходит?', 'في البيت أو العمل، يقول أحدهم شيئاً يجرحك. ماذا يحدث عادةً؟'),
+'qz.a30.11.q': ('בבית או בעבודה מישהו אומר משהו שפוגע בך. מה בדרך כלל קורה?', 'At home or at work, someone says something that hurts you. What usually happens?', "À la maison ou au travail, quelqu'un te fait une remarque blessante. Comment réagis-tu, en général\xa0?", 'Дома или на работе кто-то говорит что-то обидное. Что обычно происходит?', 'في البيت أو العمل، يقول أحدهم شيئاً يجرحك. ماذا يحدث عادةً؟'),
 'qz.a30.11.a': ('{עוצר|עוצרת} רגע {ובוחר|ובוחרת} איך להגיב', 'I stop for a moment and choose how to respond', 'Je prends un instant pour choisir ma réaction', 'Останавливаюсь на секунду и выбираю, как реагировать', 'أتوقّف لحظة وأختار كيف أتصرّف'),
 'qz.a30.11.b': ('מגיב{|ה} מיד, ואחר כך {מצטער|מצטערת}', 'I react on the spot, and regret it later', 'Je réagis sur le coup, et je le regrette après', 'Реагирую сразу, а потом жалею', 'أنفعل فوراً، ثم أندم'),
 'qz.a30.11.c': ('{שותק|שותקת}, וזה מצטבר אצלי',
@@ -539,7 +539,7 @@ QBANDS = {
                 'Молчу, и это копится внутри',
                 'أسكت، ويتراكم الأمر في داخلي'),
 'qz.a30.11.d': ('תלוי כמה אני {עייף|עייפה} באותו רגע', "Depends how tired I'm at that moment", 'Ça dépend de mon état de fatigue', 'Зависит от того, насколько я устал{|а} в тот момент', 'يعتمد على مدى تعبي في تلك اللحظة'),
-'qz.a30.12.q': ('משהו חשוב בעבודה לא יצא כמו שתכננת. מה המחשבה הראשונה?', "Something important at work didn't turn out the way you planned. What's your first thought?", "Au travail, quelque chose d'important ne se passe pas comme prévu. Ta première pensée\xa0?", 'Что-то важное на работе пошло не по плану. Какая первая мысль?', 'شيء مهم في العمل لم يجرِ كما {خطّطت|خطّطتِ}. ما أول فكرة تخطر لك؟'),
+'qz.a30.12.q': ('משהו חשוב בעבודה לא יצא כמו שתכננת. מה המחשבה הראשונה?', "Something important at work didn't turn out the way you planned. What's your first thought?", 'Au travail, un projet important ne se passe pas comme prévu. Ta première pensée\xa0?', 'Что-то важное на работе пошло не по плану. Какая первая мысль?', 'شيء مهم في العمل لم يجرِ كما {خطّطت|خطّطتِ}. ما أول فكرة تخطر لك؟'),
 'qz.a30.12.a': ('מה אני {יכול|יכולה} לעשות עכשיו כדי לתקן?', 'What can I do now to fix it?', 'Comment rattraper le coup, maintenant\xa0?', 'Что я могу сделать сейчас, чтобы это исправить?', 'ماذا يمكنني أن أفعل الآن لإصلاحه؟'),
 'qz.a30.12.b': ('אם רק אחרים היו עושים את שלהם',
                 'If only others had done their part',
@@ -549,7 +549,7 @@ QBANDS = {
 'qz.a30.12.c': ('אין טעם להשקיע כל כך', "There's no point putting in so much", "À quoi bon s'investir autant\xa0?", 'Нет смысла так вкладываться', 'لا فائدة من بذل كل هذا الجهد'),
 'qz.a30.12.d': ('{נותן|נותנת} לזה לשקוע, ואז {חוזר|חוזרת} לזה', 'I let it settle, then come back to it', "Je laisse décanter, puis j'y reviens", 'Даю всему улечься, потом возвращаюсь к этому', 'أترك الأمر يهدأ، ثم أعود إليه'),
 
-'qz.a50.11.q': ('מישהו קרוב אומר משהו שמרגיז אותך. מה בדרך כלל קורה?', 'Someone close to you says something that upsets you. What usually happens?', 'Un proche dit quelque chose qui te contrarie. Comment réagis-tu, en général\xa0?', 'Близкий человек говорит что-то, что тебя задевает. Что обычно происходит?', 'يقول شخص قريب منك شيئاً يزعجك. ماذا يحدث عادةً؟'),
+'qz.a50.11.q': ('מישהו קרוב אומר משהו שמרגיז אותך. מה בדרך כלל קורה?', 'Someone close to you says something that upsets you. What usually happens?', 'Un proche te fait une remarque qui te contrarie. Comment réagis-tu, en général\xa0?', 'Близкий человек говорит что-то, что тебя задевает. Что обычно происходит?', 'يقول شخص قريب منك شيئاً يزعجك. ماذا يحدث عادةً؟'),
 'qz.a50.11.a': ('{עוצר|עוצרת} רגע {ובוחר|ובוחרת} איך להגיב', 'I stop for a moment and choose how to respond', 'Je prends un instant pour choisir ma réaction', 'Останавливаюсь на секунду и выбираю, как реагировать', 'أتوقّف لحظة وأختار كيف أتصرّف'),
 'qz.a50.11.b': ('מגיב{|ה} מיד, ואחר כך {מצטער|מצטערת}', 'I react on the spot, and regret it later', 'Je réagis sur le coup, et je le regrette après', 'Реагирую сразу, а потом жалею', 'أنفعل فوراً، ثم أندم'),
 'qz.a50.11.c': ('{שותק|שותקת}, אבל זה נשאר איתי', 'I say nothing, but it stays with me', 'Je ne dis rien, mais ça me reste en travers de la gorge', 'Молчу, но долго не могу это отпустить', 'أسكت، لكن الأمر يبقى معي'),
