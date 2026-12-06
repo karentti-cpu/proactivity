@@ -25,7 +25,7 @@ UI = {
 'c.day':         ('יום', 'Day', 'Jour', 'День', 'يوم'),
 'c.age':         ('גיל', 'Age', 'Âge', 'Возраст', 'العمر'),
 'c.timer': ('להפעיל טיימר', 'Start timer', 'Lancer le minuteur', 'Запустить таймер', 'ابدأ المؤقت'),
-'c.proof':       ('הוכחה', 'Proof', 'Preuve', 'Подтверждение', 'إثبات'),
+'c.proof': ('הוכחה', 'Proof', 'Photo preuve', 'Подтверждение', 'إثبات'),
 
 # ---------- brand ----------
 'b.name':        ('פרואקטי', 'Proacty', 'Proacty', 'Proacty', 'بروأكتي'),
