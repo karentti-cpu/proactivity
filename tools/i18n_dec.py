@@ -13,8 +13,8 @@ DEC = {
 'hd.forget': ('🧠 אני שוכח{|ת} דברים', '🧠 I forget things', '🧠 J\'oublie des choses', '🧠 Я всё забываю', '🧠 أنسى الأشياء'),
 
 # ---- shared by the decision tools ----
-'dc.a':      ('אפשרות א', 'Option A', 'Option A', 'Вариант А', 'الخيار أ'),
-'dc.b':      ('אפשרות ב', 'Option B', 'Option B', 'Вариант Б', 'الخيار ب'),
+'dc.a': ('אפשרות א', 'First choice', 'Premier choix', 'Вариант А', 'الخيار أ'),
+'dc.b': ('אפשרות ב', 'Second choice', 'Deuxième choix', 'Вариант Б', 'الخيار ب'),
 'dc.what': ('על מה ההחלטה?', "What's the decision about?", 'Sur quoi porte la décision\xa0?', 'О чём решение?', 'ما موضوع القرار؟'),
 'dc.step':   ('הצעד הראשון אחרי ההחלטה', 'The first step after deciding', 'Le premier pas après la décision', 'Первый шаг после решения', 'الخطوة الأولى بعد القرار'),
 'dc.lean': ('כרגע הכף נוטה לטובת: {o}', 'Right now leaning towards: {o}', "Pour l'instant, je penche pour\xa0: {o}", 'Сейчас склоняюсь к: {o}', 'أميل الآن إلى: {o}'),
@@ -27,9 +27,9 @@ DEC = {
 
 # ---- pros and cons, with weight ----
 'tl2.pros.t': ('שקילת בעד ונגד', 'Weighted pros and cons', 'Pour et contre pondérés', 'Взвешенные «за» и «против»', 'الموازنة بين الإيجابيات والسلبيات'),
-'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', "Voir quelle option l'emporte", 'Увидеть, какой вариант весомее', '{انظر|انظري} أيّ خيار يرجح'),
+'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', "Voir quel choix l'emporte", 'Увидеть, какой вариант весомее', '{انظر|انظري} أيّ خيار يرجح'),
 'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', "When it's all in your head, everything looks the same size. Writing it down with a weight shows what really matters.", 'En tête, toutes nos idées se valent. Sur le papier, elles prennent leur vraie dimension.', 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'حين يبقى كل شيء في الرأس يبدو كله بالحجم نفسه. الكتابة مع وزن تُظهر ما يهمّ حقاً.'),
-'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chacune, lister les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
 'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Appuie sur le poids pour le changer\xa0: 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
 'tl2.pros.pro': ('בעד…', 'For…', 'Pour…', 'За…', 'إيجابية…'),
@@ -39,7 +39,7 @@ DEC = {
 'tl2.ten.t': ('10, 10, 10 (סוזי וולש)', '10-10-10 (Suzy Welch)', '10-10-10 (Suzy Welch)', '10-10-10 (Сьюзи Уэлч)', '10-10-10 (سوزي ويلش)'),
 'tl2.ten.s': ('איך ארגיש בעוד 10 דקות, 10 חודשים, 10 שנים', 'How will I feel in 10 minutes, 10 months, 10 years', 'Ce que je ressentirai dans 10 minutes, 10 mois, 10 ans', 'Что я почувствую через 10 минут, 10 месяцев, 10 лет', 'كيف سأشعر بعد 10 دقائق، 10 أشهر، 10 سنوات'),
 'tl2.ten.w': ('הלחץ של הרגע נראה ענק. כשמסתכלים רחוק יותר, רואים מה באמת ישפיע.', 'The pressure of the moment looks huge. Looking further ahead shows what will really matter.', 'Sur le moment, la pression paraît énorme. Avec du recul, on voit ce qui comptera vraiment.', 'Давление момента кажется огромным. Если смотреть дальше, видно, что действительно важно.', 'ضغط اللحظة يبدو هائلاً. حين {تنظر|تنظرين} أبعد {ترى|ترين} ما سيهمّ حقاً.'),
-'tl2.ten.1': ('לכתוב על מה ההחלטה ומה נוטים לבחור', 'Write the decision and what you lean towards', "Écrire la décision et l'option vers laquelle on penche", 'Записать решение и то, к чему склоняешься', '{اكتب|اكتبي} القرار وما {تميل|تميلين} إليه'),
+'tl2.ten.1': ('לכתוב על מה ההחלטה ומה נוטים לבחור', 'Write the decision and what you lean towards', 'Écrire la décision et le choix vers lequel je penche', 'Записать решение и то, к чему склоняешься', '{اكتب|اكتبي} القرار وما {تميل|تميلين} إليه'),
 'tl2.ten.2': ('לדמיין: איך ארגיש עם זה בעוד 10 דקות? 10 חודשים? 10 שנים?', 'Imagine: how will I feel about it in 10 minutes? 10 months? 10 years?', 'Imaginer\xa0: que ressentirai-je dans 10 minutes\xa0? 10 mois\xa0? 10 ans\xa0?', 'Представить: что я почувствую через 10 минут? 10 месяцев? 10 лет?', '{تخيّل|تخيّلي}: كيف سأشعر حيال ذلك بعد 10 دقائق؟ 10 أشهر؟ 10 سنوات؟'),
 'tl2.ten.3': ('לשים לב מה מתבהר', 'Notice what becomes clearer', "Remarquer ce qui s'éclaircit", 'Заметить, что прояснилось', '{لاحظ|لاحظي} ما يتّضح'),
 'tl2.ten.m': ('בעוד 10 דקות', 'In 10 minutes', 'Dans 10 minutes', 'Через 10 минут', 'بعد 10 دقائق'),
@@ -59,18 +59,19 @@ DEC = {
 
 # ---- by my values ----
 'tl2.vfit.t': ('לפי הערכים שלי', 'By my values', 'Selon mes valeurs', 'По моим ценностям', 'حسب قيمي'),
-'tl2.vfit.s': ('איזו אפשרות מתאימה למה שחשוב לי', 'Which option fits what matters to me', "L'option la plus fidèle à ce qui compte pour moi", 'Какой вариант соответствует тому, что для меня важно', 'أيّ خيار يناسب ما يهمّني'),
+'tl2.vfit.s': ('בין שתי אפשרויות: מה מתאים יותר לערכים שלי', 'Between two choices, the one that best honors my values', 'Entre deux choix, celui qui respecte le mieux mes valeurs', 'Какой вариант соответствует тому, что для меня важно', 'أيّ خيار يناسب ما يهمّني'),
 'tl2.vfit.w': ('החלטה שמתאימה לערכים שלי היא החלטה שאפשר לעמוד מאחוריה, גם כשקשה.', "A decision that fits my values is one I can stand behind, even when it's hard.", "Une décision fidèle à mes valeurs, je peux l'assumer, même quand c'est dur.", 'Решение, которое соответствует моим ценностям, можно отстаивать, даже когда трудно.', 'القرار المنسجم مع قيمي قرار أستطيع التمسّك به حتى حين يصعب.'),
-'tl2.vfit.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
-'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which option fits it?', 'Pour chaque valeur\xa0: quelle option la respecte le mieux\xa0?', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
-'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See where most of the values point', 'Voir quelle option rassemble le plus de valeurs', 'Посмотреть, куда указывает большинство ценностей', '{انظر|انظري} إلى أين تشير معظم القيم'),
+'tl2.vfit.1': ('לכתוב את שתי האפשרויות שאני מתלבט{|ת} ביניהן', "Write the two choices I'm torn between", "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which choice honors it best?', 'Pour chacune de mes valeurs\xa0: quel choix la respecte le mieux\xa0?', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
+'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See which choice honors most of my values', 'Voir quel choix respecte le plus de mes valeurs', 'Посмотреть, куда указывает большинство ценностей', '{انظر|انظري} إلى أين تشير معظم القيم'),
+'tl2.vfit.q': ('לכל ערך שלי: איזו אפשרות מכבדת אותו יותר?', 'For each of my values: which choice honors it best?', 'Pour chacune de mes valeurs\u00a0: quel choix la respecte le mieux\u00a0?', 'Для каждой моей ценности: какой вариант ей лучше соответствует?', 'لكل قيمة من قيمي: أيّ خيار يحترمها أكثر؟'),
 'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים והחוזקות שלי”.', "You haven't chosen values yet. You can choose them in My values and strengths.", "Tu n'as pas encore choisi de valeurs\xa0: rendez-vous dans Mes valeurs et mes forces.", 'Ты ещё не выбрал{|а} ценности. Их можно выбрать в разделе «Мои ценности и сильные стороны».', 'لم {تختر|تختاري} قيماً بعد. يمكنك اختيارها في «قيمي ونقاط قوّتي».'),
 
 # ---- the coin ----
 'tl2.coin.t': ('🪙 הטלת מטבע', '🪙 Toss a coin', '🪙 Pile ou face', '🪙 Монетка', '🪙 رمي عملة'),
 'tl2.coin.s': ('לא התשובה חשובה, אלא מה הרגשת', 'What matters is how you feel, not the result', "Ce n'est pas la réponse qui compte, mais ce que tu ressens", 'Важен не ответ, а то, что ты почувствовал{|а}', 'ليس الجواب المهم، بل ما شعرت به'),
 'tl2.coin.w': ('ברגע שהמטבע נופל, הלב כבר יודע אם הוא שמח או מאוכזב. זו התשובה האמיתית.', "The moment the coin lands, your heart already knows if it's glad or disappointed. That's the real answer.", "Dès que la pièce retombe, ton cœur sait déjà s'il est content ou déçu. Voilà la vraie réponse.", 'Как только монетка падает, сердце уже знает, радо оно или разочаровано. Это и есть ответ.', 'لحظة سقوط العملة يعرف القلب إن كان مسروراً أو خائب الأمل. هذا هو الجواب الحقيقي.'),
-'tl2.coin.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire les deux options', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.coin.1': ('לכתוב את שתי האפשרויות', 'Write the two options', "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.coin.2': ('להטיל את המטבע', 'Toss the coin', 'Lancer la pièce', 'Подбросить монетку', '{ارمِ|ارمي} العملة'),
 'tl2.coin.3': ('לשים לב: הקלה או אכזבה?', 'Notice: relief or disappointment?', 'Remarquer\xa0: soulagement ou déception\xa0?', 'Заметить: облегчение или разочарование?', '{لاحظ|لاحظي}: ارتياح أم خيبة؟'),
 'tl2.coin.go': ('להטיל', 'Toss', 'Lancer', 'Подбросить', '{ارمِ|ارمي}'),
@@ -87,7 +88,7 @@ DEC = {
 'tl2.enough.w': ('בארי שוורץ („פרדוקס הבחירה”) הראה: מי שמחפש את האפשרות המושלמת מתלבט עוד ועוד, ופחות מרוצה בסוף. בחירה „מספיק טובה” משחררת.', 'Barry Schwartz (“The Paradox of Choice”) showed that hunting for the perfect option, “maximising”, means endless doubt and less satisfaction. Settling for “good enough” sets you free.', "Barry Schwartz («\xa0Le paradoxe du choix\xa0») le montre\xa0: chercher l'option parfaite («\xa0maximiser\xa0») nourrit un doute sans fin et réduit la satisfaction. Se contenter d'une option «\xa0suffisamment bonne\xa0» libère.", 'Барри Шварц («Парадокс выбора») показал: поиск идеального варианта ведёт к бесконечным сомнениям и меньшему удовлетворению. Выбор «достаточно хорошего» освобождает.', 'بيّن باري شوارتز («مفارقة الاختيار») أن البحث عن الخيار المثالي يقود إلى تردّد لا ينتهي ورضا أقل. أمّا الاكتفاء بـ«الجيد بما يكفي» فيحرّرك.'),
 'tl2.enough.1': ('לכתוב עד שלושה דברים שחייבים להיות', 'Write up to three must-haves', "Noter jusqu'à trois critères indispensables", 'Записать до трёх обязательных условий', '{اكتب|اكتبي} حتى ثلاثة أمور لا بدّ منها'),
 'tl2.enough.2': ('לקבוע עד מתי מחליטים', 'Set a date to decide by', 'Se fixer une date limite pour décider', 'Назначить срок решения', '{حدّد|حدّدي} موعداً للقرار'),
-'tl2.enough.3': ('לבחור את האפשרות הראשונה שעומדת בהם', 'Choose the first option that meets them', 'Retenir la première option qui remplit ces critères', 'Выбрать первый вариант, который им соответствует', '{اختر|اختاري} أول خيار يستوفيها'),
+'tl2.enough.3': ('לבחור את האפשרות הראשונה שעומדת בהם', 'Choose the first option that meets them', 'Retenir le premier choix qui remplit ces critères', 'Выбрать первый вариант, который им соответствует', '{اختر|اختاري} أول خيار يستوفيها'),
 'tl2.enough.must': ('תנאי חובה {n}', 'Must-have {n}', 'Indispensable {n}', 'Условие {n}', 'شرط أساسي {n}'),
 'tl2.enough.by':  ('להחליט עד', 'Decide by', 'Décider avant le', 'Решить до', 'أقرّر قبل'),
 'tl2.enough.note': ('להחליט: {d} (עד {by})', 'Decide: {d} (by {by})', 'Décider\xa0: {d} (avant le {by})', 'Решить: {d} (до {by})', 'أقرّر: {d} (قبل {by})'),

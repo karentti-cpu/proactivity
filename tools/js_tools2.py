@@ -66,7 +66,7 @@ var DEC_KINDS={
     if(!vals.length) return '<p class="hint">'+esc(t('tl2.vfit.none'))+'</p><button class="btn btn-primary btn-block" id="dcVals">'+esc(t('vl.t'))+'</button>';
     if(!tl2.vf) tl2.vf={};
     var na=0, nb=0; vals.forEach(function(k){ if(tl2.vf[k]==='a') na++; if(tl2.vf[k]==='b') nb++; });
-    return decAB()+'<div class="dc-vals">'+vals.map(function(k){ return '<div class="dc-v"><span>'+vlEmo(k)+' '+esc(vlName(k))+'</span>'+
+    return decAB()+'<p class="tl2-q">'+esc(t('tl2.vfit.q'))+'</p><div class="dc-vals">'+vals.map(function(k){ return '<div class="dc-v"><span>'+vlEmo(k)+' '+esc(vlName(k))+'</span>'+
       ['a','b'].map(function(o){ return '<button type="button" class="t3o'+(tl2.vf[k]===o?' on':'')+'" data-dcv="'+k+'|'+o+'"><span data-dcname="'+o+'">'+esc(decName(o))+'</span></button>'; }).join('')+'</div>'; }).join('')+'</div>'+
       ((na||nb) ? decLean(na,nb) : '')+decFoot(); },
   coin:function(){
