@@ -2440,6 +2440,8 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .tl2-src{display:flex;gap:6px;align-items:flex-start;margin-top:8px;font-size:var(--t-xs);line-height:1.5;color:var(--fg-3);}
 .tl2-src .ic{width:14px;height:14px;flex:none;margin-top:2px;}
 .wl-card .tl2-src{margin:-4px 0 10px;}
+.pz-types + .tl2-src{margin:4px 0 16px;}
+.gm-play > .tl2-src{margin-top:14px;}
 .tl2-steps{font-size:15px;font-weight:600;}
 .tl2-sub{font-size:15px;color:var(--fg);font-weight:600;}
 /* ---- what is hard for me: groups that open, the difficulty in front ---- */

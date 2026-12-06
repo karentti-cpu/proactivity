@@ -1087,7 +1087,7 @@ function renderGames(){
   box.innerHTML='<div class="gm-play">'+forWho+'<div class="gm-head"><b>'+esc(t('gm.'+R.id))+' <span class="gm-lv l'+c.lv+'">'+esc(t('gm.lv'+c.lv))+'</span></b>'+dots+'</div>'+note+
     (c.feel ? '<p class="gm-feel">'+gmFeel(c.feel)+'</p>' : c.val ? '<p class="gm-feel gm-val">'+vlEmo(c.val)+' '+esc(vlName(c.val))+'</p>' : '')+
     '<p class="gm-q">'+esc(c.q)+'</p><p class="gm-ask">'+esc(t('gm.q.'+R.id))+'</p>'+opts+fb+
-    '<button class="btn btn-quiet btn-sm gm-quit" id="gmQuit">'+esc(t('gm.done'))+'</button>'+(R.id==='feel'?feelDict():'')+'</div>';
+    '<button class="btn btn-quiet btn-sm gm-quit" id="gmQuit">'+esc(t('gm.done'))+'</button>'+(R.id==='feel'?feelDict():'')+srcLine('gm.'+R.id+'.src')+'</div>';
   box.querySelectorAll('[data-ans]').forEach(function(b){
     if(R.answered){ b.disabled=true; if(b.dataset.ans===R.answered) b.classList.add('picked'); if(b.dataset.ans===c.ans) b.classList.add('best'); return; }
     b.addEventListener('click',function(){
@@ -1109,7 +1109,7 @@ function gmSpeed(box){
   if(!R.started){
     box.innerHTML='<div class="gm-play"><div class="gm-head"><b>'+esc(t('gm.speed'))+'</b></div>'+
       '<div class="gm-sp-intro">'+ic('zap')+'<p>'+esc(t('gm.sp.go'))+'</p></div>'+
-      '<button class="btn btn-primary btn-block" id="gmGo">'+esc(t('gm.sp.start'))+'</button>'+quit+'</div>';
+      '<button class="btn btn-primary btn-block" id="gmGo">'+esc(t('gm.sp.start'))+'</button>'+quit+srcLine('gm.speed.src')+'</div>';
     box.querySelector('#gmGo').addEventListener('click',function(){
       R.started=true; R.end=Date.now()+GAME_SECS*1000; renderGames();
       gmTick=setInterval(function(){
@@ -1304,7 +1304,7 @@ function pzRender(){
     var cur=pzType();
     box.innerHTML='<p class="pz-big">'+esc(t('pz.d.1'))+'</p><p class="pz-sub">'+esc(t('pz.1.s'))+'</p>'+
       '<div class="mg-lab">'+esc(t('br.type'))+'</div><div class="pz-types">'+['slow','478','box','comp'].map(function(k){
-        return '<button type="button" class="pz-type'+(k===cur?' on':'')+'" data-brt="'+k+'"><b>'+esc(t('br.'+k))+'</b><small>'+esc(t('br.'+k+'.s'))+'</small></button>'; }).join('')+'</div>'+
+        return '<button type="button" class="pz-type'+(k===cur?' on':'')+'" data-brt="'+k+'"><b>'+esc(t('br.'+k))+'</b><small>'+esc(t('br.'+k+'.s'))+'</small></button>'; }).join('')+'</div>'+srcLine('br.'+cur+'.src')+
       '<button class="btn btn-primary btn-block" id="pzGo">'+ic('wind')+'<span>'+esc(t('pz.go'))+'</span></button>';
     box.querySelectorAll('[data-brt]').forEach(function(b){ b.addEventListener('click',function(){
       if(!S.pref) S.pref={}; S.pref.breath=b.dataset.brt; save(); pzRender(); }); });
