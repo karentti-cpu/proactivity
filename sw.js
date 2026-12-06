@@ -16,6 +16,10 @@ self.addEventListener('fetch', function(e){
   var url=new URL(req.url);
   if(url.origin!==location.origin) return;        /* fonts and the licence API go straight out */
   var isDoc = req.mode==='navigate' || (req.headers.get('accept')||'').indexOf('text/html')>=0;
+  /* only the app's own page is cached as the app shell; another page under the
+     scope (a share door such as fr/) goes straight to the network */
+  var root=new URL('./',location.href).pathname;
+  if(isDoc && url.pathname!==root && url.pathname!==root+'index.html') return;
   if(isDoc){
     e.respondWith(fetch(req).then(function(r){
       /* only a real page is kept: a 404 or an error must never replace the app */
