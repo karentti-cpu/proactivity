@@ -517,7 +517,7 @@ def build_body(logo):
 
  <div class="page" id="page-sheet" role="tabpanel">
   <h2 class="ptitle" data-i18n="trk.t"></h2><p class="psub trk-init" data-i18n="trk.init"></p>
-  <section class="dash-box" id="trkBox"></section>
+  <section class="dash-box" id="trkBox"></section><div class="trk-src" data-trk-src></div>
  </div>
 
  <div class="page" id="page-games" role="tabpanel">

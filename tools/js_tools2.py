@@ -145,7 +145,7 @@ document.getElementById('tlX').addEventListener('click',function(){ tl2Close(); 
 document.getElementById('toolModal').addEventListener('click',function(e){ if(e.target.id==='toolModal') tl2Close(); });
 
 /* the research a tool or exercise rests on; nothing when its text already names it */
-function srcLine(k){ var v=t(k); return v===k ? '' : '<small class="tl2-src">'+ic('book')+'<span>'+esc(t('tl2.src'))+': '+esc(v)+'</span></small>'; }
+function srcLine(k){ var v=t(k); return v===k ? '' : '<small class="tl2-src">'+ic('book')+'<span>'+esc(t('tl2.src'))+(cur==='fr'?'\u00a0: ':': ')+esc(v)+'</span></small>'; }
 function tl2Intro(id){
   var d=TL2[id];
   return '<p class="tl2-sub">'+esc(t('tl2.'+id+'.s'))+' · <span class="tl2-min">'+ic('clock')+esc(t('tl2.mins',{n:d.kind==='focus'&&ageK()==='k'?15:d.m}))+'</span></p>'+

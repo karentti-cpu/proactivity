@@ -566,6 +566,7 @@ function trkFocusField(el){
   fit(); setTimeout(fit,300);
 }
 function renderTrackers(){
+  var tsrc=document.querySelector('[data-trk-src]'); if(tsrc) tsrc.innerHTML=srcLine('trk.src');
   var box=document.getElementById('trkBox'); if(!box) return;
   var kid=trkKid(); if(!kid && S.trkWho && S.trkWho!=='me') S.trkWho='me';
   if(kid && trkType==='day') trkType='week';
