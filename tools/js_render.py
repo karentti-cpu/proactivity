@@ -769,7 +769,11 @@ function renderToday3(){
   function chip(attrs, icon, text, on){
     return '<button type="button" class="t3idea t3chip'+(on?' on':'')+'" '+attrs+'>'+ic(on?'check':icon)+'<span>'+esc(text)+'</span></button>';
   }
+  /* what was written down in the notes comes first: empty the head, then choose */
+  var notes=(S.notes||[]).filter(function(n){ return n.k==='todo' && n.t; });
   var picker=
+    (notes.length && td.items.length<T3_MAX ? '<div class="mg-lab">'+esc(t('t3.pick.notes'))+'</div><div class="mg-picks">'+notes.map(function(n){
+      return chip('data-t3note="'+n.id+'"','plus',n.t,false); }).join('')+'</div>' : '')+
     '<div class="mg-lab">'+esc(t(all.length?'t3.pick.goals':'t3.pick.sug'))+'</div>'+
     '<div class="mg-picks">'+(all.length
       ? all.map(function(g){
@@ -890,6 +894,12 @@ function renderToday3(){
       else { td.picked.push(id); markActiveToday(); prefLearn(goalCat(g),1); }
       logDay(); save(); renderToday3();
       if(i<0) toast(t('t3.added'));
+    });
+  });
+  box.querySelectorAll('[data-t3note]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=Number(b.dataset.t3note), n=(S.notes||[]).filter(function(x){ return x.id===id; })[0];
+      if(n && addDayItem(n.t)){ S.notes=S.notes.filter(function(x){ return x.id!==id; }); markActiveToday(); save(); renderToday3(); if(typeof renderNoteStrip==='function') renderNoteStrip(); }
     });
   });
   box.querySelectorAll('[data-idea]').forEach(function(b){

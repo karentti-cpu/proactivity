@@ -190,6 +190,7 @@ TOOLS2 = {
 'nt.e.rem': ('מה את{ה|} נוטה לשכוח? זה יופיע במסך „היום” בזמן שבחרת.', 'What do you tend to forget? It will show on the Today screen at the time you choose.', "Qu'est-ce que tu oublies souvent\xa0? Ça s'affichera sur l'écran Aujourd'hui au moment choisi.", 'Что ты часто забываешь? Это появится на экране «Сегодня» в выбранное время.', 'ما الذي تنساه عادةً؟ سيظهر في «اليوم» في الوقت الذي تختاره.'),
 'nt.e.idea': ('עלה לך רעיון? אפשר לכתוב אותו כאן. אחר כך אפשר להפוך אותו למטרה.', 'Had an idea? Write it here. Later you can turn it into a goal.', 'Une idée\xa0? Note-la ici. Plus tard, tu pourras en faire un objectif.', 'Пришла идея? Запиши её здесь. Потом её можно сделать целью.', 'خطرت لك فكرة؟ اكتبها هنا. لاحقاً يمكنك جعلها هدفاً.'),
 'nt.strip':   ('לא לשכוח', 'Don\'t forget', 'À ne pas oublier', 'Не забыть', 'لا تنسَ'),
+'t3.pick.notes': ('מהפתקים שלי', 'From my notes', 'De mes notes', 'Из моих заметок', 'من ملاحظاتي'),
 'nt.open':    ('הפתקים שלי', 'My notes', 'Mes notes', 'Мои заметки', 'ملاحظاتي'),
 'nt.n': ('לעשות: {n}', '{n} to do', '{n} à faire', 'дел: {n}', '{n} مهام'),
 'nt.sg.rem.k': ('🎒 תיק|🥪 אוכל לבית הספר|📚 שיעורי בית|🦷 לצחצח שיניים|⚽ בגדי ספורט|💧 בקבוק מים', '🎒 School bag|🥪 Lunch|📚 Homework|🦷 Brush teeth|⚽ Sports kit|💧 Water bottle',

@@ -464,9 +464,9 @@ function renderNoteStrip(){
   var L=ntList(), now=new Date(), today=dayKey(), done=(S.remDone&&S.remDone.day===today) ? S.remDone.ids : [];
   var due=L.filter(function(n){ return n.k==='rem' && ntDue(n,now); });
   var todo=L.filter(function(n){ return n.k==='todo'; }).length;
-  /* the notes belong with Ma journée: right under it */
+  /* first empty the head into the notes, then pick from them for Ma journée: right above it */
   var tb=document.getElementById('todayBox');
-  if(tb) tb.parentNode.insertBefore(box,tb.nextSibling);
+  if(tb) tb.parentNode.insertBefore(box,tb);
   box.innerHTML=(due.length ? '<div class="ns-rem"><b>🔔 '+esc(t('nt.strip'))+':</b>'+due.map(function(n){ var d=done.indexOf(n.id)>=0;
       return '<button type="button" class="ns-chip'+(d?' on':'')+'" data-nsdone="'+n.id+'">'+(d?ic('check'):'')+'<span>'+esc(n.t)+'</span></button>'; }).join('')+'</div>' : '')+
     '<button type="button" class="ns-open" data-prac="page:notes">'+ic('edit')+'<span>'+esc(t('nt.open'))+(todo?' · '+esc(t('nt.n',{n:todo})):'')+'</span>'+ic('chevron')+'</button>';
