@@ -16,7 +16,7 @@ VACT = {
 'v.lovea.i': ('לתת למישהו קרוב 10 דקות של תשומת לב מלאה', 'Give someone close 10 minutes of full attention', 'Accorder à un proche 10 minutes de pleine attention', 'Подарить близкому 10 минут полного внимания', 'أمنح شخصاً قريباً 10 دقائق من الانتباه الكامل'),
 'v.socint.i': ('לשים לב היום איך מישהו מרגיש, ולשאול', 'Notice how someone feels today, and ask', "Remarquer aujourd'hui ce que ressent quelqu'un, et le lui demander", 'Заметить сегодня, как кто-то себя чувствует, и спросить', 'ألاحظ اليوم كيف يشعر أحدهم وأسأله'),
 'v.team.i': ('לעזור לחבר לקבוצה במשהו קטן', 'Help a teammate with something small', 'Donner un petit coup de main à un coéquipier', 'Помочь кому-то из команды в мелочи', 'أساعد زميلاً في شيء صغير'),
-'v.forg.i':  ('לשחרר טינה קטנה אחת', 'Let go of one small grudge', 'Lâcher une petite rancune', 'Отпустить одну маленькую обиду', 'أتخلّى عن ضغينة صغيرة واحدة'),
+'v.forg.i': ('לשחרר טינה קטנה אחת', 'Let go of one small grudge', 'Renoncer à une petite rancune', 'Отпустить одну маленькую обиду', 'أتخلّى عن ضغينة صغيرة واحدة'),
 'v.humil.i': ('לפרגן היום למישהו על הצלחה שלו', 'Celebrate someone else\'s success today', 'Saluer aujourd\'hui la réussite de quelqu\'un', 'Порадоваться сегодня чужому успеху', 'أهنّئ اليوم أحدهم على نجاحه'),
 'v.prud.i':  ('לחשוב פעמיים לפני קנייה או תשובה', 'Think twice before a purchase or a reply', 'Réfléchir à deux fois avant un achat ou une réponse', 'Подумать дважды перед покупкой или ответом', 'أفكّر مرتين قبل الشراء أو الردّ'),
 'v.beauty.i':('לעצור לרגע ליד משהו יפה ולצלם אותו', 'Stop for a moment by something beautiful and photograph it', 'S\'arrêter devant quelque chose de beau et le photographier', 'Остановиться у чего-то красивого и сфотографировать', 'أتوقّف لحظة عند شيء جميل وأصوّره'),
@@ -27,7 +27,7 @@ VACT = {
 'gm.q.vact': ('מה מבטא את הערך הזה?', 'What expresses this value?', "Qu'est-ce qui exprime cette valeur\xa0?", 'Что выражает эту ценность?', 'ما الذي يعبّر عن هذه القيمة؟'),
 'gm.va.a': ('בדיוק! ככה הערך הופך למעשה.', "Exactly! That's how a value becomes action.", "Exactement\xa0! C'est ainsi qu'une valeur devient un acte.", 'Точно! Так ценность становится поступком.', 'بالضبط! هكذا تصبح القيمة فعلاً.'),
 'gm.va.b': ('זה הולך נגד הערך. מה שכן מבטא אותו:', 'That goes against the value. What does express it:', "Ça va à l'encontre de la valeur. Ce qui l'exprime vraiment\xa0:", 'Это против ценности. Что её выражает:', 'هذا يخالف القيمة. ما يعبّر عنها:'),
-'gm.va.c': ('זו התחמקות. מה שכן מבטא את הערך:', 'That dodges the situation. What does express the value:', 'Ça esquive la situation. Ce qui exprime vraiment la valeur\xa0:', 'Это попытка уйти от ситуации. Что выражает ценность:', 'هذا تهرّب من الموقف. ما يعبّر عن القيمة:'),
+'gm.va.c': ('זו התחמקות. מה שכן מבטא את הערך:', 'That dodges the situation. What does express the value:', "C'est de l'évitement. Ce qui exprime vraiment la valeur\xa0:", 'Это попытка уйти от ситуации. Что выражает ценность:', 'هذا تهرّب من الموقف. ما يعبّر عن القيمة:'),
 'gm.va.d': ('קרוב, אבל עוד לא עד הסוף. התשובה המלאה:', 'Close, but not quite. The full version:', "Presque, mais pas jusqu'au bout. Pleinement, ce serait\xa0:", 'Близко, но не до конца. Полностью:', 'قريب، لكن ليس تماماً. الجواب الكامل:'),
 
 'gm.vact.1.q': ('שברת בטעות כוס אצל חברים.', "You accidentally broke a glass at your friends' place.", 'Tu as cassé un verre par accident chez des amis.', 'Ты случайно разбил{|а} стакан в гостях.', 'كسرت كأساً بالخطأ في بيت أصدقائك.'),

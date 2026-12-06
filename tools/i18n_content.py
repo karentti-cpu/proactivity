@@ -42,7 +42,7 @@ CONTENT = {
 'tr.water':  ('לשתות מים', 'Drinking water', 'Boire de l\'eau', 'Пить воду', 'شرب الماء'),
 
 # ---------- theories ----------
-'th.1.n': ('מסוגלות עצמית', 'Self-efficacy', 'Auto-efficacité', 'Самоэффективность', 'الكفاءة الذاتية'),
+'th.1.n': ('מסוגלות עצמית', 'Self-efficacy', "Sentiment d'efficacité personnelle", 'Самоэффективность', 'الكفاءة الذاتية'),
 'th.1.a': ('אלברט בנדורה', 'Albert Bandura', 'Albert Bandura', 'Альберт Бандура', 'ألبرت باندورا'),
 'th.1.p': ('האמונה ביכולת שלך לבצע היא שקובעת אם {תנסה|תנסי} בכלל.', 'Your belief in your own ability is what decides whether you try at all.', "C'est la confiance en tes capacités qui décide si tu oses essayer.", 'Вера в собственные способности решает, попробуешь ли ты вообще.', 'إيمانك بقدرتك على الفعل هو ما يقرّر إن كنت {ستحاول|ستحاولين} أصلاً.'),
 'th.1.h': ('הצלחות קטנות וחוזרות בונות את האמונה הזאת.', 'Small, repeated wins are what build that belief.', 'Ce sont les petites victoires répétées qui bâtissent cette confiance.', 'Эту веру укрепляют маленькие повторяющиеся победы.', 'الانتصارات الصغيرة المتكررة تبني هذا الإيمان.'),
@@ -58,9 +58,9 @@ CONTENT = {
                   '{أنت|أنتِ} اخترت كل شيء بنفسك.'),
 'th.2.f': ('השאלון וכל בחירת קטגוריה', 'The questionnaire and every category choice', 'Le questionnaire et le choix des catégories', 'Анкета и выбор категорий', 'الاستبيان واختيار الفئات'),
 
-'th.3.n': ('הרחבה ובנייה', 'Broaden and build', 'Élargir et construire', 'Расширение и построение', 'التوسيع والبناء'),
+'th.3.n': ('הרחבה ובנייה', 'Broaden and build', 'Élargissement et construction', 'Расширение и построение', 'التوسيع والبناء'),
 'th.3.a': ('ברברה פרדריקסון', 'Barbara Fredrickson', 'Barbara Fredrickson', 'Барбара Фредриксон', 'باربرا فريدريكسون'),
-'th.3.p': ('רגשות חיוביים מרחיבים את טווח הפעולה ובונים משאבים.', "Positive emotion widens what you're willing to try and builds resources.", "Les émotions positives élargissent ce qu'on ose tenter et construisent des ressources.", 'Положительные эмоции расширяют круг того, что хочется попробовать, и помогают накапливать ресурсы.', 'المشاعر الإيجابية توسّع نطاق الفعل وتبني الموارد.'),
+'th.3.p': ('רגשות חיוביים מרחיבים את טווח הפעולה ובונים משאבים.', "Positive emotion widens what you're willing to try and builds resources.", "Les émotions positives élargissent le répertoire de pensées et d'actions, et construisent des ressources.", 'Положительные эмоции расширяют круг того, что хочется попробовать, и помогают накапливать ресурсы.', 'المشاعر الإيجابية توسّع نطاق الفعل وتبني الموارد.'),
 'th.3.h': ('כל השלמה מזינה את הבאה אחריה.', 'Each completion feeds the next one.', 'Chaque réussite nourrit la suivante.', 'Каждая выполненная задача подпитывает следующую.', 'كل إنجاز يغذّي الذي يليه.'),
 'th.3.f': ('אתגר יומי ומשוב מיידי', 'Daily challenge and instant feedback', 'Défi quotidien et retour immédiat', 'Ежедневный вызов и мгновенный отклик', 'تحدٍ يومي وتغذية راجعة فورية'),
 
@@ -78,8 +78,8 @@ CONTENT = {
 
 'th.6.n': ('מיקוד רגולטורי', 'Regulatory focus', 'Focus régulateur', 'Регуляторный фокус', 'التركيز التنظيمي'),
 'th.6.a': ('טורי היגינס', 'Tory Higgins', 'Tory Higgins', 'Тори Хиггинс', 'توري هيغينز'),
-'th.6.p': ('מסגור של רווח מייצר יותר פעולה ממסגור של הימנעות.', 'Framing things as gains produces more action than framing them as avoidance.', 'Penser en gains pousse davantage à agir que penser en pertes à éviter.', 'Когда цель сформулирована как выигрыш, а не как избегание, люди действуют активнее.', 'عرض الأمور كمكاسب يدفع إلى الفعل أكثر من عرضها كأمور يجب تجنّبها.'),
-'th.6.h': ('כאן דברים רק נפתחים ומתקדמים.', 'Here, things only open up and move forward.', "Ici, tout ne fait que s'ouvrir et progresser.", 'Здесь всё только открывается и движется вперёд.', 'هنا كل شيء ينفتح ويتقدّم.'),
+'th.6.p': ('מסגור של רווח מייצר יותר פעולה ממסגור של הימנעות.', 'Framing things as gains produces more action than framing them as avoidance.', "Un cadrage en termes de gains pousse davantage à agir qu'un cadrage en pertes à éviter.", 'Когда цель сформулирована как выигрыш, а не как избегание, люди действуют активнее.', 'عرض الأمور كمكاسب يدفع إلى الفعل أكثر من عرضها كأمور يجب تجنّبها.'),
+'th.6.h': ('כאן דברים רק נפתחים ומתקדמים.', 'Here, things only open up and move forward.', 'Ici, rien ne se perd\xa0: on ne fait que gagner du terrain.', 'Здесь всё только открывается и движется вперёд.', 'هنا كل شيء ينفتح ويتقدّم.'),
 'th.6.f': ('הניסוח בכל מסך והיעדר קנסות', 'The wording everywhere, and no penalties', 'La formulation de chaque texte, et aucune pénalité', 'Формулировки везде и отсутствие штрафов', 'الصياغة في كل مكان وغياب العقوبات'),
 
 'th.7.n': ('חשיבת צמיחה', 'Growth mindset', "État d'esprit de croissance", 'Установка на рост', 'عقلية النمو'),

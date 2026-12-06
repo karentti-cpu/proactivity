@@ -157,7 +157,7 @@ MINI = {
                   'Les repas consultés apparaîtront ici.',
                   'Здесь появятся блюда, которые ты смотрел{|а}.',
                   'ستظهر هنا الوجبات التي شاهدتها.'),
-'fr.note': ('הרעיונות כאן כלליים ומאוזנים. {תקשיב|תקשיבי} לרעב שלך — הגוף שלך יודע כמה הוא צריך.', 'These ideas are general and balanced. Listen to your hunger — your body knows how much it needs.', "Ces idées sont générales et équilibrées. Écoute ta faim — ton corps sait ce qu'il lui faut.", 'Идеи здесь общие и сбалансированные. Слушай свой голод — тело знает, сколько ему нужно.', 'هذه أفكار عامة ومتوازنة. {استمع|استمعي} إلى جوعك — جسدك يعرف كم يحتاج.'),
+'fr.note': ('הרעיונות כאן כלליים ומאוזנים. {תקשיב|תקשיבי} לרעב שלך — הגוף שלך יודע כמה הוא צריך.', 'These ideas are general and balanced. Listen to your hunger — your body knows how much it needs.', "Ces idées sont générales et équilibrées. Écoute ta faim et ta satiété — ton corps sait ce qu'il lui faut.", 'Идеи здесь общие и сбалансированные. Слушай свой голод — тело знает, сколько ему нужно.', 'هذه أفكار عامة ومتوازنة. {استمع|استمعي} إلى جوعك — جسدك يعرف كم يحتاج.'),
 
 # ---------- suggested recipes ----------
 'fs.t':         ('מתכונים מוצעים', 'Suggested recipes', 'Recettes suggérées',

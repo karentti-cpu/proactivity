@@ -218,7 +218,7 @@ PLAN = {
 'gm.code.3': ('לפתור אתגר קטן', 'Solve one small challenge', 'Résoudre un petit défi', 'Решить одну небольшую задачу', 'حلّ تحدٍّ صغير'),
 'gm.code.4': ('לקרוא מאמר טכני', 'Read a technical article', 'Lire un article technique', 'Прочитать техническую статью', 'قراءة مقال تقني'),
 'gm.time.1': ('לבחור שלוש משימות בבוקר', 'Pick three tasks in the morning', 'Choisir trois tâches le matin', 'Утром выбрать три задачи', 'اختيار ثلاث مهام صباحاً'),
-'gm.time.2': ('לעבוד בבלוקים של 25 דקות', 'Work in 25-minute blocks', 'Travailler par blocs de 25 minutes', 'Работать блоками по 25 минут', 'العمل في فترات من 25 دقيقة'),
+'gm.time.2': ('לעבוד בבלוקים של 25 דקות', 'Work in 25-minute blocks', 'Travailler en sessions Pomodoro de 25 min', 'Работать блоками по 25 минут', 'العمل في فترات من 25 دقيقة'),
 'gm.time.3': ('סיכום קצר בסוף היום', 'A short review at the end of the day', 'Un court bilan en fin de journée', 'Короткий разбор в конце дня', 'مراجعة قصيرة في نهاية اليوم'),
 'gm.soc.1': ('לשלוח הודעה לחבר', 'Message a friend', 'Écrire à un ami', 'Написать другу', 'مراسلة صديق'),
 'gm.soc.2': ('להציע פעילות משותפת', 'Suggest doing something together', 'Proposer une activité', 'Предложить что-то сделать вместе', 'اقتراح نشاط مشترك'),

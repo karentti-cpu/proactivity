@@ -9,11 +9,11 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 WELL2 = {
-'gm.opt': ('המשקפיים הטובים', 'The good glasses', 'Les bonnes lunettes', 'Добрые очки', 'النظّارة الطيّبة'),
+'gm.opt': ('המשקפיים הטובים', 'The good glasses', 'Le regard équilibré', 'Добрые очки', 'النظّارة الطيّبة'),
 'gm.opt.s': ('לראות את הקושי, וגם את הטוב', 'See the hard part, and the good too', 'Voir la difficulté, sans oublier le positif', 'Видеть трудность — и хорошее тоже', 'أن {ترى|تري} الصعوبة، والخير أيضاً'),
 'gm.q.opt': ('איזו מחשבה הכי מאוזנת?', 'Which thought is the most balanced?', 'Quelle pensée est la plus équilibrée\xa0?', 'Какая мысль самая взвешенная?', 'أيّ فكرة هي الأكثر توازناً؟'),
 'gm.o.a': ('בדיוק! מבט מאוזן: רואים את הקושי, וגם את הטוב.', 'Exactly! A balanced view: you see the difficulty, and the good too.', 'Exactement\xa0! Un regard équilibré voit la difficulté, mais aussi le positif.', 'Точно! Взвешенный взгляд: видна и трудность, и хорошее.', 'بالضبط! نظرة متوازنة: نرى الصعوبة والخير معاً.'),
-'gm.o.b': ('זו מחשבה של „תמיד” ו„הכל”. מבט מאוזן יותר:', "That's an “always” and “everything” thought. A more balanced view:", "C'est une pensée en «\xa0toujours\xa0» et «\xa0tout\xa0». Un regard plus équilibré\xa0:", 'Это мысль в стиле «всегда» и «всё». Взвешеннее так:', 'هذه فكرة «دائماً» و«كل شيء». نظرة أكثر توازناً:'),
+'gm.o.b': ('זו מחשבה של „תמיד” ו„הכל”. מבט מאוזן יותר:', "That's an “always” and “everything” thought. A more balanced view:", "C'est une généralisation excessive («\xa0toujours\xa0», «\xa0tout\xa0»). Un regard plus équilibré\xa0:", 'Это мысль в стиле «всегда» и «всё». Взвешеннее так:', 'هذه فكرة «دائماً» و«كل شيء». نظرة أكثر توازناً:'),
 'gm.o.c': ('זה מתעלם מהקושי, וזה לא באמת עוזר. מבט מאוזן:', "That ignores the difficulty, and doesn't really help. A balanced view:", "C'est nier la difficulté, et ça n'aide pas vraiment. Un regard équilibré\xa0:", 'Здесь трудность не замечают, и это на самом деле не помогает. Взвешенно так:', 'هذا يتجاهل الصعوبة ولا يساعد حقاً. نظرة متوازنة:'),
 'gm.o.d': ('זה קשוח מדי כלפי עצמך. מבט מאוזן וחומל:', "That's too harsh on yourself. A balanced, kind view:", 'Tu es trop dur{|e} avec toi-même. Un regard équilibré et bienveillant\xa0:', 'Это слишком строго по отношению к себе. Взвешенно и бережно так:', 'هذا قاسٍ جداً على نفسك. نظرة متوازنة ورحيمة:'),
 

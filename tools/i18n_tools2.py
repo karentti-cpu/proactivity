@@ -89,7 +89,7 @@ TOOLS2 = {
 # ---- what is stopping me ----
 'tl2.stuck.t': ('מה עוצר אותי?', "What's stopping me?", "Qu'est-ce qui me bloque\xa0?", 'Что меня останавливает?', 'ما الذي يمنعني؟'),
 'tl2.stuck.s': ('לזהות את הסיבה ולקבל טיפ מותאם', 'Name the reason and get a matching tip', "Identifier le frein, recevoir l'astuce adaptée", 'Назвать причину и получить подходящий совет', 'حدّد السبب واحصل على نصيحة مناسبة'),
-'tl2.stuck.w': ('דחייה היא לא עצלות. בדרך כלל יש סיבה, וכשיודעים אותה קל יותר להתחיל.', "Putting things off isn't laziness. There's usually a reason, and knowing it makes starting easier.", "Remettre à plus tard, ce n'est pas de la paresse. Il y a souvent une raison, et la connaître aide à commencer.", 'Откладывание — не лень. Обычно есть причина, и когда её знаешь, начать легче.', 'التأجيل ليس كسلاً. غالباً هناك سبب، ومعرفته تسهّل البدء.'),
+'tl2.stuck.w': ('דחייה היא לא עצלות. בדרך כלל יש סיבה, וכשיודעים אותה קל יותר להתחיל.', "Putting things off isn't laziness. There's usually a reason, and knowing it makes starting easier.", "Procrastiner, ce n'est pas de la paresse. Il y a souvent une raison, et la connaître aide à commencer.", 'Откладывание — не лень. Обычно есть причина, и когда её знаешь, начать легче.', 'التأجيل ليس كسلاً. غالباً هناك سبب، ومعرفته تسهّل البدء.'),
 'tl2.stuck.q': ('מה הכי מתאים עכשיו?', 'What fits best right now?', "Qu'est-ce qui correspond le mieux à ta situation\xa0?", 'Что сейчас ближе всего?', 'ما الأقرب إلى حالك الآن؟'),
 'tl2.r.bore': ('😴 משעמם', "😴 It's boring", "😴 C'est ennuyeux", '😴 Скучно', '😴 مملّ'),
 'tl2.r.fear': ('😟 מפחיד או מלחיץ', "😟 It's scary or stressful", '😟 Ça fait peur ou ça stresse', '😟 Страшно или тревожно', '😟 مخيف أو مُقلق'),
@@ -142,19 +142,19 @@ TOOLS2 = {
 'tl2.matrix.s': ('למיין את „היום שלי” לארבע קבוצות', 'Sort My day into four groups', 'Répartir les tâches de Ma journée en quatre catégories', 'Разложить «Мой день» на четыре группы', 'قسّم «يومي» إلى أربع مجموعات'),
 'tl2.matrix.w': ('לא כל דבר דחוף הוא חשוב. ככה רואים מה לעשות עכשיו, מה לתכנן, ומה אפשר לשחרר.', 'Not everything urgent is important. This shows what to do now, what to plan, and what you can let go.', "Tout ce qui est urgent n'est pas important. La matrice montre quoi faire tout de suite, quoi planifier, et quoi laisser tomber.", 'Не всё срочное важно. Так видно, что делать сейчас, что запланировать, а что можно отпустить.', 'ليس كل عاجل مهماً. هكذا ترى ما تفعله الآن، وما تخطّط له، وما يمكن تركه.'),
 'tl2.matrix.1': ('לכל דבר: חשוב? דחוף?', 'For each thing: important? urgent?', 'Pour chaque tâche\xa0: importante\xa0? urgente\xa0?', 'Для каждого дела: важно? срочно?', 'لكل شيء: مهم؟ عاجل؟'),
-'tl2.matrix.2': ('חשוב ודחוף: עכשיו. רק חשוב: לתת לו שעה.', 'Important and urgent: now. Only important: give it a time.', 'Important et urgent\xa0: tout de suite. Important seulement\xa0: lui donner une heure.', 'Важно и срочно — сейчас. Только важно — назначить время.', 'مهم وعاجل: الآن. مهم فقط: حدّد له وقتاً.'),
-'tl2.matrix.3': ('רק דחוף: בקצרה, או לבקש עזרה. לא זה ולא זה: אפשר לוותר.', 'Only urgent: keep it short, or ask for help. Neither: you can let it go.', "Urgent seulement\xa0: faire vite, ou demander de l'aide. Ni l'un ni l'autre\xa0: tu peux laisser tomber.", 'Только срочно — сделать быстро или попросить помощи. Ни то ни другое — можно отпустить.', 'عاجل فقط: أنجزه بسرعة أو اطلب مساعدة. لا هذا ولا ذاك: يمكنك تركه.'),
+'tl2.matrix.2': ('חשוב ודחוף: עכשיו. רק חשוב: לתת לו שעה.', 'Important and urgent: now. Only important: give it a time.', 'Important et urgent\xa0: tout de suite. Important seulement\xa0: le planifier.', 'Важно и срочно — сейчас. Только важно — назначить время.', 'مهم وعاجل: الآن. مهم فقط: حدّد له وقتاً.'),
+'tl2.matrix.3': ('רק דחוף: בקצרה, או לבקש עזרה. לא זה ולא זה: אפשר לוותר.', 'Only urgent: keep it short, or ask for help. Neither: you can let it go.', "Urgent seulement\xa0: faire vite, ou déléguer. Ni l'un ni l'autre\xa0: tu peux laisser tomber.", 'Только срочно — сделать быстро или попросить помощи. Ни то ни другое — можно отпустить.', 'عاجل فقط: أنجزه بسرعة أو اطلب مساعدة. لا هذا ولا ذاك: يمكنك تركه.'),
 'tl2.q.1': ('🔥 עכשיו', '🔥 Now', '🔥 Maintenant', '🔥 Сейчас', '🔥 الآن'),
-'tl2.q.2': ('📅 לתת לו שעה', '📅 Give it a time', '📅 Lui donner une heure', '📅 Назначить время', '📅 حدّد له وقتاً'),
-'tl2.q.3': ('⚡ בקצרה או עם עזרה', '⚡ Quickly, or with help', "⚡ Vite, ou avec de l'aide", '⚡ Быстро или с помощью', '⚡ بسرعة أو بمساعدة'),
+'tl2.q.2': ('📅 לתת לו שעה', '📅 Give it a time', '📅 Planifier', '📅 Назначить время', '📅 حدّد له وقتاً'),
+'tl2.q.3': ('⚡ בקצרה או עם עזרה', '⚡ Quickly, or with help', '⚡ Vite, ou déléguer', '⚡ Быстро или с помощью', '⚡ بسرعة أو بمساعدة'),
 'tl2.q.4': ('🍃 אפשר לוותר', '🍃 Let it go', '🍃 Laisser tomber', '🍃 Можно отпустить', '🍃 يمكن تركه'),
 
 # ---- time blocks ----
 'tl2.blocks.t': ('משבצות זמן', 'Time blocks', 'Créneaux horaires', 'Блоки времени', 'فترات زمنية'),
-'tl2.blocks.s': ('לתת שעה לכל דבר ב„היום שלי”', 'Give each thing in My day a time', 'Donner une heure à chaque tâche de Ma journée', 'Назначить время каждому делу в «Моём дне»', 'حدّد لكل شيء في «يومي» وقتاً'),
+'tl2.blocks.s': ('לתת שעה לכל דבר ב„היום שלי”', 'Give each thing in My day a time', 'Attribuer un créneau à chaque tâche de Ma journée', 'Назначить время каждому делу в «Моём дне»', 'حدّد لكل شيء في «يومي» وقتاً'),
 'tl2.blocks.w': ('דבר שיש לו שעה קורה הרבה יותר מדבר שמחכה ל„מתי שיהיה זמן”.', "A thing with a time happens far more often than one waiting for “whenever there's time”.", "Ce qui a son heure se fait bien plus souvent que ce qui attend «\xa0quand j'aurai le temps\xa0».", 'Дело, у которого есть время, выполняется гораздо чаще, чем то, что ждёт «когда будет время».', 'الشيء الذي له وقت محدّد يحدث أكثر بكثير من شيء ينتظر «حين يتوفّر الوقت».'),
 'tl2.blocks.1': ('לעבור על „היום שלי”', 'Go over My day', 'Parcourir Ma journée', 'Пройтись по «Моему дню»', 'راجع «يومي»'),
-'tl2.blocks.2': ('לתת לכל דבר שעה, גם משוערת', 'Give each thing a time, even a rough one', 'Donner une heure à chaque tâche, même approximative', 'Назначить каждому делу время, хотя бы примерное', 'حدّد لكل شيء وقتاً ولو تقريبياً'),
+'tl2.blocks.2': ('לתת לכל דבר שעה, גם משוערת', 'Give each thing a time, even a rough one', 'Fixer une heure à chaque tâche, même approximative', 'Назначить каждому делу время, хотя бы примерное', 'حدّد لكل شيء وقتاً ولو تقريبياً'),
 'tl2.blocks.3': ('להשאיר רווחים: לא צריך לתכנן כל דקה', 'Leave gaps: not every minute is planned', 'Laisser des marges\xa0: pas besoin de tout prévoir à la minute', 'Оставить промежутки: не каждая минута расписана', 'اترك فراغات: ليست كل دقيقة مخطّطة'),
 
 # ---- the week's big rocks ----

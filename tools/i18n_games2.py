@@ -150,7 +150,7 @@ GAMES2 = {
 'gm.flip.17.q': ('"כבר מאוחר מדי בשבילי"', '"It\'s too late for me"', "«\xa0C'est trop tard pour moi\xa0»", '«Для меня уже слишком поздно»', '"فات الأوان بالنسبة لي"'),
 'gm.flip.17.a': ('מה הצעד שעוד אפשרי היום?', 'What step is still possible today?', "Quel pas puis-je encore faire aujourd'hui\xa0?", 'Какой шаг ещё возможен сегодня?', 'ما الخطوة التي ما زالت ممكنة اليوم؟'),
 'gm.flip.17.b': ('{הייתי צריך|הייתי צריכה} להתחיל לפני שנים', 'I should have started years ago', 'J\'aurais dû commencer il y a des années', 'Надо было начинать много лет назад', 'كان يجب أن أبدأ قبل سنوات'),
-'gm.flip.17.c': ('הרכבת כבר יצאה', 'That ship has sailed', 'Le train est passé', 'Поезд уже ушёл', 'فاتني القطار'),
+'gm.flip.17.c': ('הרכבת כבר יצאה', 'That ship has sailed', "J'ai raté le coche", 'Поезд уже ушёл', 'فاتني القطار'),
 'gm.flip.17.d': ('אולי בשנה הבאה, כשיהיה רגע מתאים', 'Maybe next year, when the time is right', "Peut-être l'an prochain, quand le moment sera venu", 'Может, в следующем году, когда будет подходящий момент', 'ربما العام القادم، حين يحين الوقت المناسب'),
 'gm.flip.18.q': ('"אני לא {יכול|יכולה} לסרב"', '"I can\'t say no"', '«\xa0Je ne peux pas refuser\xa0»', '«Я не могу отказать»', '"لا أستطيع الرفض"'),
 'gm.flip.18.a': ('אני {בוחר|בוחרת} למה להגיד כן, ולמה לא', 'I choose what to say yes to, and what to say no to', 'Je choisis à quoi je dis oui, et à quoi je dis non', 'Я выбираю, на что соглашаться, а на что нет', 'أختار لأيّ شيء أقول نعم، ولأيّ شيء أقول لا'),

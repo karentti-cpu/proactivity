@@ -18,7 +18,7 @@ WELL = {
 'br.comp.s': ('יד על הלב, ומשפט עדין', 'A hand on the heart, and a gentle phrase', 'Une main sur le cœur, et une phrase douce', 'Рука на сердце и мягкая фраза', 'يد على القلب، وعبارة لطيفة'),
 'br.comp.how': ('יד על הלב. נושמים לאט, ושולחים לעצמנו קצת רוך.', 'A hand on your heart. Breathe slowly, and send yourself some kindness.', 'Une main sur le cœur. Respire lentement, et offre-toi un peu de douceur.', 'Положи руку на сердце. Дыши медленно и подари себе немного тепла.', 'ضع يدك على قلبك. تنفّس ببطء، وامنح نفسك بعض اللطف.'),
 'pz.c.in':   ('שואפים רוך וחום…', 'Breathe in warmth and kindness…', 'Inspire douceur et chaleur…', 'Вдох: тепло и мягкость…', 'شهيق: دفء ولطف…'),
-'pz.c.out': ('נושפים: אני כאן בשביל עצמי…', "Breathe out: I'm here for myself…", 'Expire\xa0: je suis là pour moi…', 'Выдох: я рядом с собой…', 'زفير: أنا هنا من أجل نفسي…'),
+'pz.c.out': ('נושפים: אני כאן בשביל עצמי…', "Breathe out: I'm here for myself…", 'Expire\xa0: je prends soin de moi…', 'Выдох: я рядом с собой…', 'زفير: أنا هنا من أجل نفسي…'),
 
 'more.well': ('יומן תודה, חמלה עצמית, חוזקות ומעשים טובים', 'Gratitude journal, self-compassion, strengths and kind acts',
               'Journal de gratitude, autocompassion, forces et gestes bienveillants', 'Дневник благодарности, самосострадание, сильные стороны и добрые дела',
