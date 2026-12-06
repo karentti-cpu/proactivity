@@ -464,6 +464,9 @@ function renderNoteStrip(){
   var L=ntList(), now=new Date(), today=dayKey(), done=(S.remDone&&S.remDone.day===today) ? S.remDone.ids : [];
   var due=L.filter(function(n){ return n.k==='rem' && ntDue(n,now); });
   var todo=L.filter(function(n){ return n.k==='todo'; }).length;
+  /* a reminder due now stays right under the path; otherwise the notes row waits below, with the vision */
+  var pb=document.getElementById('pathBox'), vb=document.getElementById('visionBox');
+  if(pb && vb){ if(due.length) pb.parentNode.insertBefore(box,pb.nextSibling); else vb.parentNode.insertBefore(box,vb.nextSibling); }
   box.innerHTML=(due.length ? '<div class="ns-rem"><b>🔔 '+esc(t('nt.strip'))+':</b>'+due.map(function(n){ var d=done.indexOf(n.id)>=0;
       return '<button type="button" class="ns-chip'+(d?' on':'')+'" data-nsdone="'+n.id+'">'+(d?ic('check'):'')+'<span>'+esc(n.t)+'</span></button>'; }).join('')+'</div>' : '')+
     '<button type="button" class="ns-open" data-prac="page:notes">'+ic('edit')+'<span>'+esc(t('nt.open'))+(todo?' · '+esc(t('nt.n',{n:todo})):'')+'</span>'+ic('chevron')+'</button>';
