@@ -271,7 +271,7 @@ function tl2Render(){
   else if(d.kind==='seq'){
     var si=tl2.si||0, k=d.seq[si], last=si===d.seq.length-1;
     html+='<div class="rg-card"><span class="rg-n">'+(id==='ground' ? k : 'STOP'.charAt(si))+'</span>'+
-      (id==='ground' ? '<b>'+esc(t('tl2.g.'+k))+'</b><small>'+esc(t('tl2.g.h'))+'</small>' : '<b>'+esc(t('tl2.stop.p'+k))+'</b><small>'+esc(t('tl2.stop.b'+k))+'</small>')+
+      (id==='ground' ? '<b>'+esc(t('tl2.g.'+k))+'</b><small>'+esc(t('tl2.g.h'+k))+'</small>' : '<b>'+esc(t('tl2.stop.p'+k))+'</b><small>'+esc(t('tl2.stop.b'+k))+'</small>')+
       '<div class="tour-dots">'+d.seq.map(function(_,i){ return '<i'+(i===si?' class="on"':'')+'></i>'; }).join('')+'</div></div>'+
       '<button class="btn btn-primary btn-block" id="rgNext">'+esc(t(last?'dc.done':'tr.next'))+' '+(last?'':ic('arrow'))+'</button>';
   }

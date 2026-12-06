@@ -10,8 +10,8 @@ REG = {
 'hd.strong': ('🌋 רגש חזק מדי', "🌋 A feeling that's too strong", '🌋 Une émotion trop forte', '🌋 Слишком сильное чувство', '🌋 شعور قويّ جداً'),
 
 # ---- \u20665\u20114\u20113\u20112\u20111\u2069 ----
-'tl2.ground.t': ('חיבור להווה דרך החושים', 'Grounding through the senses (\u20665‑4‑3‑2‑1\u2069)', 'Ancrage par les sens (\u20665‑4‑3‑2‑1\u2069)', 'Заземление через органы чувств (\u20665‑4‑3‑2‑1\u2069)', 'التأريض عبر الحواس (\u20665‑4‑3‑2‑1\u2069)'),
-'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, back to the here and now', '\u20665‑4‑3‑2‑1\u2069\xa0: sens après sens, revenir ici et maintenant', '\u20665‑4‑3‑2‑1\u2069: по органам чувств — в «здесь и сейчас»', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، عودة إلى هنا والآن'),
+'tl2.ground.t': ('חיבור להווה דרך החושים', 'Grounding through the senses (\u20665‑4‑3‑2‑1\u2069)', 'Ancrage sensoriel (\u20665‑4‑3‑2‑1\u2069)', 'Заземление через органы чувств (\u20665‑4‑3‑2‑1\u2069)', 'التأريض عبر الحواس (\u20665‑4‑3‑2‑1\u2069)'),
+'tl2.ground.s': ('\u20665‑4‑3‑2‑1\u2069: חוש אחרי חוש, לכאן ועכשיו', '\u20665‑4‑3‑2‑1\u2069: sense by sense, back to the here and now', '\u20665‑4‑3‑2‑1\u2069\xa0: sens après sens, apprendre à être dans le présent', '\u20665‑4‑3‑2‑1\u2069: по органам чувств — в «здесь и сейчас»', '\u20665‑4‑3‑2‑1\u2069: حاسّة بعد حاسّة، عودة إلى هنا والآن'),
 'tl2.ground.w': ('תרגיל קרקוע מוכר: כשהרגש סוחף, הראש רץ קדימה או אחורה. החושים מחזירים אותו להווה, והגוף נרגע.', 'When a feeling sweeps you away, your mind races ahead or back. The senses bring it back to the present, and the body calms down.', "Quand une émotion t'emporte, ton esprit s'échappe vers le passé ou l'avenir. Les sens le ramènent au présent, et le corps s'apaise.", 'Когда чувство захлёстывает, мысли бегут вперёд или назад. Ощущения возвращают в настоящее, и тело успокаивается.', 'حين يجرفك الشعور، يسبقك ذهنك إلى ما سيأتي أو يعود إلى ما مضى. الحواس تعيده إلى الحاضر، فيهدأ الجسم.'),
 'tl2.ground.1': ('לעבור חוש אחרי חוש, לאט', 'Go sense by sense, slowly', "Passer d'un sens à l'autre, lentement", 'Медленно, по одному органу чувств за раз', '{انتقل|انتقلي} من حاسّة إلى أخرى ببطء'),
 'tl2.ground.2': ('לומר בלב, או בקול, כל דבר שמוצאים', 'Name each thing you find, silently or out loud', 'Nommer chaque chose trouvée, dans ta tête ou à voix haute', 'Называть каждую найденную вещь — про себя или вслух', '{سمِّ|سمّي} كل شيء {تجده|تجدينه}، في سرّك أو بصوت عالٍ'),
@@ -22,6 +22,11 @@ REG = {
 'tl2.g.2': ('2 דברים שאני מריח{|ה}', '2 things I can smell', '2 choses que je sens', '2 запаха, которые я чувствую', 'شيئان أشمّهما'),
 'tl2.g.1': ('דבר אחד שאני טועם{|ת}, או נשימה עמוקה', '1 thing I can taste, or one deep breath', '1 chose que je goûte, ou une grande respiration', '1 вкус, который я чувствую, или один глубокий вдох', 'شيء واحد أتذوّقه، أو نفَس عميق'),
 'tl2.g.h': ('להרגיש את האוויר, את הבגד, את הכיסא. אין תשובה לא נכונה.', "You can touch the air, your clothes, the chair. There's no wrong answer.", "Touche l'air, tes vêtements, la chaise\xa0: il n'y a pas de mauvaise réponse.", 'Воздух, одежда, стул — неправильных ответов нет.', 'الهواء، الملابس، الكرسي: لا توجد إجابة خاطئة.'),
+'tl2.g.h5': ('צבע, צורה, חפץ שלידך.', 'A colour, a shape, an object near you.', 'Une couleur, une forme, un objet près de toi.', 'Цвет, форма, предмет рядом с тобой.', 'لون، شكل، شيء قريب منك.'),
+'tl2.g.h4': ('האוויר, הבגדים, הכיסא שמתחתיך.', 'The air, your clothes, the chair beneath you.', "L'air, tes vêtements, la chaise sous toi.", 'Воздух, одежда, стул под тобой.', 'الهواء، ملابسك، الكرسي تحتك.'),
+'tl2.g.h3': ('רעש רחוק, קול, הנשימה שלך.', 'A distant sound, a voice, your own breathing.', 'Un bruit lointain, une voix, ta respiration.', 'Далёкий шум, голос, твоё дыхание.', 'صوت بعيد، كلام أحد، أنفاسك.'),
+'tl2.g.h2': ('האוויר בחדר, העור שלך, קפה.', 'The air in the room, your skin, a coffee.', "L'air de la pièce, ta peau, un café.", 'Воздух в комнате, твоя кожа, кофе.', 'هواء الغرفة، بشرتك، رائحة قهوة.'),
+'tl2.g.h1': ('הטעם שבפה, או לגימת מים.', 'The taste in your mouth, or a sip of water.', "Le goût dans ta bouche, ou une gorgée d'eau.", 'Вкус во рту или глоток воды.', 'الطعم في فمك، أو رشفة ماء.'),
 
 # ---- STOP ----
 'tl2.stop.t': ('עצור (STOP, קשיבות)', 'STOP (mindfulness)', 'STOP (pleine conscience)', 'СТОП (осознанность)', 'قِف (STOP، اليقظة الذهنية)'),
