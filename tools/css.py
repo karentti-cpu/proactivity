@@ -2437,6 +2437,9 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 /* ---- a tool's explanation stands out ---- */
 .tl2-why{font-size:15.5px;line-height:1.65;padding:12px 14px;border-inline-start:4px solid var(--vc,var(--acc));background:color-mix(in srgb,var(--vc,var(--acc)) 12%,transparent);color:var(--fg);}
 .tl2-why b{display:block;font-size:var(--t-sm);margin-bottom:2px;}
+.tl2-src{display:flex;gap:6px;align-items:flex-start;margin-top:8px;font-size:var(--t-xs);line-height:1.5;color:var(--fg-3);}
+.tl2-src .ic{width:14px;height:14px;flex:none;margin-top:2px;}
+.wl-card .tl2-src{margin:-4px 0 10px;}
 .tl2-steps{font-size:15px;font-weight:600;}
 .tl2-sub{font-size:15px;color:var(--fg);font-weight:600;}
 /* ---- what is hard for me: groups that open, the difficulty in front ---- */

@@ -144,10 +144,12 @@ window.addEventListener('popstate',function(){ if(document.getElementById('toolM
 document.getElementById('tlX').addEventListener('click',function(){ tl2Close(); });
 document.getElementById('toolModal').addEventListener('click',function(e){ if(e.target.id==='toolModal') tl2Close(); });
 
+/* the research a tool or exercise rests on; nothing when its text already names it */
+function srcLine(k){ var v=t(k); return v===k ? '' : '<small class="tl2-src">'+ic('book')+'<span>'+esc(t('tl2.src'))+': '+esc(v)+'</span></small>'; }
 function tl2Intro(id){
   var d=TL2[id];
   return '<p class="tl2-sub">'+esc(t('tl2.'+id+'.s'))+' · <span class="tl2-min">'+ic('clock')+esc(t('tl2.mins',{n:d.kind==='focus'&&ageK()==='k'?15:d.m}))+'</span></p>'+
-    '<div class="tl2-why"><b>'+esc(t('tl2.why'))+'</b> '+esc(t('tl2.'+id+'.w'))+'</div>'+
+    '<div class="tl2-why"><b>'+esc(t('tl2.why'))+'</b> '+esc(t('tl2.'+id+'.w'))+srcLine('tl2.'+id+'.src')+'</div>'+
     '<ol class="tl2-steps">'+[1,2,3].map(function(n){ return '<li>'+esc(t('tl2.'+id+'.'+n))+'</li>'; }).join('')+'</ol>'+
     (d.ex ? '<p class="tl2-ex"><b>'+esc(t('tl2.ex'))+':</b> '+esc(t('tl2.'+id+'.ex.'+ageK()))+'</p>' : '')+
     (d.dex ? '<p class="tl2-ex">'+esc(t('dc.ex.'+ageK()))+'</p>' : '');
