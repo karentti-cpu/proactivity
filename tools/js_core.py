@@ -6,6 +6,10 @@ JS_CORE = r"""
 var LANGS=['he','en','fr','ru','ar'], RTL={he:1,ar:1};
 var cur = (function(){ try{var s=localStorage.getItem('proactive_lang');
   if(s&&I18N[s])return s;}catch(e){}
+  /* a shared link can name the language for a first visit (?lang=fr); a choice
+     already made in the app always wins */
+  try{ var q=new URLSearchParams(location.search).get('lang');
+    if(q&&I18N[q]){ localStorage.setItem('proactive_lang',q); return q; } }catch(e){}
   var n=(navigator.language||'he').slice(0,2); return I18N[n]?n:'he'; })();
 
 /* Grammatical gender lives INSIDE the string as {masculine|feminine} rather than

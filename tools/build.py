@@ -203,7 +203,7 @@ SITE = 'https://app.karenmor.com/'
 # Static <head> metadata. The page is a single document with a JS language
 # switcher, so the markup carries the Hebrew default and applyLang() rewrites
 # the title and description once a language is chosen.
-SEO_TITLE = 'Proacty — כמה דקות ביום, צעד אחד קרוב יותר למי שרוצים להיות'
+SEO_TITLE = 'Proacty — כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר'
 SEO_DESC = ('אפליקציה קטנה לחיזוק פרואקטיביות: לעצור, לבחור וליזום במקום רק להגיב. '
             'מסלול יומי, סדר ביום, מטרות וטבלאות מעקב גם לילדים, ויסות רגשי, ערכים ומשחקים של דקה. '
             'בלי הרשמה ובלי מייל.')
@@ -242,14 +242,15 @@ def head_meta(table):
         f'<meta property="og:url" content="{SITE}">',
         f'<meta property="og:title" content="{SEO_TITLE}">',
         f'<meta property="og:description" content="{SEO_DESC}">',
-        f'<meta property="og:image" content="{SITE}og.png">',
+        f'<meta property="og:image" content="{SITE}og.jpg">',
+        '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
         '<meta property="og:locale" content="he_IL">',
         ''.join(f'<meta property="og:locale:alternate" content="{L}">'
                 for L in ('en_US', 'fr_FR', 'ru_RU', 'ar_001')),
-        '<meta name="twitter:card" content="summary">',
+        '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{SEO_TITLE}">',
         f'<meta name="twitter:description" content="{SEO_DESC}">',
-        f'<meta name="twitter:image" content="{SITE}og.png">',
+        f'<meta name="twitter:image" content="{SITE}og.jpg">',
         '<meta name="apple-mobile-web-app-capable" content="yes">',
         '<meta name="apple-mobile-web-app-title" content="Proacty">',
     ]
@@ -340,6 +341,55 @@ def write_pwa(html):
     return ver
 
 
+# ---------------------------------------------------------------- share pages
+# A link shared in one language should preview in that language: messaging
+# apps read the static <head> only, and the app's head is Hebrew. Each page
+# here is a tiny static door with its own preview that opens the app in that
+# language (?lang=), so nothing in the app itself is duplicated.
+SHARE_PAGES = {
+    'fr': {
+        'title': 'Proacty — Quelques minutes pour diriger ma vie plutôt que de la subir',
+        'desc': ('Une petite appli pour devenir plus proactif\u00a0: Pause, Choisir, Agir, Planifier. '
+                 'Quelques minutes par jour, des outils pour les moments difficiles, '
+                 'des tableaux et un suivi des progrès. Sans inscription ni e-mail.'),
+        'locale': 'fr_FR', 'image': 'og-fr.jpg',
+    },
+}
+
+
+def write_share_pages():
+    for lang, p in SHARE_PAGES.items():
+        url = f'{SITE}{lang}/'
+        app = f'{SITE}?lang={lang}'
+        page = (
+            '<!doctype html>\n'
+            f'<html lang="{lang}"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>{p["title"]}</title>'
+            f'<meta name="description" content="{p["desc"]}">'
+            '<meta name="robots" content="noindex,follow">'
+            f'<link rel="canonical" href="{SITE}">'
+            '<meta property="og:type" content="website">'
+            '<meta property="og:site_name" content="Proacty">'
+            f'<meta property="og:url" content="{url}">'
+            f'<meta property="og:title" content="{p["title"]}">'
+            f'<meta property="og:description" content="{p["desc"]}">'
+            f'<meta property="og:image" content="{SITE}{p["image"]}">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta property="og:locale" content="{p["locale"]}">'
+            '<meta name="twitter:card" content="summary_large_image">'
+            f'<meta name="twitter:image" content="{SITE}{p["image"]}">'
+            f'<meta http-equiv="refresh" content="0;url={app}">'
+            f'<script>location.replace({json.dumps(app)})</script>'
+            '<style>body{font:16px system-ui,sans-serif;background:#F3F4EA;color:#1F3B2C;'
+            'display:grid;place-items:center;min-height:90vh;margin:0}</style>'
+            f'</head><body><a href="{app}">Proacty</a></body></html>\n'
+        )
+        os.makedirs(os.path.join(ROOT, lang), exist_ok=True)
+        with open(os.path.join(ROOT, lang, 'index.html'), 'w', encoding='utf-8') as f:
+            f.write(page)
+
+
 def main():
     table = merged_table()
     check_placeholders(table)
@@ -357,6 +407,7 @@ def main():
     # flash of the wrong palette.
     early = ("(function(){try{var l=localStorage.getItem('proactive_lang');"
              "if(!l){var n=(navigator.language||'he').slice(0,2);"
+             "try{var q=new URLSearchParams(location.search).get('lang');if(q)n=q;}catch(e){}"
              "l=['he','en','fr','ru','ar'].indexOf(n)>=0?n:'he';}"
              "var d=document.documentElement;d.lang=l;"
              "d.dir=(l==='he'||l==='ar')?'rtl':'ltr';"
@@ -405,6 +456,7 @@ def main():
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write(html)
     write_pwa(html)
+    write_share_pages()
 
     print(f'wrote {OUT}')
     gcounts, missing_ar = gender_report(table)
