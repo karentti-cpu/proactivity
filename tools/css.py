@@ -2442,6 +2442,8 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .wl-card .tl2-src{margin:-4px 0 10px;}
 .pz-types + .tl2-src{margin:4px 0 16px;}
 .gm-play > .tl2-src{margin-top:14px;}
+.path-info .tl2-src{margin:4px 0 10px;}
+.st-src .tl2-src{margin:-4px 0 12px;}
 .tl2-steps{font-size:15px;font-weight:600;}
 .tl2-sub{font-size:15px;color:var(--fg);font-weight:600;}
 /* ---- what is hard for me: groups that open, the difficulty in front ---- */

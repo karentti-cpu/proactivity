@@ -526,6 +526,7 @@ function renderStep(){
   pg.querySelectorAll('[data-stepv]').forEach(function(sec){ sec.hidden = sec.dataset.stepv!==stepOn; });
   var sec=pg.querySelector('[data-stepv="'+stepOn+'"]'); if(!sec) return;
   var done=pathDone()[stepOn], tb=sec.querySelector('[data-st-today]');
+  sec.querySelector('[data-st-src]').innerHTML=srcLine('path.src.'+stepOn);
   tb.innerHTML='<div class="st-task"><div><small>'+esc(t('sp.today'))+'</small><b>'+esc(t('path.wp.'+stepOn+'.1'))+'</b></div>'+
     (done ? '<em>'+esc(t('sp.today.done'))+'</em>' : '<button type="button" class="btn btn-primary btn-sm" data-st-go>'+esc(t('sp.go'))+' '+ic('arrow')+'</button>')+'</div>';
   var go=tb.querySelector('[data-st-go]'); if(go) go.addEventListener('click',function(){ pzOpen(STEP_MODE[stepOn]); });

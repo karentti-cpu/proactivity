@@ -1816,7 +1816,7 @@ function renderPath(){
         '<button type="button" class="path-step'+(done[s.k]?' on':'')+(next&&next.k===s.k?' is-next':'')+(pathInfo===s.k?' open':'')+'" data-pinfo="'+s.k+'" data-path-k="'+s.k+'" aria-expanded="'+(pathInfo===s.k)+'">'+
         '<span class="path-dot">'+ic(done[s.k]?'check':s.icon)+'</span><small>'+esc(t('path.'+s.k))+'</small><em>'+esc(t('path.w.'+s.k))+'</em></button>'; }).join('')+'</div>'+
     (info ? '<div class="path-info v-'+info.k+'"><b>'+ic(info.icon)+'<span>'+esc(t('path.'+info.k))+'</span></b>'+
-        '<ul>'+[1,2,3].map(function(j){ return '<li>'+esc(t('path.wp.'+info.k+'.'+j))+'</li>'; }).join('')+'</ul>'+
+        '<ul>'+[1,2,3].map(function(j){ return '<li>'+esc(t('path.wp.'+info.k+'.'+j))+'</li>'; }).join('')+'</ul>'+srcLine('path.src.'+info.k)+
         '<div class="row-btns"><button type="button" class="btn btn-primary btn-sm" data-path="'+info.k+'">'+esc(t('path.go.step',{s:t('path.'+info.k)}))+'</button>'+
         '<button type="button" class="btn btn-quiet btn-sm" data-ptools="'+info.k+'">'+esc(t('path.tools'))+'</button></div></div>' : '')+
     pathNextCard(done,n,!!info)+

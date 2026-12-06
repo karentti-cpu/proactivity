@@ -131,7 +131,7 @@ def step_html():
                          f'<p class="st-what" data-i18n="gm.{g}.s"></p><div class="st-acts"><button class="btn btn-primary btn-sm" data-prac="game:{g}"><span data-i18n="sp.open"></span></button>'
                          f'<button class="btn btn-ghost btn-sm st-mark" data-used="game:{g}">{i("check")}<span data-i18n="sp.mark"></span></button><small class="st-n"></small></div></div>' for g in games)
         out.append(f'<section class="st-verb v-{v}" data-stepv="{v}" hidden><div class="st-head"><span class="pr-ic">{i(ic_)}</span><h2 class="ptitle" data-i18n="{title}"></h2></div>'
-                   f'<p class="st-long" data-i18n="sp.long.{v}"></p><div class="st-today" data-st-today="{v}"></div>' + ('<div class="st-trk" data-st-trk></div>' if v == 'init' else '') +
+                   f'<p class="st-long" data-i18n="sp.long.{v}"></p><div class="st-src" data-st-src></div><div class="st-today" data-st-today="{v}"></div>' + ('<div class="st-trk" data-st-trk></div>' if v == 'init' else '') +
                    f'<div class="st-cats">'
                    f'<button type="button" class="st-cat" data-cat="tools" aria-expanded="false"><span class="st-cat-ic">🛠️</span><b><span data-i18n="sp.cat.tools"></span> <span class="st-cat-n numf">{len(items) + len(extra)}</span></b><small data-i18n="sp.cat.tools.s"></small>{i("chevron", "st-cat-chev")}</button>'
                    f'<button type="button" class="st-cat st-cat-g" data-cat="games" aria-expanded="false"><span class="st-cat-ic">🎮</span><b><span data-i18n="sp.cat.games"></span> <span class="st-cat-n numf">{len(games)}</span></b><small data-i18n="sp.cat.games.s"></small>{i("chevron", "st-cat-chev")}</button></div>'
