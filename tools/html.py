@@ -421,6 +421,7 @@ def build_body(logo):
   <section class="dash-box eve" id="eveBox" hidden></section>
   <section class="dash-box bkask" id="bkAsk" hidden></section>
   <div class="dstrip" id="dashStats"></div>
+  <section class="home-ord" id="homeOrd"></section>
  </div>
 
  <div class="page" id="page-more" role="tabpanel">

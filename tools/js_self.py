@@ -28,9 +28,7 @@ function renderVision(){
   var box=document.getElementById('visionBox'); if(!box) return;
   var v=(P.vision||'').trim();
   var pb=document.getElementById('pathBox'), tb=document.getElementById('todayBox');
-  /* priority: the day's path, Ma journée and the tool of the day come first; the written vision is a quiet row after them */
-  var td=document.getElementById('todBox');
-  if(pb && tb){ if(v && td) td.parentNode.insertBefore(box,td.nextSibling); else tb.parentNode.insertBefore(box,tb.nextSibling); }
+  /* its place on the screen: homeOrder() */
   if(v && !visEdit){
     /* a week after choosing, and then once a month: is this still it? */
     if(!P.visionNext){ P.visionNext=inDays(7); save(); }

@@ -620,6 +620,44 @@ function renderInsight(){
 /* Deliberately narrow: the next step first, then one quiet line of numbers.
    Big tiles full of zeros told a beginner nothing but "zero". The full task
    list, the avatar and the profile live on their own tabs. */
+/* the home screen in the order each person chooses (Settings of their own day):
+   a section is one or more elements that move together */
+var HOME_SECS={path:['pathBox','pauseBtn'], notes:['noteStrip'], today:['todayBox','feelBtn'], tod:['todBox'], vision:['visionBox']};
+var HOME_DEF=['path','notes','today','tod','vision'];
+var HOME_NAME={path:'path.t', notes:'nt.open', today:'t3.t', tod:'tod.t', vision:'vis.box.t'};
+function homeKeys(){
+  var o=(S.homeOrder||[]).filter(function(k){ return HOME_SECS[k]; });
+  HOME_DEF.forEach(function(k){ if(o.indexOf(k)<0) o.push(k); });
+  return o;
+}
+function homeOrder(){
+  var at=document.getElementById('gndBox'); if(!at) return;
+  homeKeys().forEach(function(k){ HOME_SECS[k].forEach(function(id){ var e=document.getElementById(id);
+    if(e){ at.parentNode.insertBefore(e,at.nextSibling); at=e; } }); });
+}
+var homeOrdOpen=false;
+function renderHomeOrd(){
+  var box=document.getElementById('homeOrd'); if(!box) return;
+  if(!homeOrdOpen){
+    box.innerHTML='<button type="button" class="ho-open" data-ho-open>'+ic('sliders')+'<span>'+esc(t('ho.btn'))+'</span></button>';
+    box.querySelector('[data-ho-open]').addEventListener('click',function(){ homeOrdOpen=true; renderHomeOrd(); box.scrollIntoView({behavior:'smooth',block:'center'}); });
+    return;
+  }
+  var keys=homeKeys(), custom=!!(S.homeOrder&&S.homeOrder.join()!==HOME_DEF.join());
+  box.innerHTML='<div class="ho-card"><b class="ho-t">'+ic('sliders')+esc(t('ho.t'))+'</b><p class="ho-s">'+esc(t('ho.s'))+'</p><ol class="ho-list">'+
+    keys.map(function(k,i){ return '<li><span class="ho-n">'+(i+1)+'</span><span class="ho-name">'+esc(t(HOME_NAME[k]))+'</span>'+
+      '<button type="button" class="ho-mv ho-up" data-ho-mv="'+i+'" data-d="-1" aria-label="'+esc(t('ho.up'))+'"'+(i?'':' disabled')+'>'+ic('chevron')+'</button>'+
+      '<button type="button" class="ho-mv ho-dn" data-ho-mv="'+i+'" data-d="1" aria-label="'+esc(t('ho.down'))+'"'+(i<keys.length-1?'':' disabled')+'>'+ic('chevron')+'</button></li>'; }).join('')+'</ol>'+
+    '<div class="row-btns">'+(custom ? '<button type="button" class="btn btn-quiet btn-sm" data-ho-reset>'+ic('refresh')+'<span>'+esc(t('ho.reset'))+'</span></button>' : '')+
+    '<button type="button" class="btn btn-primary btn-sm" data-ho-done>'+ic('check')+'<span>'+esc(t('dc.done'))+'</span></button></div></div>';
+  box.querySelectorAll('[data-ho-mv]').forEach(function(b){ b.addEventListener('click',function(){
+    var i=Number(b.dataset.hoMv), j=i+Number(b.dataset.d), o=homeKeys(); if(j<0||j>=o.length) return;
+    var x=o[i]; o[i]=o[j]; o[j]=x; S.homeOrder=o; save(); homeOrder(); renderHomeOrd();
+    var nb=box.querySelector('[data-ho-mv="'+j+'"][data-d="'+b.dataset.d+'"]')||box.querySelector('[data-ho-mv="'+j+'"]'); if(nb && !nb.disabled) nb.focus(); }); });
+  var r=box.querySelector('[data-ho-reset]');
+  if(r) r.addEventListener('click',function(){ delete S.homeOrder; save(); homeOrder(); renderHomeOrd(); });
+  box.querySelector('[data-ho-done]').addEventListener('click',function(){ homeOrdOpen=false; renderHomeOrd(); toast(t('gl.saved')); });
+}
 function renderDashStats(){
   var box=document.getElementById('dashStats');
   if(!box) return;
@@ -1716,7 +1754,7 @@ function bindSettings(){
 }
 function renderDash(){
   renderVision(); renderGenderAsk(); renderToday3(); renderEvening(); renderBackupAsk(); renderDashStats(); renderGameRow(); renderTool(); renderPauseBtn(); renderPath(); renderGreet(); renderFbAsk();
-  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod();
+  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod(); homeOrder(); renderHomeOrd();
 }
 
 
