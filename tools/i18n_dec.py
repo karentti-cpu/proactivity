@@ -29,7 +29,7 @@ DEC = {
 'tl2.pros.t': ('שקילת יתרונות וחסרונות', 'Weighted pros and cons', 'Pour et contre pondérés', 'Взвешенные «за» и «против»', 'الموازنة بين الإيجابيات والسلبيات'),
 'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', "Voir quel choix l'emporte", 'Увидеть, какой вариант весомее', '{انظر|انظري} أيّ خيار يرجح'),
 'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', "When it's all in your head, everything looks the same size. Writing it down with a weight shows what really matters.", 'En tête, toutes nos idées se valent. Sur le papier, elles prennent leur vraie dimension.', 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'ما يبقى في الرأس يبدو كله بالحجم نفسه. الكتابة وإعطاء وزن لكل بند تُظهر ما يهمّ حقاً.'),
-'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire mes deux choix potentiels', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chacune, lister les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
 'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Appuie sur le poids pour le changer\xa0: 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
 'tl2.pros.pro': ('בעד…', 'For…', 'Pour…', 'За…', 'إيجابية…'),
@@ -59,11 +59,11 @@ DEC = {
 
 # ---- by my values ----
 'tl2.vfit.t': ('לפי הערכים שלי', 'Values-based choice', 'Décider selon mes valeurs', 'Выбор по ценностям', 'حسب قيمي'),
-'tl2.vfit.s': ('בין שתי אפשרויות: מה מתאים יותר לערכים שלי', 'Between two choices, the one that best honors my values', "J'hésite entre deux choix\xa0: lequel est le plus en accord avec mes valeurs\xa0?", 'Какой вариант соответствует тому, что для меня важно', 'أيّ خيار ينسجم مع قيمي'),
+'tl2.vfit.s': ('בין שתי אפשרויות: מה מתאים יותר לערכים שלי', 'Between two choices, the one that best honors my values', 'Examiner mes deux choix potentiels à la lumière de mes valeurs', 'Какой вариант соответствует тому, что для меня важно', 'أيّ خيار ينسجم مع قيمي'),
 'tl2.vfit.w': ('החלטה שמתאימה לערכים שלי היא החלטה שאפשר לעמוד מאחוריה, גם כשקשה.', "A decision that fits my values is one I can stand behind, even when it's hard.", "Une décision en accord avec mes valeurs, je peux l'assumer, même quand c'est difficile.", 'Решение, которое соответствует моим ценностям, можно отстаивать, даже когда трудно.', 'القرار المنسجم مع قيمي قرار أستطيع التمسّك به حتى حين يصعب.'),
-'tl2.vfit.1': ('לכתוב את שתי האפשרויות שאני מתלבט{|ת} ביניהן', "Write the two choices I'm torn between", "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
-'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which choice honors it best?', 'Pour chaque valeur, cocher le choix le plus en accord avec elle', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
-'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See which choice honors most of my values', 'Le choix qui rejoint le plus de valeurs est le plus cohérent pour moi', 'Посмотреть, куда указывает большинство ценностей', '{انظر|انظري} إلى أين تشير معظم القيم'),
+'tl2.vfit.1': ('לכתוב את שתי האפשרויות שאני מתלבט{|ת} ביניהן', "Write the two choices I'm torn between", 'Écrire mes deux choix potentiels', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.vfit.2': ('לכל ערך שלי: איזו אפשרות מתאימה לו?', 'For each of my values: which choice honors it best?', 'Comprendre chaque choix en fonction de mes valeurs', 'Для каждой моей ценности: какой вариант ей подходит?', 'لكل قيمة من قيمي: أيّ خيار يناسبها؟'),
+'tl2.vfit.3': ('לראות לאן רוב הערכים מצביעים', 'See which choice honors most of my values', 'Décider grâce à mes valeurs', 'Посмотреть, куда указывает большинство ценностей', '{انظر|انظري} إلى أين تشير معظم القيم'),
 'tl2.vfit.q': ('לכל ערך שלי: איזו אפשרות מכבדת אותו יותר?', 'For each of my values: which choice honors it best?', 'Pour chaque valeur\xa0: quel choix est le plus en accord avec elle\xa0?', 'Для каждой моей ценности: какой вариант ей лучше соответствует?', 'لكل قيمة من قيمي: أيّ خيار يحترمها أكثر؟'),
 'tl2.vfit.none': ('עוד לא בחרת ערכים. אפשר לבחור אותם ב„הערכים והחוזקות שלי”.', "You haven't chosen values yet. You can choose them in My values and strengths.", "Tu n'as pas encore choisi de valeurs\xa0: rendez-vous dans Mes valeurs et mes forces.", 'Ты ещё не выбрал{|а} ценности. Их можно выбрать в разделе «Мои ценности и сильные стороны».', 'لم {تختر|تختاري} قيماً بعد. يمكنك اختيارها في «قيمي ونقاط قوّتي».'),
 
@@ -71,7 +71,7 @@ DEC = {
 'tl2.coin.t': ('🪙 הטלת מטבע', '🪙 Toss a coin', '🪙 Pile ou face', '🪙 Монетка', '🪙 رمي عملة'),
 'tl2.coin.s': ('לא התוצאה חשובה, אלא מה הרגשת', 'What matters is how you feel, not the result', "Ce n'est pas la réponse qui compte, mais ce que tu ressens", 'Важен не ответ, а то, что ты почувствовал{|а}', 'ليس الجواب المهم، بل ما شعرت به'),
 'tl2.coin.w': ('ברגע שהמטבע נופל, הלב כבר יודע אם הוא שמח או מאוכזב. זו התשובה האמיתית.', "The moment the coin lands, your heart already knows if it's glad or disappointed. That's the real answer.", "Dès que la pièce retombe, ton cœur sait déjà s'il est content ou déçu. Voilà la vraie réponse.", 'Как только монетка падает, сердце уже знает, радо оно или разочаровано. Это и есть ответ.', 'لحظة سقوط العملة يعرف القلب إن كان مسروراً أو خائب الأمل. هذا هو الجواب الحقيقي.'),
-'tl2.coin.1': ('לכתוב את שתי האפשרויות', 'Write the two options', "Écrire les deux choix entre lesquels j'hésite", 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
+'tl2.coin.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire mes deux choix potentiels', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
 'tl2.coin.2': ('להטיל את המטבע', 'Toss the coin', 'Lancer la pièce', 'Подбросить монетку', '{ارمِ|ارمي} العملة'),
 'tl2.coin.3': ('לשים לב: הקלה או אכזבה?', 'Notice: relief or disappointment?', 'Remarquer\xa0: soulagement ou déception\xa0?', 'Заметить: облегчение или разочарование?', '{لاحظ|لاحظي}: ارتياح أم خيبة؟'),
 'tl2.coin.go': ('להטיל', 'Toss', 'Lancer', 'Подбросить', '{ارمِ|ارمي}'),
