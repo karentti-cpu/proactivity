@@ -224,8 +224,16 @@ function tl2Render(){
       '<button class="btn btn-primary btn-block" id="tlAdd">'+ic('plus')+'<span>'+esc(t('tl2.toDay'))+'</span></button>';
   }
   else if(d.kind==='ifthen'){
-    html+='<div class="tl2-if"><label>'+esc(t('tl2.ifthen.if'))+' <input type="time" id="tlTime" value="17:00"></label>'+
-      '<input type="text" class="tl2-in" id="tlThen" maxlength="80" placeholder="'+esc(t('tl2.ifthen.then'))+'"></div>'+
+    /* Gollwitzer: "if [situation: when + where], then I [action]". The cue is a time or a situation; the place sharpens it */
+    var sit=tl2.cue==='sit';
+    html+='<div class="tl2-if"><label class="dc-lab">'+esc(t('tl2.ifthen.when'))+'</label>'+
+      '<div class="pz-chips ift-cue">'+['time','sit'].map(function(c){ return '<button type="button" class="t3idea t3chip'+((c==='sit')===sit?' on':'')+'" data-cue="'+c+'"><span>'+esc(t(c==='sit'?'tl2.ifthen.sit':'tl2.ifthen.at'))+'</span></button>'; }).join('')+'</div>'+
+      '<input type="time" class="tl2-in" id="tlTime" value="'+esc(tl2.tm||'17:00')+'"'+(sit?' hidden':'')+'>'+
+      '<input type="text" class="tl2-in" id="tlSit" maxlength="60" placeholder="'+esc(t('tl2.ifthen.sit.ph'))+'" value="'+esc(tl2.sit||'')+'"'+(sit?'':' hidden')+'>'+
+      '<label class="dc-lab" for="tlWhere">'+esc(t('tl2.ifthen.where'))+'</label>'+
+      '<input type="text" class="tl2-in" id="tlWhere" maxlength="40" placeholder="'+esc(t('tl2.ifthen.where.ph'))+'" value="'+esc(tl2.where||'')+'">'+
+      '<label class="dc-lab" for="tlThen">'+esc(t('tl2.ifthen.then'))+'</label>'+
+      '<input type="text" class="tl2-in" id="tlThen" maxlength="80" placeholder="'+esc(t('tl2.ifthen.do.ph'))+'" value="'+esc(tl2.th||'')+'"></div>'+
       '<button class="btn btn-primary btn-block" id="tlAdd">'+ic('plus')+'<span>'+esc(t('tl2.toDay'))+'</span></button>';
   }
   else if(d.kind==='top3'){
@@ -334,9 +342,18 @@ function tl2Bind(box,d,td){
     if(!s){ (b ? $('#tlSmall') : $('#tlBig')).focus(); return; }
     if(b){ if(!S.notes) S.notes=[]; S.notes.unshift({id:Date.now(), k:'todo', t:b}); }
     if(addDayItem(s)){ toast(t('tl2.added')); tl2Done(t('tl2.added')); } });
-  if(d.kind==='ifthen') $('#tlAdd').addEventListener('click',function(){
-    var th=$('#tlThen').value.trim(), tm=$('#tlTime').value; if(!th){ $('#tlThen').focus(); return; }
-    if(addDayItem(th)){ var it=today3().items.filter(function(x){ return x.t===th; })[0]; if(it && tm) it.time=tm; save(); tl2Done(t('tl2.added')); } });
+  if(d.kind==='ifthen'){
+    var keep=function(){ tl2.tm=$('#tlTime').value; tl2.sit=$('#tlSit').value; tl2.where=$('#tlWhere').value; tl2.th=$('#tlThen').value; };
+    box.querySelectorAll('[data-cue]').forEach(function(b){ b.addEventListener('click',function(){ keep(); tl2.cue=b.dataset.cue; tl2Render(); }); });
+    $('#tlAdd').addEventListener('click',function(){
+      keep();
+      var th=(tl2.th||'').trim(), wh=(tl2.where||'').trim(), sit=tl2.cue==='sit', cue=(tl2.sit||'').trim(), tm=tl2.tm;
+      if(sit && !cue){ $('#tlSit').focus(); return; }
+      if(!th){ $('#tlThen').focus(); return; }
+      /* at a time: the time sits on the line; in a situation: the cue leads the line */
+      var line=sit ? cue.charAt(0).toUpperCase()+cue.slice(1)+(wh?', '+wh:'')+' → '+th : th+(wh?' · '+wh:'');
+      if(addDayItem(line)){ var it=today3().items.filter(function(x){ return x.t===line; })[0]; if(it && !sit && tm) it.time=tm; save(); tl2Done(t('tl2.added')); } });
+  }
   if(d.kind==='top3') $('#tlAdd').addEventListener('click',function(){
     var n=0; box.querySelectorAll('[data-top]').forEach(function(inp){ var v=inp.value.trim(); if(!v) return;
       if(addDayItem(v)){ var it=today3().items.filter(function(x){ return normLine(x.t)===normLine(v); })[0]; if(it){ it.imp=true; n++; } } });

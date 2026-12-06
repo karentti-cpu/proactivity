@@ -105,16 +105,23 @@ TOOLS2 = {
 
 # ---- if, then ----
 'tl2.ifthen.t': ('תכנון אם–אז (כוונות יישום)', 'If–then planning (implementation intentions)', 'Si…, alors… (intention de mise en œuvre)', 'Если…, то… (намерения реализации)', 'خطة «إذا… فـ…» (نوايا التنفيذ)'),
-'tl2.ifthen.s': ('להחליט מראש מתי ואיפה', 'Decide in advance when and where', 'Décider à l\'avance quand et où', 'Заранее решить, когда и где', 'قرّر مسبقاً متى وأين'),
+'tl2.ifthen.s': ('להחליט מראש מתי, איפה ומה עושים', "Decide in advance when, where and what you'll do", "Décider à l'avance quand, où et quoi faire", 'Заранее решить, когда, где и что делать', '{قرّر|قرّري} مسبقاً متى وأين وماذا {ستفعل|ستفعلين}'),
 'tl2.ifthen.w': ('לפי מחקריו של פיטר גולוויצר, החלטה מראש על „מתי” ו„איפה” מגדילה מאוד את הסיכוי לעשות את הדבר. „כוונות יישום” הן מהכלים הנחקרים ביותר בפסיכולוגיה של המוטיבציה.', "Peter Gollwitzer's research shows that deciding in advance “when” and “where” makes action far more likely. Implementation intentions are among the best-researched tools in the psychology of motivation.", "Selon les travaux de Peter Gollwitzer, préciser à l'avance «\xa0quand\xa0» et «\xa0où\xa0» augmente nettement les chances de passer à l'action. C'est l'un des outils les mieux étudiés en psychologie de la motivation.", 'Исследования Питера Голльвитцера показывают: кто заранее решает «когда» и «где», действует гораздо чаще. «Намерения реализации» — один из самых изученных инструментов психологии мотивации.', 'تُظهر أبحاث بيتر غولفيتسر أن تحديد «متى» و«أين» مسبقاً يزيد كثيراً من احتمال التنفيذ. و«نوايا التنفيذ» من أكثر أدوات علم نفس الدافعية دراسةً.'),
 'tl2.ifthen.1': ('לבחור דבר אחד שרוצים לעשות היום', 'Pick one thing you want to do today', "Définir une action pour aujourd'hui", 'Выбрать одно дело на сегодня', 'اختر شيئاً واحداً تريد فعله اليوم'),
-'tl2.ifthen.2': ('לבחור שעה', 'Choose a time', 'Choisir une heure', 'Выбрать время', 'اختر وقتاً'),
-'tl2.ifthen.3': ('התוכנית נכנסת ל„היום שלי”, עם השעה', 'The plan goes into My day, with the time', "Le plan s'ajoute à Ma journée, avec l'heure", 'План с указанным временем попадает в «Мой день»', 'تدخل الخطة إلى «يومي» مع وقتها'),
+'tl2.ifthen.2': ('לבחור את הרגע (שעה או מצב) ואת המקום', 'Choose the moment (a time or a situation) and the place', 'Choisir le moment (une heure ou une situation) et le lieu', 'Выбрать момент (время или ситуацию) и место', '{اختر|اختاري} اللحظة (ساعة أو موقفاً) والمكان'),
+'tl2.ifthen.3': ('התוכנית נכנסת ל„היום שלי”', 'The plan goes into My day', "Le plan s'ajoute à Ma journée", 'План попадает в «Мой день»', 'تدخل الخطة إلى «يومي» مع وقتها'),
 'tl2.ifthen.ex.k': ('אם סיימתי לאכול צהריים, אז אני פותח{|ת} את שיעורי הבית', "If I've finished lunch, then I start my homework", "Si j'ai fini de déjeuner, alors je me mets à mes devoirs", 'Если я пообедал{|а}, то открываю домашку', 'إذا أنهيت الغداء، فسأفتح واجبي'),
 'tl2.ifthen.ex.t': ('אם השעה 17:00, אז אני פותח{|ת} את החומר למבחן', "If it's 5pm, then I open my notes for the test", "S'il est 17 h, alors j'ouvre mes notes pour le contrôle", 'Если сейчас 17:00, то я открываю материал к контрольной', 'إذا كانت الساعة 17:00، فسأفتح مادة الامتحان'),
 'tl2.ifthen.ex.a': ('אם השעה 8:30, אז אני מתקשר{|ת} לקבוע את התור', "If it's 8:30, then I call to book the appointment", "S'il est 8 h 30, alors j'appelle pour prendre le rendez-vous", 'Если сейчас 8:30, то я звоню и записываюсь на приём', 'إذا كانت الساعة 8:30، فسأتصل لحجز الموعد'),
 'tl2.ifthen.if':   ('אם השעה', 'If it is', 'S\'il est', 'Если сейчас', 'إذا كانت الساعة'),
-'tl2.ifthen.then': ('אז אני…', 'then I…', 'alors je…', 'то я…', 'فإنني…'),
+'tl2.ifthen.then': ('אז אני…', 'Then I…', 'Alors je…', 'То я…', 'فإنني…'),
+'tl2.ifthen.do.ph': ('למשל: מתקשר{|ת} לקבוע תור', 'e.g. call to book the appointment', "ex. j'appelle pour prendre rendez-vous", 'напр., звоню записаться на приём', 'مثلاً: أتصل لحجز الموعد'),
+'tl2.ifthen.where.ph': ('למשל: במשרד', 'e.g. at my desk', 'ex. au bureau', 'напр., за рабочим столом', 'مثلاً: في المكتب'),
+'tl2.ifthen.where': ('איפה? (לא חובה)', 'Where? (optional)', 'Où\xa0? (facultatif)', 'Где? (необязательно)', 'أين؟ (اختياري)'),
+'tl2.ifthen.sit.ph': ('למשל: כשאני מסיים{|ת} לאכול צהריים', 'e.g. when I finish lunch', 'ex. quand je finis de déjeuner', 'напр., когда закончу обедать', 'مثلاً: عندما أنهي الغداء'),
+'tl2.ifthen.sit': ('במצב מסוים', 'In a set situation', 'Dans une situation précise', 'В определённой ситуации', 'في موقف معيّن'),
+'tl2.ifthen.at': ('בשעה מסוימת', 'At a set time', 'À une heure précise', 'В определённое время', 'في ساعة محددة'),
+'tl2.ifthen.when': ('מתי?', 'When?', 'Quand\xa0?', 'Когда?', 'متى؟'),
 
 # ---- today's top three ----
 'tl2.top3.t': ('שלושת החשובים של היום', "Today's top three", 'Les trois priorités du jour', 'Три главных дела дня', 'أهم ثلاثة أشياء اليوم'),
