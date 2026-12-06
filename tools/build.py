@@ -354,7 +354,7 @@ SHARE_PAGES = {
     'fr': {
         'title': 'Proacty — Quelques minutes pour diriger ma vie plutôt que de la subir',
         'desc': ('Une petite appli pour devenir plus proactif\u00a0: Pause, Choisir, Agir, Planifier. '
-                 'Quelques minutes par jour, des outils pour les moments difficiles, '
+                 'Quelques minutes par jour pour gérer son quotidien en amont, avec des outils, '
                  'des tableaux et un suivi des progrès. Sans inscription ni e-mail.'),
         'locale': 'fr_FR', 'image': 'og-fr.jpg',
     },
