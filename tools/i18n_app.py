@@ -28,7 +28,7 @@ APP = {
 'o.2.custom':    ('תחום משלך', 'Your own area', 'Ton propre domaine', 'Своё направление', 'مجال خاص بك'),
 'o.2.custom.ph': ('משהו שלא ברשימה...', 'Something not on the list…', 'Un domaine absent de la liste…', 'Что-то, чего нет в списке…', 'شيء ليس في القائمة…'),
 
-'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", 'Facile ou difficile\xa0?', 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
+'o.3.t': ('מה קל ומה קשה?', "What's easy, what's hard?", "Qu'est-ce qui est facile ou dur pour toi\xa0?", 'Что легко, что трудно?', 'ما السهل وما الصعب؟'),
 
 'o.time.15':     ('15 דקות', '15 minutes', '15 minutes', '15 минут', '15 دقيقة'),
 'o.time.30':     ('30 דקות', '30 minutes', '30 minutes', '30 минут', '30 دقيقة'),
@@ -67,13 +67,13 @@ APP = {
 'a.tab.body':    ('גוף', 'Body', 'Corps', 'Тело', 'الجسم'),
 
 # ---------- home ----------
-'h.ring.t': ('המעגל של היום', "Today's ring", "L'anneau du jour", 'Круг дня', 'دائرة اليوم'),
+'h.ring.t': ('המעגל של היום', "Today's ring", 'Le cercle du jour', 'Круг дня', 'دائرة اليوم'),
 'h.ring.s': ('כל משימה נסגרת בתמונה, וכל תמונה היא הוכחה שעשית. ממשיכים צעד אחר צעד.', 'Every task ends with a photo — proof that you did it. Keep going, step by step.', "Chaque tâche se valide par une photo, preuve que tu l'as accomplie. Continue, pas à pas.", 'Каждая задача закрывается фото — доказательством, что ты это сделал{|а}. Шаг за шагом.', 'كل مهمة تُغلق بصورة — دليل على أنك {فعلتها|فعلتِها}. خطوة بخطوة.'),
 'h.done':        ('הושלם', 'Done', 'Fait', 'Готово', 'مكتمل'),
 'h.streak':      ('רצף', 'Streak', 'Série', 'Серия', 'سلسلة'),
 'h.points':      ('XP', 'XP', 'XP', 'XP', 'XP'),
 'h.tasks':       ('משימות', 'Tasks', 'Tâches', 'Задачи', 'المهام'),
-'h.insight':     ('תובנה', 'Insight', 'Éclairage', 'Инсайт', 'ملاحظة'),
+'h.insight': ('תובנה', 'Insight', 'À retenir', 'Инсайт', 'ملاحظة'),
 'h.empty':       ('כאן יופיעו המשימות שלך. {הוסף|הוסיפי} את הראשונה.',
                   'Your tasks will appear here. Add the first one.',
                   'Tes tâches apparaîtront ici. Ajoute la première.',

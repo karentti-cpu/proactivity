@@ -269,7 +269,7 @@ QBANDS = {
                'Зависит от того, насколько это действительно критично',
                'يعتمد على مدى أهميته فعلاً'),
 
-'qz.a30.2.q': ('בעבודה או במשפחה צריך מישהו שיוביל משהו. מה {אתה עושה|את עושה}?', 'At work or in the family, someone needs to take the lead on something. What do you do?', "Au travail ou en famille, un projet a besoin d'un pilote. Que fais-tu\xa0?", 'На работе или в семье кто-то должен что-то возглавить. Что ты делаешь?', 'في العمل أو العائلة، هناك أمر يحتاج إلى من يقوده. ماذا {تفعل|تفعلين}؟'),
+'qz.a30.2.q': ('בעבודה או במשפחה צריך מישהו שיוביל משהו. מה {אתה עושה|את עושה}?', 'At work or in the family, someone needs to take the lead on something. What do you do?', "Au travail ou en famille, quelqu'un doit prendre les choses en main. Que fais-tu\xa0?", 'На работе или в семье кто-то должен что-то возглавить. Что ты делаешь?', 'في العمل أو العائلة، هناك أمر يحتاج إلى من يقوده. ماذا {تفعل|تفعلين}؟'),
 'qz.a30.2.a': ('{מציע|מציעה} את עצמי {ומתחיל|ומתחילה} לארגן', 'I volunteer and start organizing', 'Je me propose et je commence à organiser', 'Предлагаю себя и начинаю организовывать', 'أتطوّع وأبدأ التنظيم'),
 'qz.a30.2.b': ('מחכה לראות אם מישהו אחר ייקח', 'I wait to see if someone else takes it', "J'attends de voir si quelqu'un d'autre s'en charge", 'Жду, возьмёт ли кто-то другой', 'أنتظر لأرى إن تولّاه غيري'),
 'qz.a30.2.c': ('מקווה שזה לא ייפול עליי', "I hope it doesn't land on me", "J'espère que ça ne va pas me tomber dessus", 'Надеюсь, что это не свалится на меня', 'آمل ألّا يقع عليّ'),

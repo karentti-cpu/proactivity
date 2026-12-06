@@ -16,7 +16,7 @@ PLAN = {
 # ---------- workout: age notes ----------
 # Six fitness bands, a different split from the check-in's four (a 14-year-old
 # and a 16-year-old want the same questions but not the same training load).
-'wo.n.a13': ('משקל גוף בלבד בשלב הזה. חימום הוא חובה.', "Bodyweight only at this age. The warm-up isn't optional.", "Poids du corps uniquement à cet âge. L'échauffement n'est pas facultatif.", 'В этом возрасте — только с собственным весом. Разминка обязательна.', 'وزن الجسم فقط في هذا العمر. الإحماء ليس اختيارياً.'),
+'wo.n.a13': ('משקל גוף בלבד בשלב הזה. חימום הוא חובה.', "Bodyweight only at this age. The warm-up isn't optional.", "À cet âge, exercices au poids du corps uniquement. L'échauffement est obligatoire.", 'В этом возрасте — только с собственным весом. Разминка обязательна.', 'وزن الجسم فقط في هذا العمر. الإحماء ليس اختيارياً.'),
 'wo.n.a15': ('אפשר להוסיף גומיות התנגדות. קודם חמש דקות חימום.', 'Resistance bands are fine now. Five minutes of warm-up first.', "Les élastiques sont désormais possibles. Commence par cinq minutes d'échauffement.", 'Можно добавить резинки. Пять минут разминки перед началом.', 'يمكن إضافة أشرطة المقاومة. خمس دقائق إحماء أولاً.'),
 'wo.n.a18': ('אפשר משקולות. חימום לפני ושחרור אחרי, בלי לדלג.', 'Weights are fine. Warm up before and cool down after, no skipping.', 'Tu peux utiliser des poids. Échauffement avant, retour au calme après, sans exception.', 'Можно с весами. Разминка до и заминка после — без пропусков.', 'يمكن استخدام الأوزان. إحماء قبل وتهدئة بعد، دون تخطي.'),
 'wo.n.a30': ('חימום ארוך יותר משתלם עכשיו. איכות תנועה לפני משקל.', 'A longer warm-up pays off now. Movement quality before load.', 'À cet âge, un échauffement plus long porte ses fruits. La qualité du geste avant la charge.', 'Теперь стоит разминаться дольше. Качество движения важнее веса.', 'الإحماء الأطول مفيد الآن. جودة الحركة قبل الوزن.'),
@@ -174,7 +174,7 @@ PLAN = {
 'sk.s.weekly': ('טיפול מותאם לעור {type}.', 'A treatment for {type} skin.', 'Un soin pour peau {type}.', 'Уход для кожи: {type}.', 'عناية خاصة لبشرة {type}.'),
 'sk.i.cleanse': ('ניקוי: {x}', 'Cleanse: {x}', 'Nettoyage\xa0: {x}', 'Очищение: {x}', 'تنظيف: {x}'),
 'sk.i.moist': ('לחות: {x}', 'Moisturize: {x}', 'Hydratation\xa0: {x}', 'Увлажнение: {x}', 'ترطيب: {x}'),
-'sk.i.spf':       ('הגנה SPF 30 ומעלה', 'SPF 30 or higher', 'SPF 30 minimum', 'SPF 30 и выше', 'واقٍ شمسي SPF 30 فأعلى'),
+'sk.i.spf': ('הגנה SPF 30 ומעלה', 'SPF 30 or higher', 'Protection solaire SPF 30 minimum', 'SPF 30 и выше', 'واقٍ شمسي SPF 30 فأعلى'),
 'sk.i.micellar':  ('מים מיסלריים', 'Micellar water', 'Eau micellaire', 'Мицеллярная вода', 'ماء ميسيلار'),
 'sk.i.mask.oily': ('מסכת חימר, 10 דקות', 'Clay mask, 10 minutes', 'Masque à l\'argile, 10 minutes', 'Глиняная маска, 10 минут', 'قناع طيني، 10 دقائق'),
 'sk.i.mask.hyd':  ('מסכת לחות, 15 דקות', 'Hydrating mask, 15 minutes', 'Masque hydratant, 15 minutes', 'Увлажняющая маска, 15 минут', 'قناع مرطّب، 15 دقيقة'),

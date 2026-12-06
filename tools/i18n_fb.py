@@ -4,7 +4,7 @@ app's address on printed sheets. Order of tuple values: he, en, fr, ru, ar
 """
 
 FB = {
-'fb.t':      ('יש לי הערה', 'I have feedback', 'J\'ai un retour', 'У меня есть отзыв', 'لديّ ملاحظة'),
+'fb.t': ('יש לי הערה', 'I have feedback', 'Donner mon avis', 'У меня есть отзыв', 'لديّ ملاحظة'),
 'fb.more': ('מה עבד, מה לא ברור, מה חסר', "What worked, what was unclear, what's missing", 'Ce qui marche, ce qui est flou, ce qui manque', 'Что работает, что непонятно, чего не хватает', 'ما الذي نجح، وما غير الواضح، وما الناقص'),
 'fb.q': ('מה דעתך על האפליקציה?', 'How are you finding the app?', "Comment trouves-tu l'appli\xa0?", 'Как тебе приложение?', 'ما رأيك في التطبيق؟'),
 'fb.r1': ('😍 אהבתי', '😍 Love it', "😍 J'adore", '😍 Нравится', '😍 أحبّه'),
@@ -31,7 +31,7 @@ FB = {
 'st.games':  ('סבבי משחק', 'Game rounds', 'Parties jouées', 'Игровых раундов', 'جولات لعب'),
 'st.pz': ('עצירות ובדיקות רגש', 'Pauses and emotion check-ins', 'Pauses et bilans émotionnels', 'Пауз и отметок о чувствах', 'لحظات توقّف وتسجيل مشاعر'),
 'st.goals':  ('מטרות פעילות', 'Active goals', 'Objectifs actifs', 'Активных целей', 'أهداف نشطة'),
-'st.kids': ('ילדים בטבלאות', 'Children with trackers', 'Enfants dans les tableaux', 'Детей в таблицах', 'أطفال في الجداول'),
+'st.kids': ('ילדים בטבלאות', 'Children with trackers', 'Enfants avec un tableau de suivi', 'Детей в таблицах', 'أطفال في الجداول'),
 'st.lang':   ('שפה', 'Language', 'Langue', 'Язык', 'اللغة'),
 'print.url': ('האפליקציה: {u}', 'The app: {u}', "L'appli\xa0: {u}", 'Приложение: {u}', 'التطبيق: {u}'),
 }

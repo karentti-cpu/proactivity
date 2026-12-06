@@ -10,7 +10,7 @@ TILES = {
 'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לנהל את היומיום מראש.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools to manage your day ahead of time.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petites étapes par jour, et de courts outils pour gérer le quotidien en amont.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты, чтобы заранее выстраивать свой день.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة لإدارة يومك مسبقاً.'),
 
 # ---- I have … minutes ----
-'tm.have': ('יש לי:', 'I have:', "J'ai\xa0:", 'У меня есть:', 'لديّ:'),
+'tm.have': ('יש לי:', 'I have:', "J'ai devant moi\xa0:", 'У меня есть:', 'لديّ:'),
 'tm.m':     ('{n} דקות', '{n} minutes', '{n} minutes', '{n} минут', '{n} دقائق'),
 'tm.res': ('כלים שלוקחים עד {n} דקות:', 'Tools that take up to {n} minutes:', 'Outils de {n} minutes maximum\xa0:', 'Инструменты до {n} минут:', 'أدوات تستغرق حتى {n} دقائق:'),
 

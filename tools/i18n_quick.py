@@ -4,8 +4,8 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 QUICK = {
-'more.pf': ('שם, איך לפנות אליך, גיל ותזכורת', 'Name, how to address you, age and reminder', "Prénom, façon de s'adresser à toi, âge et rappel", 'Имя, обращение, возраст и напоминание', 'الاسم وطريقة المخاطبة والعمر والتذكير'),
-'help.tip.4': ('כדי לשנות שם, פנייה או גיל: ⚙ למעלה. הסימן ? למעלה פותח את העזרה.', "To change your name, how you're addressed or your age: ⚙ at the top. The ? at the top opens help.", "Prénom, façon de s'adresser à toi, âge\xa0: tout se modifie via ⚙, en haut. Le\xa0? ouvre l'aide.", 'Изменить имя, обращение или возраст: ⚙ вверху. А ? вверху открывает помощь.', 'لتغيير الاسم أو طريقة المخاطبة أو العمر: ⚙ في الأعلى. وزرّ ؟ في الأعلى يفتح المساعدة.'),
+'more.pf': ('שם, איך לפנות אליך, גיל ותזכורת', 'Name, how to address you, age and reminder', 'Prénom, masculin ou féminin, âge et rappel', 'Имя, обращение, возраст и напоминание', 'الاسم وطريقة المخاطبة والعمر والتذكير'),
+'help.tip.4': ('כדי לשנות שם, פנייה או גיל: ⚙ למעלה. הסימן ? למעלה פותח את העזרה.', "To change your name, how you're addressed or your age: ⚙ at the top. The ? at the top opens help.", "Prénom, masculin ou féminin, âge\xa0: tout se modifie via ⚙, en haut. Le\xa0? ouvre l'aide.", 'Изменить имя, обращение или возраст: ⚙ вверху. А ? вверху открывает помощь.', 'لتغيير الاسم أو طريقة المخاطبة أو العمر: ⚙ في الأعلى. وزرّ ؟ في الأعلى يفتح المساعدة.'),
 'q.t':     ('נעים להכיר 👋', 'Nice to meet you 👋', 'Enchanté{|e} 👋', 'Приятно познакомиться 👋', 'تشرّفنا 👋'),
 'q.s':     ('שלוש שאלות קצרות, ומתחילים. אין הרשמה ואין מייל.', 'Three quick questions, and we begin. No sign-up, no email.', 'Trois petites questions, et on commence. Ni inscription ni e-mail.',
             'Три коротких вопроса — и начинаем. Без регистрации и почты.', 'ثلاثة أسئلة قصيرة ونبدأ. بلا تسجيل ولا بريد.'),

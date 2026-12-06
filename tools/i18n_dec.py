@@ -30,8 +30,8 @@ DEC = {
 'tl2.pros.s': ('לראות איזו אפשרות שוקלת יותר', 'See which option weighs more', "Voir quel choix l'emporte", 'Увидеть, какой вариант весомее', '{انظر|انظري} أيّ خيار يرجح'),
 'tl2.pros.w': ('כשהכל רק בראש, הכל נראה באותו גודל. כשכותבים ונותנים משקל, רואים מה באמת חשוב.', "When it's all in your head, everything looks the same size. Writing it down with a weight shows what really matters.", 'En tête, toutes nos idées se valent. Sur le papier, elles prennent leur vraie dimension.', 'Когда всё в голове, всё кажется одинаково важным. Если записать и взвесить, видно, что действительно важно.', 'ما يبقى في الرأس يبدو كله بالحجم نفسه. الكتابة وإعطاء وزن لكل بند تُظهر ما يهمّ حقاً.'),
 'tl2.pros.1': ('לכתוב את שתי האפשרויות', 'Write the two options', 'Écrire mes deux choix potentiels', 'Записать два варианта', '{اكتب|اكتبي} الخيارين'),
-'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chacune, lister les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
-'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Appuie sur le poids pour le changer\xa0: 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
+'tl2.pros.2': ('לכל אחת: מה בעד ומה נגד', 'For each: the pros and the cons', 'Pour chaque choix, lister les pour et les contre', 'Для каждого: что за и что против', 'لكلٍّ منهما: ما له وما عليه'),
+'tl2.pros.3': ('ללחוץ על המשקל כדי לשנות: 1, 2 או 3', 'Tap the weight to change it: 1, 2 or 3', 'Appuie sur le chiffre pour changer son importance\xa0: 1, 2 ou 3', 'Нажми на вес, чтобы изменить: 1, 2 или 3', '{اضغط|اضغطي} على الوزن لتغييره: 1 أو 2 أو 3'),
 'tl2.pros.pro': ('בעד…', 'For…', 'Pour…', 'За…', 'إيجابية…'),
 'tl2.pros.con': ('נגד…', 'Against…', 'Contre…', 'Против…', 'سلبية…'),
 
@@ -53,7 +53,7 @@ DEC = {
 'tl2.friend.w': ('קל לנו לתת לאחרים עצה ברורה וחמה. כשמסתכלים על עצמנו מבחוץ, העצה הזו מגיעה גם אלינו.', "It's easy to give others clear, warm advice. When we look at ourselves from the outside, that advice reaches us too.", "Pour les autres, on trouve sans peine un conseil clair et bienveillant. En prenant du recul sur sa propre situation, on peut enfin se l'offrir.", 'Другим легко дать ясный и тёплый совет. Когда смотришь на себя со стороны, этот совет доходит и до тебя.', 'من السهل أن نعطي الآخرين نصيحة واضحة ودافئة. حين ننظر إلى أنفسنا من الخارج تصلنا هذه النصيحة أيضاً.'),
 'tl2.friend.1': ('לתאר את המצב כאילו הוא של חבר טוב', "Describe the situation as if it were a good friend's", "Décrire la situation comme si c'était celle d'un bon ami", 'Описать ситуацию так, будто это случилось с хорошим другом', '{صِف|صِفي} الموقف كأنه لصديق عزيز'),
 'tl2.friend.2': ('לכתוב: מה הייתי אומר{|ת} לו?', 'Write: what would I tell them?', 'Écrire\xa0: que lui dirais-je\xa0?', 'Написать: что бы я ему сказал{|а}?', '{اكتب|اكتبي}: ماذا كنت سأقول له؟'),
-'tl2.friend.3': ('לקרוא את זה לעצמי', 'Read it to myself', 'Me relire ce conseil', 'Прочитать это себе', '{اقرأه|اقرئيه} لنفسك'),
+'tl2.friend.3': ('לקרוא את זה לעצמי', 'Read it to myself', "Relire ce conseil comme s'il m'était destiné", 'Прочитать это себе', '{اقرأه|اقرئيه} لنفسك'),
 'tl2.friend.sit': ('החבר שלי מתלבט אם…', 'My friend is unsure whether…', 'Mon ami hésite à…', 'Мой друг сомневается, стоит ли…', 'صديقي متردّد إن كان…'),
 'tl2.friend.say': ('הייתי אומר{|ת} לו…', 'I would tell them…', 'Je lui dirais…', 'Я бы сказал{|а} ему…', 'كنت سأقول له…'),
 
@@ -89,7 +89,7 @@ DEC = {
 'tl2.enough.1': ('לכתוב עד שלושה דברים שחייבים להיות', 'Write up to three must-haves', "Noter jusqu'à trois critères indispensables", 'Записать до трёх обязательных условий', '{اكتب|اكتبي} حتى ثلاثة أمور لا بدّ منها'),
 'tl2.enough.2': ('לקבוע עד מתי מחליטים', 'Set a date to decide by', 'Se fixer une date limite pour décider', 'Назначить срок решения', '{حدّد|حدّدي} موعداً للقرار'),
 'tl2.enough.3': ('לבחור את האפשרות הראשונה שעומדת בהם', 'Choose the first option that meets them', 'Retenir le premier choix qui remplit ces critères', 'Выбрать первый вариант, который им соответствует', '{اختر|اختاري} أول خيار يستوفيها'),
-'tl2.enough.must': ('תנאי חובה {n}', 'Must-have {n}', 'Indispensable {n}', 'Условие {n}', 'شرط أساسي {n}'),
+'tl2.enough.must': ('תנאי חובה {n}', 'Must-have {n}', 'Critère indispensable {n}', 'Условие {n}', 'شرط أساسي {n}'),
 'tl2.enough.by':  ('להחליט עד', 'Decide by', 'Décider avant le', 'Решить до', 'أقرّر قبل'),
 'tl2.enough.note': ('להחליט: {d} (עד {by})', 'Decide: {d} (by {by})', 'Décider\xa0: {d} (avant le {by})', 'Решить: {d} (до {by})', 'أقرّر: {d} (قبل {by})'),
 'tl2.enough.ok':  ('נשמר ב„הפתקים שלי” ✓', 'Saved in My notes ✓', 'Enregistré dans Mes notes ✓', 'Сохранено в «Моих заметках» ✓', 'حُفظ في «ملاحظاتي» ✓'),

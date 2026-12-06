@@ -24,7 +24,7 @@ SUGGEST = {
 'sq.a30.1': ('המשימה החשובה בעבודה, ראשונה בבוקר', 'The key work task, first thing', 'La tâche clé au travail, en premier', 'Главная рабочая задача — с утра', 'مهمة العمل الأهم، أول الصباح'),
 'sq.a30.2': ('הליכה של 20 דקות', 'A 20-minute walk', 'Une marche de 20 minutes', 'Прогулка 20 минут', 'مشي 20 دقيقة'),
 'sq.a30.3': ('זמן איכות עם המשפחה', 'Quality time with family', 'Un vrai moment en famille', 'Время с семьёй', 'وقت مميز مع العائلة'),
-'sq.a30.4': ('לסגור סידור אחד', 'Get one errand done', 'Faire une course', 'Закрыть одно дело', 'إنجاز مهمّة خارج البيت'),
+'sq.a30.4': ('לסגור סידור אחד', 'Get one errand done', 'Faire une course ou une démarche', 'Закрыть одно дело', 'إنجاز مهمّة خارج البيت'),
 'sq.a30.5': ('לשתות 8 כוסות מים', 'Drink 8 glasses of water', 'Boire 8 verres d\'eau', 'Выпить 8 стаканов воды', 'شرب 8 أكواب ماء'),
 'sq.a30.6': ('לקרוא 20 דקות', 'Read for 20 minutes', 'Lire 20 minutes', 'Почитать 20 минут', 'القراءة 20 دقيقة'),
 'sq.a50.1': ('הליכה של חצי שעה', 'A 30-minute walk', 'Une marche de 30 minutes', 'Прогулка 30 минут', 'مشي نصف ساعة'),
@@ -273,7 +273,7 @@ SUGGEST = {
 # ---------- the circle of influence ----------
 'cir.t': ('מעגל ההשפעה (סטיבן קובי)', 'Circle of influence (Covey)', "Cercle d'influence (Covey)", 'Круг влияния (Кови)', 'دائرة التأثير (كوفي)'),
 'more.circle': ('מה בידיים שלי, ומה לא', "What's in my control, and what's not", "Ce qui dépend de moi, et ce qui n'en dépend pas", 'Что в моих руках, а что нет', 'ما بيدي، وما ليس بيدي'),
-'cir.s': ('יש דברים שמטרידים אותנו ואין לנו שליטה עליהם, ויש דברים שבידיים שלנו. אנשים פרואקטיביים משקיעים את האנרגיה במה שאפשר להשפיע עליו.', 'Some concerns are outside our control; others are within our influence. Proactive people focus their energy where they can make a difference.', "Certaines préoccupations échappent à notre contrôle\xa0; d'autres dépendent de nous. Les personnes proactives investissent leur énergie là où elles ont prise.", 'Часть забот от нас не зависит, часть — в наших руках. Проактивные люди вкладывают силы в свой круг влияния.', 'بعض ما يشغلنا يقع في دائرة الاهتمام خارج سيطرتنا، وبعضه في دائرة تأثيرنا. المبادرون يوجّهون طاقتهم إلى دائرة تأثيرهم.'),
+'cir.s': ('יש דברים שמטרידים אותנו ואין לנו שליטה עליהם, ויש דברים שבידיים שלנו. אנשים פרואקטיביים משקיעים את האנרגיה במה שאפשר להשפיע עליו.', 'Some concerns are outside our control; others are within our influence. Proactive people focus their energy where they can make a difference.', "Certaines préoccupations échappent à notre contrôle\xa0; d'autres dépendent de nous. Les personnes proactives investissent leur énergie là où elles peuvent agir.", 'Часть забот от нас не зависит, часть — в наших руках. Проактивные люди вкладывают силы в свой круг влияния.', 'بعض ما يشغلنا يقع في دائرة الاهتمام خارج سيطرتنا، وبعضه في دائرة تأثيرنا. المبادرون يوجّهون طاقتهم إلى دائرة تأثيرهم.'),
 'cir.q': ('מה מטריד אותך עכשיו?', "What's on your mind right now?", "Qu'est-ce qui te préoccupe en ce moment\xa0?", 'Что тебя сейчас беспокоит?', 'ما الذي يشغلك الآن؟'),
 'cir.ph': ('למשל: המבחן ביום ראשון', 'e.g. the test on Sunday', 'ex.\xa0: le contrôle de dimanche', 'например: контрольная в воскресенье', 'مثلاً: امتحان يوم الأحد'),
 'cir.sug': ('או {בחר|בחרי} מה מטריד:', "Or pick what's on your mind:", 'Ou choisis ce qui te préoccupe\xa0:', 'Или выбери, что беспокоит:', 'أو {اختر|اختاري} ما يشغلك:'),

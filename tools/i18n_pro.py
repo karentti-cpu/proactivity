@@ -34,8 +34,8 @@ PRO = {
 'pro.lic.ok': ('פרו נפתח. תודה.', 'Pro is unlocked. Thank you.', 'Pro est débloqué. Merci\xa0!', 'Pro открыт. Спасибо.', 'تم فتح Pro. شكراً لك.'),
 'pro.lic.bad': ('הקוד לא התקבל. {בדוק|בדקי} אותו שוב, או {כתוב|כתבי} לי.', "That key wasn't accepted. Check it, or write to me.", "Cette clé n'a pas été acceptée. Vérifie-la, ou écris-moi.", 'Ключ не принят. Проверь его или напиши мне.', 'لم يُقبل المفتاح. {تحقّق|تحقّقي} منه، أو {راسلني|راسليني}.'),
 'pro.lic.net': ('החיבור נח לרגע. ננסה שוב עוד רגע.', 'The connection is taking a break. Try again in a moment.', 'Connexion momentanément interrompue. Réessaie dans un instant.', 'Связь прервалась. Попробуй ещё раз чуть позже.', 'الاتصال متوقف مؤقتاً. {حاول|حاولي} بعد قليل.'),
-'pro.lic.release': ('לשחרר את המכשיר הזה', 'Release this device', 'Libérer cet appareil', 'Отвязать это устройство', 'إلغاء ربط هذا الجهاز'),
-'pro.lic.released': ('המכשיר שוחרר.', 'Device released.', 'Appareil libéré.', 'Устройство отвязано.', 'تم إلغاء ربط الجهاز.'),
+'pro.lic.release': ('לשחרר את המכשיר הזה', 'Release this device', 'Désactiver Pro ici', 'Отвязать это устройство', 'إلغاء ربط هذا الجهاز'),
+'pro.lic.released': ('המכשיר שוחרר.', 'Device released.', 'Pro désactivé sur cet appareil.', 'Устройство отвязано.', 'تم إلغاء ربط الجهاز.'),
 'pro.portal':     ('לנהל את המנוי', 'Manage subscription', 'Gérer l\'abonnement',
                    'Управлять подпиской', 'إدارة الاشتراك'),
 

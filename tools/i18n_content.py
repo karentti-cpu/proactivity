@@ -58,7 +58,7 @@ CONTENT = {
                   '{أنت|أنتِ} اخترت كل شيء بنفسك.'),
 'th.2.f': ('השאלון וכל בחירת קטגוריה', 'The questionnaire and every category choice', 'Le questionnaire et le choix des catégories', 'Анкета и выбор категорий', 'الاستبيان واختيار الفئات'),
 
-'th.3.n': ('הרחבה ובנייה', 'Broaden and build', 'Élargissement et construction', 'Расширение и построение', 'نظرية التوسيع والبناء'),
+'th.3.n': ('הרחבה ובנייה', 'Broaden and build', 'Élargir et construire', 'Расширение и построение', 'نظرية التوسيع والبناء'),
 'th.3.a': ('ברברה פרדריקסון', 'Barbara Fredrickson', 'Barbara Fredrickson', 'Барбара Фредриксон', 'باربرا فريدريكسون'),
 'th.3.p': ('רגשות חיוביים מרחיבים את טווח הפעולה ובונים משאבים.', "Positive emotion widens what you're willing to try and builds resources.", "Les émotions positives élargissent le répertoire de pensées et d'actions, et construisent des ressources.", 'Положительные эмоции расширяют репертуар мыслей и действий и помогают накапливать ресурсы.', 'المشاعر الإيجابية توسّع نطاق التفكير والفعل وتبني الموارد.'),
 'th.3.h': ('כל משימה שמסיימים מזינה את הבאה.', 'Each completion feeds the next one.', 'Chaque réussite nourrit la suivante.', 'Каждая выполненная задача подпитывает следующую.', 'كل إنجاز يغذّي الذي يليه.'),

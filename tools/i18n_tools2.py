@@ -82,7 +82,7 @@ TOOLS2 = {
 'tl2.frog.1': ('לבחור מ„היום שלי” את הדבר הכי קשה', 'Choose the hardest thing in My day', 'Repérer la tâche la plus dure dans Ma journée', 'Выбрать в «Моём дне» самое трудное', 'اختر أصعب شيء في «يومي»'),
 'tl2.frog.2': ('לעשות אותו ראשון, לפני הכל', 'Do it first, before anything else', 'La faire avant toute autre chose', 'Сделать его первым, до всего остального', 'افعله أولاً قبل أي شيء'),
 'tl2.frog.3': ('לסמן ✓ ולהרגיש את ההקלה', 'Tick it ✓ and feel the relief', 'Cocher ✓ et savourer le soulagement', 'Отметить ✓ и почувствовать облегчение', 'ضع ✓ واشعر بالارتياح'),
-'tl2.frog.pick': ('זו הצפרדע', 'This is the frog', "C'est le crapaud", 'Это лягушка', 'هذا هو الضفدع'),
+'tl2.frog.pick': ('זו הצפרדע', 'This is the frog', 'La faire en premier', 'Это лягушка', 'هذا هو الضفدع'),
 'tl2.frog.ok': ('🐸 עברה לראש „היום שלי”', '🐸 Moved to the top of My day', '🐸 Placé en haut de Ma journée', '🐸 Перенесено в начало «Моего дня»', '🐸 نُقل إلى أعلى «يومي»'),
 
 # ---- what is stopping me ----
@@ -150,9 +150,9 @@ TOOLS2 = {
 'tl2.matrix.1': ('לכל דבר: חשוב? דחוף?', 'For each thing: important? urgent?', 'Pour chaque tâche\xa0: importante\xa0? urgente\xa0?', 'Для каждого дела: важно? срочно?', 'لكل شيء: مهم؟ عاجل؟'),
 'tl2.matrix.2': ('חשוב ודחוף: עכשיו. רק חשוב: לתזמן.', 'Important and urgent: do it now. Important only: schedule it.', 'Important et urgent\xa0: tout de suite. Important seulement\xa0: le planifier.', 'Важно и срочно — сделать сейчас. Только важно — запланировать.', 'مهم وعاجل: الآن. مهم فقط: {خطّط|خطّطي} له.'),
 'tl2.matrix.3': ('רק דחוף: בקצרה, או להאציל. לא זה ולא זה: אפשר לוותר.', 'Urgent only: do it quickly, or delegate. Neither: drop it.', "Urgent seulement\xa0: faire vite, ou déléguer. Ni l'un ni l'autre\xa0: tu peux laisser tomber.", 'Только срочно — сделать быстро или делегировать. Ни то ни другое — можно отказаться.', 'عاجل فقط: {أنجزه|أنجزيه} بسرعة أو {فوّضه|فوّضيه}. لا هذا ولا ذاك: يمكنك تركه.'),
-'tl2.q.1': ('🔥 עכשיו', '🔥 Do now', '🔥 Maintenant', '🔥 Сейчас', '🔥 الآن'),
+'tl2.q.1': ('🔥 עכשיו', '🔥 Do now', '🔥 Faire maintenant', '🔥 Сейчас', '🔥 الآن'),
 'tl2.q.2': ('📅 לתזמן', '📅 Schedule', '📅 Planifier', '📅 Запланировать', '📅 {خطّط|خطّطي} له'),
-'tl2.q.3': ('⚡ בקצרה או להאציל', '⚡ Quick, or delegate', '⚡ Vite, ou déléguer', '⚡ Быстро или делегировать', '⚡ بسرعة أو بالتفويض'),
+'tl2.q.3': ('⚡ בקצרה או להאציל', '⚡ Quick, or delegate', '⚡ Expédier ou déléguer', '⚡ Быстро или делегировать', '⚡ بسرعة أو بالتفويض'),
 'tl2.q.4': ('🍃 אפשר לוותר', '🍃 Drop it', '🍃 Laisser tomber', '🍃 Отказаться', '🍃 يمكن تركه'),
 
 # ---- time blocks ----
@@ -189,7 +189,7 @@ TOOLS2 = {
 'nt.w.pm':    ('בערב', 'In the evening', 'Le soir', 'Вечером', 'في المساء'),
 'nt.w.any':   ('כל היום', 'All day', 'Toute la journée', 'Весь день', 'طوال اليوم'),
 'nt.w.day':   ('ביום מסוים', 'On a set day', 'Un jour précis', 'В определённый день', 'في يوم محدّد'),
-'nt.sg': ('אפשר לבחור:', 'Suggestions:', 'Idées\xa0:', 'Можно выбрать:', 'اقتراحات:'),
+'nt.sg': ('אפשר לבחור:', 'Suggestions:', 'Suggestions\xa0:', 'Можно выбрать:', 'اقتراحات:'),
 'nt.toGoal':  ('להפוך למטרה', 'Make it a goal', 'En faire un objectif', 'Сделать целью', 'اجعلها هدفاً'),
 'nt.goal.ok': ('נוסף ל„מטרות” ✓', 'Added to Goals ✓', 'Ajouté aux Objectifs ✓', 'Добавлено в цели ✓', 'أُضيف إلى الأهداف ✓'),
 'nt.e.todo': ('עוד אין פתקים. כל מה שעולה בראש, לכאן, וכשמגיע הזמן מעבירים ל„היום שלי”.', "No notes yet. Whatever comes to mind goes here, and when it's time, move it to My day.", 'Pas encore de notes. Tout ce qui te passe par la tête va ici\xa0; le moment venu, déplace-le dans Ma journée.', 'Заметок пока нет. Всё, что приходит в голову, — сюда, а когда придёт время, в «Мой день».', 'لا ملاحظات بعد. اكتب هنا كل ما يخطر ببالك، وحين يحين الوقت انقله إلى «يومي».'),

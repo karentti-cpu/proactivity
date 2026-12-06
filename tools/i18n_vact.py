@@ -20,7 +20,7 @@ VACT = {
 'v.humil.i': ('לפרגן היום למישהו על הצלחה שלו', 'Celebrate someone else\'s success today', 'Saluer aujourd\'hui la réussite de quelqu\'un', 'Порадоваться сегодня чужому успеху', 'أهنّئ اليوم أحدهم على نجاحه'),
 'v.prud.i':  ('לחשוב פעמיים לפני קנייה או תשובה', 'Think twice before a purchase or a reply', 'Réfléchir à deux fois avant un achat ou une réponse', 'Подумать дважды перед покупкой или ответом', 'أفكّر مرتين قبل الشراء أو الردّ'),
 'v.beauty.i':('לעצור לרגע ליד משהו יפה ולצלם אותו', 'Stop for a moment by something beautiful and photograph it', 'S\'arrêter devant quelque chose de beau et le photographier', 'Остановиться у чего-то красивого и сфотографировать', 'أتوقّف لحظة عند شيء جميل وأصوّره'),
-'v.spirit.i': ('לכתוב משפט: בשביל מה אני עושה את מה שאני עושה?', 'Write one sentence: what do I do it all for?', 'Écrire une phrase\xa0: pour quoi je fais tout ça\xa0?', 'Написать одну фразу: ради чего я всё это делаю?', 'أكتب جملة: من أجل ماذا أفعل ما أفعله؟'),
+'v.spirit.i': ('לכתוב משפט: בשביל מה אני עושה את מה שאני עושה?', 'Write one sentence: what do I do it all for?', 'Écrire une phrase\xa0: dans quel but je fais tout ça\xa0?', 'Написать одну фразу: ради чего я всё это делаю?', 'أكتب جملة: من أجل ماذا أفعل ما أفعله؟'),
 
 'gm.vact': ('ערכים בפעולה', 'Values in action', 'Valeurs en action', 'Ценности в действии', 'القيم عملياً'),
 'gm.vact.s': ('מהערך למעשה', 'From value to action', "De la valeur à l'acte", 'От ценности к поступку', 'من القيمة إلى الفعل'),
@@ -28,7 +28,7 @@ VACT = {
 'gm.va.a': ('בדיוק! ככה הערך הופך למעשה.', "Exactly! That's how a value becomes action.", "Exactement\xa0! C'est ainsi qu'une valeur devient un acte.", 'Точно! Так ценность становится поступком.', 'بالضبط! هكذا تصبح القيمة فعلاً.'),
 'gm.va.b': ('זה הולך נגד הערך. מה שכן מבטא אותו:', 'That goes against the value. What does express it:', "Ça va à l'encontre de la valeur. Ce qui l'exprime vraiment\xa0:", 'Это идёт вразрез с ценностью. Что её действительно выражает:', 'هذا يخالف القيمة. ما يعبّر عنها:'),
 'gm.va.c': ('זו הימנעות. מה שכן מבטא את הערך:', "That's avoidance. What does express the value:", "C'est de l'évitement. Ce qui exprime vraiment la valeur\xa0:", 'Это избегание. Что на самом деле выражает ценность:', 'هذا تجنُّب. ما يعبّر عن القيمة:'),
-'gm.va.d': ('קרוב, אבל עוד לא עד הסוף. התשובה המלאה:', 'Close, but not quite. The full version:', "Presque, mais pas jusqu'au bout. Pleinement, ce serait\xa0:", 'Близко, но не до конца. Полностью:', 'قريب، لكن ليس تماماً. الجواب الكامل:'),
+'gm.va.d': ('קרוב, אבל עוד לא עד הסוף. התשובה המלאה:', 'Close, but not quite. The full version:', "Presque, mais pas tout à fait. Pour aller jusqu'au bout\xa0:", 'Близко, но не до конца. Полностью:', 'قريب، لكن ليس تماماً. الجواب الكامل:'),
 
 'gm.vact.1.q': ('שברת בטעות כוס אצל חברים.', "You accidentally broke a glass at your friends' place.", 'Tu as cassé un verre par accident chez des amis.', 'Ты случайно разбил{|а} стакан в гостях.', 'كسرت كأساً بالخطأ في بيت أصدقائك.'),
 'gm.vact.1.a': ('לספר מיד ולהציע להחליף', 'Tell them right away and offer to replace it', 'Le dire tout de suite et proposer de le remplacer', 'Сразу сказать и предложить купить новый', 'أخبرهم فوراً وأعرض تعويضه'),

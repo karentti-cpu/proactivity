@@ -57,7 +57,7 @@ QUIZ = {
 'rs.none': ('השאלון מחכה לך. זה לוקח דקה.', 'The check-in is waiting for you. It takes a minute.', "Le bilan t'attend\xa0: une minute suffit.", 'Опрос ждёт тебя. Это займёт минуту.', 'الاستبيان بانتظارك. يستغرق دقيقة.'),
 
 # ---------- score bands ----------
-'rs.b1': ('בתחילת הדרך', 'Just starting', 'Au début', 'В самом начале', 'في البداية'),
+'rs.b1': ('בתחילת הדרך', 'Just starting', 'En début de parcours', 'В самом начале', 'في البداية'),
 'rs.b2': ('{צובר|צוברת} תאוצה', 'Building momentum', "Prise d'élan", 'Набираешь ход', '{تبني|تبنين} زخماً'),
 'rs.b3': ('בשליטה', 'In control', 'Aux commandes', 'Всё под контролем', '{مُمسِك|مُمسِكة} بالزمام'),
 'rs.b4': ('{מוביל|מובילה} את עצמך', 'Leading yourself', 'Pilote de ta vie', 'Сам{|а} себе лидер', '{تقود|تقودين} نفسك'),
@@ -177,7 +177,7 @@ QUIZ = {
 'ac.t':          ('הישגים', 'Achievements', 'Réussites', 'Достижения', 'الإنجازات'),
 'ac.s': ('נפתחים תוך כדי, וכל אחד הוא חגיגה קטנה.', 'They unlock as you go, and each one is a small celebration.', 'Elles se débloquent au fil de ta progression — chacune est une petite fête.', 'Открываются по мере продвижения, и каждое — маленький праздник.', 'تُفتح أثناء تقدّمك، وكلٌّ منها احتفال صغير.'),
 'ac.got':        ('נפתחו {n} מתוך {t}', '{n} of {t} unlocked', '{n} sur {t} débloquées', 'Открыто {n} из {t}', 'فُتح {n} من {t}'),
-'ac.locked': ('בדרך', 'On the way', 'En route', 'Впереди', 'في الطريق'),
+'ac.locked': ('בדרך', 'On the way', 'À débloquer', 'Впереди', 'في الطريق'),
 'ac.new': ('הישג חדש: {x}', 'New achievement: {x}', 'Nouvelle réussite\xa0: {x}', 'Новое достижение: {x}', 'إنجاز جديد: {x}'),
 
 'ac.1.t':        ('הצעד הראשון', 'First step', 'Premier pas', 'Первый шаг', 'الخطوة الأولى'),
