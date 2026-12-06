@@ -5,9 +5,9 @@ Order of tuple values: he, en, fr, ru, ar
 """
 
 TILES = {
-'pu.how': ('איך? ארבעה צעדים קטנים ביום, וכלים לרגעים שקשה בהם.', 'How? Four small steps a day, and tools for the hard moments.', 'Comment\xa0? Quatre petites étapes par jour, et des outils pour les moments difficiles.', 'Как? Четыре маленьких шага в день и инструменты для трудных минут.', 'كيف؟ أربع خطوات صغيرة يومياً، وأدوات للحظات الصعبة.'),
+'pu.how': ('איך? ארבעה צעדים קטנים ביום, וכלים לנהל את היומיום מראש.', 'How? Four small steps a day, and tools to manage your day ahead of time.', 'Comment\xa0? Quatre petites étapes par jour, et des outils pour gérer le quotidien en amont.', 'Как? Четыре маленьких шага в день и инструменты, чтобы заранее выстраивать свой день.', 'كيف؟ أربع خطوات صغيرة يومياً، وأدوات لإدارة يومك مسبقاً.'),
 'tr.0.t': ('מה זה Proacty?', "What's Proacty?", "Qu'est-ce que Proacty\xa0?", 'Что такое Proacty?', 'ما هو Proacty؟'),
-'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לרגעים שקשה בהם.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools for the hard moments.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petits pas par jour, et de courts outils pour les moments difficiles.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты для трудных минут.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة للحظات الصعبة.'),
+'tr.0.b': ('כמה דקות ביום, כדי להוביל את עצמי במקום להיגרר. ארבעה צעדים קטנים ביום, וכלים קצרים לנהל את היומיום מראש.', 'A few minutes a day to lead myself, instead of being dragged along. Four small steps a day, and short tools to manage your day ahead of time.', 'Quelques minutes pour diriger ma vie plutôt que de la subir. Quatre petites étapes par jour, et de courts outils pour gérer le quotidien en amont.', 'Несколько минут в день, чтобы управлять собой, а не плыть по течению. Четыре маленьких шага в день и короткие инструменты, чтобы заранее выстраивать свой день.', 'دقائق قليلة في اليوم لأقود نفسي بدل أن أنجرف مع التيار. أربع خطوات صغيرة يومياً، وأدوات قصيرة لإدارة يومك مسبقاً.'),
 
 # ---- I have … minutes ----
 'tm.have': ('יש לי:', 'I have:', "J'ai\xa0:", 'У меня есть:', 'لديّ:'),
