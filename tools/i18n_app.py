@@ -85,6 +85,7 @@ APP = {
 # ---------- goals ----------
 'g.t':           ('המטרות שלי', 'My goals', 'Mes objectifs', 'Мои цели', 'أهدافي'),
 'g.s': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב.', 'A goal is a target that matters to you over time. Every small step on the way counts.', "Un objectif, c'est un cap qui t'importe sur la durée. Chaque petit pas pour l'atteindre compte.", 'Цель — это то, что важно для тебя в долгосрочной перспективе. Каждый маленький шаг на пути к ней имеет значение.', 'الهدف غاية تهمّك على المدى الطويل، وكل خطوة صغيرة في الطريق إليه تُحتسب.'),
+'g.one':         ('מטרה', 'Goal', 'Objectif', 'Цель', 'هدف'),
 'g.new.ph':      ('מטרה חדשה', 'A new goal', 'Nouvel objectif', 'Новая цель', 'هدف جديد'),
 'g.step.ph':     ('צעד משלך', 'Your own step', 'Ton étape', 'Свой шаг', 'خطوة خاصة بك'),
 
