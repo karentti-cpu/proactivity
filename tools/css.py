@@ -2147,6 +2147,7 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .nt-empty{margin:4px 0 0;}
 /* ---- Today: don't forget ---- */
 .note-strip{display:grid;gap:8px;margin:0 0 var(--s3);}
+#todayBox+.note-strip{margin-top:calc(6px - var(--s3));}  /* sits with Ma journée */
 .ns-rem{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;border-radius:var(--r-card);background:rgba(217,154,38,.1);border:1px solid rgba(217,154,38,.35);}
 .ns-rem b{font-size:var(--t-sm);}
 .ns-chip{display:inline-flex;align-items:center;gap:4px;padding:6px 11px;border-radius:var(--r-pill);border:1px solid rgba(217,154,38,.45);background:var(--ink-1);color:var(--fg);font:inherit;font-size:13px;cursor:pointer;}
