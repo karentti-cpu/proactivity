@@ -33,8 +33,16 @@ function renderVision(){
     /* a week after choosing, and then once a month: is this still it? */
     if(!P.visionNext){ P.visionNext=inDays(7); save(); }
     var due=P.visionNext<=dayKey();
+    /* folded by default: one quiet row (title + the sentence); the monthly check opens it */
+    if(!S.visOpen && !due){
+      box.className='vision';
+      box.innerHTML='<button type="button" class="pause-btn vis-ask vis-closed" data-vis-tog aria-expanded="false"><span class="pz-ic">'+ic('compass')+'</span><span><b>'+esc(t('vis.box.t'))+'</b><small>'+esc(v)+'</small></span>'+ic('chevron','vis-c')+'</button>';
+      box.querySelector('[data-vis-tog]').addEventListener('click',function(){ S.visOpen=1; save(); renderVision(); });
+      return;
+    }
     box.className='vision vis-card';
-    box.innerHTML='<button type="button" class="vision-line" data-vis-edit aria-label="'+esc(t('ge.btn'))+'">'+ic('compass')+
+    box.innerHTML='<button type="button" class="vis-fold" data-vis-tog aria-expanded="true"><span>'+esc(t('vis.box.t'))+'</span>'+ic('chevron','vis-c')+'</button>'+
+      '<button type="button" class="vision-line" data-vis-edit aria-label="'+esc(t('ge.btn'))+'">'+ic('compass')+
       '<span><small>'+esc(t('vis.lab'))+'</small><b>'+esc(v)+'</b></span>'+ic('edit','vis-edit')+'</button>'+
       ((S.meaning&&S.meaning.why) ? '<button type="button" class="vis-why" data-vis-vals>🌱 <small>'+esc(t('mn.lab'))+(cur==='fr'?' :':':')+'</small> '+esc(S.meaning.why)+'</button>' : '')+
       ((S.values&&S.values.list&&S.values.list.length)
@@ -48,6 +56,7 @@ function renderVision(){
         '<button class="btn btn-ghost btn-sm" data-vis-keep>'+ic('check')+'<span>'+esc(t('vis.keep'))+'</span></button>'+
         '<button class="btn btn-quiet btn-sm" data-vis-change>'+ic('edit')+'<span>'+esc(t('vis.change'))+'</span></button></div></div>' : '');
     box.querySelector('[data-vis-edit]').addEventListener('click',function(){ visEdit=true; renderVision(); });
+    box.querySelector('[data-vis-tog]').addEventListener('click',function(){ S.visOpen=0; save(); renderVision(); });
     box.querySelectorAll('[data-vis-vals]').forEach(function(vv){ vv.addEventListener('click',function(){ goPage('values');
       setTimeout(function(){ var pk=document.querySelector('#valuesBox .vl-pickbox'); if(pk){ pk.scrollIntoView({behavior:'smooth',block:'start'}); pk.classList.add('flash'); setTimeout(function(){ pk.classList.remove('flash'); },1600); } },80); }); });
     var kp=box.querySelector('[data-vis-keep]');

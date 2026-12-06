@@ -2221,6 +2221,11 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 
 /* ---- the direction card on Today: who I want to be, what for, my values ---- */
 .vis-card{margin:0 0 var(--s3);padding:var(--s3) var(--s4);border-radius:var(--r-card);background:var(--acc-dim);}
+.vis-fold{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:0 0 10px;padding:0 0 8px;border:0;border-bottom:1px solid rgba(61,123,94,.15);background:none;font:inherit;font-weight:700;font-size:var(--t-sm);color:var(--acc);cursor:pointer;text-align:start;}
+.vis-fold .vis-c{width:16px;height:16px;transform:rotate(-90deg);color:var(--acc);}
+.vis-closed>svg.vis-c{transform:rotate(90deg);}
+[dir=rtl] .vis-closed>svg.vis-c{transform:rotate(90deg);}
+.vis-closed small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .vis-card .vision-line{margin:0;padding:0;background:none;border-radius:0;}
 .vis-card .vis-why,.vis-card .vis-vals{margin-top:10px;padding-top:10px;border-top:1px solid rgba(61,123,94,.15);}
 .vis-card .vis-vals{display:flex;flex-wrap:wrap;align-items:center;gap:6px;text-align:start;font:inherit;background:none;border-radius:0;width:100%;}

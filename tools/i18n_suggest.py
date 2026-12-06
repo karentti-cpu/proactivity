@@ -233,6 +233,7 @@ SUGGEST = {
 # ---------- who I want to be ----------
 'vis.t': ('מי {אתה רוצה|את רוצה} להיות?', 'Who do you want to be?', 'Qui veux-tu être\xa0?', 'Кем ты хочешь быть?', 'من {تريد|تريدين} أن {تكون|تكوني}؟'),
 'vis.s': ('משפט אחד שלך, שיזכיר למה בחרת במטרות שלך. אפשר לשנות אותו מתי שרוצים.', 'One sentence of your own, to remind you why you chose your goals. Change it any time.', 'Une phrase bien à toi, pour te rappeler le sens de tes objectifs. Tu peux la changer à tout moment.', 'Одно твоё предложение — чтобы помнить, зачем ты выбрал{|а} свои цели. Его можно менять когда угодно.', 'جملة واحدة بكلماتك، تذكّرك لماذا {اخترت|اخترتِ} أهدافك. يمكنك تغييرها متى شئت.'),
+'vis.box.t': ('החזון והערכים שלי', 'My vision and values', 'Ma vision et mes valeurs', 'Моё видение и ценности', 'رؤيتي وقيمي'),
 'vis.lab':   ('אני רוצה להיות', 'I want to be', 'Je veux être', 'Я хочу быть', 'أريد أن أكون'),
 'vis.c1':    ('{מישהו שעומד במילה שלו|מישהי שעומדת במילה שלה}', 'someone who keeps their word', 'quelqu\'un qui tient parole', 'человеком, который держит слово', 'شخصاً يفي بوعده'),
 'vis.c2': ('{מישהו שמתחיל במקום לחכות|מישהי שמתחילה במקום לחכות}', 'someone who starts instead of waiting', "quelqu'un qui se lance au lieu d'attendre", 'человеком, который начинает, а не ждёт', 'شخصاً يبدأ بدل أن ينتظر'),
