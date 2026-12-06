@@ -29,9 +29,9 @@ FB = {
 'st.streak': ('רצף נוכחי', 'Current streak', 'Série actuelle', 'Текущая серия', 'السلسلة الحالية'),
 'st.init':   ('יוזמות (30 יום)', 'Initiatives (30 days)', 'Initiatives (30 jours)', 'Инициатив (30 дней)', 'مبادرات (30 يوماً)'),
 'st.games':  ('סבבי משחק', 'Game rounds', 'Parties jouées', 'Игровых раундов', 'جولات لعب'),
-'st.pz': ('עצירות ובדיקות רגש', 'Pauses and feeling checks', 'Pauses et bilans émotionnels', 'Пауз и проверок чувств', 'توقّفات وتسجيلات مشاعر'),
+'st.pz': ('עצירות ובדיקות רגש', 'Pauses and emotion check-ins', 'Pauses et bilans émotionnels', 'Пауз и отметок о чувствах', 'لحظات توقّف وتسجيل مشاعر'),
 'st.goals':  ('מטרות פעילות', 'Active goals', 'Objectifs actifs', 'Активных целей', 'أهداف نشطة'),
-'st.kids':   ('ילדים בטבלאות', 'Children in tables', 'Enfants dans les tableaux', 'Детей в таблицах', 'أطفال في الجداول'),
+'st.kids': ('ילדים בטבלאות', 'Children with trackers', 'Enfants dans les tableaux', 'Детей в таблицах', 'أطفال في الجداول'),
 'st.lang':   ('שפה', 'Language', 'Langue', 'Язык', 'اللغة'),
 'print.url': ('האפליקציה: {u}', 'The app: {u}', "L'appli\xa0: {u}", 'Приложение: {u}', 'التطبيق: {u}'),
 }

@@ -27,7 +27,7 @@ CHAIN = {
 'gc.t': ('מה בא לך לשפר?', 'What do you want to improve?', 'Que veux-tu améliorer\xa0?', 'Что хочешь улучшить?', 'ما الذي {تريد|تريدين} تحسينه؟'),
 'gc.s': ('מטרה היא יעד שחשוב לך לאורך זמן. כל צעד קטן בדרך נחשב. שלוש שאלות קצרות, ונבנה אותה יחד.', "A goal is a target that matters to you over time. Every small step on the way counts. Three short questions, and we'll build it together.", "Un objectif, c'est un cap qui t'importe dans la durée. En chemin, chaque petit pas compte. Trois questions, et on le construit ensemble.", 'Цель — это то, что важно для тебя в долгосрочной перспективе. Каждый маленький шаг на пути к ней имеет значение. Три коротких вопроса — и построим её вместе.', 'الهدف غاية تهمّك على المدى الطويل، وكل خطوة صغيرة في الطريق إليه تُحتسب. ثلاثة أسئلة قصيرة، ونبنيه معاً.'),
 'gc.kind.q': ('מה בדיוק?', 'What exactly?', 'Quoi, exactement\xa0?', 'Что именно?', 'ماذا بالضبط؟'),
-'gc.kind.s': ('כמה שיותר ספציפי, ככה קל יותר להתחיל.', "The more specific, the easier it's to start.", "Plus c'est précis, plus il est facile de s'y mettre.", 'Чем конкретнее, тем легче начать.', 'كلّما كان أدقّ، كان البدء أسهل.'),
+'gc.kind.s': ('כמה שיותר ספציפי, ככה קל יותר להתחיל.', 'The more specific, the easier it is to start.', "Plus c'est précis, plus il est facile de s'y mettre.", 'Чем конкретнее, тем легче начать.', 'كلّما كان أدقّ، كان البدء أسهل.'),
 'gc.other':    ('משהו אחר', 'Something else', 'Autre chose', 'Что-то другое', 'شيء آخر'),
 'gc.other.ph': ('{כתוב|כתבי} מה', 'Type it here', 'Précise ici', 'Напиши, что именно', '{اكتب|اكتبي} ما هو'),
 'gc.freq.q': ('כמה פעמים בשבוע?', 'How many times a week?', 'Combien de fois par semaine\xa0?', 'Сколько раз в неделю?', 'كم مرة في الأسبوع؟'),
@@ -52,7 +52,7 @@ CHAIN = {
                   'Готова к старту',
                   'جاهز للبدء'),
 'gc.started':  ('פעיל מאז {d}', 'Active since {d}', 'Actif depuis le {d}', 'Активна с {d}', 'نشط منذ {d}'),
-'gc.started.t': ('התחלת. מעכשיו זה נספר.', 'You started. From now on it counts.', "C'est parti. Désormais, tout compte.", 'Ты начал{|а}. С этого момента всё идёт в зачёт.', 'بدأت. من الآن يُحتسب.'),
+'gc.started.t': ('התחלת. מעכשיו זה נספר.', 'You started. From now on it counts.', "C'est parti. Désormais, tout compte.", 'Ты начал{|а}. С этого момента всё идёт в зачёт.', 'انطلقنا! من الآن كل خطوة تُحتسب.'),
 'gc.dup': ('כבר יש יעד כזה', 'You already have a target like that', 'Tu as déjà un objectif similaire', 'Такая цель уже есть', 'لديك هدف مثله بالفعل'),
 'gc.plan.q': ('רוצה גם תוכנית?', 'Want a plan to go with it?', "Tu veux un plan pour l'accompagner\xa0?", 'Хочешь план к ней?', 'هل {تريد|تريدين} خطة ترافقه؟'),
 
@@ -67,7 +67,7 @@ CHAIN = {
 'go.start':   ('קשה לי להתחיל', 'I find it hard to start', 'J\'ai du mal à commencer', 'Мне трудно начать', 'يصعب عليّ البدء'),
 'go.delay': ('אני כל הזמן דוחה את זה', 'I keep putting it off', 'Je remets toujours à plus tard', 'Я всё время откладываю', 'أؤجّله باستمرار'),
 'go.time': ('אין לי זמן', "I don't have time", "Je n'ai pas le temps", 'У меня нет времени', 'ليس لديّ وقت'),
-'go.keep':    ('קשה לי להתמיד', 'I find it hard to keep going', 'J\'ai du mal à tenir', 'Мне трудно продолжать', 'يصعب عليّ الاستمرار'),
+'go.keep': ('קשה לי להתמיד', 'I find it hard to keep going', "J'ai du mal à tenir", 'Мне трудно не бросать', 'يصعب عليّ الاستمرار'),
 'go.what': ('לא {יודע|יודעת} מה לעשות', "I don't know what to do", 'Je ne sais pas quoi faire', 'Не знаю, что делать', 'لا أعرف ماذا أفعل'),
 'go.other':   ('משהו אחר', 'Something else', 'Autre chose', 'Что-то другое', 'شيء آخر'),
 
@@ -75,7 +75,7 @@ CHAIN = {
 'gk.sport.1': ('חדר כושר', 'Gym', 'Salle de sport', 'Зал', 'نادي رياضي'),
 'gk.sport.2': ('ריצה', 'Running', 'Course à pied', 'Бег', 'ركض'),
 'gk.sport.3': ('כדורסל', 'Basketball', 'Basket', 'Баскетбол', 'كرة سلة'),
-'gk.sport.4': ('כדורגל', 'Football', 'Foot', 'Футбол', 'كرة قدم'),
+'gk.sport.4': ('כדורגל', 'Soccer', 'Foot', 'Футбол', 'كرة قدم'),
 'gk.sport.5': ('שחייה', 'Swimming', 'Natation', 'Плавание', 'سباحة'),
 'gk.sport.6': ('אימון בבית', 'Home workout', 'Sport à la maison', 'Тренировка дома', 'تمرين في البيت'),
 
@@ -116,7 +116,7 @@ CHAIN = {
 
 'gk.init.1': ('להגיד מה אני {חושב|חושבת}', 'Speaking up', 'Dire ce que je pense', 'Высказываться', 'التعبير عن رأيي'),
 'gk.init.2': ('להתחיל בלי שיבקשו', 'Starting without being asked', 'Commencer de ma propre initiative', 'Действовать, не дожидаясь просьбы', 'البدء دون أن يُطلب مني'),
-'gk.init.3': ('לפנות לאנשים', 'Reaching out to people', 'Aller vers les gens', 'Обращаться к людям', 'التواصل مع الناس'),
+'gk.init.3': ('לפנות לאנשים', 'Reaching out to people', 'Aller vers les gens', 'Первым идти на контакт', 'التواصل مع الناس'),
 'gk.init.4': ('לנסות משהו חדש', 'Trying something new', 'Essayer quelque chose de nouveau', 'Пробовать новое', 'تجربة شيء جديد'),
 'gk.init.5': ('להוביל', 'Taking the lead', 'Prendre les choses en main', 'Вести за собой', 'أخذ زمام المبادرة'),
 'gk.init.6': ('לשאול שאלות', 'Asking questions', 'Poser des questions', 'Задавать вопросы', 'طرح الأسئلة'),
@@ -162,8 +162,8 @@ CHAIN = {
 # actually changes what the user is told to do next
 'gn.start': ('5 דקות עכשיו. מספיק להתחיל — ההמשך מגיע לבד.', '5 minutes now. Starting is enough — the rest follows.', '5 minutes maintenant. Commencer suffit — la suite vient toute seule.', '5 минут сейчас. Достаточно начать — дальше пойдёт само.', '5 دقائق الآن. يكفي أن {تبدأ|تبدئي} — والباقي يأتي وحده.'),
 'gn.delay': ('לקבוע יום ושעה, ולכתוב אותם.', 'Set a day and a time, and write them down.', 'Fixer un jour et une heure, puis les noter.', 'Назначить день и час — и записать.', 'تحديد يوم وساعة، وكتابتهما.'),
-'gn.time': ('להקטין: מה הגרסה של 10 דקות?', "Shrink it: what's the 10-minute version?", 'Réduire la tâche\xa0: quelle serait sa version en 10 minutes\xa0?', 'Уменьшить: как это сделать за 10 минут?', 'تصغيره: كيف تبدو نسخة الـ10 دقائق منه؟'),
-'gn.keep': ('להצמיד את זה למשהו שכבר קורה כל יום.', 'Attach it to something that already happens every day.', "L'associer à un geste que tu fais déjà chaque jour.", 'Привязать к тому, что уже происходит каждый день.', 'ربطه بشيء يحدث يومياً بالفعل.'),
+'gn.time': ('להקטין: מה הגרסה של 10 דקות?', "Shrink it: what's the 10-minute version?", 'Réduire la tâche\xa0: quelle serait sa version en 10 minutes\xa0?', 'Уменьшить: как это сделать за 10 минут?', 'تصغير المهمة: كيف تبدو نسختها في 10 دقائق؟'),
+'gn.keep': ('להצמיד את זה למשהו שכבר קורה כל יום.', 'Habit stacking: tie it to something you already do every day.', "L'associer à un geste que tu fais déjà chaque jour.", 'Привязать к тому, что уже происходит каждый день.', 'ربطه بعادة يومية قائمة.'),
 'gn.what': ('לכתוב את הצעד הראשון הכי קטן שיש.', 'Write down the smallest possible first step.', 'Noter le plus petit premier pas possible.', 'Записать самый маленький первый шаг.', 'كتابة أصغر خطوة أولى ممكنة.'),
 'gn.other': ('לבחור מתי מתחילים.', 'Decide when to start.', 'Décider quand commencer.', 'Решить, когда начать.', 'اختيار موعد البدء.'),
 
@@ -172,7 +172,7 @@ CHAIN = {
 'gp.sport':  ('תוכנית אימון שמתאימה לגיל שלך', 'A training plan that fits your age', 'Un programme adapté à ton âge', 'План тренировок под твой возраст', 'خطة تمرين تناسب عمرك'),
 'gp.study': ('איך הופכים לימוד להרגל', 'How studying becomes a habit', 'Faire de tes révisions une habitude', 'Как учёба становится привычкой', 'كيف تتحوّل الدراسة إلى عادة'),
 'gp.time': ('דחיינות: מאיפה מתחילים', 'Procrastination: where to start', 'Procrastination\xa0: par où commencer', 'Прокрастинация: с чего начать', 'التسويف: من أين نبدأ'),
-'gp.goals': ('איך מציבים מטרה שבאמת קורית', 'How to set a goal you actually reach', "Se fixer un objectif qu'on atteint vraiment", 'Как поставить цель, которая сбудется', 'كيف تضع هدفاً يتحقّق فعلاً'),
+'gp.goals': ('איך מציבים מטרה שבאמת משיגים', 'How to set a goal you actually reach', "Se fixer un objectif qu'on atteint vraiment", 'Как поставить цель и достичь её', 'كيف تضع هدفاً يتحقّق فعلاً'),
 'gp.habits': ('איך מטרה הופכת להרגל', 'How a goal turns into a habit', 'Transformer un objectif en habitude', 'Как цель становится привычкой', 'كيف يتحوّل الهدف إلى عادة'),
 'gp.init': ('פרואקטיבי מול ריאקטיבי', 'Proactive vs reactive', 'Proactif ou réactif', 'Проактивный или реактивный', 'المبادرة أم ردّ الفعل'),
 'gp.sleep':  ('איך מטרה הופכת להרגל', 'How a goal turns into a habit', 'Transformer un objectif en habitude', 'Как цель становится привычкой', 'كيف يتحوّل الهدف إلى عادة'),
@@ -183,10 +183,10 @@ CHAIN = {
 # Fired once per action type per day, at most. Short, tied to what just
 # happened, never a lecture.
 'tip.lab': ('רגע פרואקטיבי קטן', 'A small proactive moment', 'Un petit moment proactif', 'Минутка проактивности', 'مبادرة صغيرة'),
-'tip.task.done': ('יזמת בעצמך. זו בדיוק פרואקטיביות.', "You took the initiative yourself. That's exactly what proactive means.", "Tu as agi de ta propre initiative. C'est exactement ça, être proactif.", 'Ты сам{|а} проявил{|а} инициативу. Это и есть проактивность.', 'بادرت بنفسك. هذه هي المبادرة بالضبط.'),
+'tip.task.done': ('יזמת בעצמך. זו בדיוק פרואקטיביות.', "You took the initiative yourself. That's exactly what proactive means.", "Tu as agi de ta propre initiative. C'est exactement ça, être proactif.", 'Ты сам{|а} проявил{|а} инициативу. Это и есть проактивность.', '{بادرت|بادرتِ} من تلقاء نفسك. هذه هي المبادرة بعينها.'),
 'tip.goal.new': ('יעד טוב מתחיל בצעד שאפשר לבצע.', 'A good target starts with a step you can actually take.', 'Un bon objectif commence par un pas à ta portée.', 'Хорошая цель начинается с шага, который можно сделать.', 'الهدف الجيد يبدأ بخطوة يمكن تنفيذها.'),
 'tip.goal.start': ('מ"אני רוצה" ל"אני עושה" — זה בדיוק המעבר.', 'From "I want to" to "I\'m doing" — that\'s the whole shift.', 'De «\xa0je veux\xa0» à «\xa0je fais\xa0» — tout le changement est là.', 'От «хочу» к «делаю» — вот и весь переход.', 'من «أريد» إلى «أفعل» — هذا هو التحوّل كله.'),
-'tip.goal.done': ('זאת בדיוק פרואקטיביות: זיהית משהו שרצית לשנות, ופעלת.', "That's proactivity in action: you spotted something you wanted to change, and acted.", 'Voilà la proactivité en action\xa0: tu as repéré ce que tu voulais changer, et tu as agi.', 'Это и есть проактивность: ты заметил{|а}, что хочешь изменить, и начал{|а} действовать.', 'هذه هي المبادرة بالضبط: لاحظت شيئاً أردت تغييره، وتصرّفت.'),
+'tip.goal.done': ('זאת בדיוק פרואקטיביות: זיהית משהו שרצית לשנות, ופעלת.', "That's proactivity in action: you spotted something you wanted to change, and acted.", 'Voilà la proactivité en action\xa0: tu as repéré ce que tu voulais changer, et tu as agi.', 'Это и есть проактивность: ты заметил{|а}, что хочешь изменить, и начал{|а} действовать.', 'هذه هي المبادرة عملياً: {لاحظت|لاحظتِ} ما {أردت|أردتِ} تغييره، {وتصرّفت|وتصرّفتِ}.'),
 'tip.task.skip': ('כלל 5 הדקות: מספיק להתחיל, וההמשך מגיע לבד.', 'The 5-minute rule: starting is enough, and the rest follows.', 'La règle des 5 minutes\xa0: commencer suffit, la suite vient toute seule.', 'Правило 5 минут: достаточно начать — дальше пойдёт само.', 'قاعدة الـ5 دقائق: يكفي أن {تبدأ|تبدئي}، والباقي يأتي وحده.'),
 'tip.streak': ('רצף נבנה כשחוזרים. כל חזרה מחזקת אותו.', 'A streak is built by coming back. Every return makes it stronger.', 'Une série se construit en y revenant, jour après jour. Chaque retour la renforce.', 'Серия строится на возвращении. Каждое возвращение делает её сильнее.', 'السلسلة تُبنى بالعودة. كل عودة تجعلها أقوى.'),
 'tip.lesson': ('לדעת זה חצי. החצי השני הוא הדבר הקטן שתעשה{|י} עכשיו.', 'Knowing is half of it. The other half is the small thing you do now.', "Savoir, c'est la moitié du chemin. L'autre moitié, c'est le petit geste que tu fais maintenant.", 'Знать — половина дела. Вторая половина — то маленькое, что ты сделаешь сейчас.', 'المعرفة نصف الأمر. النصف الآخر هو الشيء الصغير الذي {ستفعله|ستفعلينه} الآن.'),

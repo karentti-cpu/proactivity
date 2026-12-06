@@ -82,12 +82,8 @@ QBANDS = {
                'Rangé, je sais où est chaque chose',
                'Порядок, я знаю, где что лежит',
                'مرتّب، أعرف مكان كل شيء'),
-'qz.a13.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда запускаю', 'مقبول، لكن النظام يختلّ أحياناً'),
-'qz.a13.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו',
-               'A mess, but I find my way in it',
-               'Le bazar, mais je m\'y retrouve',
-               'Бардак, но я в нём ориентируюсь',
-               'فوضى، لكنني أتدبّر أمري فيها'),
+'qz.a13.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда всё разбросано', 'مقبول، لكن النظام يختلّ أحياناً'),
+'qz.a13.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו', 'A mess, but I know where things are', "Le bazar, mais je m'y retrouve", 'Бардак, но я в нём ориентируюсь', 'فوضى، لكنني أتدبّر أمري فيها'),
 'qz.a13.4.d': ('{מחפש|מחפשת} דברים כל בוקר',
                'I hunt for stuff every morning',
                'Je cherche mes affaires chaque matin',
@@ -95,7 +91,7 @@ QBANDS = {
                'أبحث عن أغراضي كل صباح'),
 
 'qz.a13.5.q': ('משהו לא מסתדר לך. מה הצעד הראשון?', "Something isn't working out. What's your first move?", 'Quelque chose ne marche pas. Ton premier réflexe\xa0?', 'Что-то не получается. Какой твой первый шаг?', 'شيء لا يسير كما يجب. ما أول خطوة؟'),
-'qz.a13.5.a': ('מנסה לפתור לבד, ואם לא — {שואל|שואלת}', 'I try to solve it myself, and if not — I ask', "J'essaie seul{|e}, puis je demande si besoin", 'Пробую сам{|а}, а если не выходит — спрашиваю', 'أحاول حلّه بنفسي، وإن لم أستطع أسأل'),
+'qz.a13.5.a': ('מנסה לפתור לבד, ואם לא — {שואל|שואלת}', 'I try on my own first, then ask if I need to', "J'essaie seul{|e}, puis je demande si besoin", 'Пробую сам{|а}, а если не выходит — спрашиваю', 'أحاول حلّه بنفسي، وإن لم أستطع أسأل'),
 'qz.a13.5.b': ('{שואל|שואלת} מישהו מיד',
                'I ask someone straight away',
                'Je demande tout de suite',
@@ -175,14 +171,14 @@ QBANDS = {
 'qz.a18.1.d': ('תלוי כמה זה משפיע על הציון או על העבודה', 'Depends how much it affects the grade or the job', 'Ça dépend de ce qui est en jeu', 'Зависит от того, как это влияет на оценку или работу', 'يعتمد على تأثيره في الدرجة أو العمل'),
 
 'qz.a18.2.q': ('בקורס או בעבודה צריך מישהו שייקח את זה על עצמו. מה {אתה עושה|את עושה}?', 'On your course or at work, someone has to step up. What do you do?', "En cours ou au boulot, quelqu'un doit se charger d'une tâche. Tu fais quoi\xa0?", 'На учёбе или на работе кто-то должен взять это на себя. Что ты делаешь?', 'في دورتك أو عملك، يجب أن يتولّى أحدهم الأمر. ماذا {تفعل|تفعلين}؟'),
-'qz.a18.2.a': ('{אומר|אומרת} שאני {לוקח|לוקחת} את זה', "I say I'll take it", 'Je me porte volontaire', 'Говорю, что беру это на себя', 'أقول إنني سأتولّاه'),
+'qz.a18.2.a': ('{אומר|אומרת} שאני {לוקח|לוקחת} את זה', "I say I'll take it", 'Je me porte volontaire', 'Говорю, что беру это на себя', 'أتطوّع لتولّيه'),
 'qz.a18.2.b': ('מחכה לראות אם מישהו אחר יציע',
                'I wait to see if someone else offers',
                'J\'attends de voir si quelqu\'un se propose',
                'Жду, предложит ли кто-то другой',
                'أنتظر لأرى إن تطوّع غيري'),
 'qz.a18.2.c': ('{שותק|שותקת} ומקווה שלא יפנו אליי', 'I stay quiet and hope nobody turns to me', "Je me fais discr{et|ète} en espérant qu'on m'oublie", 'Молчу и надеюсь, что ко мне не обратятся', 'ألتزم الصمت وآمل ألّا يلجؤوا إليّ'),
-'qz.a18.2.d': ('תלוי כמה זה קרוב למה שמעניין אותי', "Depends how close it's to what interests me", "Ça dépend si le sujet m'intéresse", 'Зависит от того, насколько это близко к тому, что мне интересно', 'يعتمد على قربه ممّا يهمّني'),
+'qz.a18.2.d': ('תלוי כמה זה קרוב למה שמעניין אותי', 'Depends if the topic interests me', "Ça dépend si le sujet m'intéresse", 'Зависит от того, насколько это близко к тому, что мне интересно', 'يعتمد على قربه ممّا يهمّني'),
 
 'qz.a18.3.q': ('יש משהו {שאתה רוצה|שאת רוצה} להשיג השנה. איך הוא נראה כרגע?', "There's something you want to achieve this year. What does it look like now?", 'Il y a un objectif que tu veux atteindre cette année. Où en es-tu\xa0?', 'Есть что-то, чего ты хочешь добиться в этом году. Как это выглядит сейчас?', 'هناك شيء {تريد|تريدين} تحقيقه هذا العام. ما وضعه الآن؟'),
 'qz.a18.3.a': ('כתוב, עם תאריך ועם צעד ראשון',
@@ -199,17 +195,9 @@ QBANDS = {
 'qz.a18.3.d': ('אין לי כרגע משהו ברור', "I don't have anything clear right now", "Rien de précis pour l'instant", 'Пока ничего конкретного нет', 'ليس لديّ شيء واضح حالياً'),
 
 'qz.a18.4.q': ('החדר, השולחן והקבצים שלך — מה המצב?', 'Your room, your desk and your files — what state are they in?', 'Ta chambre, ton bureau, tes fichiers\xa0: où en est le rangement\xa0?', 'Твоя комната, стол и файлы — как обстоят дела?', 'غرفتك ومكتبك وملفاتك — ما الوضع؟'),
-'qz.a18.4.a': ('מסודר, {מוצא|מוצאת} כל דבר בשניות',
-               'Organised, I find anything in seconds',
-               'Rangé, je trouve tout en quelques secondes',
-               'Порядок, нахожу что угодно за секунды',
-               'مرتّب، أجد أي شيء في ثوانٍ'),
-'qz.a18.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда запускаю', 'مقبول، لكن النظام يختلّ أحياناً'),
-'qz.a18.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו',
-               'A mess, but I find my way in it',
-               'Le bazar, mais je m\'y retrouve',
-               'Бардак, но я в нём ориентируюсь',
-               'فوضى، لكنني أتدبّر أمري فيها'),
+'qz.a18.4.a': ('מסודר, {מוצא|מוצאת} כל דבר בשניות', 'Organized, I find anything in seconds', 'Rangé, je trouve tout en quelques secondes', 'Порядок, нахожу что угодно за секунды', 'مرتّب، أجد أي شيء في ثوانٍ'),
+'qz.a18.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда всё разбросано', 'مقبول، لكن النظام يختلّ أحياناً'),
+'qz.a18.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו', 'A mess, but I know where things are', "Le bazar, mais je m'y retrouve", 'Бардак, но я в нём ориентируюсь', 'فوضى، لكنني أتدبّر أمري فيها'),
 'qz.a18.4.d': ('{מבזבז|מבזבזת} זמן בחיפוש דברים', 'I waste time looking for things', 'Je perds du temps à chercher mes affaires', 'Трачу время на поиски вещей', 'أضيّع وقتاً في البحث عن الأشياء'),
 
 'qz.a18.5.q': ('משהו נתקע לך — בלימודים, בעבודה או בבירוקרטיה. מה הצעד הראשון?', 'Something is stuck — in your studies, your job or some paperwork. First move?', 'Quelque chose bloque — études, boulot ou paperasse. Premier réflexe\xa0?', 'Что-то застряло — учёба, работа или бумаги. Первый шаг?', 'شيء متعثّر — في الدراسة أو العمل أو المعاملات. ما أول خطوة؟'),
@@ -226,7 +214,7 @@ QBANDS = {
                'Застреваю и злюсь',
                'أتوقّف وأشعر بالإحباط'),
 
-'qz.a18.6.q': ('דברים שצריך לסדר בחיים שלך — כביסה, תשלומים, תורים. איך הם קורים?', 'The admin of your life — laundry, bills, appointments. How does it get done?', "Le quotidien — linge, factures, rendez-vous. Tu t'organises comment\xa0?", 'Бытовые дела — стирка, счета, записи. Как они делаются?', 'أمور حياتك — الغسيل والفواتير والمواعيد. كيف تُنجز؟'),
+'qz.a18.6.q': ('דברים שצריך לסדר בחיים שלך — כביסה, תשלומים, תורים. איך הם קורים?', 'The admin of your life — laundry, bills, appointments. How does it get done?', "Le quotidien — linge, factures, rendez-vous. Tu t'organises comment\xa0?", 'Бытовые дела — стирка, счета, записи. Как ты с ними справляешься?', 'أمور حياتك — الغسيل والفواتير والمواعيد. كيف تُنجز؟'),
 'qz.a18.6.a': ('{מטפל|מטפלת} בהם לפני שהם נהיים דחופים', 'I handle them before they become urgent', "Je m'en occupe avant que ça devienne urgent", 'Занимаюсь ими заранее, пока не горит', 'أتعامل معها قبل أن تصبح عاجلة'),
 'qz.a18.6.b': ('עושה אותם ברגע {שאני נזכר|שאני נזכרת}', 'I do them the moment I remember', "Je les fais dès que j'y pense", 'Делаю, как только вспомню', 'أفعلها فور تذكّرها'),
 'qz.a18.6.c': ('עושה אותם ברגע האחרון',
@@ -271,7 +259,7 @@ QBANDS = {
 # =====================================================================
 # a30 - 30 to 49
 # =====================================================================
-'qz.a30.1.q': ('משהו עם תאריך יעד בעוד שבוע. מה בדרך כלל קורה?', 'Something with a deadline in a week. What usually happens?', 'Un travail à rendre dans une semaine. Comment ça se passe\xa0?', 'Что-то со сроком через неделю. Что обычно происходит?', 'شيء موعده بعد أسبوع. ماذا يحدث عادةً؟'),
+'qz.a30.1.q': ('משהו עם תאריך יעד בעוד שבוע. מה בדרך כלל קורה?', 'Something with a deadline in a week. What usually happens?', 'Un travail à rendre dans une semaine. Comment ça se passe\xa0?', 'Через неделю нужно что-то сдать. Что обычно происходит?', 'شيء موعده بعد أسبوع. ماذا يحدث عادةً؟'),
 'qz.a30.1.a': ('{מפצל|מפצלת} את זה לימים {ומתחיל|ומתחילה} מוקדם', 'I split it across days and start early', 'Je le répartis sur plusieurs jours et je commence tôt', 'Разбиваю по дням и начинаю рано', 'أقسّمه على أيام وأبدأ مبكراً'),
 'qz.a30.1.b': ('{אומר|אומרת} לעצמי שיש עוד זמן', "I tell myself there's still time", "Je me dis qu'il reste du temps", 'Говорю себе, что время ещё есть', 'أقول لنفسي إن هناك وقتاً'),
 'qz.a30.1.c': ('זה נדחק עד הימים האחרונים', 'It gets squeezed into the last days', 'Je finis par tout faire dans les derniers jours', 'Всё сваливается на последние дни', 'يتكدّس في الأيام الأخيرة'),
@@ -282,7 +270,7 @@ QBANDS = {
                'يعتمد على مدى أهميته فعلاً'),
 
 'qz.a30.2.q': ('בעבודה או במשפחה צריך מישהו שיוביל משהו. מה {אתה עושה|את עושה}?', 'At work or in the family, someone needs to take the lead on something. What do you do?', "Au travail ou en famille, un projet a besoin d'un pilote. Que fais-tu\xa0?", 'На работе или в семье кто-то должен что-то возглавить. Что ты делаешь?', 'في العمل أو العائلة، هناك أمر يحتاج إلى من يقوده. ماذا {تفعل|تفعلين}؟'),
-'qz.a30.2.a': ('{מציע|מציעה} את עצמי {ומתחיל|ומתחילה} לארגן', 'I volunteer and start organising', 'Je me propose et je commence à organiser', 'Предлагаю себя и начинаю организовывать', 'أتطوّع وأبدأ التنظيم'),
+'qz.a30.2.a': ('{מציע|מציעה} את עצמי {ומתחיל|ומתחילה} לארגן', 'I volunteer and start organizing', 'Je me propose et je commence à organiser', 'Предлагаю себя и начинаю организовывать', 'أتطوّع وأبدأ التنظيم'),
 'qz.a30.2.b': ('מחכה לראות אם מישהו אחר ייקח', 'I wait to see if someone else takes it', "J'attends de voir si quelqu'un d'autre s'en charge", 'Жду, возьмёт ли кто-то другой', 'أنتظر لأرى إن تولّاه غيري'),
 'qz.a30.2.c': ('מקווה שזה לא ייפול עליי', "I hope it doesn't land on me", "J'espère que ça ne va pas me tomber dessus", 'Надеюсь, что это не свалится на меня', 'آمل ألّا يقع عليّ'),
 'qz.a30.2.d': ('תלוי כמה זמן זה ידרוש ממני',
@@ -311,12 +299,8 @@ QBANDS = {
 
 'qz.a30.4.q': ('הבית, השולחן והמסמכים שלך — מה המצב?', 'Your home, your desk and your paperwork — what state are they in?', 'Ta maison, ton bureau, tes papiers\xa0: où en est le rangement\xa0?', 'Дом, стол и документы — как обстоят дела?', 'بيتك ومكتبك وأوراقك — ما الوضع؟'),
 'qz.a30.4.a': ('יש שיטה, {מוצא|מוצאת} כל דבר', "There's a system, I find anything", "J'ai un système, je trouve tout", 'Есть система, нахожу что угодно', 'هناك نظام، أجد أي شيء'),
-'qz.a30.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда запускаю', 'مقبول، لكن النظام يختلّ أحياناً'),
-'qz.a30.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו',
-               'A mess, but I find my way in it',
-               'Le bazar, mais je m\'y retrouve',
-               'Бардак, но я в нём ориентируюсь',
-               'فوضى، لكنني أتدبّر أمري فيها'),
+'qz.a30.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда всё разбросано', 'مقبول، لكن النظام يختلّ أحياناً'),
+'qz.a30.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו', 'A mess, but I know where things are', "Le bazar, mais je m'y retrouve", 'Бардак, но я в нём ориентируюсь', 'فوضى، لكنني أتدبّر أمري فيها'),
 'qz.a30.4.d': ('{מבזבז|מבזבזת} זמן בחיפוש דברים', 'I waste time looking for things', 'Je perds du temps à chercher mes affaires', 'Трачу время на поиски вещей', 'أضيّع وقتاً في البحث عن الأشياء'),
 
 'qz.a30.5.q': ('משהו נתקע — בעבודה, בבית או מול איזה גורם. מה הצעד הראשון?', 'Something is stuck — at work, at home, or with some institution. First move?', 'Quelque chose bloque — au travail, à la maison, ou avec une administration. Premier réflexe\xa0?', 'Что-то застряло — на работе, дома или с какой-то инстанцией. Первый шаг?', 'شيء متعثّر — في العمل أو البيت أو مع جهة ما. ما أول خطوة؟'),
@@ -325,7 +309,7 @@ QBANDS = {
 'qz.a30.5.c': ('דוחה את זה לשבוע הבא', 'I put it off until next week', 'Je repousse à la semaine prochaine', 'Откладываю на следующую неделю', 'أؤجّله للأسبوع القادم'),
 'qz.a30.5.d': ('זה נשאר תקוע הרבה זמן', 'It stays stuck for a long time', 'Ça traîne longtemps', 'Дело надолго зависает', 'يبقى عالقاً وقتاً طويلاً'),
 
-'qz.a30.6.q': ('הדברים שמחזיקים את הבית — קניות, תשלומים, תורים. איך הם קורים?', 'The things that keep a household running — shopping, bills, appointments. How do they get done?', "Ce qui fait tourner la maison — courses, factures, rendez-vous. Comment t'organises-tu\xa0?", 'То, на чём держится дом — покупки, счета, записи. Как это делается?', 'شؤون البيت — التسوّق والفواتير والمواعيد. كيف تُنجَز؟'),
+'qz.a30.6.q': ('הדברים שמחזיקים את הבית — קניות, תשלומים, תורים. איך הם קורים?', 'The things that keep a household running — shopping, bills, appointments. How do they get done?', "Ce qui fait tourner la maison — courses, factures, rendez-vous. Comment t'organises-tu\xa0?", 'То, на чём держится дом — покупки, счета, записи. Как ты с этим справляешься?', 'شؤون البيت — التسوّق والفواتير والمواعيد. كيف تُنجَز؟'),
 'qz.a30.6.a': ('{מטפל|מטפלת} בהם לפני שהם נהיים דחופים', 'I handle them before they become urgent', "Je m'en occupe avant que ça devienne urgent", 'Занимаюсь ими заранее, пока не горит', 'أتعامل معها قبل أن تصبح عاجلة'),
 'qz.a30.6.b': ('עושה אותם ברגע {שאני נזכר|שאני נזכרת}', 'I do them the moment I remember', "Je les fais dès que j'y pense", 'Делаю, как только вспомню', 'أفعلها فور تذكّرها'),
 'qz.a30.6.c': ('עושה אותם ברגע האחרון',
@@ -374,7 +358,7 @@ QBANDS = {
 # =====================================================================
 # a50 - 50 and over
 # =====================================================================
-'qz.a50.1.q': ('משהו עם תאריך בעוד שבוע. מה בדרך כלל קורה?', 'Something coming up in a week. What usually happens?', 'Une échéance dans une semaine. Comment ça se passe\xa0?', 'Что-то с датой через неделю. Что обычно происходит?', 'شيء موعده بعد أسبوع. ماذا يحدث عادةً؟'),
+'qz.a50.1.q': ('משהו עם תאריך בעוד שבוע. מה בדרך כלל קורה?', 'Something coming up in a week. What usually happens?', 'Une échéance dans une semaine. Comment ça se passe\xa0?', 'Через неделю важный срок. Что обычно происходит?', 'شيء موعده بعد أسبوع. ماذا يحدث عادةً؟'),
 'qz.a50.1.a': ('{מסדר|מסדרת} את זה כמה ימים מראש', 'I sort it out a few days ahead', "Je m'en occupe quelques jours avant", 'Разбираюсь с этим заранее, за несколько дней', 'أرتّبه قبل موعده بأيام'),
 'qz.a50.1.b': ('{אומר|אומרת} לעצמי שיש עוד זמן', "I tell myself there's still time", "Je me dis qu'il reste du temps", 'Говорю себе, что время ещё есть', 'أقول لنفسي إن هناك وقتاً'),
 'qz.a50.1.c': ('זה נדחק לימים האחרונים', 'It gets squeezed into the last days', 'Je finis par tout faire dans les derniers jours', 'Всё сваливается на последние дни', 'يتكدّس في الأيام الأخيرة'),
@@ -384,7 +368,7 @@ QBANDS = {
                'Зависит от того, насколько это действительно важно',
                'يعتمد على أهميته الحقيقية'),
 
-'qz.a50.2.q': ('משהו במשפחה או בסביבה צריך מישהו שייקח אחריות. מה {אתה עושה|את עושה}?', 'Something in the family or around you needs someone to take charge. What do you do?', "Dans ta famille ou ton entourage, quelqu'un doit prendre les choses en main. Que fais-tu\xa0?", 'В семье или рядом с тобой что-то требует, чтобы кто-то взялся за дело. Что ты делаешь?', 'أمر في العائلة أو من حولك يحتاج إلى من يتولّاه. ماذا {تفعل|تفعلين}؟'),
+'qz.a50.2.q': ('משהו במשפחה או בסביבה צריך מישהו שייקח אחריות. מה {אתה עושה|את עושה}?', 'Something in the family or around you needs someone to take charge. What do you do?', "Dans ta famille ou ton entourage, quelqu'un doit prendre les choses en main. Que fais-tu\xa0?", 'В семье или среди близких нужно, чтобы кто-то взялся за дело. Что ты делаешь?', 'أمر في العائلة أو من حولك يحتاج إلى من يتولّاه. ماذا {تفعل|تفعلين}؟'),
 'qz.a50.2.a': ('{לוקח|לוקחת} את זה על עצמי',
                'I take it on',
                'Je m\'en charge',
@@ -414,12 +398,8 @@ QBANDS = {
 
 'qz.a50.4.q': ('הבית והניירת שלך — מה המצב?', 'Your home and your paperwork — what state are they in?', 'Ta maison et tes papiers\xa0: où en est le rangement\xa0?', 'Дом и документы — как обстоят дела?', 'بيتك وأوراقك — ما الوضع؟'),
 'qz.a50.4.a': ('יש שיטה, {מוצא|מוצאת} כל דבר', "There's a system, I find anything", "J'ai un système, je trouve tout", 'Есть система, нахожу что угодно', 'هناك نظام، أجد أي شيء'),
-'qz.a50.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда запускаю', 'مقبول، لكن النظام يختلّ أحياناً'),
-'qz.a50.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו',
-               'A mess, but I find my way in it',
-               'Le bazar, mais je m\'y retrouve',
-               'Бардак, но я в нём ориентируюсь',
-               'فوضى، لكنني أتدبّر أمري فيها'),
+'qz.a50.4.b': ('סביר, לפעמים מתפזר', 'Not bad, sometimes it gets messy', 'Correct, mais parfois ça déborde', 'Нормально, но иногда всё разбросано', 'مقبول، لكن النظام يختلّ أحياناً'),
+'qz.a50.4.c': ('בלגן, אבל {מסתדר|מסתדרת} בתוכו', 'A mess, but I know where things are', "Le bazar, mais je m'y retrouve", 'Бардак, но я в нём ориентируюсь', 'فوضى، لكنني أتدبّر أمري فيها'),
 'qz.a50.4.d': ('{מבזבז|מבזבזת} זמן בחיפוש דברים', 'I waste time looking for things', 'Je perds du temps à chercher mes affaires', 'Трачу время на поиски вещей', 'أضيّع وقتاً في البحث عن الأشياء'),
 
 'qz.a50.5.q': ('משהו נתקע — בבית, בבריאות או מול איזה גורם. מה הצעד הראשון?', 'Something is stuck — at home, with your health, or with some institution. First move?', 'Quelque chose bloque — à la maison, côté santé, ou avec une administration. Premier réflexe\xa0?', 'Что-то застряло — дома, со здоровьем или с какой-то инстанцией. Первый шаг?', 'شيء متعثّر — في البيت أو الصحة أو مع جهة ما. ما أول خطوة؟'),
@@ -436,7 +416,7 @@ QBANDS = {
                'أؤجّله'),
 'qz.a50.5.d': ('זה נשאר תקוע הרבה זמן', 'It stays stuck for a long time', 'Ça traîne longtemps', 'Дело надолго зависает', 'يبقى عالقاً وقتاً طويلاً'),
 
-'qz.a50.6.q': ('הדברים השוטפים — קניות, תשלומים, תורים. איך הם קורים?', 'Day-to-day things — shopping, bills, appointments. How do they get done?', "Le quotidien — courses, factures, rendez-vous. Comment t'organises-tu\xa0?", 'Текущие дела — покупки, счета, записи. Как они делаются?', 'الأمور اليومية — التسوّق والفواتير والمواعيد. كيف تُنجَز؟'),
+'qz.a50.6.q': ('הדברים השוטפים — קניות, תשלומים, תורים. איך הם קורים?', 'Day-to-day things — shopping, bills, appointments. How do they get done?', "Le quotidien — courses, factures, rendez-vous. Comment t'organises-tu\xa0?", 'Текущие дела — покупки, счета, записи. Как ты с ними справляешься?', 'الأمور اليومية — التسوّق والفواتير والمواعيد. كيف تُنجَز؟'),
 'qz.a50.6.a': ('{מטפל|מטפלת} בהם לפני שהם נהיים דחופים', 'I handle them before they become urgent', "Je m'en occupe avant que ça devienne urgent", 'Занимаюсь ими заранее, пока не горит', 'أتعامل معها قبل أن تصبح عاجلة'),
 'qz.a50.6.b': ('עושה אותם ברגע {שאני נזכר|שאני נזכרת}', 'I do them the moment I remember', "Je les fais dès que j'y pense", 'Делаю, как только вспомню', 'أفعلها فور تذكّرها'),
 'qz.a50.6.c': ('עושה אותם ברגע האחרון',
@@ -523,11 +503,11 @@ QBANDS = {
                 'Je ne dis rien, et ça me travaille pendant des heures',
                 'Молчу, и это грызёт меня часами',
                 'أسكت، ويشغلني الأمر لساعات'),
-'qz.a18.11.d': ('תלוי באיזה יום זה תופס אותי', 'Depends what kind of day it catches me on', 'Ça dépend du jour', 'Зависит от того, какой у меня выдался день', 'يعتمد على حالي في ذلك اليوم'),
-'qz.a18.12.q': ('תוכנית שהייתה חשובה לך התבטלה ברגע האחרון. מה המחשבה הראשונה?', "A plan that mattered to you was cancelled at the last minute. What's your first thought?", 'Un projet qui comptait pour toi est annulé à la dernière minute. Ta première pensée\xa0?', 'Важные для тебя планы отменились в последний момент. Какая первая мысль?', 'أُلغيت في اللحظة الأخيرة خطة كانت مهمة لك. ما أول فكرة تخطر لك؟'),
+'qz.a18.11.d': ('תלוי באיזה יום זה תופס אותי', 'Depends on the day', 'Ça dépend du jour', 'Зависит от того, какой у меня выдался день', 'يعتمد على حالي في ذلك اليوم'),
+'qz.a18.12.q': ('תוכנית שהייתה חשובה לך התבטלה ברגע האחרון. מה המחשבה הראשונה?', "A plan that mattered to you was canceled at the last minute. What's your first thought?", 'Un projet qui comptait pour toi est annulé à la dernière minute. Ta première pensée\xa0?', 'Важные для тебя планы отменились в последний момент. Какая первая мысль?', 'أُلغيت في اللحظة الأخيرة خطة كانت مهمة لك. ما أول فكرة تخطر لك؟'),
 'qz.a18.12.a': ('מה אני כן {יכול|יכולה} לעשות עם הזמן הזה?', 'What can I do with this time instead?', 'Que faire de ce temps libéré\xa0?', 'Чем я могу занять это время?', 'ماذا يمكنني أن أفعل بهذا الوقت بدلاً من ذلك؟'),
-'qz.a18.12.b': ('זה תמיד קורה לי בגלל אחרים', 'This always happens to me because of other people', "C'est toujours à cause des autres", 'Со мной всегда так из-за других', 'هذا يحدث لي دائماً بسبب الآخرين'),
-'qz.a18.12.c': ('למה בכלל לתכנן משהו', 'Why plan anything at all', 'À quoi bon prévoir quoi que ce soit\xa0?', 'Зачем вообще что-то планировать', 'لماذا أخطّط لأي شيء أصلاً'),
+'qz.a18.12.b': ('זה תמיד קורה לי בגלל אחרים', 'This always happens to me because of other people', "C'est toujours à cause des autres", 'Вечно всё из-за других', 'هذا يحدث لي دائماً بسبب الآخرين'),
+'qz.a18.12.c': ('למה בכלל לתכנן משהו', 'Why plan anything at all?', 'À quoi bon prévoir quoi que ce soit\xa0?', 'Зачем вообще что-то планировать', 'لماذا أخطّط لأي شيء أصلاً'),
 'qz.a18.12.d': ('{מתבאס|מתבאסת} קצת, ואז רואה מה הלאה', "I feel down for a bit, then see what's next", 'Je suis déçu{|e} un moment, puis je passe à la suite', 'Немного расстраиваюсь, потом смотрю, что дальше', 'أنزعج قليلاً، ثم أرى ما الخطوة التالية'),
 
 'qz.a30.11.q': ('בבית או בעבודה מישהו אומר משהו שפוגע בך. מה בדרך כלל קורה?', 'At home or at work, someone says something that hurts you. What usually happens?', "À la maison ou au travail, quelqu'un te fait une remarque blessante. Comment réagis-tu, en général\xa0?", 'Дома или на работе кто-то говорит что-то обидное. Что обычно происходит?', 'في البيت أو العمل، يقول أحدهم شيئاً يجرحك. ماذا يحدث عادةً؟'),
@@ -538,7 +518,7 @@ QBANDS = {
                 'Je ne dis rien, et ça s\'accumule',
                 'Молчу, и это копится внутри',
                 'أسكت، ويتراكم الأمر في داخلي'),
-'qz.a30.11.d': ('תלוי כמה אני {עייף|עייפה} באותו רגע', "Depends how tired I'm at that moment", 'Ça dépend de mon état de fatigue', 'Зависит от того, насколько я устал{|а} в тот момент', 'يعتمد على مدى تعبي في تلك اللحظة'),
+'qz.a30.11.d': ('תלוי כמה אני {עייף|עייפה} באותו רגע', 'Depends how tired I am at the time', 'Ça dépend de mon état de fatigue', 'Зависит от того, насколько я устал{|а} в тот момент', 'يعتمد على مدى تعبي في تلك اللحظة'),
 'qz.a30.12.q': ('משהו חשוב בעבודה לא יצא כמו שתכננת. מה המחשבה הראשונה?', "Something important at work didn't turn out the way you planned. What's your first thought?", 'Au travail, un projet important ne se passe pas comme prévu. Ta première pensée\xa0?', 'Что-то важное на работе пошло не по плану. Какая первая мысль?', 'شيء مهم في العمل لم يجرِ كما {خطّطت|خطّطتِ}. ما أول فكرة تخطر لك؟'),
 'qz.a30.12.a': ('מה אני {יכול|יכולה} לעשות עכשיו כדי לתקן?', 'What can I do now to fix it?', 'Comment rattraper le coup, maintenant\xa0?', 'Что я могу сделать сейчас, чтобы это исправить?', 'ماذا يمكنني أن أفعل الآن لإصلاحه؟'),
 'qz.a30.12.b': ('אם רק אחרים היו עושים את שלהם',
@@ -555,7 +535,7 @@ QBANDS = {
 'qz.a50.11.c': ('{שותק|שותקת}, אבל זה נשאר איתי', 'I say nothing, but it stays with me', 'Je ne dis rien, mais ça me reste en travers de la gorge', 'Молчу, но долго не могу это отпустить', 'أسكت، لكن الأمر يبقى معي'),
 'qz.a50.11.d': ('תלוי מי אמר ומתי', 'Depends who said it and when', 'Ça dépend de qui parle, et quand', 'Зависит от того, кто сказал и когда', 'يعتمد على من قاله ومتى'),
 'qz.a50.12.q': ('קרה שינוי שלא בחרת, בבריאות, בעבודה או במשפחה. מה המחשבה הראשונה?', "Something changed that you didn't choose — in your health, work or family. What's your first thought?", "Un changement que tu n'as pas choisi survient — santé, travail ou famille. Ta première pensée\xa0?", 'Случилась перемена, которую ты не выбирал{|а}: в здоровье, работе или семье. Какая первая мысль?', 'حدث تغيير لم {تختره|تختاريه}، في الصحة أو العمل أو العائلة. ما أول فكرة تخطر لك؟'),
-'qz.a50.12.a': ('מה כן בידיים שלי עכשיו?', "What's in my hands now?", "Qu'est-ce qui dépend de moi maintenant\xa0?", 'Что сейчас в моих руках?', 'ما الذي بيدي الآن؟'),
+'qz.a50.12.a': ('מה כן בידיים שלי עכשיו?', "What's within my control now?", "Qu'est-ce qui dépend de moi maintenant\xa0?", 'Что сейчас в моих руках?', 'ما الذي بيدي الآن؟'),
 'qz.a50.12.b': ('זה לא הוגן שזה קרה דווקא לי', "It isn't fair that this happened to me", "Pourquoi moi\xa0? Ce n'est pas juste", 'Несправедливо, что это случилось именно со мной', 'ليس عدلاً أن يحدث هذا لي بالذات'),
 'qz.a50.12.c': ('בשלב הזה כבר אי אפשר לשנות', "It's too late to change anything now", 'À ce stade, on ne peut plus rien changer', 'Теперь уже ничего не изменить', 'في هذه المرحلة لا يمكن تغيير شيء'),
 'qz.a50.12.d': ('מחכה לראות איך זה יתפתח', 'I wait to see how it develops', "J'attends de voir comment ça évolue", 'Жду, как всё повернётся', 'أنتظر لأرى كيف يتطوّر الأمر'),

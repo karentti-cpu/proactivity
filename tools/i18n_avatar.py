@@ -36,7 +36,7 @@ AVATAR = {
 'av.r4.d': ('ממדי ענק, הילה זוהרת', 'Giant proportions, a glowing aura', 'Stature de géant, aura lumineuse', 'Гигантские размеры, светящаяся аура', 'أبعاد عملاقة، هالة متوهجة'),
 
 # ---------- friends bring friends ----------
-'inv.t': ('חברים מביאים חברים', 'Invite your friends', 'Invite tes amis', 'Друзья приводят друзей', 'الأصدقاء يجلبون الأصدقاء'),
+'inv.t': ('חברים מביאים חברים', 'Invite your friends', 'Invite tes amis', 'Приведи друга', '{ادعُ|ادعي} أصدقاءك'),
 'inv.s': ('{שלח|שלחי} את הקישור האישי שלך למשפחה ולחברים. ברגע שחבר מסיים את ההרשמה, +{n} XP מתווספים לך.', 'Send your personal link to family and friends. The moment a friend finishes signing up, +{n} XP lands in your account.', "Envoie ton lien personnel à ta famille et à tes amis. Dès qu'un ami a finalisé son inscription, +{n} XP sont crédités sur ton compte.", 'Отправь свою личную ссылку семье и друзьям. Как только друг завершит регистрацию, тебе начислится +{n} XP.', '{أرسل|أرسلي} رابطك الشخصي للعائلة والأصدقاء. بمجرد أن يُكمل صديقٌ التسجيل، يُضاف +{n} XP إلى حسابك.'),
 'inv.link':     ('הקישור שלך', 'Your link', 'Ton lien', 'Твоя ссылка', 'رابطك'),
 'inv.copy': ('להעתיק קישור', 'Copy link', 'Copier le lien', 'Скопировать ссылку', '{انسخ|انسخي} الرابط'),
@@ -49,7 +49,7 @@ AVATAR = {
                  'Код подтверждения от друга', 'رمز تأكيد من صديق'),
 'inv.redeem': ('להפעיל', 'Redeem', 'Valider', 'Активировать', 'تفعيل'),
 'inv.ok': ('+{n} XP. חבר הצטרף בזכותך.', '+{n} XP. A friend joined because of you.', "+{n} XP. Un ami s'est inscrit grâce à toi.", '+{n} XP. Друг присоединился благодаря тебе.', '+{n} XP. انضم صديق بفضلك.'),
-'inv.bad': ('כמעט! {ודא|ודאי} שהחבר נרשם דרך הקישור שלך, ו{נסה|נסי} שוב.', 'Almost! Make sure your friend signed up through your link, then try again.', "Pas tout à fait\xa0! Vérifie que ton ami s'est inscrit via ton lien, puis réessaie.", 'Почти! Убедись, что друг зарегистрировался по твоей ссылке, и попробуй ещё раз.', 'اقتربت! {تأكّد|تأكّدي} أن صديقك سجّل عبر رابطك، ثم {حاول|حاولي} مجدداً.'),
+'inv.bad': ('כמעט! {ודא|ודאי} שהחבר נרשם דרך הקישור שלך, ו{נסה|נסי} שוב.', 'Almost! Make sure your friend signed up through your link, then try again.', "Pas tout à fait\xa0! Vérifie que ton ami s'est inscrit via ton lien, puis réessaie.", 'Почти! Убедись, что друг зарегистрировался по твоей ссылке, и попробуй ещё раз.', 'لم ينجح ذلك. {تأكّد|تأكّدي} أن صديقك سجّل عبر رابطك، ثم {حاول|حاولي} مجدداً.'),
 'inv.dup': ('הקוד הזה כבר הופעל.', 'This code has already been redeemed.', 'Ce code a déjà été utilisé.', 'Этот код уже активирован.', 'استُخدم هذا الرمز من قبل.'),
 'inv.self': ('זה הקוד שלך. הוא מיועד לחברים.', "That's your own code. It's for friends.", "C'est ton propre code\xa0: il est réservé à tes amis.", 'Это твой собственный код. Он для друзей.', 'هذا رمزك أنت، وهو مخصّص للأصدقاء.'),
 'inv.count': ('{n} חברים הצטרפו דרכך', '{n} friends joined through you', '{n} amis se sont inscrits grâce à toi', 'Через тебя присоединились: {n}', 'انضم {n} من الأصدقاء بدعوة منك'),

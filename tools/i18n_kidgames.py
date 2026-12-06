@@ -17,7 +17,7 @@ KIDGAMES = {
 'gm.end.o': ('{n} מתוך {t} בחירות טובות 🎉', '{n} of {t} good choices 🎉', '{n} bons choix sur {t} 🎉', 'Хороший выбор: {n} из {t} 🎉', '{n} من {t} اختيارات جيدة 🎉'),
 
 'gm.circle.k1': ('{כמה אני מתאמץ|כמה אני מתאמצת} בשיעורי הבית', 'How hard I try with my homework', 'Le soin que je mets à mes devoirs', 'Как я стараюсь, когда делаю домашку', 'كم أجتهد في واجباتي'),
-'gm.circle.k2':  ('אם ירד גשם בהפסקה', 'Whether it rains at break time', 'S\'il pleut à la récré', 'Пойдёт ли дождь на перемене', 'إن كانت ستمطر في الاستراحة'),
+'gm.circle.k2': ('אם ירד גשם בהפסקה', 'Whether it rains at recess', "S'il pleut à la récré", 'Пойдёт ли дождь на перемене', 'إن كانت ستمطر في الاستراحة'),
 'gm.circle.k3': ('לבקש סליחה כשאני טועה', 'Saying sorry when I get it wrong', 'Demander pardon quand je me trompe', 'Попросить прощения за ошибку', 'أن أعتذر حين أخطئ'),
 'gm.circle.k4': ('איזה משחק יבחרו החברים', 'Which game my friends will pick', 'À quel jeu mes amis vont jouer', 'Какую игру выберут друзья', 'أيّ لعبة سيختار أصدقائي'),
 'gm.circle.k5': ('לחלוק צעצוע עם אח קטן', 'Sharing a toy with a little brother', 'Partager un jouet avec mon petit frère', 'Поделиться игрушкой с младшим братом', 'مشاركة لعبة مع أخ صغير'),
@@ -37,7 +37,7 @@ KIDGAMES = {
 'gm.react.k2.a': ('{אומר|אומרת} „משחק טוב” {ומבקש|ומבקשת} עוד סיבוב', 'Say “good game” and ask for another round', 'Dire «\xa0bien joué\xa0» et demander une autre partie', 'Сказать «хорошая игра» и попросить ещё раунд', 'أقول «لعبة جيدة» وأطلب جولة أخرى'),
 'gm.react.k2.b': ('{זורק|זורקת} את הקלפים בכעס', 'Throw the cards down in anger', 'Jeter les cartes de colère', 'Со злостью бросить карты', 'أرمي الأوراق بغضب'),
 'gm.react.k2.c': ('{מחליט|מחליטה} לא לשחק יותר אף פעם', 'Decide never to play again', 'Décider de ne plus jamais jouer', 'Решить больше никогда не играть', 'أقرّر ألّا ألعب مجدداً أبداً'),
-'gm.react.k3.q': ('אמא אומרת שנגמר הזמן מול המסך.', 'Mum says screen time is over.', "Maman dit que c'est fini pour les écrans.", 'Мама говорит, что время у экрана закончилось.', 'أمّي تقول إن وقت الشاشة انتهى.'),
+'gm.react.k3.q': ('אמא אומרת שנגמר הזמן מול המסך.', 'Mom says screen time is over.', "Maman dit que c'est fini pour les écrans.", 'Мама говорит, что время у экрана закончилось.', 'أمّي تقول إن وقت الشاشة انتهى.'),
 'gm.react.k3.a': ('{נושם עמוק ומבקש|נושמת עמוק ומבקשת} עוד דקה כדי לסיים את השלב', 'Take a breath and ask for one minute to finish the level', 'Respirer et demander une minute pour finir le niveau', 'Вдохнуть и попросить минуту, чтобы закончить уровень', 'أتنفّس وأطلب دقيقة لإنهاء المرحلة'),
 'gm.react.k3.b': ('{צועק|צועקת} שזה לא פייר', "Shout that it isn't fair", "Crier que ce n'est pas juste", 'Закричать, что это нечестно', 'أصرخ أن هذا ليس عدلاً'),
 'gm.react.k3.c': ('{מכבה וכועס|מכבה וכועסת} כל הערב', 'Switch off and stay angry all evening', 'Éteindre et bouder toute la soirée', 'Выключить и злиться весь вечер', 'أطفئ الجهاز {وأبقى غاضباً|وأبقى غاضبة} طوال المساء'),

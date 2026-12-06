@@ -14,7 +14,7 @@ APP = {
 'o.iam.boy':    ('בלשון זכר', 'Masculine form', 'Au masculin', 'В мужском роде', 'بصيغة المذكّر'),
 'o.iam.girl':   ('בלשון נקבה', 'Feminine form', 'Au féminin', 'В женском роде', 'بصيغة المؤنّث'),
 'o.iam.na':     ('ללא העדפה', 'No preference', 'Sans préférence', 'Без предпочтений', 'بلا تفضيل'),
-'o.iam.note': ('זה רק קובע את צבע ברירת המחדל. אפשר לשנות אותו בכל רגע למעלה.', 'This only sets your default colour. You can change it any time up top.', "Cela définit seulement ta couleur par défaut, modifiable à tout moment en haut de l'écran.", 'Это задаёт только цвет по умолчанию. Его можно сменить в любой момент сверху.', 'هذا يحدد لونك الافتراضي فقط. يمكنك تغييره في أي وقت من الأعلى.'),
+'o.iam.note': ('זה רק קובע את צבע ברירת המחדל. אפשר לשנות אותו בכל רגע למעלה.', 'This only sets your default color. You can change it any time up top.', "Cela définit seulement ta couleur par défaut, modifiable à tout moment en haut de l'écran.", 'Это задаёт только цвет по умолчанию. Его можно сменить в любой момент сверху.', 'هذا يحدد لونك الافتراضي فقط. يمكنك تغييره في أي وقت من الأعلى.'),
 
 'th.light':     ('מצב בהיר', 'Light mode', 'Mode clair', 'Светлая тема', 'الوضع الفاتح'),
 'th.dark':      ('מצב כהה', 'Dark mode', 'Mode sombre', 'Тёмная тема', 'الوضع الداكن'),
@@ -60,8 +60,8 @@ APP = {
 
 # ---------- app shell ----------
 'a.greet':       ('היי {name}', 'Hi {name}', 'Salut {name}', 'Привет, {name}', 'أهلاً {name}'),
-'pf.look':       ('צבע ומצב תצוגה', 'Colour and display', 'Couleur et affichage', 'Цвет и тема', 'اللون والعرض'),
-'a.greet.anon': ('{שותף|שותפה} למסע', 'partner', 'toi', '{напарник|напарница}', '{شريك|شريكة} الرحلة'),
+'pf.look': ('צבע ומצב תצוגה', 'Color and display', 'Couleur et affichage', 'Цвет и тема', 'اللون والعرض'),
+'a.greet.anon': ('{שותף|שותפה} למסע', 'friend', 'toi', '{напарник|напарница}', '{شريك|شريكة} الرحلة'),
 'a.level':       ('רמה', 'Level', 'Niveau', 'Уровень', 'المستوى'),
 'a.tab.goals':   ('מטרות', 'Goals', 'Objectifs', 'Цели', 'الأهداف'),
 'a.tab.body':    ('גוף', 'Body', 'Corps', 'Тело', 'الجسم'),
@@ -103,15 +103,15 @@ APP = {
 'w.new.ph':      ('משימה שבועית', 'Weekly mission', 'Mission hebdomadaire', 'Недельная задача', 'مهمة أسبوعية'),
 'w.target':      ('יעד', 'Target', 'Objectif', 'Цель', 'الهدف'),
 'w.st.win':      ('הושג', 'Met', 'Atteint', 'Достигнуто', 'تحقق'),
-'w.st.close': ('כמעט', 'Close', 'Presque', 'Почти', 'قريب'),
+'w.st.close': ('כמעט', 'Almost there', 'Presque', 'Почти', 'شبه مكتمل'),
 'w.st.going':    ('בתהליך', 'In progress', 'En cours', 'В процессе', 'قيد التنفيذ'),
 'w.st.none': ('מוכן להתחלה', 'Ready to start', 'À démarrer', 'Готово к старту', 'جاهزة للبدء'),
 'w.rev.t':       ('סיכום שבוע', 'Week review', 'Bilan de la semaine', 'Итоги недели', 'مراجعة الأسبوع'),
 'w.rev.s': ('כמה יעדים נסגרו השבוע? בדיקה אחת, ותמונה ברורה.', 'How many targets did you hit this week? One quick check, a clear picture.', "Combien d'objectifs atteints cette semaine\xa0? Un coup d'œil, et tout est clair.", 'Сколько целей выполнено за неделю? Один взгляд — и картина ясна.', 'كم هدفاً تحقّق هذا الأسبوع؟ نظرة واحدة، وصورة واضحة.'),
 'w.rev.btn': ('לסכם את השבוע', 'Review the week', 'Faire le bilan', 'Подвести итоги', '{راجع|راجعي} الأسبوع'),
 'w.rev.perfect': ('שבוע מושלם.', 'A perfect week.', 'Une semaine parfaite.', 'Идеальная неделя.', 'أسبوع مثالي.'),
-'w.rev.strong':  ('שבוע חזק.', 'A strong week.', 'Une bonne semaine.', 'Сильная неделя.', 'أسبوع قوي.'),
-'w.rev.start':   ('כל התחלה נחשבת.', 'Every start counts.', 'Chaque début compte.', 'Любое начало важно.', 'كل بداية تُحتسب.'),
+'w.rev.strong': ('שבוע חזק.', 'A strong week.', 'Une bonne semaine.', 'Сильная неделя.', 'أسبوع جيد.'),
+'w.rev.start': ('כל התחלה נחשבת.', 'Every start counts.', 'Chaque début compte.', 'Любое начало важно.', 'لكل بداية قيمتها.'),
 
 # ---------- body ----------
 'bd.hy.t':       ('בריאות והיגיינה', 'Health and hygiene', 'Santé et hygiène', 'Здоровье и гигиена', 'الصحة والنظافة'),
@@ -138,7 +138,7 @@ APP = {
 't.proof': ('ההוכחה נשמרה', 'Proof saved', 'Preuve enregistrée', 'Доказательство сохранено', 'حُفظ الإثبات'),
 
 # ---------- praise (random on completion) ----------
-'p.1': ('זה נחשב.', 'That counts.', 'Ça compte.', 'Засчитано.', 'هذا يُحتسب.'),
+'p.1': ('זה נחשב.', 'That counts.', 'Ça compte.', 'Засчитано.', 'هذا له قيمته.'),
 'p.2': ('עוד אחד בכיס.', 'One more in the bag.', 'Un de plus.', 'Ещё один в копилку.', 'واحدة أخرى أُنجزت.'),
 'p.3': ('ככה בונים רצף.', 'This is how a streak gets built.', "C'est ainsi qu'une série se construit.", 'Так и строится серия.', 'هكذا تُبنى السلسلة.'),
 'p.4': ('החלטת, ועשית.', 'You decided, and you did it.', "Tu as décidé, et tu l'as fait.", 'Решил{|а} — и сделал{|а}.', '{قررت|قررتِ}، {وفعلت|وفعلتِ}.'),
