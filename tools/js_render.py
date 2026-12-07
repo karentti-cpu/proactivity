@@ -808,7 +808,7 @@ function renderToday3(){
     return '<button type="button" class="t3idea t3chip'+(on?' on':'')+'" '+attrs+'>'+ic(on?'check':icon)+'<span>'+esc(text)+'</span></button>';
   }
   /* what was written down in the notes comes first: empty the head, then choose */
-  var notes=(S.notes||[]).filter(function(n){ return n.k==='todo' && n.t; });
+  var notes=(S.notes||[]).filter(function(n){ return (n.k==='todo' || n.k==='in') && n.t; });
   var picker=
     (notes.length && td.items.length<T3_MAX ? '<div class="mg-lab">'+esc(t('t3.pick.notes'))+'</div><div class="mg-picks">'+notes.map(function(n){
       return chip('data-t3note="'+n.id+'"','plus',n.t,false); }).join('')+'</div>' : '')+

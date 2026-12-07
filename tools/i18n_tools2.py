@@ -215,7 +215,13 @@ TOOLS2 = {
 
 # ---- notes ----
 'nt.t':   ('הפתקים שלי', 'My notes', 'Mes notes', 'Мои заметки', 'ملاحظاتي'),
-'nt.s': ('לכתוב מהר מה לעשות, מה לא לשכוח, ורעיונות. שום דבר לא הולך לאיבוד.', 'Jot down what to do, what not to forget, and ideas. Nothing gets lost.', 'Note en vitesse tes tâches, tes pense-bêtes et tes idées. Rien ne se perd.', 'Быстро записать дела, то, что нельзя забыть, и идеи. Ничего не потеряется.', 'اكتب بسرعة ما يجب فعله وما لا تريد أن تنساه وأفكارك. لا شيء يضيع.'),
+'nt.s': ('קודם לכתוב את כל מה שבראש. אחר כך, אם רוצים, לסדר: לעשות, לא לשכוח, רעיונות.', "First write down everything on your mind. Then, if you like, sort it: to do, don't forget, ideas.", "D'abord, note tout ce que tu as en tête. Ensuite, si tu veux, trie\xa0: à faire, à ne pas oublier, idées.", 'Сначала записать всё, что в голове. Потом, если хочется, разложить: сделать, не забыть, идеи.', 'أولاً اكتب كل ما في رأسك. بعد ذلك، إن أردت، صنّفه: مهام، لا تنسَ، أفكار.'),
+'nt.in': ('🧠 מה בראש', '🧠 On my mind', '🧠 Dans ma tête', '🧠 В голове', '🧠 ما في رأسي'),
+'nt.ph.in': ('מה בראש? לכתוב הכל, בלי לסדר', "What's on your mind? Write it all, no sorting", "Qu'as-tu en tête\xa0? Note tout, sans trier", 'Что в голове? Записать всё, не сортируя', 'ما الذي في رأسك؟ اكتب كل شيء دون ترتيب'),
+'nt.e.in': ('קודם לכתוב את כל מה שבראש, בלי לסדר. אחר כך, אם רוצים, ממיינים כל פתק, או מעבירים אותו ישר ל„היום שלי”.', 'First write down everything on your mind, without sorting. Then, if you like, sort each note, or move it straight to “My day”.', "D'abord, note tout ce que tu as en tête, sans trier. Ensuite, si tu veux, classe chaque note, ou envoie-la directement dans «\xa0Ma journée\xa0».", 'Сначала запиши всё, что в голове, не сортируя. Потом, если хочешь, разложи заметки или сразу перенеси нужное в «Мой день».', 'اكتب أولاً كل ما في رأسك دون ترتيب. بعد ذلك، إن أردت، صنّف كل ملاحظة، أو انقلها مباشرة إلى «يومي».'),
+'nt.sort': ('לסדר (לא חובה):', 'Sort (optional):', 'Classer (facultatif)\xa0:', 'Разложить (необязательно):', 'تصنيف (اختياري):'),
+'nt.k.idea': ('💡 רעיון', '💡 Idea', '💡 Idée', '💡 Идея', '💡 فكرة'),
+'nt.sorted': ('✓ {k}', '✓ {k}', '✓ {k}', '✓ {k}', '✓ {k}'),
 'nt.sub': ('לעשות, לא לשכוח, רעיונות', "To do, don't forget, ideas", 'À faire, à ne pas oublier, idées', 'Сделать, не забыть, идеи', 'مهام، لا تنسَ، أفكار'),
 'nt.todo': ('📝 לעשות', '📝 To do', '📝 À faire', '📝 Сделать', '📝 مهام'),
 'nt.rem': ('🔔 לא לשכוח', '🔔 Don\'t forget', '🔔 À ne pas oublier', '🔔 Не забыть', '🔔 لا تنسَ'),

@@ -422,8 +422,9 @@ function renderHard(){
 document.querySelectorAll('[data-hard]').forEach(function(b){ b.addEventListener('click',function(){ hardOn = hardOn===b.dataset.hard ? null : b.dataset.hard; renderHard(); }); });
 
 /* ================= notes =================
-   To do (no day yet), don't forget (shown on Today at its time), ideas. */
-var ntTab='todo', ntWhen='am';
+   First everything on my mind, unsorted ('in'); sorting is optional: to do
+   (no day yet), don't forget (shown on Today at its time), ideas. */
+var NT_KINDS=['in','todo','rem','idea'], ntTab='in', ntWhen='am', ntRemFor=null;
 function ntList(){ if(!S.notes) S.notes=[]; return S.notes; }
 function ntDue(n,now){
   var h=now.getHours();
@@ -442,15 +443,26 @@ function ntWhenLabel(w){
 function renderNotes(){
   var box=document.getElementById('notesBox'); if(!box) return;
   var L=ntList(), mine=L.filter(function(n){ return n.k===ntTab; });
-  var tabs='<div class="nt-tabs" role="tablist">'+['todo','rem','idea'].map(function(k){ var c=L.filter(function(n){ return n.k===k; }).length;
-    return '<button type="button" role="tab" class="nt-tab'+(ntTab===k?' on':'')+'" data-ntab="'+k+'">'+esc(t('nt.'+k))+(c?' <span class="numf">'+c+'</span>':'')+'</button>'; }).join('')+'</div>';
-  var when = ntTab==='rem' ? '<div class="nt-when"><span>'+esc(t('nt.when'))+'</span>'+['am','out','pm','any'].map(function(w){
-      return '<button type="button" class="t3o'+(ntWhen===w?' on':'')+'" data-nwhen="'+w+'">'+esc(t('nt.w.'+w))+'</button>'; }).join('')+
-    '<select data-nday aria-label="'+esc(t('nt.w.day'))+'" class="t3o'+(ntWhen.charAt(0)==='d'?' on':'')+'"><option value="">'+esc(t('nt.w.day'))+'</option>'+
-      [0,1,2,3,4,5,6].map(function(d){ return '<option value="d'+d+'"'+(ntWhen==='d'+d?' selected':'')+'>'+esc(ntWhenLabel('d'+d))+'</option>'; }).join('')+'</select></div>' : '';
-  var sg = ntTab==='idea' ? '' : '<div class="nt-sg"><span>'+esc(t('nt.sg'))+'</span>'+t('nt.sg.'+ntTab+'.'+ageK()).split('|').map(function(x){
+  /* each kind's label starts with its emoji: the emoji on top, the name under it */
+  var part=function(k,i){ var s=t('nt.'+k), j=s.indexOf(' '); return i ? s.slice(j+1) : s.slice(0,j); };
+  var tabs='<div class="nt-tabs" role="tablist">'+NT_KINDS.map(function(k){ var c=L.filter(function(n){ return n.k===k; }).length;
+    return '<button type="button" role="tab" class="nt-tab'+(ntTab===k?' on':'')+'" data-ntab="'+k+'"><i>'+part(k,0)+'</i><b>'+esc(part(k,1))+(c?' <span class="numf">'+c+'</span>':'')+'</b></button>'; }).join('')+'</div>';
+  /* the "when to remind me" chips: for a new reminder, or for a note being sorted into one (id) */
+  var whenRow=function(id){ var on=id ? null : ntWhen, at=id ? ' data-nfor="'+id+'"' : '';
+    return '<div class="nt-when"><span>'+esc(t('nt.when'))+'</span>'+['am','out','pm','any'].map(function(w){
+      return '<button type="button" class="t3o'+(on===w?' on':'')+'" data-nwhen="'+w+'"'+at+'>'+esc(t('nt.w.'+w))+'</button>'; }).join('')+
+    '<select data-nday'+at+' aria-label="'+esc(t('nt.w.day'))+'" class="t3o'+(on&&on.charAt(0)==='d'?' on':'')+'"><option value="">'+esc(t('nt.w.day'))+'</option>'+
+      [0,1,2,3,4,5,6].map(function(d){ return '<option value="d'+d+'"'+(on==='d'+d?' selected':'')+'>'+esc(ntWhenLabel('d'+d))+'</option>'; }).join('')+'</select></div>'; };
+  var when = ntTab==='rem' ? whenRow() : '';
+  var sg = (ntTab==='idea'||ntTab==='in') ? '' : '<div class="nt-sg"><span>'+esc(t('nt.sg'))+'</span>'+t('nt.sg.'+ntTab+'.'+ageK()).split('|').map(function(x){
       return '<button type="button" class="t3idea" data-nsg="'+esc(x)+'">'+ic('plus')+'<span>'+esc(x)+'</span></button>'; }).join('')+'</div>';
   var list = mine.length ? '<div class="nt-list">'+mine.map(function(n){
+      if(n.k==='in') return '<div class="nt-item nt-in"><span class="nt-t">'+esc(n.t)+'</span>'+
+        '<button type="button" class="t3act" data-ndel="'+n.id+'" aria-label="'+esc(t('c.delete'))+'">'+ic('x')+'</button>'+
+        '<div class="nt-sort"><span>'+esc(t('nt.sort'))+'</span>'+['todo','rem','idea'].map(function(k){ var nm=t(k==='idea'?'nt.k.idea':'nt.'+k);
+          return '<button type="button" class="nt-sb'+(k==='rem'&&ntRemFor===n.id?' on':'')+'" data-nsort="'+k+'" data-nid="'+n.id+'" title="'+esc(nm)+'" aria-label="'+esc(nm)+'">'+part(k,0)+'</button>'; }).join('')+
+          '<button type="button" class="btn btn-ghost btn-sm" data-nday-add="'+n.id+'">'+esc(t('nx.day.go'))+'</button></div>'+
+        (ntRemFor===n.id ? whenRow(n.id) : '')+'</div>';
       return '<div class="nt-item"><span class="nt-t">'+esc(n.t)+(n.k==='rem'?'<small>'+esc(ntWhenLabel(n.w))+'</small>':'')+'</span>'+
         (n.k==='todo' ? '<button type="button" class="btn btn-ghost btn-sm" data-nday-add="'+n.id+'">'+esc(t('nx.day.go'))+'</button>' : '')+
         (n.k==='idea' ? '<button type="button" class="btn btn-ghost btn-sm" data-ngoal="'+n.id+'">'+esc(t('nt.toGoal'))+'</button>' : '')+
@@ -460,13 +472,19 @@ function renderNotes(){
     '<button class="btn btn-primary" id="ntAdd">'+ic('plus')+'<span>'+esc(t('c.add'))+'</span></button></div>'+when+sg+list;
   var inp=box.querySelector('#ntIn');
   function add(v){ v=String(v||inp.value).trim(); if(!v){ inp.focus(); return; }
-    L.unshift({id:Date.now()+Math.floor(Math.random()*1000), k:ntTab, t:v, w: ntTab==='rem' ? ntWhen : null}); save(); renderNotes(); renderNoteStrip();
+    L.unshift({id:Date.now()+Math.floor(Math.random()*1000), k:ntTab, t:v, w: ntTab==='rem' ? ntWhen : null}); ntRemFor=null; save(); renderNotes(); renderNoteStrip();
     var ni=document.getElementById('ntIn'); if(ni) ni.focus(); }
   box.querySelector('#ntAdd').addEventListener('click',function(){ add(); });
   inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); add(); } });
-  box.querySelectorAll('[data-ntab]').forEach(function(b){ b.addEventListener('click',function(){ ntTab=b.dataset.ntab; renderNotes(); }); });
-  box.querySelectorAll('[data-nwhen]').forEach(function(b){ b.addEventListener('click',function(){ ntWhen=b.dataset.nwhen; renderNotes(); }); });
-  var sel=box.querySelector('[data-nday]'); if(sel) sel.addEventListener('change',function(){ if(sel.value){ ntWhen=sel.value; renderNotes(); } });
+  box.querySelectorAll('[data-ntab]').forEach(function(b){ b.addEventListener('click',function(){ ntTab=b.dataset.ntab; ntRemFor=null; renderNotes(); }); });
+  /* sorting a note from my mind: to do and idea at once; don't forget asks when first */
+  var sortTo=function(id,k,w){ var n=byId(id); if(!n) return; n.k=k; n.w=k==='rem' ? w : null; ntRemFor=null; save(); toast(t('nt.sorted',{k:t(k==='idea'?'nt.k.idea':'nt.'+k)})); renderNotes(); renderNoteStrip(); };
+  box.querySelectorAll('[data-nsort]').forEach(function(b){ b.addEventListener('click',function(){ var id=b.dataset.nid;
+    if(b.dataset.nsort==='rem'){ ntRemFor = ntRemFor===Number(id) ? null : Number(id); renderNotes(); } else sortTo(id,b.dataset.nsort); }); });
+  box.querySelectorAll('[data-nwhen]').forEach(function(b){ b.addEventListener('click',function(){
+    if(b.dataset.nfor) sortTo(b.dataset.nfor,'rem',b.dataset.nwhen); else { ntWhen=b.dataset.nwhen; renderNotes(); } }); });
+  box.querySelectorAll('[data-nday]').forEach(function(sel){ sel.addEventListener('change',function(){ if(!sel.value) return;
+    if(sel.dataset.nfor) sortTo(sel.dataset.nfor,'rem',sel.value); else { ntWhen=sel.value; renderNotes(); } }); });
   box.querySelectorAll('[data-nsg]').forEach(function(b){ b.addEventListener('click',function(){ add(b.dataset.nsg); }); });
   var byId=function(id){ return L.filter(function(n){ return String(n.id)===String(id); })[0]; };
   var drop=function(id){ S.notes=L.filter(function(n){ return String(n.id)!==String(id); }); L=S.notes; };
@@ -482,7 +500,7 @@ function renderNoteStrip(){
   var box=document.getElementById('noteStrip'); if(!box) return;
   var L=ntList(), now=new Date(), today=dayKey(), done=(S.remDone&&S.remDone.day===today) ? S.remDone.ids : [];
   var due=L.filter(function(n){ return n.k==='rem' && ntDue(n,now); });
-  var todo=L.filter(function(n){ return n.k==='todo'; }).length;
+  var todo=L.filter(function(n){ return n.k==='todo' || n.k==='in'; }).length;
   box.innerHTML=(due.length ? '<div class="ns-rem"><b>🔔 '+esc(t('nt.strip'))+':</b>'+due.map(function(n){ var d=done.indexOf(n.id)>=0;
       return '<button type="button" class="ns-chip'+(d?' on':'')+'" data-nsdone="'+n.id+'">'+(d?ic('check'):'')+'<span>'+esc(n.t)+'</span></button>'; }).join('')+'</div>' : '')+
     '<button type="button" class="ns-open" data-prac="page:notes">'+ic('edit')+'<span><b>'+esc(t('nt.open'))+(todo?' · '+esc(t('nt.n',{n:todo})):'')+'</b><small>'+esc(t('nt.strip.s'))+'</small></span>'+ic('chevron')+'</button>';

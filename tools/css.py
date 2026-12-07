@@ -2132,8 +2132,8 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .tl2-rock .tl2-in{flex:1;}
 .tl2-modal .btn-block{margin-top:4px;}
 /* ---- notes ---- */
-.nt-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:var(--ink-0);border:1px solid var(--ink-2);margin:0 0 12px;}
-.nt-tab{padding:9px 4px;border:0;border-radius:10px;background:none;font:inherit;font-weight:700;font-size:var(--t-sm);color:var(--fg-2);cursor:pointer;}
+.nt-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:14px;background:var(--ink-0);border:1px solid var(--ink-2);margin:0 0 12px;}
+.nt-tab{flex:1 1 0;min-width:min-content;line-height:1.25;text-wrap:balance;padding:9px 4px;border:0;border-radius:10px;background:none;font:inherit;font-weight:700;font-size:var(--t-sm);color:var(--fg-2);cursor:pointer;}
 .nt-tab.on{background:var(--ink-1);color:var(--fg);box-shadow:0 1px 4px rgba(0,0,0,.1);}
 .nt-tab span{color:var(--acc);}
 .nt-add{margin-bottom:8px;}
@@ -2146,6 +2146,14 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .nt-item{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid var(--ink-2);background:var(--ink-0);}
 .nt-t{flex:1;display:grid;gap:1px;line-height:1.45;}
 .nt-t small{color:var(--fg-3);font-size:var(--t-xs);}
+.nt-item.nt-in{flex-wrap:wrap;}
+.nt-sort{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:var(--t-xs);color:var(--fg-3);}
+.nt-sb{width:36px;height:36px;display:inline-grid;place-items:center;padding:0;border-radius:50%;border:1.5px solid var(--ink-3);background:var(--ink-1);font-size:17px;line-height:1;cursor:pointer;}
+.nt-sb.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);}
+.nt-sort .btn{margin-inline-start:auto;}
+.nt-tab i{display:block;font-style:normal;font-size:18px;line-height:1.2;}
+.nt-tab b{display:block;font-weight:inherit;}
+.nt-in .nt-when{flex-basis:100%;margin:2px 0 0;}
 .nt-empty{margin:4px 0 0;}
 /* ---- Today: don't forget ---- */
 .note-strip{display:grid;gap:8px;margin:0 0 var(--s3);}
