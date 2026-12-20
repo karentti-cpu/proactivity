@@ -1754,7 +1754,7 @@ function bindSettings(){
 }
 function renderDash(){
   renderVision(); renderGenderAsk(); renderToday3(); renderEvening(); renderBackupAsk(); renderDashStats(); renderGameRow(); renderTool(); renderPauseBtn(); renderPath(); renderGreet(); renderFbAsk();
-  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod(); homeOrder(); renderHomeOrd();
+  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod(); homeOrder(); renderHomeOrd(); renderLv(); renderEx();
 }
 
 
@@ -1941,10 +1941,9 @@ function pracBack(name){
   b.innerHTML=ic('chevron')+'<span data-i18n="'+k+'">'+esc(t(k))+'</span>';
 }
 function scrollToEl(id){ setTimeout(function(){ var el=document.getElementById(id)||document.querySelector(id); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); },80); }
-function pracBind(b){
-  if(b.dataset.pracBound) return; b.dataset.pracBound='1';
-  b.addEventListener('click',function(){
-    var a=b.dataset.prac.split(':'), k=a[0], v=a[1];
+function pracRun(act){
+    var a=act.split(':'), k=a[0], v=a[1];
+    exNote(act);
     if(k==='tool') tl2Open(v);
     else if(k==='vision'){ goPage('home'); visEdit=true; renderVision(); var vi=document.getElementById('visIn'); if(vi){ vi.scrollIntoView({block:'center'}); vi.focus(); } }
     else if(k==='page') goPage(v==='sheetc' ? 'sheet' : v);
@@ -1952,7 +1951,10 @@ function pracBind(b){
     else if(k==='game'){ gmPlayer={k:'me'}; goPage('games'); gmStart(v); }
     else if(k==='well'){ goPage('well'); scrollToEl('wl-'+v); }
     else if(k==='mean'){ goPage('values'); scrollToEl('.mn-card'); }
-  });
+}
+function pracBind(b){
+  if(b.dataset.pracBound) return; b.dataset.pracBound='1';
+  b.addEventListener('click',function(){ pracRun(b.dataset.prac); });
 }
 document.querySelectorAll('[data-prac]').forEach(pracBind);
 document.querySelectorAll('[data-go]').forEach(function(b){
@@ -1987,6 +1989,8 @@ function renderGreet(){
 }
 function startApp(){
   handleShare();
+  var exNew=takeEx(), exNow=exNew && S.tourSeen;   // someone already in the app goes straight to it
+  if(exNow) splashDone=true;
   showSplash();
   var name=P.name || t('a.greet.anon');
   renderGreet();
@@ -2009,6 +2013,7 @@ function startApp(){
   checkAchievements();
   goPage(lastTab());
   tourMaybe();
+  if(exNow) pracRun(S.ex.a);
 }
 
 document.querySelectorAll('.langbtn').forEach(function(b){
@@ -2041,6 +2046,7 @@ renderGoalOpts();
 });
 markSelected();
 captureRefParam();                 /* before load(): a ?ref= only counts on a fresh device */
+captureExParam();                  /* a practice sent in a link waits for the app to open */
 
 if(load()){
   loadLook(); loadGender(); applyTheme();     // the profile may carry an older look; the keys win

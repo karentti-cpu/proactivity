@@ -2062,7 +2062,7 @@ function tmTomBind(box){
 /* ================= the welcome tour =================
    Three short screens, once: the daily path, My day, and where everything
    else lives. Seen again from How to use it. */
-var TOUR=[{ic:'flag',k:0},{ic:'compass',k:1},{ic:'sun',k:2},{ic:'zap',k:3}], tourI=0;
+var TOUR_ALL=[{ic:'flag',k:0},{ic:'compass',k:1},{ic:'sun',k:2},{ic:'zap',k:3}], TOUR=TOUR_ALL, tourI=0;
 function tourShow(){
   var st=TOUR[tourI];
   document.getElementById('tourIc').innerHTML=ic(st.ic);
@@ -2073,7 +2073,7 @@ function tourShow(){
   nx.innerHTML=esc(t(last?'tr.go':'tr.next'))+' '+ic('arrow');
   document.getElementById('tourSkip').hidden=last;
 }
-function tourOpen(){ tourI=0; S.tourSeen=1; save(); goPage('home'); tourShow(); document.getElementById('tourModal').classList.add('on'); }
+function tourOpen(){ TOUR=TOUR_ALL.filter(function(s){ return s.k!==2 || lvOn('day'); }); tourI=0; S.tourSeen=1; save(); goPage('home'); tourShow(); document.getElementById('tourModal').classList.add('on'); }
 function tourClose(){ document.getElementById('tourModal').classList.remove('on'); }
 function tourMaybe(){
   if(S.tourSeen) return;

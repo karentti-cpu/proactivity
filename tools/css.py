@@ -1792,7 +1792,7 @@ a.t3act{display:inline-grid;place-items:center;color:var(--acc);}
 /* ---- phone: the tab strip becomes a bottom bar ---- */
 @media(max-width:760px){
   .tabs{position:fixed;inset-inline:0;inset-block-end:0;z-index:150;margin:0;gap:0;
-    display:grid;grid-template-columns:repeat(5,1fr);overflow:visible;
+    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);overflow:visible;   /* as many equal cells as tabs shown */
     background:var(--bar-bg);backdrop-filter:blur(14px);
     border-top:1px solid var(--ink-2);border-bottom:0;
     padding-bottom:env(safe-area-inset-bottom);}
@@ -2498,4 +2498,32 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 .fl-item b,.fl-item span,.vl-chip b,.vl-chip i{min-width:0;overflow-wrap:break-word;}
 .col-sw .colsw{flex-direction:column;justify-content:center;gap:6px;padding:10px 4px;text-align:center;}
 @media (max-width:420px){ html:lang(ru) .vl-group .vl-grid{grid-template-columns:minmax(0,1fr);} }
+
+/* ---- simple first: what is not open yet is not shown (js_simple) ---- */
+html.lv-set:not(.lv-day) #noteStrip, html.lv-set:not(.lv-day) #todayBox,
+html.lv-set:not(.lv-goals) .tab[data-page="goals"], html.lv-set:not(.lv-trk) .tab[data-page="sheet"],
+html.lv-set:not(.lv-all) #visionBox, html.lv-set:not(.lv-all) #todBox, html.lv-set:not(.lv-all) #dashStats,
+html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-set:not(.lv-all) #eveBox{display:none!important;}
+.lv-new:not([hidden]){display:flex;}
+.lv-new{gap:12px;align-items:flex-start;margin:0 0 var(--s3);padding:14px 16px;border-radius:var(--r-card);background:var(--ink-1);border:1px solid var(--acc);}
+.lv-new .lv-ic{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--on-acc);}
+.lv-new .lv-ic svg{width:18px;height:18px;}
+.lv-new b{display:block;font-size:var(--t-body);line-height:1.3;}
+.lv-new p{margin:4px 0 10px;color:var(--fg-2);font-size:var(--t-sm);line-height:1.45;}
+.lv-foot{margin:var(--s5) 0 var(--s3);padding:0 4px;text-align:center;}
+.lv-foot p{margin:0 0 8px;color:var(--fg-3);font-size:var(--t-sm);line-height:1.5;text-wrap:balance;}
+.lv-all{min-height:44px;padding:0 16px;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--fg-2);font:inherit;font-size:var(--t-sm);font-weight:600;cursor:pointer;}
+.lv-all:focus-visible{outline:2px solid var(--acc);outline-offset:2px;}
+/* ---- my practice this week ---- */
+.px-box{margin:0 0 var(--s3);padding:14px 16px 16px;border-radius:var(--r-card);background:var(--ink-1);border:2px solid var(--acc);}
+.px-top{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.px-lab{display:inline-flex;align-items:center;gap:6px;color:var(--acc);font-weight:700;font-size:var(--t-sm);}
+.px-lab svg{width:16px;height:16px;}
+.px-x{flex:none;display:grid;place-items:center;width:36px;height:36px;margin:-6px -8px -6px 0;border:0;border-radius:50%;background:transparent;color:var(--fg-3);cursor:pointer;}
+[dir="rtl"] .px-x{margin:-6px 0 -6px -8px;}
+.px-x svg{width:16px;height:16px;}
+.px-name{display:block;margin-top:6px;font-size:1.2rem;line-height:1.25;}
+.px-sub{margin:4px 0 0;color:var(--fg-2);font-size:var(--t-sm);line-height:1.45;}
+.px-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;}
+.px-n{color:var(--fg-3);font-size:var(--t-xs);}
 """

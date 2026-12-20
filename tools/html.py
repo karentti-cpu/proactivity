@@ -404,6 +404,8 @@ def build_body(logo):
 
  <div class="page" id="page-home" role="tabpanel">
   <p class="purpose-how" data-i18n="pu.how"></p>
+  <section class="lv-new" id="lvNew" hidden></section>
+  <section class="px-box" id="exBox" hidden></section>
   <section class="vision" id="visionBox"></section>
   <section class="dash-box gndask" id="gndBox" hidden>
    <h2 class="boxh">{i("user")}<span data-i18n="n.o.2.gender"></span></h2>
@@ -422,6 +424,7 @@ def build_body(logo):
   <section class="dash-box bkask" id="bkAsk" hidden></section>
   <div class="dstrip" id="dashStats"></div>
   <section class="home-ord" id="homeOrd"></section>
+  <div class="lv-foot" id="lvFoot" hidden></div>
  </div>
 
  <div class="page" id="page-more" role="tabpanel">
@@ -437,6 +440,12 @@ def build_body(logo):
    <p class="psub" data-i18n="col.s"></p>
    <div class="col-sw">{''.join(f'<button type="button" class="colsw" data-set-accent="{a}"><i></i><span data-i18n="th.acc.{a}"></span></button>' for a in ('sage', 'ocean', 'plum', 'bloom', 'flame', 'mint'))}</div>
    <div class="t3seg col-mode"><button type="button" data-set-theme="light">☀️ <span data-i18n="col.light"></span></button><button type="button" data-set-theme="dark">🌙 <span data-i18n="col.dark"></span></button></div>
+  </section>
+
+  <section class="dash-box" id="viewBox">
+   <h3 class="boxh">{i("sliders")}<span data-i18n="lv.t"></span></h3>
+   <p class="psub" data-i18n="lv.s"></p>
+   <div class="t3seg col-mode"><button type="button" data-set-view="auto" data-i18n="lv.v.auto"></button><button type="button" data-set-view="all" data-i18n="lv.v.all"></button></div>
   </section>
 
   <section class="dash-box" id="settingsBox">
