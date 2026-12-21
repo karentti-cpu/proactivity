@@ -413,6 +413,7 @@ def build_body(logo):
    <div class="opts">{opt("hgnd","m","user","o.iam.boy")}{opt("hgnd","f","user","o.iam.girl")}{opt("hgnd","n","compass","o.iam.na")}</div>
   </section>
   <section class="path-box" id="pathBox"></section>
+  <div class="need-row" id="needRow" hidden></div>
   <section class="note-strip" id="noteStrip"></section>
   <button type="button" class="pause-btn" id="pauseBtn" hidden></button>
   <section class="dash-box today3" id="todayBox"></section>

@@ -622,7 +622,7 @@ function renderInsight(){
    list, the avatar and the profile live on their own tabs. */
 /* the home screen in the order each person chooses (Settings of their own day):
    a section is one or more elements that move together */
-var HOME_SECS={path:['pathBox','pauseBtn'], notes:['noteStrip'], today:['todayBox','feelBtn'], tod:['todBox'], vision:['visionBox']};
+var HOME_SECS={path:['pathBox','needRow','pauseBtn'], notes:['noteStrip'], today:['todayBox','feelBtn'], tod:['todBox'], vision:['visionBox']};
 var HOME_DEF=['path','notes','today','tod','vision'];
 var HOME_NAME={path:'path.t', notes:'nt.open', today:'t3.t', tod:'tod.t', vision:'vis.box.t'};
 function homeKeys(){
@@ -1754,7 +1754,7 @@ function bindSettings(){
 }
 function renderDash(){
   renderVision(); renderGenderAsk(); renderToday3(); renderEvening(); renderBackupAsk(); renderDashStats(); renderGameRow(); renderTool(); renderPauseBtn(); renderPath(); renderGreet(); renderFbAsk();
-  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod(); homeOrder(); renderHomeOrd(); renderLv(); renderEx();
+  renderAvatarCard(); renderInvite(); renderNoteStrip(); renderTod(); homeOrder(); renderHomeOrd(); renderLv(); renderEx(); renderNeed();
 }
 
 

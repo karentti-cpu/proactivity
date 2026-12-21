@@ -2528,4 +2528,8 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .px-sub{margin:4px 0 0;color:var(--fg-2);font-size:var(--t-sm);line-height:1.45;}
 .px-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;}
 .px-n{color:var(--fg-3);font-size:var(--t-xs);}
+.need-row:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 var(--s3);}
+.need-t{flex:1 0 100%;color:var(--fg-2);font-size:var(--t-sm);}
+.need-chip{min-height:44px;padding:8px 14px;border:1px solid var(--ink-3);border-radius:999px;background:var(--ink-1);color:var(--fg);font:inherit;font-size:var(--t-sm);cursor:pointer;}
+.need-chip:hover{border-color:var(--acc);}
 """

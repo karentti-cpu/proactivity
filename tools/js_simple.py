@@ -112,4 +112,14 @@ function renderEx(){
   box.querySelector('[data-exgo]').onclick=function(){ pracRun(a); };
   box.querySelector('[data-exx]').onclick=function(){ S.ex=null; save(); renderEx(); toast(t('px.gone')); };
 }
+
+/* "Need something else now?" — two quick doors under the daily path */
+function renderNeed(){
+  var box=document.getElementById('needRow'); if(!box) return;
+  box.innerHTML='<span class="need-t">'+esc(t('need.t'))+'</span>'+
+    '<button type="button" class="need-chip" data-prac="page:notes"><span aria-hidden="true">🧠</span> '+esc(t('need.notes'))+'</button>'+
+    '<button type="button" class="need-chip" data-prac="tool:stuck"><span aria-hidden="true">🧱</span> '+esc(t('tl2.stuck.t'))+'</button>';
+  box.querySelectorAll('[data-prac]').forEach(pracBind);
+  box.hidden=false;
+}
 """

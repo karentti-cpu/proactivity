@@ -25,5 +25,7 @@ SIMPLE = {
 'px.go': ('לתרגל עכשיו', 'Practise now', 'Pratiquer maintenant', 'Практиковать сейчас', 'إلى التمرين الآن'),
 'px.n': ('ימי תרגול השבוע: {n}', 'Days practised this week: {n}', 'Jours de pratique cette semaine\xa0: {n}', 'Дней практики на этой неделе: {n}', 'أيام التمرين هذا الأسبوع: {n}'),
 'px.x': ('להסיר את התרגול מהמסך', 'Remove this practice from the screen', "Retirer cette pratique de l'écran", 'Убрать эту практику с экрана', 'إزالة هذا التمرين من الشاشة'),
+'need.t':  ('{צריך|צריכה} משהו אחר עכשיו?', 'Need something else right now?', "Besoin d'autre chose maintenant\xa0?", 'Нужно что-то другое прямо сейчас?', '{تحتاج|تحتاجين} شيئًا آخر الآن؟'),
+'need.notes': ('לרוקן את הראש', 'Empty my head', 'Vider ma tête', 'Разгрузить голову', 'تفريغ رأسي'),
 'px.gone': ('התרגול הוסר. אפשר למצוא אותו תמיד ב„תרגול”.', 'Removed. You can always find it in Practice.', 'Retirée. Tu la retrouves toujours dans Pratique.', 'Убрано. Её всегда можно найти в «Практике».', 'أُزيل. يمكن دائمًا إيجاده في «تمرين».'),
 }
