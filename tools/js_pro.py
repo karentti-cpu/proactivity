@@ -32,7 +32,7 @@ var PADDLE_JS='https://cdn.paddle.com/paddle/v2/paddle.js';
 var GOAL_FREE_MAX=3;                     /* active targets on the free tier */
 /* The one address on the site. Until checkout is configured this is how someone
    who wants to pay actually reaches you; after it, it is where questions go. */
-var CONTACT_EMAIL='ben.mor.04.2012@gmail.com';
+var CONTACT_EMAIL='karentti@gmail.com';
 
 /* A price with no token cannot charge anything, and a token with no price has
    nothing to sell, so both have to be there before a buy button appears. */
