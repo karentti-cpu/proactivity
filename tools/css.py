@@ -2502,7 +2502,7 @@ body:has(.modal-bg.on) .kmr-pill, body:has(#updBar:not([hidden])) .kmr-pill{disp
 /* ---- simple first: what is not open yet is not shown (js_simple) ---- */
 html.lv-set:not(.lv-day) #noteStrip, html.lv-set:not(.lv-day) #todayBox,
 html.lv-set:not(.lv-goals) .tab[data-page="goals"], html.lv-set:not(.lv-trk) .tab[data-page="sheet"],
-html.lv-set:not(.lv-all) #visionBox, html.lv-set:not(.lv-all) #todBox, html.lv-set:not(.lv-all) #dashStats,
+html.lv-set:not(.lv-all) #visionBox, html.lv-set:not(.lv-tod) #todBox, html.lv-set:not(.lv-all) #dashStats,
 html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-set:not(.lv-all) #eveBox{display:none!important;}
 .lv-new:not([hidden]){display:flex;}
 .lv-new{gap:12px;align-items:flex-start;margin:0 0 var(--s3);padding:14px 16px;border-radius:var(--r-card);background:var(--ink-1);border:1px solid var(--acc);}
@@ -2514,6 +2514,8 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .lv-foot p{margin:0 0 8px;color:var(--fg-3);font-size:var(--t-sm);line-height:1.5;text-wrap:balance;}
 .lv-all{min-height:44px;padding:0 16px;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--fg-2);font:inherit;font-size:var(--t-sm);font-weight:600;cursor:pointer;}
 .lv-all:focus-visible{outline:2px solid var(--acc);outline-offset:2px;}
+.tod-done{display:flex;align-items:center;gap:6px;margin:0 0 10px;color:var(--acc);font-weight:700;font-size:var(--t-sm);}
+.tod-done svg{width:16px;height:16px;flex:none;}
 /* ---- my practice this week ---- */
 .px-box{margin:0 0 var(--s3);padding:14px 16px 16px;border-radius:var(--r-card);background:var(--ink-1);border:2px solid var(--acc);}
 .px-top{display:flex;align-items:center;justify-content:space-between;gap:8px;}

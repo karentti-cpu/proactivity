@@ -20,6 +20,7 @@ SIMPLE = {
 'lv.v.all': ('הכול מההתחלה', 'Everything from the start', 'Tout dès le début', 'Всё сразу', 'كل شيء من البداية'),
 'lv.ok.all': ('עכשיו כל האפליקציה מוצגת', 'The whole app is now shown', "Toute l'application est maintenant affichée", 'Теперь показано всё приложение', 'التطبيق كله ظاهر الآن'),
 'lv.ok.auto': ('חזרה לתצוגה הפשוטה', 'Back to the simple view', "Retour à l'affichage simple", 'Снова простой вид', 'عودة إلى العرض البسيط'),
+'tod.done': ('סיימת את המסלול של היום. רוצה לנסות כלי אחד?', "You've finished today's path. Want to try one tool?", "Tu as fini ton parcours du jour. Envie d'essayer un outil\xa0?", 'Путь на сегодня пройден. Хочешь попробовать один инструмент?', 'أنهيت مسار اليوم. ما رأيك بتجربة أداة واحدة؟'),
 'px.t': ('התרגול שלי לשבוע', 'My practice this week', 'Ma pratique de la semaine', 'Моя практика на неделю', 'تمريني لهذا الأسبوع'),
 'px.go': ('לתרגל עכשיו', 'Practise now', 'Pratiquer maintenant', 'Практиковать сейчас', 'إلى التمرين الآن'),
 'px.n': ('ימי תרגול השבוע: {n}', 'Days practised this week: {n}', 'Jours de pratique cette semaine\xa0: {n}', 'Дней практики на этой неделе: {n}', 'أيام التمرين هذا الأسبوع: {n}'),

@@ -627,7 +627,7 @@ function renderTod(){
   var box=document.getElementById('todBox'); if(!box) return;
   var id=todPick(), d=TL2[id], liked=((tl2St().help[id]||[0,0])[0]>0);
   box.className='tod-box v-'+d.v;
-  box.innerHTML='<div class="tod-top"><span class="tod-lab">'+ic('sparkles')+esc(t('tod.t'))+'</span><em class="pr-min">⏱ '+esc(t('tl2.mins',{n:prMin('tool:'+id)}))+'</em></div>'+
+  box.innerHTML=(lvOn('all') ? '' : '<p class="tod-done">'+ic('check')+'<span>'+esc(t('tod.done'))+'</span></p>')+'<div class="tod-top"><span class="tod-lab">'+ic('sparkles')+esc(t('tod.t'))+'</span><em class="pr-min">⏱ '+esc(t('tl2.mins',{n:prMin('tool:'+id)}))+'</em></div>'+
     '<div class="tod-main"><span class="tod-ic">'+ic(d.icon)+'</span><div><b>'+esc(t('tl2.'+id+'.t'))+'</b><span>'+esc(t('tl2.'+id+'.s'))+'</span>'+
       (liked ? '<small class="tod-liked">'+esc(t('tod.liked'))+'</small>' : '')+'</div></div>'+
     '<p class="tod-why">'+esc(t('tl2.'+id+'.w'))+'</p>'+

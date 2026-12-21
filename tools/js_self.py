@@ -1802,7 +1802,7 @@ function renderPath(){
   var done=pathDone(), n=PATH_STEPS.filter(function(s){ return done[s.k]; }).length, today=dayKey();
   if(!S.full) S.full={};
   var fresh=false;
-  if(n===4 && !S.full[today]){ S.full[today]=1; fresh=true; addPts(20); save(); setTimeout(celebrate,300); toast(t('path.fullxp')); }
+  if(n===4 && !S.full[today]){ S.full[today]=1; fresh=true; addPts(20); save(); setTimeout(celebrate,300); toast(t('path.fullxp')); renderTod(); renderLv(); }
   var next=PATH_STEPS.filter(function(s){ return !done[s.k]; })[0], streak=fullStreak();
   var Ltoday=(S.log||{})[today]||{}, yd=new Date(); yd.setDate(yd.getDate()-1);
   var ya=((S.log||{})[dayKey(yd)]||{}).ahead, yPlan=(ya && ya.o && ya.t && new Date().getHours()<17) ? ya : null;

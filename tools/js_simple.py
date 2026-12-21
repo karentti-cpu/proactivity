@@ -22,13 +22,14 @@ function lvParts(){
     day:   s>=2 || (S.notes||[]).length>0 || td.some(function(x){ return x.t && x.t.trim(); }),
     goals: s>=3 || (S.goals||[]).length>0,
     trk:   s>=3 || ((S.trk||{}).list||[]).length>0,
+    tod:   s>=3 || !!(S.full||{})[dayKey()],   // the tool of the day comes after today's path, as a bonus
     all:   s>=3
   };
 }
 function lvOn(k){ return !!lvParts()[k]; }
 function renderLv(){
   var p=lvParts(), s=lvStage(), r=document.documentElement;
-  ['day','goals','trk','all'].forEach(function(k){ r.classList.toggle('lv-'+k, !!p[k]); });
+  ['day','goals','trk','tod','all'].forEach(function(k){ r.classList.toggle('lv-'+k, !!p[k]); });
   r.classList.add('lv-set');
   if(S.lvSeen==null){ S.lvSeen=s; save(); }      // first run, or a user from before this: no news
   var box=document.getElementById('lvNew');
