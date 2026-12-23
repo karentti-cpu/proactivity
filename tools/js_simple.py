@@ -79,15 +79,20 @@ function captureExParam(){
   try{
     var p=new URLSearchParams(location.search); if(!p.has('ex')) return;
     var a=exAct(p.get('ex')); if(a) localStorage.setItem('proactive_ex', a);
-    p.delete('ex'); var q=p.toString();
+    /* pv=1: the therapist previews the practice before sending it - open it, keep nothing */
+    if(a && p.get('pv')==='1') localStorage.setItem('proactive_expv','1'); else localStorage.removeItem('proactive_expv');
+    p.delete('ex'); p.delete('pv'); var q=p.toString();
     history.replaceState(null, '', location.pathname+(q?'?'+q:'')+location.hash);
   }catch(e){}
 }
 function takeEx(){
-  var a=null; try{ a=localStorage.getItem('proactive_ex'); localStorage.removeItem('proactive_ex'); }catch(e){}
-  if(!exEl(a)) return false;
+  var a=null, pv=false;
+  try{ a=localStorage.getItem('proactive_ex'); pv=localStorage.getItem('proactive_expv')==='1';
+    localStorage.removeItem('proactive_ex'); localStorage.removeItem('proactive_expv'); }catch(e){}
+  if(!exEl(a)) return null;
+  if(pv) return {a:a, pv:true};
   if(!S.ex || S.ex.a!==a) S.ex={a:a, days:[]};
-  save(); return true;
+  save(); return {a:a, pv:false};
 }
 /* every opening of the practice, from the card or from Practice, counts its day */
 function exNote(a){

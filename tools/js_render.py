@@ -1989,7 +1989,7 @@ function renderGreet(){
 }
 function startApp(){
   handleShare();
-  var exNew=takeEx(), exNow=exNew && S.tourSeen;   // someone already in the app goes straight to it
+  var ex=takeEx(), exNow=ex && (ex.pv || S.tourSeen);   // someone already in the app (or a preview) goes straight to it
   if(exNow) splashDone=true;
   showSplash();
   var name=P.name || t('a.greet.anon');
@@ -2012,8 +2012,8 @@ function startApp(){
   renderDash();
   checkAchievements();
   goPage(lastTab());
-  tourMaybe();
-  if(exNow) pracRun(S.ex.a);
+  if(!(ex && ex.pv)) tourMaybe();
+  if(exNow) pracRun(ex.a);
 }
 
 document.querySelectorAll('.langbtn').forEach(function(b){
