@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>בידיים שלי? ערכה להדפסה</title>
-<meta name="claude:search" content="A printable Hebrew card game about what is and is not in my hands, based on the circle of influence. It holds a sorting board with two circles, 45 situation cards in three age versions (ages 4 to 7, 8 to 12, parent and child), blank cards, a rules page with cooperative, competitive and pairs modes, and a guide for parents and therapists. Laid out as A4 pages to print and cut, like a therapeutic board game kit.">
+<meta name="claude:search" content="A printable Hebrew card game about what is and is not in my hands, based on the circle of influence. It holds a sorting board with two circles, 60 situation cards in four age versions (ages 4 to 7, 8 to 12, teenagers, parent and child), blank cards, a rules page with cooperative, competitive and pairs modes, and a guide for parents and therapists. Laid out as A4 pages to print and cut, like a therapeutic board game kit.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--g:#3D7B5E;--g2:#24533E;--or:#F0A247;--cr:#FBF8F1;--ink:#1d2b24;--mut:#5b6b62;--teal:#2A8C8C;--plum:#8C5A9E;--line:#c9d6ce}
+:root{color-scheme:light;--g:#3D7B5E;--g2:#24533E;--or:#F0A247;--cr:#FBF8F1;--ink:#1d2b24;--mut:#5b6b62;--teal:#2A8C8C;--plum:#8C5A9E;--navy:#3B5BA5;--line:#c9d6ce}
 *{box-sizing:border-box;min-width:0}
 html{direction:rtl}
 body{margin:0;background:#dfe7e2;color:var(--ink);font:16px/1.5 Rubik,"Noto Color Emoji",system-ui,sans-serif}
@@ -28,10 +28,10 @@ body{margin:0;background:#dfe7e2;color:var(--ink);font:16px/1.5 Rubik,"Noto Colo
 h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
 .cov ul,.rules ul,.guide ul{margin:0;padding-inline-start:6mm}
 .cov li,.rules li,.guide li{margin:0 0 1.6mm;font-size:11.5pt}
-.vers{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3mm}
-.ver{border-radius:4mm;padding:4mm;color:#fff;font-size:11pt;line-height:1.35}
-.ver b{display:block;font-size:14pt}
-.v1{background:var(--or);color:#3b2608}.v2{background:var(--teal)}.v3{background:var(--plum)}
+.vers{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm}
+.ver{border-radius:4mm;padding:3.5mm;color:#fff;font-size:10pt;line-height:1.35}
+.ver b{display:block;font-size:12.5pt}
+.v1{background:var(--or);color:#3b2608}.v2{background:var(--teal)}.v3{background:var(--plum)}.v4{background:var(--navy)}
 .foot{margin-top:auto;font-size:9.5pt;color:var(--mut)}
 /* board */
 .brd{display:flex;flex-direction:column;align-items:center;height:100%;padding:12mm 10mm}
@@ -44,7 +44,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
 .inner .big,.lab .big{font-size:30pt;display:block;line-height:1.1}
 .legend{margin-top:7mm;display:flex;gap:8mm;font-size:11pt;color:var(--mut)}
 /* rules + guide */
-.rules,.guide{padding:13mm 15mm;height:100%;display:flex;flex-direction:column}
+.rules,.guide{padding:12mm 15mm;height:100%;display:flex;flex-direction:column}
 .rules h2,.guide h2{margin:0 0 2mm;font-size:24pt;color:var(--g2)}
 .rules .lead,.guide .lead{margin:0 0 3mm;font-size:11.5pt;color:var(--mut)}
 .modes{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3mm}
@@ -52,10 +52,12 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
 .mode h4{margin:0 0 2mm;font-size:13pt}
 .mode p{margin:0 0 1.6mm}
 .m1{border-color:var(--g);background:#f1f7f3}.m2{border-color:var(--or);background:#fdf6ea}.m3{border-color:var(--teal);background:#eef7f7}
-.box{border-radius:4mm;background:var(--cr);padding:4mm 5mm;margin-top:4mm;font-size:11pt}
+.box{border-radius:4mm;background:var(--cr);padding:3.5mm 5mm;margin-top:3.5mm;font-size:10.5pt}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.two .box{margin-top:3.5mm}
 .box h4{margin:0 0 1.5mm;font-size:12.5pt;color:var(--g2)}
 .tokens{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);border:0.4mm dashed #9aa9a0}
-.tok{height:30mm;display:flex;flex-direction:column;align-items:center;justify-content:center;border-inline-start:0.4mm dashed #9aa9a0;font-weight:700;font-size:12pt;color:var(--g2)}
+.tok{height:22mm;display:flex;flex-direction:column;align-items:center;justify-content:center;border-inline-start:0.4mm dashed #9aa9a0;font-weight:700;font-size:12pt;color:var(--g2)}
 .tok:first-child{border-inline-start:0}
 .tok span{font-size:16pt}
 .tok small{font-weight:400;font-size:8.5pt;color:var(--mut)}
@@ -70,7 +72,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
 .card{border:0.35mm dashed #9aa9a0;position:relative;display:flex;flex-direction:column;align-items:center;padding:0 5mm 15mm;text-align:center}
 .card:not(.blank) .emo{margin-top:auto}.card:not(.blank) .txt{margin-bottom:auto}
 .strip{align-self:stretch;margin:4mm -1mm 0;border-radius:2.5mm;padding:1.3mm 3mm;font-size:8.5pt;font-weight:700;display:flex;justify-content:space-between;color:#fff}
-.a1 .strip{background:var(--or);color:#3b2608}.a2 .strip{background:var(--teal)}.a3 .strip{background:var(--plum)}
+.a1 .strip{background:var(--or);color:#3b2608}.a2 .strip{background:var(--teal)}.a3 .strip{background:var(--plum)}.a4 .strip{background:var(--navy)}
 .emo{font-size:21mm;line-height:1;margin:6mm 0 3mm;font-family:"Noto Color Emoji",sans-serif}
 .a1 .emo{font-size:27mm;margin-top:8mm}
 .txt{font-weight:700;font-size:14.5pt;line-height:1.2;text-wrap:balance}
@@ -86,7 +88,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
 </head><body>
 <header class="top">
   <h1>בידיים שלי? ערכה להדפסה</h1>
-  <p>10 עמודי A4: לוח מיון, כללים, הסבר להורים ולמטפלים, ו־54 קלפים בשלוש גרסאות גיל.</p>
+  <p>12 עמודי A4: לוח מיון, כללים, הסבר להורים ולמטפלים, ו־72 קלפים בארבע גרסאות גיל.</p>
   <p>זו תצוגה של הערכה. להדפסה משתמשים בקובץ ה־PDF של הערכה.</p>
 </header>
 
@@ -100,15 +102,16 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
   <h3>מה בערכה</h3>
   <ul>
     <li>לוח מיון עם שני מעגלים</li>
-    <li>45 קלפי מצבים בשלוש גרסאות גיל, ועוד 9 קלפים ריקים למצבים משלכם</li>
+    <li>60 קלפי מצבים בארבע גרסאות גיל, ועוד 12 קלפים ריקים למצבים משלכם</li>
     <li>דף כללים: 🤝 יחד · 🏆 כל אחד לעצמו · 👥 זוגות</li>
     <li>4 קלפי „עזרה מחבר”</li>
     <li>דף הסבר להורים ולמטפלים</li>
   </ul>
-  <h3>שלוש גרסאות</h3>
+  <h3>ארבע גרסאות</h3>
   <div class="vers">
     <div class="ver v1"><b>🌱 גילאי 4–7</b>תמונה גדולה ומילים מעטות. המבוגר קורא את הקלף.</div>
     <div class="ver v2"><b>🚀 גילאי 8–12</b>מצבים מהבית ומבית הספר. עם רמז הפוך בתחתית.</div>
+    <div class="ver v4"><b>🎧 מתבגרים</b>גילאי 13–18: רשתות, חברים, לחץ ומבחנים. עם רמז הפוך.</div>
     <div class="ver v3"><b>🏡 הורה וילד</b>מצבים של ילדים ושל מבוגרים, לשחק יחד.</div>
   </div>
   <h3>איך מדפיסים</h3>
@@ -127,7 +130,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
     <div class="lab"><span class="big">☁️</span>לא בידיים שלי<small>דברים שקורים, ואי אפשר לשלוט בהם</small></div>
     <div class="inner"><span class="big">✋</span>בידיים שלי<small>מה שאפשר לבחור לעשות</small></div>
   </div>
-  <div class="legend"><span>🌱 4–7</span><span>🚀 8–12</span><span>🏡 הורה וילד</span></div>
+  <div class="legend"><span>🌱 4–7</span><span>🚀 8–12</span><span>🎧 13–18</span><span>🏡 הורה וילד</span></div>
 </div></section>
 
 <section class="page"><div class="rules">
@@ -138,7 +141,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
       <li>שולפים קלף וקוראים אותו בקול.</li>
       <li>מחליטים: בידיים שלי ✋ או לא בידיים שלי ☁️, ומניחים במעגל המתאים.</li>
       <li>מסבירים במשפט אחד למה.</li>
-      <li>אם הקלף בענן, שואלים יחד: <b>„ומה כן בידיים שלי?”</b> ומוצאים דבר אחד. בקלפים לגילאי 8 ומעלה יש רמז הפוך בתחתית.</li>
+      <li>אם הקלף בענן, שואלים יחד: <b>„ומה כן בידיים שלי?”</b> ומוצאים דבר אחד. מגיל 8 ומעלה יש בתחתית הקלף רמז הפוך.</li>
     </ul>
   </div>
   <div class="modes">
@@ -165,9 +168,12 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
       <li>בסוף המשחק כל אחד אומר דבר אחד שבידיים שלו השבוע.</li>
     </ul>
   </div>
-  <div class="box"><h4>🌱 לגילאי 4–7</h4>
+  <div class="two"><div class="box"><h4>🌱 לגילאי 4–7</h4>
     המבוגר קורא את הקלף, והילד מניח אותו על היד ✋ או על הענן ☁️. במקום נקודות אפשר לתת מדבקה או חרוז. בלי שעון, ו־5 עד 6 קלפים מספיקים למשחק אחד.
   </div>
+  <div class="box"><h4>🎧 למתבגרים</h4>
+    עובד טוב בקבוצה ובזוגות. אפשר להוסיף כלל: מי שרוצה מספר על פעם שזה קרה לו, ומקבל נקודה. זה לא חובה. קלפים ריקים שכותבים בעצמם הם בדרך כלל החלק הכי מדויק במשחק.
+  </div></div>
   <p class="cut" style="margin-top:5mm">✂ קלפי „עזרה מחבר”, לגזור:</p>
   <div class="tokens">
     <div class="tok"><span>🙌</span>עזרה מחבר<small>פעם אחת במשחק</small></div>
@@ -198,6 +204,7 @@ h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
     <li>חלק מהקלפים פתוחים לוויכוח, וזה הכי טוב. למשל „חבר לא רוצה לשחק”: מה שהחבר מרגיש לא בידיים שלי, אבל מה אני עושה עכשיו כן.</li>
     <li>ההסבר חשוב יותר מהמעגל. אפשר להניח קלף על הקו שבין המעגלים ולדבר על שני החלקים.</li>
     <li>בקלפים הריקים אפשר לכתוב מצבים מהחיים של הילד או של המשפחה. בדרך כלל הם המעניינים ביותר.</li>
+    <li>עם מתבגרים: נותנים להם לכתוב קלפים משלהם, בלי חובה לשתף מה כתבו. השאלה „בידיים שלי?” עובדת היטב גם על רשתות חברתיות ועל לחץ חברתי.</li>
   </ul>
   <h3>אחרי המשחק</h3>
   <ul>
@@ -225,6 +232,12 @@ const V={
   ['📝','המבחן יצא קשה','להתכונן בזמן, לשאול שאלות'],['👀','מה אחרים חושבים עליי','איך להתנהג עם אחרים'],['⚽','מי ייבחר לנבחרת','להתאמן, לעודד את הקבוצה'],
   ['🌧️','גשם ביום הטיול','מעיל, או משחק טוב בבית'],['🔢','הציון של חבר','לפרגן, ללמוד יחד'],['🧑‍🏫','המורה החליפה מקומות ישיבה','להכיר את השכן החדש'],
   ['👦','אח קטן מעצבן','לבקש מקום שקט, לספר להורה'],['📅','כמה שיעורי בית קיבלנו','לחלק אותם לחלקים קטנים']]},
+ a4:{lab:'🎧 13–18', list:[
+  ['📱','כמה זמן לגלול ברשתות'],['💬','מה לשלוח בקבוצה כשכועסים'],['🛌','כמה לישון לפני מבחן'],['🙅','להגיד „לא” ללחץ של חברים'],['🧑‍🤝‍🧑','לבקש עזרה ממבוגר שסומכים עליו'],
+  ['🔄','איך להגיב לביקורת'],['🎸','כמה זמן להשקיע בתחביב'],
+  ['❤️','כמה לייקים יקבל הפוסט','מה לפרסם, ומה לא'],['⌛','מישהו לא עונה להודעה','לחכות, ובינתיים לעשות משהו אחר'],['🏫','ציון שכבר נקבע','לבדוק את הטעויות, להתכונן לבא'],
+  ['👥','מה אומרים עליי מאחורי הגב','עם מי לבלות, ומה לענות'],['📰','חדשות קשות','לצפות פחות, לדבר עם מישהו'],['🏠','החוקים בבית','לבקש לדבר עליהם ברוגע'],
+  ['🌱','איך הגוף משתנה בגיל ההתבגרות','לישון, לאכול, לשאול שאלות'],['🎭','אם יבחרו אותי להצגה או לנבחרת','להתכונן, ולנסות בכל מקרה']]},
  a3:{lab:'🏡 הורה וילד', list:[
   ['🗣️','מה אומרים כשכועסים'],['📺','כמה זמן מסך בערב'],['💛','להגיד תודה'],['🤗','לבקש חיבוק'],['🎈','לתכנן משהו כיף לסוף השבוע'],
   ['🛏️','ללכת לישון בזמן'],['🧩','מה עושים כשמשעמם'],
