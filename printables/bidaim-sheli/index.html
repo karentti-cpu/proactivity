@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>בידיים שלי? ערכה להדפסה</title>
+<meta name="claude:search" content="A printable Hebrew card game about what is and is not in my hands, based on the circle of influence. It holds a sorting board with two circles, 45 situation cards in three age versions (ages 4 to 7, 8 to 12, parent and child), blank cards, a rules page with cooperative, competitive and pairs modes, and a guide for parents and therapists. Laid out as A4 pages to print and cut, like a therapeutic board game kit.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#3D7B5E;--g2:#24533E;--or:#F0A247;--cr:#FBF8F1;--ink:#1d2b24;--mut:#5b6b62;--teal:#2A8C8C;--plum:#8C5A9E;--line:#c9d6ce}
+*{box-sizing:border-box;min-width:0}
+html{direction:rtl}
+body{margin:0;background:#dfe7e2;color:var(--ink);font:16px/1.5 Rubik,"Noto Color Emoji",system-ui,sans-serif}
+.top{max-width:900px;margin:0 auto;padding:20px max(5vw,16px,env(safe-area-inset-left,0px)) 4px;padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top h1{margin:0 0 6px;font-size:clamp(26px,5vw,38px);line-height:1.1}
+.top p{margin:0 0 12px;color:var(--mut)}
+.dl{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--g);color:#fff;font-weight:700;text-decoration:none}
+.dl:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px 0 40px}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+@page{size:A4;margin:0}
+@media print{body{background:#fff}.top{display:none}.pages{display:block;padding:0}.page{box-shadow:none;break-after:page;zoom:1!important}}
+/* cover */
+.cov{padding:22mm 18mm;display:flex;flex-direction:column;height:100%;background:linear-gradient(180deg,var(--cr),#fff 60%)}
+.brand{font-weight:700;color:var(--g);font-size:13pt}
+.cov h2{font-size:52pt;line-height:1;margin:10mm 0 4mm;color:var(--g2)}
+.cov .sub{font-size:15pt;margin:0 0 8mm;color:var(--ink);max-width:150mm}
+.hand{position:absolute;left:16mm;top:20mm;width:62mm;height:62mm;border-radius:50%;background:var(--g);display:grid;place-items:center;font-size:34mm;box-shadow:0 0 0 9mm #e3efe8,0 0 0 18mm #f6efe1}
+h3{font-size:15pt;margin:7mm 0 2mm;color:var(--g2)}
+.cov ul,.rules ul,.guide ul{margin:0;padding-inline-start:6mm}
+.cov li,.rules li,.guide li{margin:0 0 1.6mm;font-size:11.5pt}
+.vers{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3mm}
+.ver{border-radius:4mm;padding:4mm;color:#fff;font-size:11pt;line-height:1.35}
+.ver b{display:block;font-size:14pt}
+.v1{background:var(--or);color:#3b2608}.v2{background:var(--teal)}.v3{background:var(--plum)}
+.foot{margin-top:auto;font-size:9.5pt;color:var(--mut)}
+/* board */
+.brd{display:flex;flex-direction:column;align-items:center;height:100%;padding:12mm 10mm}
+.brd h2{margin:0;font-size:26pt;color:var(--g2)}
+.brd .tip{margin:1mm 0 6mm;font-size:10.5pt;color:var(--mut)}
+.outer{width:186mm;height:186mm;border-radius:50%;background:#f6efe1;border:1.2mm solid var(--or);position:relative;display:grid;place-items:center}
+.outer .lab{position:absolute;top:9mm;left:0;right:0;text-align:center;font-weight:800;font-size:20pt;color:#8a5a12}
+.outer .lab small,.inner small{display:block;font-weight:500;font-size:10.5pt;color:var(--mut)}
+.inner{width:104mm;height:104mm;border-radius:50%;background:#e3efe8;border:1.2mm solid var(--g);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:12mm;text-align:center;font-weight:800;font-size:20pt;color:var(--g2)}
+.inner .big,.lab .big{font-size:30pt;display:block;line-height:1.1}
+.legend{margin-top:7mm;display:flex;gap:8mm;font-size:11pt;color:var(--mut)}
+/* rules + guide */
+.rules,.guide{padding:13mm 15mm;height:100%;display:flex;flex-direction:column}
+.rules h2,.guide h2{margin:0 0 2mm;font-size:24pt;color:var(--g2)}
+.rules .lead,.guide .lead{margin:0 0 3mm;font-size:11.5pt;color:var(--mut)}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3mm}
+.mode{border:0.6mm solid var(--line);border-radius:4mm;padding:4mm;font-size:10.5pt;line-height:1.42}
+.mode h4{margin:0 0 2mm;font-size:13pt}
+.mode p{margin:0 0 1.6mm}
+.m1{border-color:var(--g);background:#f1f7f3}.m2{border-color:var(--or);background:#fdf6ea}.m3{border-color:var(--teal);background:#eef7f7}
+.box{border-radius:4mm;background:var(--cr);padding:4mm 5mm;margin-top:4mm;font-size:11pt}
+.box h4{margin:0 0 1.5mm;font-size:12.5pt;color:var(--g2)}
+.tokens{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);border:0.4mm dashed #9aa9a0}
+.tok{height:30mm;display:flex;flex-direction:column;align-items:center;justify-content:center;border-inline-start:0.4mm dashed #9aa9a0;font-weight:700;font-size:12pt;color:var(--g2)}
+.tok:first-child{border-inline-start:0}
+.tok span{font-size:16pt}
+.tok small{font-weight:400;font-size:8.5pt;color:var(--mut)}
+.cut{font-size:8.5pt;color:var(--mut);margin:0 0 1mm}
+.q{display:flex;gap:6mm;align-items:center;margin-top:auto;border-top:0.4mm solid var(--line);padding-top:5mm}
+.q svg{width:32mm;height:32mm;flex:none}
+.q p{margin:0;font-size:11pt}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:2mm}
+.say div{background:#f1f7f3;border-radius:3mm;padding:3mm 4mm;font-size:11pt}
+/* cards */
+.grid{position:absolute;left:10.5mm;top:16.5mm;width:189mm;height:264mm;display:grid;grid-template-columns:repeat(3,63mm);grid-template-rows:repeat(3,88mm)}
+.card{border:0.35mm dashed #9aa9a0;position:relative;display:flex;flex-direction:column;align-items:center;padding:0 5mm 15mm;text-align:center}
+.card:not(.blank) .emo{margin-top:auto}.card:not(.blank) .txt{margin-bottom:auto}
+.strip{align-self:stretch;margin:4mm -1mm 0;border-radius:2.5mm;padding:1.3mm 3mm;font-size:8.5pt;font-weight:700;display:flex;justify-content:space-between;color:#fff}
+.a1 .strip{background:var(--or);color:#3b2608}.a2 .strip{background:var(--teal)}.a3 .strip{background:var(--plum)}
+.emo{font-size:21mm;line-height:1;margin:6mm 0 3mm;font-family:"Noto Color Emoji",sans-serif}
+.a1 .emo{font-size:27mm;margin-top:8mm}
+.txt{font-weight:700;font-size:14.5pt;line-height:1.2;text-wrap:balance}
+.a1 .txt{font-size:16pt}
+.hint{position:absolute;left:4mm;right:4mm;bottom:4mm;transform:rotate(180deg);font-size:8.5pt;line-height:1.3;color:var(--mut);border-bottom:0.3mm solid var(--line);padding-bottom:1.5mm}
+.hint b{color:var(--g)}
+.blank .lines{margin-top:6mm;align-self:stretch;display:grid;gap:7mm}
+.blank .lines i{display:block;border-bottom:0.35mm solid var(--line)}
+.blank .txt{font-size:11pt;font-weight:500;color:var(--mut);margin-top:6mm}
+.pgno{position:absolute;bottom:5mm;left:0;right:0;text-align:center;font-size:8pt;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head><body>
+<header class="top">
+  <h1>בידיים שלי? ערכה להדפסה</h1>
+  <p>10 עמודי A4: לוח מיון, כללים, הסבר להורים ולמטפלים, ו־54 קלפים בשלוש גרסאות גיל.</p>
+  <p>זו תצוגה של הערכה. להדפסה משתמשים בקובץ ה־PDF של הערכה.</p>
+</header>
+
+<div class="pages" id="pages">
+
+<section class="page"><div class="cov">
+  <div class="brand">Proacty · משחקים לתרגול</div>
+  <div class="hand" aria-hidden="true">✋</div>
+  <h2>בידיים שלי?</h2>
+  <p class="sub">משחק מיון קלפים: מה בידיים שלנו, מה לא, ומה כן אפשר לעשות גם כשמשהו לא בשליטתנו. לילדים, להורים ולמבוגרים.</p>
+  <h3>מה בערכה</h3>
+  <ul>
+    <li>לוח מיון עם שני מעגלים</li>
+    <li>45 קלפי מצבים בשלוש גרסאות גיל, ועוד 9 קלפים ריקים למצבים משלכם</li>
+    <li>דף כללים: 🤝 יחד · 🏆 כל אחד לעצמו · 👥 זוגות</li>
+    <li>4 קלפי „עזרה מחבר”</li>
+    <li>דף הסבר להורים ולמטפלים</li>
+  </ul>
+  <h3>שלוש גרסאות</h3>
+  <div class="vers">
+    <div class="ver v1"><b>🌱 גילאי 4–7</b>תמונה גדולה ומילים מעטות. המבוגר קורא את הקלף.</div>
+    <div class="ver v2"><b>🚀 גילאי 8–12</b>מצבים מהבית ומבית הספר. עם רמז הפוך בתחתית.</div>
+    <div class="ver v3"><b>🏡 הורה וילד</b>מצבים של ילדים ושל מבוגרים, לשחק יחד.</div>
+  </div>
+  <h3>איך מדפיסים</h3>
+  <ul>
+    <li>מדפיסים על A4, רצוי על נייר עבה. את הלוח אפשר להדפיס גם ב־A3.</li>
+    <li>גוזרים את הקלפים ואת קלפי העזרה לאורך הקווים המקווקווים.</li>
+    <li>משחקים בגרסה אחת בכל פעם, או מערבבים גרסאות במשחק משפחתי.</li>
+  </ul>
+  <p class="foot">מבוסס על „מעגל ההשפעה” של סטיבן קובי (7 ההרגלים של אנשים אפקטיביים במיוחד, 1989). השימוש בערכה אינו מחליף טיפול.</p>
+</div></section>
+
+<section class="page"><div class="brd">
+  <h2>בידיים שלי?</h2>
+  <p class="tip">מניחים כל קלף במעגל המתאים. אחר כך, לכל קלף בענן, מחפשים: „ומה כן בידיים שלי?”</p>
+  <div class="outer">
+    <div class="lab"><span class="big">☁️</span>לא בידיים שלי<small>דברים שקורים, ואי אפשר לשלוט בהם</small></div>
+    <div class="inner"><span class="big">✋</span>בידיים שלי<small>מה שאפשר לבחור לעשות</small></div>
+  </div>
+  <div class="legend"><span>🌱 4–7</span><span>🚀 8–12</span><span>🏡 הורה וילד</span></div>
+</div></section>
+
+<section class="page"><div class="rules">
+  <h2>איך משחקים</h2>
+  <p class="lead">הכנה: מניחים את הלוח באמצע, מערבבים את הקלפים של גרסה אחת ומניחים אותם בערימה הפוכה. אפשר להתחיל בזה שכל אחד כותב מצב משלו על קלף ריק.</p>
+  <div class="box"><h4>בכל תור</h4>
+    <ul>
+      <li>שולפים קלף וקוראים אותו בקול.</li>
+      <li>מחליטים: בידיים שלי ✋ או לא בידיים שלי ☁️, ומניחים במעגל המתאים.</li>
+      <li>מסבירים במשפט אחד למה.</li>
+      <li>אם הקלף בענן, שואלים יחד: <b>„ומה כן בידיים שלי?”</b> ומוצאים דבר אחד. בקלפים לגילאי 8 ומעלה יש רמז הפוך בתחתית.</li>
+    </ul>
+  </div>
+  <div class="modes">
+    <div class="mode m1"><h4>🤝 יחד נגד השעון</h4>
+      <p>כולם קבוצה אחת.</p>
+      <p>מכוונים שעון ל־5 דקות ושולפים לפי התור.</p>
+      <p><b>מנצחים</b> אם הספקתם למיין 10 קלפים ולמצוא „מה כן” לכל קלף בענן.</p>
+      <p>מתאים לילדים שקשה להם להפסיד, ולהורה וילד.</p></div>
+    <div class="mode m2"><h4>🏆 כל אחד לעצמו</h4>
+      <p>מיון והסבר: נקודה.</p>
+      <p>„מה כן בידיים שלי” לקלף בענן: עוד נקודה.</p>
+      <p>חושבים אחרת? מתווכחים בנימוס. אם מישהו השתכנע, גם הוא וגם מי ששכנע מקבלים נקודה.</p>
+      <p><b>מנצח</b> מי שמגיע ראשון ל־7 נקודות.</p></div>
+    <div class="mode m3"><h4>👥 זוגות</h4>
+      <p>כמו „כל אחד לעצמו”, אבל זוג מול זוג.</p>
+      <p>מתייעצים בזוג לפני שעונים, ובכל תור מסביר מישהו אחר מהזוג.</p>
+      <p>למשל: הורה וילד מול הורה וילד, או אחים מול ההורים.</p></div>
+  </div>
+  <div class="box"><h4>כללים לכל המשחקים</h4>
+    <ul>
+      <li>נקודה גם על מאמץ: על הסבר טוב, או על ניסיון למרות שהיה קשה.</li>
+      <li>קלף „עזרה מחבר”: פעם אחת במשחק אפשר לבקש עזרה, וגם מי שעזר מקבל נקודה.</li>
+      <li>מותר לעבור למשחק „יחד” באמצע, אם מישהו מתוסכל. זה לא נחשב כישלון.</li>
+      <li>בסוף המשחק כל אחד אומר דבר אחד שבידיים שלו השבוע.</li>
+    </ul>
+  </div>
+  <div class="box"><h4>🌱 לגילאי 4–7</h4>
+    המבוגר קורא את הקלף, והילד מניח אותו על היד ✋ או על הענן ☁️. במקום נקודות אפשר לתת מדבקה או חרוז. בלי שעון, ו־5 עד 6 קלפים מספיקים למשחק אחד.
+  </div>
+  <p class="cut" style="margin-top:5mm">✂ קלפי „עזרה מחבר”, לגזור:</p>
+  <div class="tokens">
+    <div class="tok"><span>🙌</span>עזרה מחבר<small>פעם אחת במשחק</small></div>
+    <div class="tok"><span>🙌</span>עזרה מחבר<small>פעם אחת במשחק</small></div>
+    <div class="tok"><span>🙌</span>עזרה מחבר<small>פעם אחת במשחק</small></div>
+    <div class="tok"><span>🙌</span>עזרה מחבר<small>פעם אחת במשחק</small></div>
+  </div>
+</div></section>
+
+<section class="page"><div class="guide">
+  <h2>להורים ולמטפלים</h2>
+  <p class="lead">המשחק מתרגל מיומנות אחת: להבחין בין מה שבשליטתנו לבין מה שלא, ולהשקיע כוח במקום שבו יש לנו השפעה.</p>
+  <h3>למה זה עוזר</h3>
+  <ul>
+    <li>כשמשהו מדאיג, קל להיתקע במה שאי אפשר לשנות. המיון מחזיר את תשומת הלב למה שכן אפשר לעשות.</li>
+    <li>סטיבן קובי קרא לזה „מעגל ההשפעה”: מי שמתמקד במה שבידיו, המעגל הזה גדל.</li>
+    <li>הרעיון קרוב לעבודה בטיפול קוגניטיבי־התנהגותי ובגישת ACT: לקבל את מה שלא ניתן לשנות, ולפעול לפי מה שחשוב.</li>
+  </ul>
+  <h3>מה אפשר להגיד בזמן המשחק</h3>
+  <div class="say">
+    <div>„מה מכל זה בידיים שלך?”</div>
+    <div>„נכון, את זה אי אפשר לשנות. מה כן אפשר לעשות?”</div>
+    <div>„יש פה חלק קטן שכן בידיים שלך?”</div>
+    <div>„איך זה מרגיש כשמשהו לא בידיים שלנו?”</div>
+  </div>
+  <h3>אין תשובה אחת נכונה</h3>
+  <ul>
+    <li>חלק מהקלפים פתוחים לוויכוח, וזה הכי טוב. למשל „חבר לא רוצה לשחק”: מה שהחבר מרגיש לא בידיים שלי, אבל מה אני עושה עכשיו כן.</li>
+    <li>ההסבר חשוב יותר מהמעגל. אפשר להניח קלף על הקו שבין המעגלים ולדבר על שני החלקים.</li>
+    <li>בקלפים הריקים אפשר לכתוב מצבים מהחיים של הילד או של המשפחה. בדרך כלל הם המעניינים ביותר.</li>
+  </ul>
+  <h3>אחרי המשחק</h3>
+  <ul>
+    <li>כשמשהו מדאיג במהלך השבוע, אפשר לשאול בקצרה: „בידיים שלי?”. ככה המשחק ממשיך גם בבית.</li>
+    <li>במשחק בקליניקה אפשר לשלוח הביתה את הלוח ו־5 קלפים, ולבקש לשחק פעם אחת עד הפגישה הבאה.</li>
+  </ul>
+  <div class="q">
+    <svg id="qr" viewBox="0 0 35 35" aria-label="קוד QR לתרגול באפליקציה"></svg>
+    <p><b>להמשיך באפליקציה Proacty:</b> סריקת הקוד פותחת את תרגול מעגל ההשפעה, בחינם ובלי הרשמה.<br><span dir="ltr">karenmor.com/proacty</span></p>
+  </div>
+</div></section>
+
+</div>
+
+<script>
+{
+const V={
+ a1:{lab:'🌱 4–7', list:[
+  ['🧸','לסדר את הצעצועים'],['🪥','לצחצח שיניים'],['🤗','לחבק כשמישהו עצוב'],['😮‍💨','לנשום עמוק כשכועסים'],['🙋','לבקש עזרה'],
+  ['🎨','מה לצייר'],['🍪','לשתף בממתק'],['🙏','להגיד סליחה'],['🌧️','גשם בחוץ'],['🌙','מתי מחשיך'],
+  ['🐕','הכלב של השכנים נובח'],['🎂','מתי יום ההולדת'],['🚗','פקק בדרך לגן'],['🤒','חבר חולה ולא בא לגן'],['🙅','חבר לא רוצה לשחק עכשיו']]},
+ a2:{lab:'🚀 8–12', list:[
+  ['📚','כמה ללמוד למבחן'],['💬','איך לדבר עם חבר אחרי ריב'],['🙋','לבקש עזרה מהמורה'],['📱','מתי להניח את הטלפון'],['🔁','לנסות שוב אחרי טעות'],
+  ['🪑','עם מי לשבת בהפסקה'],['😮‍💨','לעצור ולנשום לפני שעונים'],
+  ['📝','המבחן יצא קשה','להתכונן בזמן, לשאול שאלות'],['👀','מה אחרים חושבים עליי','איך להתנהג עם אחרים'],['⚽','מי ייבחר לנבחרת','להתאמן, לעודד את הקבוצה'],
+  ['🌧️','גשם ביום הטיול','מעיל, או משחק טוב בבית'],['🔢','הציון של חבר','לפרגן, ללמוד יחד'],['🧑‍🏫','המורה החליפה מקומות ישיבה','להכיר את השכן החדש'],
+  ['👦','אח קטן מעצבן','לבקש מקום שקט, לספר להורה'],['📅','כמה שיעורי בית קיבלנו','לחלק אותם לחלקים קטנים']]},
+ a3:{lab:'🏡 הורה וילד', list:[
+  ['🗣️','מה אומרים כשכועסים'],['📺','כמה זמן מסך בערב'],['💛','להגיד תודה'],['🤗','לבקש חיבוק'],['🎈','לתכנן משהו כיף לסוף השבוע'],
+  ['🛏️','ללכת לישון בזמן'],['🧩','מה עושים כשמשעמם'],
+  ['🚗','פקק בדרך לעבודה','מוזיקה טובה, לצאת מוקדם'],['🛒','מחירים עולים בסופר','רשימת קניות מראש'],['🧱','אחות קטנה הרסה את המגדל','לבנות שוב, לבקש עזרה'],
+  ['📰','חדשות מדאיגות','לדבר על זה, לכבות את החדשות'],['👵','סבתא גרה רחוק','להתקשר, לשלוח ציור'],['⏳','תור ארוך אצל הרופא','משחק, ספר, שיחה'],
+  ['💼','יום עמוס בעבודה של אמא או אבא','לעזור בבית, חיבוק בערב'],['🤧','צינון בדיוק בחופש','לנוח, משחק במיטה']]}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let pg=4, html='';
+for(const [k,v] of Object.entries(V)){
+  const cards=v.list.map(c=>'<div class="card '+k+'"><div class="strip"><span>'+v.lab+'</span><span>בידיים שלי?</span></div>'+
+    '<div class="emo">'+c[0]+'</div><div class="txt">'+esc(c[1])+'</div>'+
+    (c[2]?'<div class="hint"><b>מה כן בידיים שלי?</b> '+esc(c[2])+'</div>':'')+'</div>');
+  for(let i=0;i<3;i++) cards.push('<div class="card blank '+k+'"><div class="strip"><span>'+v.lab+'</span><span>בידיים שלי?</span></div><div class="txt">מצב משלכם:</div><div class="lines"><i></i><i></i><i></i><i></i></div></div>');
+  for(let p=0;p<2;p++){ pg++; html+='<section class="page"><div class="grid">'+cards.slice(p*9,p*9+9).join('')+'</div><div class="pgno">✂ לגזור לאורך הקווים · '+v.lab+' · עמוד '+pg+'</div></section>'; }
+}
+document.getElementById('pages').insertAdjacentHTML('beforeend',html);
+document.getElementById('qr').innerHTML="<path d='M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM11,1H12V2H11zM14,1H15V2H14zM17,1H18V2H17zM19,1H20V2H19zM20,1H21V2H20zM21,1H22V2H21zM24,1H25V2H24zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM30,1H31V2H30zM31,1H32V2H31zM32,1H33V2H32zM33,1H34V2H33zM1,2H2V3H1zM7,2H8V3H7zM12,2H13V3H12zM14,2H15V3H14zM15,2H16V3H15zM16,2H17V3H16zM17,2H18V3H17zM18,2H19V3H18zM19,2H20V3H19zM22,2H23V3H22zM23,2H24V3H23zM27,2H28V3H27zM33,2H34V3H33zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM11,3H12V4H11zM12,3H13V4H12zM14,3H15V4H14zM16,3H17V4H16zM19,3H20V4H19zM20,3H21V4H20zM21,3H22V4H21zM22,3H23V4H22zM23,3H24V4H23zM24,3H25V4H24zM25,3H26V4H25zM27,3H28V4H27zM29,3H30V4H29zM30,3H31V4H30zM31,3H32V4H31zM33,3H34V4H33zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM10,4H11V5H10zM11,4H12V5H11zM12,4H13V5H12zM13,4H14V5H13zM15,4H16V5H15zM16,4H17V5H16zM17,4H18V5H17zM18,4H19V5H18zM20,4H21V5H20zM21,4H22V5H21zM23,4H24V5H23zM24,4H25V5H24zM27,4H28V5H27zM29,4H30V5H29zM30,4H31V5H30zM31,4H32V5H31zM33,4H34V5H33zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM10,5H11V6H10zM11,5H12V6H11zM13,5H14V6H13zM16,5H17V6H16zM19,5H20V6H19zM20,5H21V6H20zM21,5H22V6H21zM22,5H23V6H22zM23,5H24V6H23zM24,5H25V6H24zM25,5H26V6H25zM27,5H28V6H27zM29,5H30V6H29zM30,5H31V6H30zM31,5H32V6H31zM33,5H34V6H33zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM11,6H12V7H11zM12,6H13V7H12zM14,6H15V7H14zM16,6H17V7H16zM17,6H18V7H17zM18,6H19V7H18zM19,6H20V7H19zM21,6H22V7H21zM22,6H23V7H22zM25,6H26V7H25zM27,6H28V7H27zM33,6H34V7H33zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM25,7H26V8H25zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM30,7H31V8H30zM31,7H32V8H31zM32,7H33V8H32zM33,7H34V8H33zM9,8H10V9H9zM10,8H11V9H10zM11,8H12V9H11zM12,8H13V9H12zM13,8H14V9H13zM15,8H16V9H15zM16,8H17V9H16zM22,8H23V9H22zM23,8H24V9H23zM25,8H26V9H25zM1,9H2V10H1zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM6,9H7V10H6zM7,9H8V10H7zM10,9H11V10H10zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM15,9H16V10H15zM16,9H17V10H16zM18,9H19V10H18zM20,9H21V10H20zM23,9H24V10H23zM24,9H25V10H24zM25,9H26V10H25zM27,9H28V10H27zM28,9H29V10H28zM29,9H30V10H29zM30,9H31V10H30zM31,9H32V10H31zM4,10H5V11H4zM5,10H6V11H5zM8,10H9V11H8zM9,10H10V11H9zM10,10H11V11H10zM12,10H13V11H12zM15,10H16V11H15zM17,10H18V11H17zM19,10H20V11H19zM20,10H21V11H20zM22,10H23V11H22zM23,10H24V11H23zM24,10H25V11H24zM27,10H28V11H27zM28,10H29V11H28zM30,10H31V11H30zM31,10H32V11H31zM32,10H33V11H32zM33,10H34V11H33zM2,11H3V12H2zM3,11H4V12H3zM5,11H6V12H5zM7,11H8V12H7zM8,11H9V12H8zM9,11H10V12H9zM10,11H11V12H10zM13,11H14V12H13zM16,11H17V12H16zM17,11H18V12H17zM18,11H19V12H18zM19,11H20V12H19zM22,11H23V12H22zM25,11H26V12H25zM26,11H27V12H26zM27,11H28V12H27zM29,11H30V12H29zM31,11H32V12H31zM2,12H3V13H2zM3,12H4V13H3zM5,12H6V13H5zM6,12H7V13H6zM12,12H13V13H12zM13,12H14V13H13zM15,12H16V13H15zM17,12H18V13H17zM20,12H21V13H20zM22,12H23V13H22zM24,12H25V13H24zM26,12H27V13H26zM29,12H30V13H29zM30,12H31V13H30zM31,12H32V13H31zM32,12H33V13H32zM33,12H34V13H33zM5,13H6V14H5zM7,13H8V14H7zM8,13H9V14H8zM18,13H19V14H18zM23,13H24V14H23zM24,13H25V14H24zM26,13H27V14H26zM29,13H30V14H29zM30,13H31V14H30zM32,13H33V14H32zM33,13H34V14H33zM1,14H2V15H1zM2,14H3V15H2zM3,14H4V15H3zM5,14H6V15H5zM8,14H9V15H8zM12,14H13V15H12zM15,14H16V15H15zM16,14H17V15H16zM17,14H18V15H17zM18,14H19V15H18zM19,14H20V15H19zM20,14H21V15H20zM21,14H22V15H21zM22,14H23V15H22zM24,14H25V15H24zM27,14H28V15H27zM28,14H29V15H28zM30,14H31V15H30zM32,14H33V15H32zM33,14H34V15H33zM2,15H3V16H2zM5,15H6V16H5zM7,15H8V16H7zM8,15H9V16H8zM10,15H11V16H10zM13,15H14V16H13zM14,15H15V16H14zM18,15H19V16H18zM21,15H22V16H21zM26,15H27V16H26zM27,15H28V16H27zM29,15H30V16H29zM30,15H31V16H30zM32,15H33V16H32zM1,16H2V17H1zM4,16H5V17H4zM5,16H6V17H5zM8,16H9V17H8zM9,16H10V17H9zM10,16H11V17H10zM11,16H12V17H11zM14,16H15V17H14zM17,16H18V17H17zM20,16H21V17H20zM22,16H23V17H22zM26,16H27V17H26zM27,16H28V17H27zM30,16H31V17H30zM31,16H32V17H31zM6,17H7V18H6zM7,17H8V18H7zM13,17H14V18H13zM15,17H16V18H15zM18,17H19V18H18zM21,17H22V18H21zM23,17H24V18H23zM25,17H26V18H25zM26,17H27V18H26zM28,17H29V18H28zM29,17H30V18H29zM33,17H34V18H33zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM8,18H9V19H8zM9,18H10V19H9zM11,18H12V19H11zM13,18H14V19H13zM14,18H15V19H14zM17,18H18V19H17zM18,18H19V19H18zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM22,18H23V19H22zM24,18H25V19H24zM25,18H26V19H25zM26,18H27V19H26zM27,18H28V19H27zM28,18H29V19H28zM30,18H31V19H30zM31,18H32V19H31zM33,18H34V19H33zM1,19H2V20H1zM3,19H4V20H3zM4,19H5V20H4zM7,19H8V20H7zM9,19H10V20H9zM10,19H11V20H10zM11,19H12V20H11zM12,19H13V20H12zM15,19H16V20H15zM16,19H17V20H16zM21,19H22V20H21zM22,19H23V20H22zM27,19H28V20H27zM28,19H29V20H28zM29,19H30V20H29zM31,19H32V20H31zM1,20H2V21H1zM8,20H9V21H8zM10,20H11V21H10zM12,20H13V21H12zM13,20H14V21H13zM14,20H15V21H14zM19,20H20V21H19zM20,20H21V21H20zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM28,20H29V21H28zM29,20H30V21H29zM30,20H31V21H30zM31,20H32V21H31zM32,20H33V21H32zM6,21H7V22H6zM7,21H8V22H7zM11,21H12V22H11zM15,21H16V22H15zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM20,21H21V22H20zM23,21H24V22H23zM25,21H26V22H25zM26,21H27V22H26zM28,21H29V22H28zM29,21H30V22H29zM30,21H31V22H30zM33,21H34V22H33zM1,22H2V23H1zM2,22H3V23H2zM3,22H4V23H3zM6,22H7V23H6zM9,22H10V23H9zM11,22H12V23H11zM13,22H14V23H13zM14,22H15V23H14zM16,22H17V23H16zM18,22H19V23H18zM19,22H20V23H19zM20,22H21V23H20zM21,22H22V23H21zM22,22H23V23H22zM24,22H25V23H24zM27,22H28V23H27zM30,22H31V23H30zM33,22H34V23H33zM1,23H2V24H1zM5,23H6V24H5zM7,23H8V24H7zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM16,23H17V24H16zM17,23H18V24H17zM21,23H22V24H21zM22,23H23V24H22zM23,23H24V24H23zM25,23H26V24H25zM26,23H27V24H26zM28,23H29V24H28zM29,23H30V24H29zM31,23H32V24H31zM32,23H33V24H32zM1,24H2V25H1zM4,24H5V25H4zM6,24H7V25H6zM11,24H12V25H11zM15,24H16V25H15zM16,24H17V25H16zM21,24H22V25H21zM22,24H23V25H22zM23,24H24V25H23zM24,24H25V25H24zM26,24H27V25H26zM27,24H28V25H27zM29,24H30V25H29zM30,24H31V25H30zM31,24H32V25H31zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM6,25H7V26H6zM7,25H8V26H7zM8,25H9V26H8zM10,25H11V26H10zM13,25H14V26H13zM15,25H16V26H15zM16,25H17V26H16zM17,25H18V26H17zM18,25H19V26H18zM19,25H20V26H19zM20,25H21V26H20zM23,25H24V26H23zM25,25H26V26H25zM26,25H27V26H26zM27,25H28V26H27zM28,25H29V26H28zM29,25H30V26H29zM33,25H34V26H33zM9,26H10V27H9zM12,26H13V27H12zM13,26H14V27H13zM17,26H18V27H17zM19,26H20V27H19zM20,26H21V27H20zM21,26H22V27H21zM22,26H23V27H22zM24,26H25V27H24zM25,26H26V27H25zM29,26H30V27H29zM31,26H32V27H31zM32,26H33V27H32zM33,26H34V27H33zM1,27H2V28H1zM2,27H3V28H2zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM6,27H7V28H6zM7,27H8V28H7zM10,27H11V28H10zM11,27H12V28H11zM12,27H13V28H12zM15,27H16V28H15zM16,27H17V28H16zM21,27H22V28H21zM23,27H24V28H23zM24,27H25V28H24zM25,27H26V28H25zM27,27H28V28H27zM29,27H30V28H29zM31,27H32V28H31zM32,27H33V28H32zM1,28H2V29H1zM7,28H8V29H7zM9,28H10V29H9zM11,28H12V29H11zM12,28H13V29H12zM15,28H16V29H15zM16,28H17V29H16zM21,28H22V29H21zM22,28H23V29H22zM23,28H24V29H23zM24,28H25V29H24zM25,28H26V29H25zM29,28H30V29H29zM30,28H31V29H30zM31,28H32V29H31zM1,29H2V30H1zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM7,29H8V30H7zM9,29H10V30H9zM10,29H11V30H10zM13,29H14V30H13zM16,29H17V30H16zM19,29H20V30H19zM20,29H21V30H20zM23,29H24V30H23zM25,29H26V30H25zM26,29H27V30H26zM27,29H28V30H27zM28,29H29V30H28zM29,29H30V30H29zM30,29H31V30H30zM32,29H33V30H32zM1,30H2V31H1zM3,30H4V31H3zM4,30H5V31H4zM5,30H6V31H5zM7,30H8V31H7zM9,30H10V31H9zM13,30H14V31H13zM15,30H16V31H15zM16,30H17V31H16zM17,30H18V31H17zM18,30H19V31H18zM19,30H20V31H19zM20,30H21V31H20zM24,30H25V31H24zM26,30H27V31H26zM29,30H30V31H29zM31,30H32V31H31zM32,30H33V31H32zM33,30H34V31H33zM1,31H2V32H1zM3,31H4V32H3zM4,31H5V32H4zM5,31H6V32H5zM7,31H8V32H7zM9,31H10V32H9zM10,31H11V32H10zM11,31H12V32H11zM18,31H19V32H18zM21,31H22V32H21zM23,31H24V32H23zM24,31H25V32H24zM25,31H26V32H25zM26,31H27V32H26zM27,31H28V32H27zM28,31H29V32H28zM30,31H31V32H30zM31,31H32V32H31zM1,32H2V33H1zM7,32H8V33H7zM11,32H12V33H11zM12,32H13V33H12zM17,32H18V33H17zM21,32H22V33H21zM22,32H23V33H22zM26,32H27V33H26zM29,32H30V33H29zM30,32H31V33H30zM31,32H32V33H31zM1,33H2V34H1zM2,33H3V34H2zM3,33H4V34H3zM4,33H5V34H4zM5,33H6V34H5zM6,33H7V34H6zM7,33H8V34H7zM9,33H10V34H9zM10,33H11V34H10zM14,33H15V34H14zM15,33H16V34H15zM17,33H18V34H17zM18,33H19V34H18zM23,33H24V34H23zM25,33H26V34H25zM26,33H27V34H26zM28,33H29V34H28zM32,33H33V34H32z' fill='#000000' fill-opacity='1' fill-rule='nonzero' stroke='none'/>";
+const fit=()=>{ const w=Math.min(1,(document.documentElement.clientWidth-24)/794); document.querySelectorAll('.page').forEach(p=>p.style.zoom=w); };
+if(!matchMedia('print').matches){ fit(); addEventListener('resize',fit); }
+}
+</script>
+
+</body></html>
