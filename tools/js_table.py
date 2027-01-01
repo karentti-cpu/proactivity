@@ -19,14 +19,16 @@ var TB_GLG=[["black", "🕶️", "#4A4F5C"], ["rose", "🌸", "#C2477A"], ["blam
 var TB_SP=[["creat", "🎨"], ["curio", "🔍"], ["judg", "⚖️"], ["lovel", "📚"], ["persp", "🦉"], ["brave", "🦁"], ["perse", "🧗"], ["honest", "🤝"], ["zest", "⚡"], ["lovea", "❤️"], ["kind", "💛"], ["socint", "🫶"], ["team", "👥"], ["fair", "🤲"], ["lead", "🧭"], ["forg", "🕊️"], ["humil", "🌾"], ["prud", "🛡️"], ["selfr", "🧘"], ["beauty", "🌅"], ["grat", "🙏"], ["hope", "🌈"], ["humor", "😄"], ["spirit", "✨"]];
 var TB_SPY=["creat", "curio", "brave", "perse", "honest", "lovea", "kind", "team", "fair", "selfr", "grat", "humor"];
 var TB_SPM={"a1": ["🏠", "🧸", "🍽️", "🌙", "🏫", "🛝", "🎨", "🤝", "😢", "🆕", "🧩", "🎁", "🚗", "🐶", "👵"], "a2": ["🏫", "📝", "⚽", "🤝", "🏠", "😬", "🆕", "🙋", "😂", "🎮", "🎂", "🧑‍🤝‍🧑", "🗣️", "🎨", "🚶"], "a4": ["📚", "💬", "🤝", "🏃", "💼", "🏠", "😬", "⚖️", "🗣️", "🙋", "🆕", "🎧", "🌍", "😂", "📅"], "a3": ["🍳", "🧺", "🚗", "🛒", "🌙", "☀️", "🎲", "🏖️", "😬", "🗣️", "🙋", "🎂", "📝", "😂", "💛"]};   /* "I spotted a strength in you": the 24 VIA strengths (names are the app's v.*), the twelve for ages 4-7, and the moment cards */
-var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭', gl:'👓', sp:'💪'};
+var TB_URQ=[["now", "⭐", "#C2473D"], ["plan", "📅", "#3D7B5E"], ["short", "⏰", "#C9821F"], ["later", "💨", "#5B6B8C"]];
+var TB_UR={a1:["🧸","🦷","🎨","📺","🚽","🎒","🐟","🧩","🌧️","🤕","🥣","🌱","🎈","🛁","🎵"],a2:["📝","💬","📚","🎮","⚽","🎁","🐶","🎹","🧹","📖","🤝","📱","🧪","💧","😴"],a4:["📲","🧮","💼","🏃","🔔","🗓️","🗣️","🎧","🧺","🫂","📸","🌙","📄","🦷","💰"],a3:["🛒","🧾","🎲","📞","👟","🩺","🧹","🧒","🏖️","📧","📺","🚲","🍝","☎️","🧘"]};   /* "Important or urgent?": Covey's four squares and the task cards */
+var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭', gl:'👓', sp:'💪', ur:'⏳'};
 var tb=null, tbTick=null;
 var tbSet={ver:null, mode:'solo', names:null};
 function tbDefVer(){ var a=gmAge(); return a==='k' ? 'a2' : a==='t' ? 'a4' : 'a3'; }
-function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':g==='gl'?'glasses/':g==='sp'?'strengths/':'')+l; }
+function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':g==='gl'?'glasses/':g==='sp'?'strengths/':g==='ur'?'urgent/':'')+l; }
 function bdi(n){ return '<bdi>'+esc(n)+'</bdi>'; }
 function tbT(k,n,v){ var o=Object.assign({},v||{}); o.n='\u0001'; return esc(t(k,o)).split('\u0001').join(bdi(n)); }
-function tbName(g){ return t(g==='circle' ? 'gm.circle' : g==='mean' ? 'tb.mn.t' : g==='gl' ? 'gm.opt' : g==='sp' ? 'tb.sp.t' : 'tl2.stuck.t'); }
+function tbName(g){ return t(g==='circle' ? 'gm.circle' : g==='mean' ? 'tb.mn.t' : g==='gl' ? 'gm.opt' : g==='sp' ? 'tb.sp.t' : g==='ur' ? 'tb.ur.t' : 'tl2.stuck.t'); }
 function tbSub(g){ return t(g==='mean' ? 'tb.mn.s' : g==='gl' ? 'tb.gl.s' : g==='sp' ? 'tb.sp.sub' : 'tb.'+g+'.s'); }
 function tbStop(){ if(tbTick){ clearInterval(tbTick); tbTick=null; } }
 function tbPairOk(){ var n=tbSet.names.length; return n===4 || n===6; }
@@ -35,7 +37,7 @@ function tbOpen(g){
   if(!tbSet.names){ tbSet.names=[(P.name||'').trim()].concat((S.kids||[]).map(function(k){ return k.name; })).slice(0,6); if(tbSet.names.length<2) tbSet.names.push(''); }
   tb={g:g, step:'setup'}; renderTable();
 }
-function tbGoal(g,v,n){ return g==='circle' ? (v==='a1'?6:10) : g==='mean' ? 12 : g==='gl' ? (v==='a1'?6:8) : g==='sp' ? (n||2)*tbSpEach(v) : 6; }
+function tbGoal(g,v,n){ return g==='circle' ? (v==='a1'?6:10) : g==='mean' ? 12 : g==='gl' ? (v==='a1'?6:8) : g==='sp' ? (n||2)*tbSpEach(v) : g==='ur' ? (v==='a1'?6:8) : 6; }
 function tbSpEach(v){ return v==='a1' ? 2 : 3; }
 function tbStart(){
   tbStop();
@@ -43,7 +45,7 @@ function tbStart(){
   var pl=tbSet.names.map(function(n,i){ return {n:String(n||'').trim() || t('tb.pl',{n:i+1}), pts:0, team:i%2}; });
   tb={g:tb.g, ver:tbSet.ver, mode:tbSet.mode, pl:pl, deck:[], cur:0, done:0, step:'pass', hist:[],
       goal: tbGoal(tb.g, tbSet.ver, pl.length),
-      end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
+      end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
   pl.forEach(function(p){ p.paths={}; p.got=[]; });
   if(tb.end) tbTick=setInterval(tbClock,1000);
   renderTable();
@@ -51,8 +53,9 @@ function tbStart(){
 }
 function tbDraw(){
   if(!tb.deck.length) tb.deck=gmShuffle([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]);
-  tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : tb.g==='gl' || tb.g==='sp' ? 'secret' : 'guess';
+  tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : tb.g==='gl' || tb.g==='sp' || tb.g==='ur' ? 'secret' : 'guess';
   if(tb.g==='mean') tb.path=tbDeal();
+  if(tb.g==='ur'){ tb.qk=null; tb.peek=false; tb.urW=null; tb.urWhere=''; }
   if(tb.g==='sp'){ tb.rec=tbSpRecip(); tb.opts=tbSpDeal([]); tb.pick=null; tb.peek=false; tb.mom=null; }
   if(tb.g==='gl'){ if(!tb.lensDeck || !tb.lensDeck.length) tb.lensDeck=gmShuffle(tbGlKeys().concat(tbGlKeys())); tb.lens=tb.lensDeck.pop(); tb.peek=false; }
   if(tb.g==='stuck'){
@@ -88,6 +91,13 @@ function tbSpDeal(not){
   if(pool.length<3) pool=tbSpKeys().filter(function(k){ return not.indexOf(k)<0; });
   return gmShuffle(pool).slice(0,3);
 }
+/* "Important or urgent?": the squares (ages 4-7 get their own simple names) */
+function tbUrName(k){ return t('tb.ur.q.'+k+(tb.ver==='a1' ? '.y' : '')); }
+function tbUrOf(k){ return TB_URQ.filter(function(x){ return x[0]===k; })[0]; }
+function tbUrTask(){ return tb.real!=null ? tb.real : t('tb.ur.'+tb.ver+'.'+(tb.card+1)); }
+function tbUrWhen(w,where){ return [w ? t(w==='next' ? 'tb.ur.w.next' : 'tb.w.'+w) : '', (where||'').trim()].filter(Boolean).join(', '); }
+function tbUrChips(attr,on){ return '<div class="tb-whos">'+['today','tom','week','next'].map(function(w){
+  return '<button type="button" class="tb-chip'+(on===w?' on':'')+'" '+attr+'="'+w+'" aria-pressed="'+(on===w)+'">'+esc(t(w==='next' ? 'tb.ur.w.next' : 'tb.w.'+w))+'</button>'; }).join('')+'</div>'; }
 function tbT2(k,n,r,v){ var o=Object.assign({},v||{}); o.n='\u0001'; o.r='\u0002'; return esc(t(k,o)).split('\u0001').join(bdi(n)).split('\u0002').join(bdi(r)); }
 function tbLeft(){ return Math.max(0, Math.ceil((tb.end-Date.now())/1000)); }
 function tbClock(){
@@ -116,7 +126,7 @@ function tbNext(){
 function tbPairLabel(k){ return esc(t('tb.pair',{n:k+1}))+': '+bdi(tb.pl.filter(function(p){ return p.team===k; }).map(function(p){ return p.n; }).join(' + ')); }
 function tbBoard(){
   if(tb.mode==='co'){
-    return '<div class="tb-board"><span class="tb-goal">'+esc(t(tb.g==='stuck'?'tb.path':tb.g==='mean'?'tb.mn.tree':tb.g==='gl'?'tb.gl.board':tb.g==='sp'?'tb.sp.board':'tb.goal',{n:tb.done, g:tb.goal}))+'</span>'+
+    return '<div class="tb-board"><span class="tb-goal">'+esc(t(tb.g==='stuck'?'tb.path':tb.g==='mean'?'tb.mn.tree':tb.g==='gl'?'tb.gl.board':tb.g==='sp'?'tb.sp.board':tb.g==='ur'?'tb.ur.board':'tb.goal',{n:tb.done, g:tb.goal}))+'</span>'+
       (tb.end ? '<span class="tb-clock numf" id="tbClock" role="timer">'+Math.floor(tbLeft()/60)+':'+('0'+tbLeft()%60).slice(-2)+'</span>' : '')+'</div>';
   }
   if(tb.g==='mean'){
@@ -133,7 +143,7 @@ function renderTable(){
   if(!tb){
     tbStop();
     box.innerHTML='<div class="tb-head"><b>'+ic('users')+esc(t('tb.t'))+'</b><small>'+esc(t('tb.s'))+'</small></div><div class="tb-games">'+
-      ['circle','stuck','mean','gl','sp'].map(function(g){
+      ['circle','stuck','mean','gl','sp','ur'].map(function(g){
         return '<div class="tb-game"><button type="button" class="gm-card" data-tbg="'+g+'"><span class="gm-ic tb-gic" aria-hidden="true">'+TB_EMO[g]+'</span>'+
           '<span class="gm-txt"><b>'+esc(tbName(g))+'</b><small>'+esc(tbSub(g))+'</small></span></button>'+
           '<a class="tb-kit" href="'+tbKit(g)+'" target="_blank" rel="noopener">'+ic('book')+'<span>'+esc(t('tb.print'))+'</span></a></div>'; }).join('')+'</div>';
@@ -147,7 +157,7 @@ function renderTable(){
         return '<button type="button" data-tbv="'+v+'" class="'+(tbSet.ver===v?'on':'')+'" aria-pressed="'+(tbSet.ver===v)+'">'+esc(t('tb.v.'+v))+'</button>'; }).join('')+'</div>'+
       '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
         return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
-      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tb.g==='sp' ? 'tb.sp.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver, tbSet.names.length), k:tbSpEach(tbSet.ver)}))+'</p>'+
+      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tb.g==='sp' ? 'tb.sp.'+tbSet.mode+'.d' : tb.g==='ur' ? 'tb.ur.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver, tbSet.names.length), k:tbSpEach(tbSet.ver)}))+'</p>'+
       '<p class="tb-lab">'+esc(t('tb.players'))+'</p><div class="tb-pls">'+tbSet.names.map(function(n,i){
         var ph=t('tb.pl',{n:i+1});
         return '<div class="tb-pl">'+(tbSet.mode==='pair' ? '<span class="tb-team t'+(i%2)+'">'+(i%2+1)+'</span>' : '')+
@@ -177,6 +187,7 @@ function renderTable(){
   else if(tb.g==='mean') h+=tbMean(p);
   else if(tb.g==='gl') h+=tbGl(p);
   else if(tb.g==='sp') h+=tbSp(p);
+  else if(tb.g==='ur') h+=tbUr(p);
   else h+=tbStuck(p);
   h+='<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('tb.quit'))+'</button>';
   box.innerHTML=h;
@@ -241,6 +252,34 @@ function tbGl(p){
   return h+lenses(true)+'<p class="tb-q">'+esc(t(tb.lens==='good' ? 'tb.gl.good2' : 'tb.gl.good'))+'</p><ul class="tb-three">'+
     ['😕','🌱','👣'].map(function(e,j){ return '<li><span aria-hidden="true">'+e+'</span><span>'+esc(t('tb.gl.q.'+(j+1)))+'</span></li>'; }).join('')+'</ul>'+
     '<button class="btn btn-primary btn-block" id="tbGlOk">'+esc(t('tb.gl.said'))+'</button>';
+}
+/* "Important or urgent?": the task is open to all, the square is chosen in secret, everyone guesses,
+   one sentence why, and an important task with no deadline gets a day, a time and a place */
+function tbUr(p){
+  var h=tbCardHtml(tb.real!=null ? '✏️' : TB_UR[tb.ver][tb.card], tbUrTask());
+  var squares=function(pick,rev){ return '<div class="gm-opts two tb-circ tb-lenses tb-quad">'+TB_URQ.map(function(x){
+    return '<button type="button" class="gm-opt'+(rev && x[0]===tb.qk ? ' best' : '')+'" style="--c:'+x[2]+'" '+(pick ? 'data-tbur="'+x[0]+'"' : 'disabled')+'><span aria-hidden="true">'+x[1]+'</span><span><b>'+esc(tbUrName(x[0]))+'</b><small>'+esc(t('tb.ur.q.'+x[0]+'.d'))+'</small></span></button>'; }).join('')+'</div>'; };
+  if(tb.step==='secret'){
+    if(!tb.peek){
+      h+=(tb.realEdit ? '<div class="tb-row"><input type="text" class="tl2-in" id="tbRealIn" maxlength="80" placeholder="'+esc(t('tb.ur.editph'))+'"><button class="btn btn-primary" id="tbRealOk">'+ic('check')+'</button></div>'
+          : '<button type="button" class="tb-link" id="tbReal">'+esc(t('tb.ur.edit'))+'</button>');
+      return h+'<p class="gm-ask">'+tbT('tb.sp.peek',p.n)+'</p><button class="btn btn-primary btn-block" id="tbPeek">'+esc(t('tb.gl.peekb'))+'</button>';
+    }
+    return h+'<p class="tb-q">'+esc(t('tb.ur.place'))+'</p>'+squares(true,false);
+  }
+  if(tb.step==='guess') return h+'<p class="gm-ask">'+tbT('tb.ur.guess',p.n)+'</p>'+squares(false,false)+'<button class="btn btn-primary btn-block" id="tbReveal">'+esc(t('tb.gl.reveal'))+'</button>';
+  if(tb.step==='who'){
+    var others=tb.pl.map(function(x,j){ return {x:x,j:j}; }).filter(function(o){ return o.j!==tb.cur; });
+    return h+squares(false,true)+'<p class="tb-q">'+esc(t('tb.who'))+'</p>'+(tb.mode==='pair'?'<p class="tb-desc">'+esc(t('tb.who.p'))+'</p>':'')+
+      '<div class="tb-whos">'+others.map(function(o){ var two=tb.mode==='pair' && o.x.team===p.team;
+        return '<button type="button" class="tb-chip'+(tb.got[o.j]?' on':'')+'" data-tbgot="'+o.j+'" aria-pressed="'+!!tb.got[o.j]+'">'+(tb.got[o.j]?'✓ ':'')+bdi(o.x.n)+(two?' <bdi dir="ltr">×2</bdi>':'')+'</button>'; }).join('')+'</div>'+
+      '<button class="btn btn-primary btn-block" id="tbGlWho">'+esc(t('tb.cont'))+'</button>';
+  }
+  h+=squares(false,true)+'<p class="tb-q">'+tbT('tb.ur.why',p.n)+'</p>';
+  if(tb.qk==='plan') return h+'<div class="tb-go"><p class="tb-q">'+esc(t('tb.ur.when.t'))+'</p><p class="tb-desc">'+esc(t('tb.ur.when.s'))+'</p>'+tbUrChips('data-tburw',tb.urW)+
+    '<input type="text" class="tl2-in" id="tbUrWhere" maxlength="60" placeholder="'+esc(t('tb.ur.when.ph'))+'" value="'+esc(tb.urWhere||'')+'"></div>'+
+    '<button class="btn btn-primary btn-block" id="tbUrOk">'+esc(t('tb.ur.planned'))+'</button>';
+  return h+'<p class="tb-pickstep">'+tbUrOf(tb.qk)[1]+' '+esc(t('tb.ur.q.'+tb.qk+'.tip'))+'</p><button class="btn btn-primary btn-block" id="tbUrOk">'+esc(t('tb.cont'))+'</button>';
 }
 /* "I spotted a strength in you": pick in secret the strength really seen in the receiver, tell the moment
    without naming it, everyone guesses, then the full sentence, and the receiver only says thank you */
@@ -324,6 +363,12 @@ function tbBind(box){
   var sk=box.querySelector('#tbSpOk'); if(sk) sk.addEventListener('click',function(){
     tb.pl[tb.rec].got.push(tb.pick); if(tb.mode==='co') tb.done++;
     tb.hist.push({str:tb.pick, to:tb.rec}); tbNext(); });
+  box.querySelectorAll('[data-tbur]').forEach(function(b){ b.addEventListener('click',function(){ tb.qk=b.dataset.tbur; tb.step='guess'; renderTable(); }); });
+  var uw=box.querySelector('#tbUrWhere'); if(uw) uw.addEventListener('input',function(){ tb.urWhere=uw.value; });
+  box.querySelectorAll('[data-tburw]').forEach(function(b){ b.addEventListener('click',function(){ tb.urW=tb.urW===b.dataset.tburw ? null : b.dataset.tburw; renderTable(); }); });
+  var uo=box.querySelector('#tbUrOk'); if(uo) uo.addEventListener('click',function(){
+    if(tb.mode==='co') tb.done++;
+    tb.hist.push({q:tb.qk, task:tbUrTask(), emo:tb.real!=null ? '✏️' : TB_UR[tb.ver][tb.card], when:tb.qk==='plan' ? tbUrWhen(tb.urW,tb.urWhere) : ''}); tbNext(); });
   var pk=box.querySelector('#tbPeek'); if(pk) pk.addEventListener('click',function(){ tb.peek=true; tb.realEdit=false; renderTable(); });
   var hd=box.querySelector('#tbHide'); if(hd) hd.addEventListener('click',function(){ tb.step='guess'; renderTable(); });
   var rv=box.querySelector('#tbReveal'); if(rv) rv.addEventListener('click',function(){ tb.step=tb.mode==='co' ? 'good' : 'who'; renderTable(); });
@@ -362,11 +407,19 @@ function tbEnd(box,h){
     ? [0,1].map(function(k){ return '<li><span>'+tbPairLabel(k)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.map(function(p){ return p.team; }).indexOf(k)) : tbTeamPts(k))+'</b></li>'; }).join('')
     : tb.pl.slice().sort(function(a,b){ return b.pts-a.pts; }).map(function(p){ return '<li><span>'+bdi(p.n)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.indexOf(p)) : p.pts)+'</b></li>'; }).join('');
   h+='<div class="tb-end">'+(title?'<p class="tb-title">'+title+'</p>':'')+(rows?'<p class="tb-lab">'+esc(t('tb.score'))+'</p><ol class="tb-scores">'+rows+'</ol>':'')+
-    '<p class="tb-close">'+esc(t(tb.g==='circle'?'tb.end.circle':tb.g==='mean'?'tb.mn.end':tb.g==='gl'?'tb.gl.end':tb.g==='sp'?'tb.sp.end':'tb.end.stuck'))+'</p>';
+    '<p class="tb-close">'+esc(t(tb.g==='circle'?'tb.end.circle':tb.g==='mean'?'tb.mn.end':tb.g==='gl'?'tb.gl.end':tb.g==='sp'?'tb.sp.end':tb.g==='ur'?'tb.ur.end':'tb.end.stuck'))+'</p>';
   if(tb.g==='mean'){
     if(!tb.goPath) tb.goPath=(tb.hist[tb.hist.length-1]||{path:'give'}).path;
     h+='<div class="tb-go"><p class="tb-q">'+esc(t('tb.mn.go.t'))+'</p><p class="tb-desc">'+esc(t('tb.mn.go.s'))+'</p><div class="tb-whos">'+TB_MNP.map(function(x){ return '<button type="button" class="tb-chip'+(tb.goPath===x[0]?' on':'')+'" data-tbgp="'+x[0]+'" aria-pressed="'+(tb.goPath===x[0])+'">'+x[1]+' '+esc(t('tb.mn.p.'+x[0]))+'</button>'; }).join('')+'</div>'+
       '<input type="text" class="tl2-in" id="tbGoTask" maxlength="80" placeholder="'+esc(t('tb.mn.go.ph'))+'" value="'+esc(tb.goTask||'')+'">'+
+      (tb.goDone ? '<p class="tb-done" role="status">'+esc(t('tb.go.done'))+'</p>' : '<button class="btn btn-primary btn-block" id="tbGoAdd">'+esc(t('tb.go.add'))+'</button>')+'</div>';
+  }
+  if(tb.g==='ur'){
+    h+='<p class="tb-lab">'+esc(t('tb.ur.ours'))+'</p><div class="tb-quadb">'+TB_URQ.map(function(x){ var its=tb.hist.filter(function(y){ return y.q===x[0]; });
+      return '<div style="--c:'+x[2]+'"><b>'+x[1]+' '+esc(tbUrName(x[0]))+'</b>'+(its.length ? '<ul>'+its.map(function(y){ return '<li>'+esc(y.task)+(y.when ? ' <small>· '+esc(y.when)+'</small>' : '')+'</li>'; }).join('')+'</ul>' : '<span>–</span>')+'</div>'; }).join('')+'</div>';
+    h+='<div class="tb-go"><p class="tb-q">'+esc(t('tb.ur.go.t'))+'</p><p class="tb-desc">'+esc(t('tb.ur.go.s'))+'</p>'+
+      '<input type="text" class="tl2-in" id="tbGoTask" maxlength="70" placeholder="'+esc(t('tb.ur.go.ph'))+'" value="'+esc(tb.goTask||'')+'">'+tbUrChips('data-tbgw',tb.goW)+
+      '<input type="text" class="tl2-in" id="tbGoWhere" maxlength="60" placeholder="'+esc(t('tb.ur.when.ph'))+'" value="'+esc(tb.goWhere||'')+'">'+
       (tb.goDone ? '<p class="tb-done" role="status">'+esc(t('tb.go.done'))+'</p>' : '<button class="btn btn-primary btn-block" id="tbGoAdd">'+esc(t('tb.go.add'))+'</button>')+'</div>';
   }
   if(tb.g==='sp'){
@@ -400,12 +453,14 @@ function tbEnd(box,h){
     '<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button></div>';
   box.innerHTML=h;
   var gt=box.querySelector('#tbGoTask'); if(gt) gt.addEventListener('input',function(){ tb.goTask=gt.value; });
+  var gwh=box.querySelector('#tbGoWhere'); if(gwh) gwh.addEventListener('input',function(){ tb.goWhere=gwh.value; });
+  box.querySelectorAll('[data-tbgw]').forEach(function(b){ b.addEventListener('click',function(){ tb.goW=tb.goW===b.dataset.tbgw ? null : b.dataset.tbgw; renderTable(); }); });
   box.querySelectorAll('[data-tbgk]').forEach(function(b){ b.addEventListener('click',function(){ tb.goK=b.dataset.tbgk; tb.goTask=null; renderTable(); }); });
   box.querySelectorAll('[data-tbgp]').forEach(function(b){ b.addEventListener('click',function(){ tb.goPath=b.dataset.tbgp; renderTable(); }); });
   box.querySelectorAll('[data-tbgs]').forEach(function(b){ b.addEventListener('click',function(){ tb.goStep=tb.steps[+b.dataset.tbgs].step; renderTable(); }); });
   var ga=box.querySelector('#tbGoAdd'); if(ga) ga.addEventListener('click',function(){
     var task=(document.getElementById('tbGoTask').value||'').trim(); if(!task){ document.getElementById('tbGoTask').focus(); return; }
-    if(addDayItem(tb.g==='mean' ? tbPathOf(tb.goPath)[1]+' '+task : tb.g==='gl' ? '👓 '+task : tb.g==='sp' ? (tb.goK ? tbSpEmo(tb.goK)+' '+tbSpName(tb.goK)+': ' : '💪 ')+task : tb.goStep ? task+' · 👣 '+tb.goStep : task)){ tb.goDone=true; tb.goTask=task; renderTable(); } });
+    if(addDayItem(tb.g==='mean' ? tbPathOf(tb.goPath)[1]+' '+task : tb.g==='gl' ? '👓 '+task : tb.g==='ur' ? '📅 '+task+(tbUrWhen(tb.goW,tb.goWhere) ? ' · '+tbUrWhen(tb.goW,tb.goWhere) : '') : tb.g==='sp' ? (tb.goK ? tbSpEmo(tb.goK)+' '+tbSpName(tb.goK)+': ' : '💪 ')+task : tb.goStep ? task+' · 👣 '+tb.goStep : task)){ tb.goDone=true; tb.goTask=task; renderTable(); } });
   box.querySelector('#tbAgain').addEventListener('click',function(){ tbStart(); });
   box.querySelector('#tbSetup').addEventListener('click',function(){ tb={g:tb.g, step:'setup'}; renderTable(); });
   box.querySelector('#tbQuit').addEventListener('click',function(){ tb=null; renderTable(); });

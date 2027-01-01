@@ -1,0 +1,24 @@
+.wall{background:#3D7B5E;box-shadow:0 0 0 8mm #d6e8dd,0 0 0 16mm #edf4ef}
+.mx{display:grid;grid-template-columns:22mm 1fr 1fr;grid-template-rows:auto 1fr 1fr;gap:3mm;height:225mm;margin-top:3mm}
+.mx>i{display:block}
+.ax,.ay{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12pt;color:var(--g2);text-align:center}
+.ay{writing-mode:vertical-rl;transform:rotate(180deg)}[dir=rtl] .ay{transform:none}
+.sq{--c:#888;border:0.9mm solid var(--c);border-radius:5mm;background:color-mix(in srgb,var(--c) 7%,#fff);padding:5mm;display:flex;flex-direction:column;gap:2.5mm}
+.sqh{display:flex;align-items:center;gap:3mm}.sqe{font-size:13mm;line-height:1}
+.sqh b{font-size:15pt;color:var(--c);line-height:1.2}
+.sqd{margin:0;font-weight:800;font-size:12.5pt}
+.sqq{margin:0;font-size:11pt;line-height:1.45}
+.sqy{margin:auto 0 0;font-size:9.5pt;color:var(--mut)}
+.guide h3{margin:4mm 0 1.5mm}.guide li{font-size:10.5pt;margin-bottom:1.1mm}
+.wc{align-items:stretch;text-align:start;justify-content:flex-start;padding-bottom:3mm}.wc .strip{background:#3D7B5E}
+.wl{display:flex;align-items:flex-end;gap:2mm;margin-top:3.2mm;font-size:9pt;font-weight:700;color:var(--mut)}
+.wl i{flex:1;border-bottom:0.35mm solid var(--line);height:5mm}
+.wt{margin:auto 0 0;font-size:7.8pt;color:var(--mut);line-height:1.35}
+.vc{padding:0;overflow:hidden}.vc .strip{margin:2.5mm 2.5mm 0}
+.vq{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;width:100%;margin-top:2mm}
+.vq>div{--c:#888;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm;border-top:0.35mm dashed #bbb;padding:1.5mm;text-align:center}
+.vq>div:nth-child(odd){border-inline-end:0.35mm dashed #bbb}
+.vq span{font-size:9mm;line-height:1}.vq b{font-size:8.6pt;color:var(--c);line-height:1.15}.vq small{font-size:6.8pt;color:var(--mut);line-height:1.2}
+.tk .txt{font-size:11.5pt;font-weight:700}
+[dir=ltr] .guide li{font-size:9.8pt}[dir=ltr] .sqq{font-size:10.5pt}
+[dir=ltr] .cov li{font-size:10.5pt;margin-bottom:1mm}[dir=ltr] .cov .sub{font-size:12.5pt}

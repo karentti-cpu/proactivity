@@ -32,7 +32,7 @@ T={'he':{
 'qr':'המשחק באפליקציה, לכמה שחקנים על טלפון אחד:',
 'glL':'קלף משקפיים','myT':'המשקפיים הטובים שלי','mySit':'מה קרה השבוע:','blank':'מצב משלכם','youngNo':'לא לגילאי 4–7','qCard':'שלוש השאלות',
 'lab':{'a1':'🌱 גילאי 4–7','a2':'🚀 גילאי 8–12','a4':'🎧 מתבגרים','a3':'🏡 הורה וילד'},'cutPg':'לגזור','pg':'עמוד','glPg':'קלפי משקפיים וכרטיסים',
-'others':[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?'],['/kit/meaning/','בשביל מה?'],['/kit/strengths/','ראיתי בך חוזקה']]},
+'others':[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?'],['/kit/meaning/','בשביל מה?'],['/kit/strengths/','ראיתי בך חוזקה'],['/kit/urgent/','חשוב או דחוף?']]},
 'fr':nb({
 'dir':'ltr','name':'Le regard équilibré','top':'Le regard équilibré : kit à imprimer',
 'hp':'14 pages A4 : un plateau de jeu, les règles, un guide pour les parents et les thérapeutes, 8 cartes Regard, 9 fiches « Mon regard équilibré » et 60 cartes situations en quatre versions selon l’âge. Le fichier est envoyé par e-mail.',
@@ -58,7 +58,7 @@ T={'he':{
 'qr':'Le jeu dans l’application, à plusieurs sur un seul téléphone :',
 'glL':'Carte Regard','myT':'Mon regard équilibré','mySit':'Ce qui s’est passé cette semaine :','blank':'Une situation à vous','youngNo':'Pas pour les 4–7 ans','qCard':'Les trois questions',
 'lab':{'a1':'🌱 4–7 ans','a2':'🚀 8–12 ans','a4':'🎧 Ados','a3':'🏡 Parent et enfant'},'cutPg':'À découper','pg':'page','glPg':'Cartes Regard et fiches',
-'others':[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?'],['/kit/meaning/fr/','Qu’est-ce qui donne du sens ?'],['/kit/strengths/fr/','J’ai vu une force en toi']]}),
+'others':[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?'],['/kit/meaning/fr/','Qu’est-ce qui donne du sens ?'],['/kit/strengths/fr/','J’ai vu une force en toi'],['/kit/urgent/fr/','Important ou urgent ?']]}),
 'en':{
 'dir':'ltr','name':'Balanced thinking','top':'Balanced thinking: printable kit',
 'hp':'14 A4 pages: a game board, rules, a guide for parents and therapists, 8 glasses cards, 9 “My balanced view” cards and 60 situation cards in four age versions. The file is sent by email.',
@@ -84,6 +84,6 @@ T={'he':{
 'qr':'The game in the app, for several players on one phone:',
 'glL':'Glasses card','myT':'My balanced view','mySit':'What happened this week:','blank':'Your own situation','youngNo':'Not for ages 4–7','qCard':'The three questions',
 'lab':{'a1':'🌱 Ages 4–7','a2':'🚀 Ages 8–12','a4':'🎧 Teens','a3':'🏡 Parent & child'},'cutPg':'Cut out','pg':'page','glPg':'Glasses cards and view cards',
-'others':[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?'],['/kit/meaning/en/','What gives it meaning?'],['/kit/strengths/en/','I spotted a strength in you']]}}
+'others':[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?'],['/kit/meaning/en/','What gives it meaning?'],['/kit/strengths/en/','I spotted a strength in you'],['/kit/urgent/en/','Important or urgent?']]}}
 ks=set(T['he'])
 for l in T: assert set(T[l])==ks,(l,ks^set(T[l]))

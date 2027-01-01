@@ -32,7 +32,7 @@ T={'he':{
 'qr':'המשחק באפליקציה, לכמה שחקנים על טלפון אחד:',
 'stL':'קלף חוזקה','youngL':'לגילאי 4–7:','myT':'החוזקות שלי','myGot':'החוזקות שקיבלתי:','myUse':'החוזקה שלי לשבוע, ואיך אשתמש בה:','blank':'רגע משלכם','momL':'איפה לחפש?',
 'lab':{'a1':'🌱 גילאי 4–7','a2':'🚀 גילאי 8–12','a4':'🎧 מתבגרים','a3':'🏡 הורה וילד'},'cutPg':'לגזור','pg':'עמוד','stPg':'קלפי חוזקה','myPg':'כרטיסי „החוזקות שלי”',
-'others':[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?'],['/kit/meaning/','בשביל מה?'],['/kit/glasses/','המשקפיים הטובים']]},
+'others':[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?'],['/kit/meaning/','בשביל מה?'],['/kit/glasses/','המשקפיים הטובים'],['/kit/urgent/','חשוב או דחוף?']]},
 'fr':nb({
 'dir':'ltr','name':'J’ai vu une force en toi','top':'J’ai vu une force en toi : kit à imprimer',
 'hp':'16 pages A4 : le plateau « Le mur des forces », les règles, un guide pour les parents et les thérapeutes, 24 cartes Force, 9 fiches « Mes forces » et 60 cartes Moment en quatre versions selon l’âge. Le fichier est envoyé par e-mail.',
@@ -58,7 +58,7 @@ T={'he':{
 'qr':'Le jeu dans l’application, à plusieurs sur un seul téléphone :',
 'stL':'Carte Force','youngL':'Pour les 4–7 ans :','myT':'Mes forces','myGot':'Les forces que j’ai reçues :','myUse':'Ma force pour la semaine, et comment je vais l’utiliser :','blank':'Un moment à vous','momL':'Où chercher ?',
 'lab':{'a1':'🌱 4–7 ans','a2':'🚀 8–12 ans','a4':'🎧 Ados','a3':'🏡 Parent et enfant'},'cutPg':'À découper','pg':'page','stPg':'Cartes Force','myPg':'Fiches « Mes forces »',
-'others':[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?'],['/kit/meaning/fr/','Qu’est-ce qui donne du sens ?'],['/kit/glasses/fr/','Le regard équilibré']]}),
+'others':[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?'],['/kit/meaning/fr/','Qu’est-ce qui donne du sens ?'],['/kit/glasses/fr/','Le regard équilibré'],['/kit/urgent/fr/','Important ou urgent ?']]}),
 'en':{
 'dir':'ltr','name':'I spotted a strength in you','top':'I spotted a strength in you: printable kit',
 'hp':'16 A4 pages: the “Strengths wall” board, rules, a guide for parents and therapists, 24 strength cards, 9 “My strengths” cards and 60 moment cards in four age versions. The file is sent by email.',
@@ -84,6 +84,6 @@ T={'he':{
 'qr':'The game in the app, for several players on one phone:',
 'stL':'Strength card','youngL':'For ages 4–7:','myT':'My strengths','myGot':'The strengths I received:','myUse':'My strength for this week, and how I’ll use it:','blank':'Your own moment','momL':'Where to look?',
 'lab':{'a1':'🌱 Ages 4–7','a2':'🚀 Ages 8–12','a4':'🎧 Teens','a3':'🏡 Parent & child'},'cutPg':'Cut out','pg':'page','stPg':'Strength cards','myPg':'“My strengths” cards',
-'others':[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?'],['/kit/meaning/en/','What gives it meaning?'],['/kit/glasses/en/','Balanced thinking']]}}
+'others':[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?'],['/kit/meaning/en/','What gives it meaning?'],['/kit/glasses/en/','Balanced thinking'],['/kit/urgent/en/','Important or urgent?']]}}
 ks=set(T['he'])
 for l in T: assert set(T[l])==ks,(l,ks^set(T[l]))
