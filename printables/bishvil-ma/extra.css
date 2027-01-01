@@ -1,0 +1,30 @@
+.wall{background:#3B5BA5;box-shadow:0 0 0 8mm #dde4f3,0 0 0 16mm #f6efe1}
+.bd .slots{margin-bottom:2mm}.bd .slots .slot{height:44mm}
+.bd h4{margin:0 0 2mm;font-size:13pt;color:var(--g2)}
+.tree{position:relative;height:104mm;margin:1mm 14mm 3mm}
+.crown{position:absolute;left:4%;right:4%;top:0;height:82%;border-radius:50% 50% 45% 45%;background:#eef5ef;border:0.5mm solid #cfe1d4}
+.trunk{position:absolute;left:46%;width:8%;top:74%;bottom:0;border-radius:2mm 2mm 0 0;background:#a77b56}
+.leaf{position:absolute;margin-inline-start:-8.5mm;width:17mm;height:17mm;border-radius:0 60% 0 60%;border:0.7mm solid var(--g);background:#fff;display:grid;place-items:center;font-weight:800;color:var(--g2);font-size:12pt}
+.pt{margin-top:1mm!important}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.pbox{--c:#999;border:0.8mm solid var(--c);border-radius:4mm;padding:3mm 3.5mm;background:color-mix(in srgb,var(--c) 9%,#fff);text-align:center}
+.pbox .pe{display:block;font-size:12mm;line-height:1.1;font-family:"Noto Color Emoji",sans-serif}
+.pbox b{display:block;color:var(--c);font-size:13pt;margin:1mm 0}
+.pbox p{margin:0;font-size:10pt;line-height:1.35}
+.guide h3{margin:4.5mm 0 1.5mm}.guide li{font-size:10.8pt;margin-bottom:1.2mm}
+.pc{--c:#999}.pc .strip{background:var(--c)}
+.pc .emo{margin:5mm 0 1mm;font-size:17mm}
+.pc .pn{font-weight:800;color:var(--c);font-size:14pt;margin-bottom:2mm}
+.pc .txt{font-size:11.5pt;margin-bottom:auto}
+.pc .fit{font-size:8.5pt}.pc .fit b{color:var(--c)}
+.cm{align-items:stretch;text-align:start;padding-bottom:5mm}
+.cm .strip{background:#3B5BA5}
+.cm .rows{display:grid;gap:2mm;margin:4mm 0 3mm}
+.crow{display:flex;align-items:center;gap:2mm;font-weight:700;font-size:10.5pt;color:var(--c)}
+.crow .pe2{font-size:6mm;font-family:"Noto Color Emoji",sans-serif}
+.crow i{margin-inline-start:auto;width:6mm;height:6mm;border:0.5mm solid var(--c);border-radius:1.2mm;flex:none}
+.cm .tk{font-size:9pt;color:var(--mut);font-weight:600;margin-top:2mm}
+.cm .ln{display:block;border-bottom:0.35mm solid var(--line);height:7mm}
+.card .ind{color:var(--mut);font-size:8.5pt}
+[dir=ltr] .guide li{font-size:10pt}[dir=ltr] .pbox p{font-size:9.4pt}[dir=ltr] .pc .txt{font-size:10.5pt}
+[dir=ltr] .cov li{font-size:10.5pt;margin-bottom:1mm}[dir=ltr] .cov .sub{font-size:13pt}

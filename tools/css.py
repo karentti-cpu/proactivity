@@ -2605,4 +2605,9 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-go input{width:100%;min-height:44px;margin:var(--s3) 0 0;}
 .tb-go .tb-whos{justify-content:flex-start;}
 .tb-done{font-weight:700;color:var(--ok);margin:var(--s2) 0 0;}
+.tb-path{--c:#888;margin:var(--s2) 0 var(--s3);padding:var(--s3) var(--s4);border-radius:var(--r-card);border:2px solid var(--c);background:color-mix(in srgb,var(--c) 10%,var(--ink-0));text-align:center;}
+.tb-path b{display:block;color:var(--c);font-size:var(--t-h3);}
+.tb-path p{margin:6px 0 0;font-weight:700;font-size:var(--t-h3);line-height:1.4;}
+.tb-cmp{letter-spacing:2px;font-family:"Noto Color Emoji",var(--f-ui);}
+.tb-dot{font-style:normal;color:var(--fg-3);display:inline-block;width:1.1em;text-align:center;}
 """
