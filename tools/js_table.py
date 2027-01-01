@@ -11,6 +11,7 @@ var TB_C={"a1":["🧸","🪥","🤗","😮‍💨","🙋","🎨","🍪","🙏","
 var TB_T={"a1":["🧸","👕","🥦","🧼","🛏️","👟","🎨","🧺","🛝","👋","🍽️","🪥","🎒","🧩","🛁"],"a2":["📒","📚","🧹","📖","🎹","✍️","📞","🙋","🥋","🎒","⏰","🧽","✖️","🎤","💌"],"a4":["🗂️","📝","💬","🧹","💼","🏃","🧑‍🏫","🤝","🩺","📵","📄","🙏","☕","🎨","👵"],"a3":["👔","🧾","🩺","🚶","🥗","🗣️","📧","🗺️","📒","🚗","📞","🛏️","📸","🎁","🌱"]};
 var TB_S=[["bore","🎵"],["bore","👯"],["bore","🎁"],["fear","🌬️"],["fear","📝"],["fear","🗣️"],["unclear","✏️"],["unclear","🙋"],["unclear","🔎"],["big","⏱️"],["big","✂️"],["big","✅"],["tired","5️⃣"],["tired","💧"],["tired","🕐"],["perfect","👍"],["perfect","⏲️"],["perfect","🐢"]];
 var TB_MN={"a1": ["🍦", "🌧️", "👶", "🧸", "🏗️", "🛏️", "🎂", "🌱", "🐕", "🚗", "🖍️", "🏠", "🤧", "🥕", "🌙"], "a2": ["📝", "⚽", "🧹", "👋", "🎹", "👵", "🛋️", "🎒", "🐱", "🧳", "🥵", "🧒", "🎈", "🪙", "🏖️"], "a4": ["📚", "💬", "🧑‍🍳", "🏠", "🎭", "🤝", "🕯️", "👴", "📵", "🩹", "🎓", "🧍", "🌍", "🎸", "✈️"], "a3": ["⏳", "🍽️", "📦", "👵", "💼", "🌿", "🐾", "🤒", "🎉", "🚙", "📞", "🧩", "💸", "🏘️", "🌦️"]};
+var TB_MNX={"a1": ["stance", "live", "give", "give", "stance", "live", "give", "live", "give", "live", "stance", "live", "stance", "give", "stance"], "a2": ["stance", "live", "give", "give", "live", "live", "stance", "stance", "live", "give", "stance", "give", "stance", "give", "live"], "a4": ["stance", "give", "give", "stance", "stance", "give", "live", "give", "live", "stance", "live", "give", "stance", "live", "give"], "a3": ["live", "give", "stance", "live", "give", "live", "live", "stance", "give", "stance", "give", "live", "stance", "give", "stance"], "a5": ["give", "live", "stance", "give", "live", "stance", "live", "give", "live", "stance", "give", "stance", "live", "stance", "give"]};   /* the path of each card's worked example */
 var TB_MNP=[["give", "🎁", "#C9821F"], ["live", "❤️", "#B5523B"], ["stance", "🧭", "#3B5BA5"]];   /* Frankl's three paths to meaning: give, experience and love, choose an attitude */
 var TB_IN={a1:8, a2:7, a4:7, a3:7};   /* the first n situations are in my control, the rest are not (the kit's order) */
 var TB_BLOCKS=['bore','fear','unclear','big','tired','perfect'];   /* as in the app's "What's stopping me?" tool (tl2.r.*) */
@@ -44,7 +45,7 @@ function tbGoal(g,v,n){ return g==='circle' ? (v==='a1'?6:10) : g==='mean' ? 12 
 function tbSpEach(v){ return v==='a1' ? 2 : 3; }
 /* the "in short" box: the game, the goal and how it ends, for the chosen mode */
 function tbAbK(g,m,w,v){
-  var pts=g==='circle' || g==='gl' || g==='sp' || g==='ur';
+  var pts=g==='circle' || g==='mean' || g==='gl' || g==='sp' || g==='ur';
   if(w==='e' && pts && m!=='co') return m==='solo' ? 'tb.ab.first7' : 'tb.ab.pair7';
   if(w==='e' && g==='circle' && m==='co' && v==='a1') return 'tb.ab.circle.co.e0';
   if(w==='g' && m==='pair' && g!=='circle' && g!=='mean') return 'tb.ab.pair.g2';
@@ -62,6 +63,7 @@ function tbStart(){
       goal: tbGoal(tb.g, tbSet.ver, pl.length),
       end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' && tb.g!=='stuck' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
   pl.forEach(function(p){ p.paths={}; p.got=[]; p.tasks=[]; });
+  if(tb.g==='ur'){ tb.step='learn'; tb.urL=null; }
   if(tb.g==='stuck'){ tb.step='prep'; tb.prepI=0; tb.prepPeek=false; tb.prepTask=null; tb.prepIdeas=null; }
   if(tb.end) tbTick=setInterval(tbClock,1000);
   renderTable();
@@ -70,7 +72,7 @@ function tbStart(){
 function tbDraw(){
   if(!tb.deck.length) tb.deck=gmShuffle([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]);
   tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : tb.g==='gl' || tb.g==='sp' || tb.g==='ur' ? 'secret' : 'guess';
-  if(tb.g==='mean') tb.path=tbDeal();
+  if(tb.g==='mean') tbMnRound();
   if(tb.g==='ur'){ tb.qk=null; tb.peek=false; tb.urW=null; tb.urWhere=''; }
   if(tb.g==='sp'){ tb.rec=tbSpRecip(); tb.opts=tbSpDeal([]); tb.pick=null; tb.peek=false; tb.mom=null; }
   if(tb.g==='gl'){ if(!tb.lensDeck || !tb.lensDeck.length) tb.lensDeck=gmShuffle(tbGlKeys().concat(tbGlKeys())); tb.lens=tb.lensDeck.pop(); tb.peek=false; }
@@ -81,14 +83,7 @@ function tbDraw(){
   }
 }
 /* "What gives it meaning?": the path card. In a compass game it comes from the paths this player (or pair) still needs. */
-function tbHas(i){ var me=tb.pl[i], o={}; tb.pl.forEach(function(p){ if(p===me || (tb.mode==='pair' && p.team===me.team)) Object.keys(p.paths).forEach(function(k){ o[k]=1; }); }); return o; }
-function tbDeal(){
-  var all=TB_MNP.map(function(x){ return x[0]; }), has=tb.mode==='co' ? {} : tbHas(tb.cur);
-  var left=all.filter(function(k){ return !has[k]; });
-  return gmShuffle(left.length ? left : all)[0];
-}
 function tbPathOf(k){ return TB_MNP.filter(function(x){ return x[0]===k; })[0]; }
-function tbCompass(i){ var h=tbHas(i); return TB_MNP.map(function(x){ return h[x[0]] ? x[1] : '<i class="tb-dot" aria-hidden="true">·</i>'; }).join(''); }
 /* "Balanced thinking": the glasses. Ages 4-7 play without "all my fault". */
 function tbGlKeys(){ return tb.ver==='a1' ? ['black','rose','good'] : ['black','rose','blame','good']; }
 function tbGlOf(k){ return TB_GLG.filter(function(x){ return x[0]===k; })[0]; }
@@ -138,7 +133,6 @@ function tbWinner(){
     return best.length>1 ? {tie:true} : {p:best[0]};
   }
   if(tb.mode==='co') return tb.done>=tb.goal ? true : null;
-  if(tb.g==='mean'){ for(var i=0;i<tb.pl.length;i++) if(Object.keys(tbHas(i)).length>=3) return tb.mode==='pair' ? {team:tb.pl[i].team} : {p:tb.pl[i]}; return null; }
   if(tb.mode==='pair'){ for(var k=0;k<2;k++) if(tbTeamPts(k)>=7) return {team:k}; return null; }
   var w=tb.pl.filter(function(p){ return p.pts>=7; })[0]; return w ? {p:w} : null;
 }
@@ -156,10 +150,6 @@ function tbBoard(){
   if(tb.mode==='co'){
     return '<div class="tb-board"><span class="tb-goal">'+esc(t(tb.g==='stuck'?'tb.path':tb.g==='mean'?'tb.mn.tree':tb.g==='gl'?'tb.gl.board':tb.g==='sp'?'tb.sp.board':tb.g==='ur'?'tb.ur.board':'tb.goal',{n:tb.done, g:tb.goal}))+'</span>'+
       (tb.end ? '<span class="tb-clock numf" id="tbClock" role="timer">'+Math.floor(tbLeft()/60)+':'+('0'+tbLeft()%60).slice(-2)+'</span>' : '')+'</div>';
-  }
-  if(tb.g==='mean'){
-    if(tb.mode==='pair') return '<div class="tb-board">'+[0,1].map(function(k){ var i=tb.pl.map(function(p){ return p.team; }).indexOf(k); return '<span class="tb-sc'+(tb.pl[tb.cur].team===k?' on':'')+'">'+tbPairLabel(k)+' <b class="tb-cmp">'+tbCompass(i)+'</b></span>'; }).join('')+'</div>';
-    return '<div class="tb-board">'+tb.pl.map(function(p,i){ return '<span class="tb-sc'+(i===tb.cur?' on':'')+'">'+bdi(p.n)+' <b class="tb-cmp">'+tbCompass(i)+'</b></span>'; }).join('')+'</div>';
   }
   if(tb.mode==='pair') return '<div class="tb-board">'+[0,1].map(function(k){ return '<span class="tb-sc'+(tb.pl[tb.cur].team===k?' on':'')+'">'+tbPairLabel(k)+' <b class="numf">'+tbTeamPts(k)+'</b></span>'; }).join('')+'</div>';
   return '<div class="tb-board">'+tb.pl.map(function(p,i){ return '<span class="tb-sc'+(i===tb.cur?' on':'')+'">'+bdi(p.n)+' <b class="numf">'+p.pts+'</b></span>'; }).join('')+'</div>';
@@ -204,6 +194,7 @@ function renderTable(){
     box.querySelector('#tbQuit').addEventListener('click',function(){ tb=null; renderTable(); });
     return;
   }
+  if(tb.step==='learn'){ box.innerHTML=h+tbUrLearn()+'<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button>'; tbBindLearn(box); return; }
   if(tb.step==='prep'){ box.innerHTML=h+tbPrep()+'<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button>'; tbBindPrep(box); return; }
   var p=tb.pl[tb.cur], pn=p.n;
   if(tb.step==='end'){ tbEnd(box,h); return; }
@@ -211,7 +202,8 @@ function renderTable(){
   if(tb.step==='pass'){
     h+='<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
       (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+'<p class="tb-desc">'+esc(t('tb.pass'))+'</p><button class="btn btn-primary btn-block" id="tbDraw">'+esc(t('tb.go'))+'</button></div>'+
-      '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>';
+      '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>'+
+      (tb.g==='ur' ? '<details class="tb-aboutd"><summary>'+esc(t('tb.ur.l.det'))+'</summary>'+tbUrDefs()+'</details>' : '');
   }
   else if(tb.g==='circle') h+=tbCircle(p);
   else if(tb.g==='mean') h+=tbMean(p);
@@ -244,17 +236,49 @@ function tbCircle(p){
   return h+'<button class="btn btn-primary btn-block" id="tbNext">'+esc(t('tb.next'))+'</button>';
 }
 /* "What gives it meaning?": a situation and a path; the player answers first, then everyone adds one idea */
+/* "What gives it meaning?": the card brings a worked example (a meaning and its why), then, around the
+   table from the player whose turn it is, everyone adds as many meanings as they can, each with its
+   "because", tagged with its path. Whoever has no more ideas passes; the card ends when all have passed. */
+function tbMnRound(){
+  var ex=tb.real==null ? TB_MNX[tb.ver][tb.card] : null, u={}; if(ex) u[ex]=1;
+  tb.mr={i:tb.cur, out:{}, n:0, used:u};
+}
+function tbMnWho(){ return tb.pl[tb.mr.i]; }
 function tbMean(p){
-  var v=tb.ver, i=tb.card, P=tbPathOf(tb.path), pk='tb.mn.p.'+tb.path;
+  var v=tb.ver, i=tb.card, R=tb.mr, W=tbMnWho();
   var h=tbCardHtml(tb.real!=null ? '✏️' : TB_MN[v][i], tb.real!=null ? tb.real : t('tb.mn.'+v+'.'+(i+1)));
-  h+=(tb.realEdit ? '<div class="tb-row"><input type="text" class="tl2-in" id="tbRealIn" maxlength="80" placeholder="'+esc(t('tb.mn.editph'))+'"><button class="btn btn-primary" id="tbRealOk">'+ic('check')+'</button></div>'
+  if(tb.real==null){ var P=tbPathOf(TB_MNX[v][i]);
+    h+='<div class="tb-path tb-ex" style="--c:'+P[2]+'"><b>'+esc(t('tb.mn.exl'))+' · <span aria-hidden="true">'+P[1]+'</span> '+esc(t('tb.mn.p.'+P[0]))+'</b><p>'+esc(t('tb.mn.x.'+v+'.'+(i+1)))+'</p></div>'; }
+  else h+='<p class="tb-desc">'+esc(t('tb.mn.own'))+'</p>';
+  if(!R.n) h+=(tb.realEdit ? '<div class="tb-row"><input type="text" class="tl2-in" id="tbRealIn" maxlength="80" placeholder="'+esc(t('tb.mn.editph'))+'"><button class="btn btn-primary" id="tbRealOk">'+ic('check')+'</button></div>'
       : '<button type="button" class="tb-link" id="tbReal">'+esc(t('tb.mn.edit'))+'</button>');
-  h+='<div class="tb-path" style="--c:'+P[2]+'"><b><span aria-hidden="true">'+P[1]+'</span> '+esc(t(pk))+'</b><p>'+esc(t(pk+(v==='a1'?'.qy':'.q')))+'</p></div>'+
-    '<details class="tb-hint"><summary>'+esc(t('tb.hint'))+'</summary><p>'+esc(t(pk+'.ex'))+'</p></details>'+
-    '<p class="gm-ask">'+tbT('tb.mn.first',p.n)+'</p>'+
-    '<div class="tb-row"><button class="btn btn-primary" id="tbMnOk">'+esc(t('tb.mn.found'))+'</button><button class="btn btn-quiet" id="tbMnOther">'+esc(t('tb.mn.other'))+'</button></div>';
+  h+='<p class="tb-desc">'+esc(t('tb.mn.rule'))+(tb.mode==='co' ? '' : ' '+esc(t('tb.mn.bonus')))+'</p>';
+  h+='<div class="tb-row tb-mnbar"><span class="tb-goal" role="status">'+esc(t('tb.mn.count',{n:R.n}))+'</span>'+
+    (R.end ? '<span class="tb-clock numf" id="tbMnClock" role="timer">'+tbMnLeft()+'</span>' : '<button type="button" class="btn btn-quiet btn-sm" id="tbMnTime" title="'+esc(t('tb.mn.clock.s'))+'">'+esc(t('tb.mn.clock'))+'</button>')+'</div>';
+  h+='<p class="gm-ask">'+tbT('tb.mn.more',W.n)+'</p><div class="tb-steps tb-mnp">'+TB_MNP.map(function(x){
+    return '<button type="button" class="tb-step" style="--c:'+x[2]+'" data-tbmp="'+x[0]+'"><span class="tb-se" aria-hidden="true">'+x[1]+'</span><span><b>'+esc(t('tb.mn.p.'+x[0]))+(tb.mode!=='co' && !R.used[x[0]] ? ' <bdi dir="ltr">+1</bdi>' : '')+'</b><small>'+esc(t('tb.mn.p.'+x[0]+(v==='a1'?'.qy':'.q')))+'</small></span></button>'; }).join('')+'</div>'+
+    '<div class="tb-row"><button class="btn btn-quiet" id="tbMnPass">'+esc(t('tb.mn.pass'))+'</button>'+(R.n ? '' : '<button class="btn btn-quiet" id="tbMnOther">'+esc(t('tb.mn.other'))+'</button>')+'</div>'+
+    '<details class="tb-hint"><summary>'+esc(t('tb.mn.ideas'))+'</summary>'+TB_MNP.map(function(x){ return '<p>'+x[1]+' '+esc(t('tb.mn.p.'+x[0]+'.ex'))+'</p>'; }).join('')+'</details>';
   return h;
 }
+function tbMnLeft(){ var s=Math.max(0,Math.round((tb.mr.end-Date.now())/1000)); return Math.floor(s/60)+':'+('0'+s%60).slice(-2); }
+/* the next player in the round who still has ideas; null when everyone has passed */
+function tbMnStep(){
+  var R=tb.mr, n=tb.pl.length;
+  for(var k=1;k<=n;k++){ var j=(R.i+k)%n; if(!R.out[j]){ R.i=j; return true; } }
+  return false;
+}
+function tbMnCardEnd(){ if(tbMinT){ clearInterval(tbMinT); tbMinT=null; } tb.realEdit=false; tbNext(); }
+function tbMnAdd(k){
+  var R=tb.mr, W=tbMnWho();
+  R.n++; tb.hist.push({path:k, who:R.i});
+  if(tb.mode==='co') tb.done++;
+  else { W.pts+=R.used[k] ? 1 : 2; }
+  W.paths[k]=1; R.used[k]=1;
+  if(tbWinner()){ tbMnCardEnd(); return; }
+  if(!tbMnStep()) tbMnCardEnd(); else renderTable();
+}
+function tbMnPass(){ var R=tb.mr; R.out[R.i]=1; if(!tbMnStep()) tbMnCardEnd(); else renderTable(); }
 /* "Balanced thinking": the player looks at secret glasses and says a thought through them, everyone
    guesses which glasses, and then everyone says it together with balanced thinking */
 function tbGl(p){
@@ -310,6 +334,23 @@ function tbUr(p){
     '<input type="text" class="tl2-in" id="tbUrWhere" maxlength="60" placeholder="'+esc(t('tb.ur.when.ph'))+'" value="'+esc(tb.urWhere||'')+'"></div>'+
     '<button class="btn btn-primary btn-block" id="tbUrOk">'+esc(t('tb.ur.planned'))+'</button>';
   return h+'<p class="tb-pickstep">'+tbUrOf(tb.qk)[1]+' '+esc(t('tb.ur.q.'+tb.qk+'.tip'))+'</p><button class="btn btn-primary btn-block" id="tbUrOk">'+esc(t('tb.cont'))+'</button>';
+}
+/* "Important or urgent?" opens by defining the two words, each with examples, then a practice case
+   answered together, so that the first turns are about the person and not about the words */
+function tbUrDefs(){
+  return '<div class="tb-about tb-defs"><p><b>'+esc(t('tb.ur.l.imp'))+'</b> '+esc(t('tb.ur.l.imp.ex'))+'</p><p><b>'+esc(t('tb.ur.l.urg'))+'</b> '+esc(t('tb.ur.l.urg.ex'))+'</p><p>'+esc(t('tb.ur.l.both'))+'</p></div>';
+}
+function tbUrLearn(){
+  var h='<h3 class="tb-lt">'+esc(t('tb.ur.l.t'))+'</h3>'+tbUrDefs()+'<h3 class="tb-lt">'+esc(t('tb.ur.l.pt'))+'</h3><p class="tb-case">'+esc(t('tb.ur.l.case'))+'</p>';
+  h+=(tb.urL ? '' : '<p class="tb-desc">'+esc(t('tb.ur.l.ask'))+'</p>')+'<div class="gm-opts two tb-circ tb-lenses tb-quad">'+TB_URQ.map(function(x){
+    return '<button type="button" class="gm-opt'+(tb.urL && x[0]==='now' ? ' best' : '')+(tb.urL===x[0] && x[0]!=='now' ? ' on' : '')+'" style="--c:'+x[2]+'" data-tbul="'+x[0]+'" aria-pressed="'+(tb.urL===x[0])+'"><span aria-hidden="true">'+x[1]+'</span><span><b>'+esc(tbUrName(x[0]))+'</b><small>'+esc(t('tb.ur.q.'+x[0]+'.d'))+'</small></span></button>'; }).join('')+'</div>';
+  if(tb.urL) h+='<div class="tb-about" role="status"><p>'+esc(t('tb.ur.l.ans'))+'</p><p>'+esc(t('tb.ur.l.if1'))+'</p><p>'+esc(t('tb.ur.l.if2'))+'</p></div>';
+  return h+'<button class="btn btn-primary btn-block" id="tbLearnGo">'+esc(t('tb.ur.l.go'))+'</button>';
+}
+function tbBindLearn(box){
+  box.querySelectorAll('[data-tbul]').forEach(function(b){ b.addEventListener('click',function(){ tb.urL=b.dataset.tbul; renderTable(); var a=box.querySelector('[role=status]'); if(a) a.scrollIntoView({block:'nearest'}); }); });
+  box.querySelector('#tbLearnGo').addEventListener('click',function(){ tb.step='pass'; renderTable(); });
+  box.querySelector('#tbQuit').addEventListener('click',function(){ tbStop(); tb=null; renderTable(); });
 }
 /* "I spotted a strength in you": pick in secret the strength really seen in the receiver, tell the moment
    without naming it, everyone guesses, then the full sentence, and the receiver only says thank you */
@@ -421,11 +462,13 @@ function tbBind(box){
     if(b.dataset.tbw==='1'){ tbScore(tb.cur,1); if(tb.mode==='co' && tb.okCard) tb.done++; }
     tbNext(); }); });
   var nx=box.querySelector('#tbNext'); if(nx) nx.addEventListener('click',tbNext);
-  var mo=box.querySelector('#tbMnOk'); if(mo) mo.addEventListener('click',function(){
-    if(tb.mode==='co') tb.done++; else tb.pl[tb.cur].paths[tb.path]=1;
-    tb.pl[tb.cur].pts=Object.keys(tb.pl[tb.cur].paths).length;
-    tb.hist.push({path:tb.path}); tb.realEdit=false; tbNext(); });
-  var mx=box.querySelector('#tbMnOther'); if(mx) mx.addEventListener('click',function(){ var k=tb.path; tbDraw(); tb.path=k; tb.realEdit=false; renderTable(); });
+  box.querySelectorAll('[data-tbmp]').forEach(function(b){ b.addEventListener('click',function(){ tbMnAdd(b.dataset.tbmp); }); });
+  var mp=box.querySelector('#tbMnPass'); if(mp) mp.addEventListener('click',tbMnPass);
+  var mx=box.querySelector('#tbMnOther'); if(mx) mx.addEventListener('click',function(){ tbDraw(); tb.realEdit=false; renderTable(); });
+  var mt=box.querySelector('#tbMnTime'); if(mt) mt.addEventListener('click',function(){
+    tb.mr.end=Date.now()+120000; renderTable();
+    tbMinT=setInterval(function(){ var c=document.getElementById('tbMnClock'); if(!tb || !tb.mr || !tb.mr.end){ clearInterval(tbMinT); tbMinT=null; return; }
+      if(Date.now()>=tb.mr.end){ tbMnCardEnd(); return; } if(c) c.textContent=tbMnLeft(); },1000); });
   box.querySelectorAll('[data-tbsp]').forEach(function(b){ b.addEventListener('click',function(){ tb.pick=b.dataset.tbsp; tb.guessOrder=gmShuffle(tb.opts.slice()); tb.step='tell'; renderTable(); }); });
   var so=box.querySelector('#tbSpOther'); if(so) so.addEventListener('click',function(){ tb.opts=tbSpDeal(tb.opts); renderTable(); });
   var sm=box.querySelector('#tbSpMom'); if(sm) sm.addEventListener('click',function(){ var m; do{ m=Math.floor(Math.random()*15); } while(m===tb.mom); tb.mom=m; renderTable(); });
@@ -450,7 +493,7 @@ function tbBind(box){
     if(tb.mode==='co') tb.done++;
     tb.hist.push({lens:tb.lens, real:tb.real}); tbNext(); });
   var rl=box.querySelector('#tbReal'); if(rl) rl.addEventListener('click',function(){ tb.realEdit=true; renderTable(); var i=document.getElementById('tbRealIn'); if(i) i.focus(); });
-  var ro=box.querySelector('#tbRealOk'); if(ro) ro.addEventListener('click',function(){ var v=document.getElementById('tbRealIn').value.trim(); tb.realEdit=false; if(v) tb.real=v; renderTable(); });
+  var ro=box.querySelector('#tbRealOk'); if(ro) ro.addEventListener('click',function(){ var v=document.getElementById('tbRealIn').value.trim(); tb.realEdit=false; if(v) tb.real=v; if(tb.g==='mean' && !tb.mr.n) tbMnRound(); renderTable(); });
   box.querySelectorAll('[data-tbb]').forEach(function(b){ b.addEventListener('click',function(){ tb.block=b.dataset.tbb; tb.step=tb.mode==='co' ? 'steps' : 'who'; renderTable(); }); });
   box.querySelectorAll('[data-tbgot]').forEach(function(b){ b.addEventListener('click',function(){ var j=+b.dataset.tbgot; tb.got[j]=!tb.got[j]; renderTable(); }); });
   var wh=box.querySelector('#tbWho'); if(wh) wh.addEventListener('click',function(){
@@ -480,8 +523,8 @@ function tbEnd(box,h){
   else if(w) title=tbT('tb.win',w.p.n);
   else title='';
   var rows=tb.mode==='co' ? '' : tb.mode==='pair'
-    ? [0,1].map(function(k){ return '<li><span>'+tbPairLabel(k)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.map(function(p){ return p.team; }).indexOf(k)) : tbTeamPts(k))+'</b></li>'; }).join('')
-    : tb.pl.slice().sort(function(a,b){ return b.pts-a.pts; }).map(function(p){ return '<li><span>'+bdi(p.n)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.indexOf(p)) : p.pts)+'</b></li>'; }).join('');
+    ? [0,1].map(function(k){ return '<li><span>'+tbPairLabel(k)+'</span><b class="numf">'+tbTeamPts(k)+'</b></li>'; }).join('')
+    : tb.pl.slice().sort(function(a,b){ return b.pts-a.pts; }).map(function(p){ return '<li><span>'+bdi(p.n)+'</span><b class="numf">'+p.pts+'</b></li>'; }).join('');
   h+='<div class="tb-end">'+(title?'<p class="tb-title">'+title+'</p>':'')+(rows?'<p class="tb-lab">'+esc(t('tb.score'))+'</p><ol class="tb-scores">'+rows+'</ol>':'')+
     '<p class="tb-close">'+esc(t(tb.g==='circle'?'tb.end.circle':tb.g==='mean'?'tb.mn.end':tb.g==='gl'?'tb.gl.end':tb.g==='sp'?'tb.sp.end':tb.g==='ur'?'tb.ur.end':'tb.end.stuck'))+'</p>';
   if(tb.g==='mean'){

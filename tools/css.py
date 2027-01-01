@@ -2548,6 +2548,10 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-seg{margin-top:6px;margin-bottom:0;}
 .tb-seg.four{grid-template-columns:1fr 1fr;border-radius:22px;}
 .tb-seg.four button{border-radius:18px;}
+.tb-path.tb-ex b{font-size:var(--t-body);}.tb-path.tb-ex p{font-weight:500;font-size:var(--t-body);}
+.tb-mnp .tb-step>span:last-child b,.tb-mnp .tb-step>span:last-child small{display:block;}.tb-mnp .tb-step small{font-weight:400;color:var(--fg-2);font-size:var(--t-sm);margin-top:2px;}
+.tb-mnbar{align-items:center;justify-content:space-between;}
+.tb-lt{font-size:1.02rem;margin:.9rem 0 .4rem}.tb-case{font-weight:600;line-height:1.5;margin:.2rem 0 .5rem}.tb-defs p{margin-bottom:.45rem}
 .tb-about{margin:var(--s3) 0 0;padding:10px 12px;border-radius:var(--r-ctl);background:var(--ink-2);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.45;color:var(--fg-2);}
 .tb-about p{margin:0;}
 .tb-about b{color:var(--fg);font-weight:700;}
