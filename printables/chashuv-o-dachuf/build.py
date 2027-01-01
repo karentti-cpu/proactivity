@@ -3,6 +3,7 @@ import json, os, html, re, sys
 D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
 from data import QT, TASK
 from texts import T
+import texts2   # the page before the rules
 k2=open(D+'/../kit2/src.html').read()
 head=k2[:k2.index('<div class="pages" id="pages"></div>')]
 head=head.replace('</style>',open(D+'/extra.css').read()+'</style>').replace('מה עוצר אותי? ערכה להדפסה','חשוב או דחוף? ערכה להדפסה')
@@ -14,12 +15,12 @@ for k,v in (('QR_JSON',open(D+'/qr.json').read()),('T_JSON',json.dumps(T,ensure_
     js=js.replace(k,v,1)
 s=head+js
 open(D+'/src.html','w').write(s)
-open(D+'/index.html','w').write(s.replace('  <div class="acts" id="acts" hidden><a class="btn" id="dl" download></a><button type="button" class="btn alt" id="pr"></button></div>\n','').replace("document.getElementById('pr').addEventListener","document.getElementById('pr')?.addEventListener").replace('__ATTR__','').replace('__HEAD__','<title>חשוב או דחוף? ערכה להדפסה</title>\n<meta name="claude:search" content="A printable card game about planning based on Stephen Covey\'s time-management matrix, in Hebrew, French and English: a board with four squares, 60 task cards in four age versions, square cards for guessing, when-exactly cards, rules and a guide for parents and therapists.">\n<meta name="claude:viewport-fit-sides" content="cover">\n'))
+open(D+'/index.html','w').write(s.replace('  <div class="acts" id="acts" hidden><a class="btn" id="dl" download></a><button type="button" class="btn alt" id="pr"></button></div>\n','').replace("document.getElementById('pr').addEventListener","document.getElementById('pr')?.addEventListener").replace('__ATTR__','').replace('__HEAD__','<title>חשוב או דחוף? ערכה להדפסה</title>\n<meta name="claude:search" content="A printable card game about planning based on Stephen Covey\'s time-management matrix, in Hebrew, French and English: a board with four squares, 75 task cards in five versions (adults included), square cards for guessing, when-exactly cards, rules and a guide for parents and therapists.">\n<meta name="claude:viewport-fit-sides" content="cover">\n'))
 B='https://www.karenmor.com'; BASE='/kit/urgent/'
 P={'he':BASE,'fr':BASE+'fr/','en':BASE+'en/'}
-H={'he':('חשוב או דחוף? ערכה להדפסה | קארן מור','משחק קלפים להדפסה על תכנון, לפי מטריצת הזמן של סטיבן קובי: מבחינים בין חשוב לדחוף, מנחשים מה חשוב לכל אחד, ומחליטים מתי בדיוק. ארבע גרסאות גיל, ומשחק יחד, בתחרות או בזוגות.','he_IL','rtl'),
-   'fr':('Important ou urgent ? Kit à imprimer | Karen Mor','Un jeu de cartes à imprimer pour apprendre à planifier, d’après la matrice du temps de Stephen Covey : distinguer l’important de l’urgent, deviner ce qui compte pour chacun et décider quand exactement. Quatre versions selon l’âge, à jouer ensemble, en compétition ou en binômes.','fr_FR','ltr'),
-   'en':('Important or urgent? Printable kit | Karen Mor','A printable card game about planning, based on Stephen Covey’s time-management matrix: tell important from urgent, guess what matters to each player and decide exactly when. Four age versions, to play together, competitively or in pairs.','en_GB','ltr')}
+H={'he':('חשוב או דחוף? ערכה להדפסה | קארן מור','משחק קלפים להדפסה על תכנון, לפי מטריצת הזמן של סטיבן קובי: מבחינים בין חשוב לדחוף, מנחשים מה חשוב לכל אחד, ומחליטים מתי בדיוק. חמש גרסאות (גם למבוגרים), ומשחק כולם ביחד, בתחרות או בזוגות.','he_IL','rtl'),
+   'fr':('Important ou urgent ? Kit à imprimer | Karen Mor','Un jeu de cartes à imprimer pour apprendre à planifier, d’après la matrice du temps de Stephen Covey : distinguer l’important de l’urgent, deviner ce qui compte pour chacun et décider quand exactement. Cinq versions, adultes compris, à jouer tous ensemble, en compétition ou en binômes.','fr_FR','ltr'),
+   'en':('Important or urgent? Printable kit | Karen Mor','A printable card game about planning, based on Stephen Covey’s time-management matrix: tell important from urgent, guess what matters to each player and decide exactly when. Five versions (adults included), to play all together, competitively or in pairs.','en_GB','ltr')}
 for l,(title,desc,loc,d) in H.items():
     a=html.escape
     hd=('<title>%s</title>\n<meta name="description" content="%s">\n<link rel="canonical" href="%s%s">\n'%(a(title),a(desc),B,P[l])+

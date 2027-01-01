@@ -28,3 +28,8 @@
 .card .ind{color:var(--mut);font-size:8.5pt}
 [dir=ltr] .guide li{font-size:10pt}[dir=ltr] .pbox p{font-size:9.4pt}[dir=ltr] .pc .txt{font-size:10.5pt}
 [dir=ltr] .cov li{font-size:10.5pt;margin-bottom:1mm}[dir=ltr] .cov .sub{font-size:13pt}
+
+.card .exm{margin-top:auto;border-top:0.4mm dashed var(--c);padding-top:1.6mm;font-size:7.6pt;line-height:1.32;color:var(--ink);text-align:start;width:100%}
+.card .exm b{display:block;color:var(--c);font-size:7.4pt;margin-bottom:0.4mm}
+.card .fit.ind{font-size:7pt;line-height:1.25;padding-top:0.8mm;margin-top:1mm}
+.card:has(.ind) .emo{font-size:13mm}

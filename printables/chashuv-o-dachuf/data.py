@@ -88,3 +88,21 @@ TASK={
 for a,v in TASK.items():
     assert len(v)==15,(a,len(v))
     for r in v: assert len(r)==6 and all(r),r
+# the adult version
+TASK['a5']=[
+('📧', 'מייל מהמנהל שמבקש תשובה היום', 'Un e-mail du responsable qui demande une réponse aujourd’hui', 'An email from the boss asking for an answer today', 'Письмо от руководителя: ответ нужен сегодня', 'رسالة من المدير تطلب ردًّا اليوم'),
+('🩺', 'בדיקה רפואית שנדחית', 'Un bilan de santé repoussé', 'A check-up I keep putting off', 'Обследование, которое всё откладывается', 'فحص طبّي مؤجّل'),
+('🔔', 'הודעות בקבוצה של העבודה בערב', 'Des messages du groupe de travail le soir', 'Work group messages in the evening', 'Сообщения рабочего чата вечером', 'رسائل مجموعة العمل في المساء'),
+('🏃', 'להתחיל להתאמן', 'Commencer le sport', 'Start exercising', 'Начать тренироваться', 'البدء بممارسة الرياضة'),
+('🧾', 'דוח מס שמגישים עד סוף החודש', 'La déclaration d’impôts à faire avant la fin du mois', 'A tax return due at the end of the month', 'Налоговая декларация до конца месяца', 'الإقرار الضريبي قبل نهاية الشهر'),
+('📞', 'שיחה ממספר לא מוכר', 'Un appel d’un numéro inconnu', 'A call from an unknown number', 'Звонок с незнакомого номера', 'اتّصال من رقم مجهول'),
+('🫂', 'חבר שמבקש לדבר הערב', 'Un ami qui demande à parler ce soir', 'A friend who asks to talk tonight', 'Друг просит поговорить сегодня вечером', 'صديق يطلب أن نتحدّث الليلة'),
+('📈', 'לתכנן את הקריירה לשנה הבאה', 'Réfléchir à ma carrière pour l’année prochaine', 'Plan my career for next year', 'Спланировать карьеру на следующий год', 'التخطيط لمساري المهني للعام القادم'),
+('🧺', 'כביסה שנערמת', 'Le linge qui s’accumule', 'Laundry piling up', 'Копится стирка', 'الغسيل المتراكم'),
+('🎂', 'יום הולדת של חבר קרוב בשבוע הבא', 'L’anniversaire d’un ami proche la semaine prochaine', 'A close friend’s birthday next week', 'День рождения близкого друга через неделю', 'عيد ميلاد صديق مقرّب في الأسبوع القادم'),
+('💻', 'ישיבה שאפשר לוותר עליה', 'Une réunion qu’on pourrait sauter', 'A meeting I could skip', 'Совещание, которое можно пропустить', 'اجتماع يمكنني الاستغناء عنه'),
+('🌙', 'לישון שבע שעות', 'Dormir sept heures', 'Get seven hours of sleep', 'Спать семь часов', 'النوم سبع ساعات'),
+('🚰', 'ברז שמטפטף', 'Un robinet qui fuit', 'A dripping tap', 'Капающий кран', 'صنبور يقطر'),
+('📚', 'ספר שמחכה ליד המיטה', 'Un livre qui attend sur la table de nuit', 'A book waiting by the bed', 'Книга ждёт у кровати', 'كتاب ينتظر بجانب السرير'),
+('💑', 'ערב זוגי או ערב עם חברים', 'Une soirée en couple ou entre amis', 'An evening as a couple or with friends', 'Вечер вдвоём или с друзьями', 'سهرة مع الشريك أو مع الأصدقاء')
+]

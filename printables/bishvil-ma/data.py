@@ -87,3 +87,22 @@ for a,v in SIT.items():
     for r in v: assert len(r)==6 and all(r),r
 # the hard situations, told indirectly: the player can say what it is for them (Karen, 2027-01-01)
 INDIRECT={('a2',6),('a4',3),('a4',6),('a4',7),('a3',3),('a3',6),('a3',10)}
+# the adult version
+SIT['a5']=[
+('⏳', 'שבוע של עבודה משעממת', 'Une semaine de travail ennuyeux', 'A week of dull work', 'Неделя скучной работы', 'أسبوع من العمل المملّ'),
+('🍼', 'לילות בלי שינה עם תינוק', 'Des nuits sans sommeil avec un bébé', 'Sleepless nights with a baby', 'Бессонные ночи с малышом', 'ليالٍ بلا نوم مع رضيع'),
+('🏥', 'מישהו קרוב בבית חולים', 'Un proche à l’hôpital', 'Someone close in hospital', 'Близкий человек в больнице', 'شخص قريب في المستشفى'),
+('🤲', 'מתנדבים פעם בשבוע', 'Faire du bénévolat une fois par semaine', 'Volunteering once a week', 'Волонтёрство раз в неделю', 'التطوّع مرّة في الأسبوع'),
+('📦', 'עוברים לעיר חדשה', 'Déménager dans une nouvelle ville', 'Moving to a new city', 'Переезд в новый город', 'الانتقال إلى مدينة جديدة'),
+('💼', 'עבודה שנגמרה פתאום', 'Un emploi qui s’arrête brusquement', 'A job that suddenly ended', 'Работа, которая внезапно закончилась', 'عمل انتهى فجأة'),
+('🌅', 'בוקר שקט לפני שכולם קמים', 'Un matin calme avant que tout le monde se lève', 'A quiet morning before everyone wakes up', 'Тихое утро, пока все спят', 'صباح هادئ قبل أن يستيقظ الجميع'),
+('🧓', 'מטפלים בהורה מבוגר', 'S’occuper d’un parent âgé', 'Caring for an elderly parent', 'Забота о пожилом родителе', 'رعاية أحد الوالدين المسنّين'),
+('🎓', 'לומדים משהו חדש בגיל מבוגר', 'Apprendre quelque chose de nouveau à l’âge adulte', 'Learning something new as an adult', 'Учиться новому во взрослом возрасте', 'تعلّم شيء جديد في سنّ متقدّمة'),
+('🚑', 'תאונה קטנה שמשנה את התוכניות', 'Un petit accident qui change les projets', 'A small accident that changes plans', 'Небольшая авария меняет планы', 'حادث صغير يغيّر الخطط'),
+('🍲', 'מבשלים לשכנים שנולד להם תינוק', 'Cuisiner pour des voisins qui viennent d’avoir un bébé', 'Cooking for neighbours who just had a baby', 'Готовить для соседей, у которых родился ребёнок', 'الطبخ لجيران رُزقوا بمولود'),
+('💔', 'קשר שנגמר', 'Une relation qui se termine', 'A relationship that ended', 'Отношения, которые закончились', 'علاقة انتهت'),
+('🎶', 'הופעה עם חברים ותיקים', 'Un concert avec de vieux amis', 'A concert with old friends', 'Концерт со старыми друзьями', 'حفل موسيقي مع أصدقاء قدامى'),
+('🩺', 'אבחנה שמחייבת לשנות הרגלים', 'Un diagnostic qui oblige à changer ses habitudes', 'A diagnosis that means changing habits', 'Диагноз, из-за которого нужно менять привычки', 'تشخيص يفرض تغيير العادات'),
+('🧑\u200d💼', 'עוזרים לעמית חדש להסתדר', 'Aider un nouveau collègue à trouver ses repères', 'Helping a new colleague settle in', 'Помочь новому коллеге освоиться', 'مساعدة زميل جديد على التأقلم')
+]
+INDIRECT|={('a5',2),('a5',5),('a5',11),('a5',13)}

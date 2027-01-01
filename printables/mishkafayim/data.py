@@ -86,3 +86,21 @@ Q=[('😕','מה קשה כאן?','Qu’est-ce qui est difficile'+N+'?','What’s
 for a,v in SIT.items():
     assert len(v)==15,a
     for r in v: assert len(r)==6 and all(r),r
+# the adult version
+SIT['a5']=[
+('📉', 'ביקורת בשיחת משוב', 'Une critique lors d’un entretien d’évaluation', 'Criticism in a performance review', 'Критика на оценке работы', 'انتقاد في تقييم الأداء'),
+('📵', 'חבר לא עונה להודעה כבר יומיים', 'Un ami ne répond pas à mon message depuis deux jours', 'A friend hasn’t answered my message for two days', 'Друг два дня не отвечает на сообщение', 'صديق لم يردّ على رسالتي منذ يومين'),
+('🍝', 'הארוחה שהכנתי לאורחים לא הצליחה', 'Le repas préparé pour des invités est raté', 'The meal I made for guests didn’t work out', 'Ужин для гостей не удался', 'الوجبة التي أعددتها للضيوف لم تنجح'),
+('🅿️', 'קנס חניה', 'Une amende de stationnement', 'A parking ticket', 'Штраф за парковку', 'مخالفة ركن'),
+('🏋️', 'פספסתי שבוע של אימונים', 'Une semaine d’entraînement ratée', 'I missed a week of workouts', 'Пропущена неделя тренировок', 'فاتني أسبوع من التمارين'),
+('💼', 'לא קיבלתי את העבודה', 'Le poste a été donné à quelqu’un d’autre', 'I didn’t get the job', 'Работу предложили другому', 'لم أحصل على الوظيفة'),
+('😳', 'משפט מביך בישיבה', 'Une phrase gênante en réunion', 'Something awkward I said in a meeting', 'Неловкая фраза на совещании', 'جملة محرجة في اجتماع'),
+('🧾', 'חשבון גבוה מהצפוי', 'Une facture plus élevée que prévu', 'A bill higher than expected', 'Счёт больше, чем ожидалось', 'فاتورة أعلى من المتوقّع'),
+('⏰', 'השעון לא צלצל, והגעתי באיחור', 'Le réveil n’a pas sonné, arrivée en retard', 'The alarm didn’t go off, and I was late', 'Будильник не прозвенел — опоздание', 'لم يرنّ المنبّه، ووصلت متأخّرًا'),
+('🗯️', 'ויכוח בזוגיות', 'Une dispute dans le couple', 'An argument with my partner', 'Ссора с партнёром', 'خلاف مع شريك الحياة'),
+('💻', 'המחשב קרס לפני ששמרתי', 'L’ordinateur a planté avant l’enregistrement', 'The computer crashed before I saved', 'Компьютер завис до сохранения', 'تعطّل الحاسوب قبل الحفظ'),
+('🎒', 'הילד לא הסכים לצאת מהבית בבוקר', 'L’enfant a refusé de partir ce matin', 'My child refused to leave the house this morning', 'Ребёнок утром отказался выходить из дома', 'رفض طفلي الخروج من البيت هذا الصباح'),
+('✈️', 'הטיסה בוטלה', 'Le vol est annulé', 'The flight was cancelled', 'Рейс отменили', 'أُلغيت الرحلة'),
+('📊', 'הפרויקט מתעכב', 'Le projet prend du retard', 'The project is behind schedule', 'Проект задерживается', 'المشروع متأخّر'),
+('🎉', 'לא קיבלתי הזמנה למסיבה', 'Pas d’invitation à la fête', 'I wasn’t invited to a party', 'Меня не позвали на вечеринку', 'لم تصلني دعوة إلى الحفلة')
+]

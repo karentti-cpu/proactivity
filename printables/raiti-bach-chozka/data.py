@@ -99,3 +99,21 @@ for a,v in MOM.items():
     assert len(v)==15,a
     for r in v: assert len(r)==6 and all(r),r
 for s in ST: assert len(s)==7 and all(s),s
+# the adult version
+MOM['a5']=[
+('💼', 'בעבודה', 'Au travail', 'At work', 'На работе', 'في العمل'),
+('🗓️', 'בשבוע עמוס', 'Pendant une semaine chargée', 'In a busy week', 'В загруженную неделю', 'في أسبوع مزدحم'),
+('🤝', 'כשמישהו ביקש עזרה', 'Quand quelqu’un a demandé de l’aide', 'When someone asked for help', 'Когда кто-то попросил помощи', 'عندما طلب أحدهم المساعدة'),
+('😬', 'בשיחה לא פשוטה', 'Dans une conversation difficile', 'In a difficult conversation', 'В непростом разговоре', 'في محادثة صعبة'),
+('🍽️', 'בארוחה משותפת', 'Pendant un repas ensemble', 'At a shared meal', 'За общим столом', 'في وجبة مشتركة'),
+('📱', 'בהודעה או בשיחת טלפון', 'Dans un message ou un appel', 'In a message or a phone call', 'В сообщении или звонке', 'في رسالة أو مكالمة'),
+('🆕', 'כשמתחילים משהו חדש', 'Quand on commence quelque chose de nouveau', 'When starting something new', 'Когда начинаешь что-то новое', 'عند بدء شيء جديد'),
+('😂', 'ברגע מצחיק', 'Dans un moment drôle', 'In a funny moment', 'В смешной момент', 'في لحظة مضحكة'),
+('🧩', 'כשמשהו לא הלך כמתוכנן', 'Quand quelque chose ne s’est pas passé comme prévu', 'When something didn’t go to plan', 'Когда что-то пошло не по плану', 'عندما لم يسر شيء كما خُطّط له'),
+('🏠', 'בבית, בשגרה', 'À la maison, au quotidien', 'At home, day to day', 'Дома, в повседневности', 'في البيت، في الحياة اليومية'),
+('🎉', 'באירוע או במסיבה', 'Pendant une fête ou un événement', 'At a party or an event', 'На празднике или мероприятии', 'في حفلة أو مناسبة'),
+('🗣️', 'כשלא הסכמנו', 'Quand on n’était pas d’accord', 'When we disagreed', 'Когда мы не соглашались', 'عندما اختلفنا'),
+('🚶', 'בטיול או בהליכה', 'En balade ou en randonnée', 'On a walk or a trip', 'На прогулке или в поездке', 'في نزهة أو رحلة'),
+('🫶', 'כשמישהו עבר תקופה קשה', 'Quand quelqu’un traversait une période difficile', 'When someone was going through a hard time', 'Когда кому-то было тяжело', 'عندما كان أحدهم يمرّ بفترة صعبة'),
+('🎯', 'בתחביב או בפרויקט אישי', 'Dans un loisir ou un projet personnel', 'In a hobby or a personal project', 'В хобби или личном проекте', 'في هواية أو مشروع شخصي')
+]

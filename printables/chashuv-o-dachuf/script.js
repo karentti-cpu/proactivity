@@ -22,12 +22,17 @@ function build(l){
   const qn=(k,i)=>Q[k][i][L-1];   // i: 0 name, 1 what to do, 2 ages 4-7, 3 question
   const QC={now:'#C2473D',plan:'#3D7B5E',short:'#C9821F',later:'#5B6B8C'}, QE={now:'⭐',plan:'📅',short:'⏰',later:'💨'};
   let h=page('<div class="cov"><div class="brand">'+t.brand+'</div><div class="wall" aria-hidden="true">⏳</div><h2>'+esc(t.name)+'</h2><p class="sub">'+esc(t.sub)+'</p>'+
-    '<h3>'+t.inKit+'</h3>'+li(t.kit)+'<h3>'+t.versT+'</h3><div class="vers">'+t.vers.map((v,i)=>'<div class="ver v'+[1,2,4,3][i]+'"><b>'+esc(v[0])+'</b>'+esc(v[1])+'</div>').join('')+'</div>'+
+    '<h3>'+t.inKit+'</h3>'+li(t.kit)+'<h3>'+t.versT+'</h3><div class="vers">'+t.vers.map((v,i)=>'<div class="ver v'+[1,2,4,5,3][i]+'"><b>'+esc(v[0]).replace(/(\d+–\d+)/,'<span class="nw">$1</span>')+'</b>'+esc(v[1])+'</div>').join('')+'</div>'+
     '<h3>'+t.printT+'</h3>'+li(t.print)+'<p class="foot">'+esc(t.foot)+'</p></div>');
   const sq=k=>'<div class="sq" style="--c:'+QC[k]+'"><div class="sqh"><span class="sqe" aria-hidden="true">'+QE[k]+'</span><b>'+esc(qn(k,0))+'</b></div><p class="sqd">'+esc(qn(k,1))+'</p><p class="sqq">'+esc(qn(k,3))+'</p><p class="sqy">'+t.youngL+' '+esc(qn(k,2))+'</p></div>';
   h+=page('<div class="bd"><h2>'+esc(t.name)+'</h2><p class="tip">'+esc(t.bTip)+'</p>'+
     '<div class="mx"><i></i><div class="ax">'+esc(t.urg)+'</div><div class="ax">'+esc(t.nurg)+'</div><div class="ay">'+esc(t.imp)+'</div>'+sq('now')+sq('plan')+'<div class="ay">'+esc(t.nimp)+'</div>'+sq('short')+sq('later')+'</div></div>');
-  h+=page('<div class="rules"><h2>'+t.how+'</h2><p class="lead">'+esc(t.prep)+'</p><div class="box"><h4>'+t.turnT+'</h4>'+li(t.turn)+'</div>'+
+  { const u=t.learn;
+    h+=page('<div class="rules learn"><h2>'+esc(u.lT)+'</h2><div class="defs"><div class="box"><h3>'+esc(u.imp)+'</h3><p>'+esc(u.impD)+'</p><p class="ex">'+esc(u.impE)+'</p></div><div class="box"><h3>'+esc(u.urg)+'</h3><p>'+esc(u.urgD)+'</p><p class="ex">'+esc(u.urgE)+'</p></div></div><p class="lead">'+esc(u.both)+'</p>'+
+      '<h3>'+esc(u.qT)+'</h3><div class="q4">'+['now','plan','short','later'].map(k=>'<div style="--c:'+QC[k]+'"><b>'+QE[k]+' '+esc(Q[k][0][L-1])+'</b><span>'+esc(u.qE[k])+'</span></div>').join('')+'</div>'+
+      '<div class="box prac"><h3>'+esc(u.pT)+'</h3><p class="case">'+esc(u.case)+'</p><p>'+esc(u.ask)+'</p><ul>'+u.ans.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div>');
+  }
+  h+=page('<div class="rules"><h2>'+t.how+'</h2><div class="abx" role="note" aria-label="'+esc(t.abT)+'">'+t.ab.map((x,i)=>'<p><b>'+esc(t.abL[i])+'</b> '+esc(x)+'</p>').join('')+'</div><p class="lead">'+esc(t.prep)+'</p><div class="box"><h4>'+t.turnT+'</h4>'+li(t.turn)+'</div>'+
     '<div class="modes">'+t.modes.map((m,i)=>'<div class="mode m'+(i+1)+'"><h4>'+m[0]+'</h4>'+m[1].map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>').join('')+'</div>'+
     '<div class="box"><h4>'+t.allT+'</h4>'+li(t.all)+'</div><div class="two"><div class="box"><h4>'+t.youngT+'</h4>'+esc(t.young)+'</div><div class="box"><h4>'+t.teenT+'</h4>'+esc(t.teen)+'</div></div></div>');
   h+=page('<div class="guide"><h2>'+t.gT+'</h2><p class="lead">'+esc(t.gLead)+'</p><h3>'+t.whyT+'</h3>'+li(t.why)+'<h3>'+t.careT+'</h3>'+li(t.care)+
@@ -41,7 +46,7 @@ function build(l){
     ['now','plan','short','later'].map(k=>'<div style="--c:'+QC[k]+'"><span aria-hidden="true">'+QE[k]+'</span><b>'+esc(qn(k,0))+'</b><small>'+esc(qn(k,2))+'</small></div>').join('')+'</div></div>';
   grid([vote,vote,vote,vote,vote,vote,when,when,when],t.votePg);
   grid([when,when,when,when,when,when,when,when,when],t.whenPg);
-  for(const k of ['a1','a2','a4','a3']){
+  for(const k of ['a1','a2','a4','a5','a3']){
     const strip='<div class="strip"><span>'+t.lab[k]+'</span><span aria-hidden="true">⏳</span></div>';
     const cs=TASK[k].map(c=>'<div class="card mo tk '+k+'">'+strip+'<div class="ml">'+t.taskL+'</div><div class="emo">'+c[0]+'</div><div class="txt">'+esc(c[L])+'</div></div>');
     for(let i=0;i<3;i++) cs.push('<div class="card blank '+k+'">'+strip+'<div class="txt">'+t.blank+'</div><div class="lines"><i></i><i></i><i></i><i></i></div></div>');

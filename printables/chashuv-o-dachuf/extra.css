@@ -22,3 +22,5 @@
 .tk .txt{font-size:11.5pt;font-weight:700}
 [dir=ltr] .guide li{font-size:9.8pt}[dir=ltr] .sqq{font-size:10.5pt}
 [dir=ltr] .cov li{font-size:10.5pt;margin-bottom:1mm}[dir=ltr] .cov .sub{font-size:12.5pt}
+
+.learn .defs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:3mm 0}.learn .defs .box{margin:0}.learn .box h3{margin:0 0 1.5mm}.learn .ex{color:var(--mut);font-size:9.5pt;margin-top:1.5mm}.learn .q4{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin:2mm 0 4mm}.learn .q4 div{border:0.6mm solid var(--c);border-radius:3mm;padding:2.5mm 3.5mm;background:color-mix(in srgb,var(--c) 8%,#fff)}.learn .q4 b{display:block;color:var(--c);font-size:10.5pt}.learn .q4 span{font-size:9.5pt}.learn .case{font-weight:700;font-size:11pt;line-height:1.45}.learn .prac ul{margin:1.5mm 0 0;padding-inline-start:5mm}.learn .prac li{margin-bottom:1.5mm}

@@ -22,14 +22,14 @@ function build(l){
   const glBox=g=>'<div class="gbox" style="--c:'+g[2]+'"><span class="ge">'+g[1]+'</span><b>'+esc(g[3][L-1])+'</b><p>'+esc(g[4][L-1])+'</p></div>';
   const qRows=(lines)=>Q.map(q=>'<div class="qrow"><span class="qe">'+q[0]+'</span><span>'+esc(q[L])+'</span>'+(lines?'<i></i>':'')+'</div>').join('');
   let h=page('<div class="cov"><div class="brand">'+t.brand+'</div><div class="wall" aria-hidden="true">👓</div><h2>'+esc(t.name)+'</h2><p class="sub">'+esc(t.sub)+'</p>'+
-    '<h3>'+t.inKit+'</h3>'+li(t.kit)+'<h3>'+t.versT+'</h3><div class="vers">'+t.vers.map((v,i)=>'<div class="ver v'+[1,2,4,3][i]+'"><b>'+esc(v[0])+'</b>'+esc(v[1])+'</div>').join('')+'</div>'+
+    '<h3>'+t.inKit+'</h3>'+li(t.kit)+'<h3>'+t.versT+'</h3><div class="vers">'+t.vers.map((v,i)=>'<div class="ver v'+[1,2,4,5,3][i]+'"><b>'+esc(v[0]).replace(/(\d+–\d+)/,'<span class="nw">$1</span>')+'</b>'+esc(v[1])+'</div>').join('')+'</div>'+
     '<h3>'+t.printT+'</h3>'+li(t.print)+'<p class="foot">'+esc(t.foot)+'</p></div>');
   h+=page('<div class="bd"><h2>'+esc(t.bT)+'</h2><p class="tip">'+esc(t.bTip)+'</p>'+
     '<div class="two slots"><div><h4>'+t.slot1+'</h4><div class="slot"></div></div><div><h4>'+t.slot2+'</h4><div class="slot"></div></div></div>'+
     '<h4 class="pt">'+t.glT+'</h4><div class="glasses">'+GL.map(glBox).join('')+'</div>'+
     '<div class="qpanel"><h4>'+t.qT+'</h4>'+qRows(false)+'</div>'+
     '<h4 class="pt">'+t.lensT+'</h4><div class="lenses">'+[0,1,2,3].map(k=>'<div class="pair"><span class="lens">'+(2*k+1)+'</span><i class="bridge"></i><span class="lens">'+(2*k+2)+'</span></div>').join('')+'</div></div>');
-  h+=page('<div class="rules"><h2>'+t.how+'</h2><p class="lead">'+esc(t.prep)+'</p><div class="box"><h4>'+t.turnT+'</h4>'+li(t.turn)+'</div>'+
+  h+=page('<div class="rules"><h2>'+t.how+'</h2><div class="abx" role="note" aria-label="'+esc(t.abT)+'">'+t.ab.map((x,i)=>'<p><b>'+esc(t.abL[i])+'</b> '+esc(x)+'</p>').join('')+'</div><p class="lead">'+esc(t.prep)+'</p><div class="box"><h4>'+t.turnT+'</h4>'+li(t.turn)+'</div>'+
     '<div class="modes">'+t.modes.map((m,i)=>'<div class="mode m'+(i+1)+'"><h4>'+m[0]+'</h4>'+m[1].map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>').join('')+'</div>'+
     '<div class="box"><h4>'+t.allT+'</h4>'+li(t.all)+'</div><div class="two"><div class="box"><h4>'+t.youngT+'</h4>'+esc(t.young)+'</div><div class="box"><h4>'+t.teenT+'</h4>'+esc(t.teen)+'</div></div></div>');
   h+=page('<div class="guide"><h2>'+t.gT+'</h2><p class="lead">'+esc(t.gLead)+'</p><h3>'+t.whyT+'</h3>'+li(t.why)+'<h3>'+t.careT+'</h3>'+li(t.care)+
@@ -43,7 +43,7 @@ function build(l){
   grid(cards,t.glPg);
   const my=[]; for(let i=0;i<9;i++) my.push('<div class="card my"><div class="strip"><span>'+t.myT+'</span><span aria-hidden="true">👓</span></div><div class="tk">'+t.mySit+'</div><i class="ln"></i>'+qRows(true)+'</div>');
   grid(my,t.glPg);
-  for(const k of ['a1','a2','a4','a3']){
+  for(const k of ['a1','a2','a4','a5','a3']){
     const strip='<div class="strip"><span>'+t.lab[k]+'</span><span aria-hidden="true">👓</span></div>';
     const cs=SIT[k].map(c=>'<div class="card '+k+'">'+strip+'<div class="emo">'+c[0]+'</div><div class="txt">'+esc(c[L])+'</div></div>');
     for(let i=0;i<3;i++) cs.push('<div class="card blank '+k+'">'+strip+'<div class="txt">'+t.blank+'</div><div class="lines"><i></i><i></i><i></i><i></i></div></div>');
