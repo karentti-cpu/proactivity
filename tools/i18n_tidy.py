@@ -48,6 +48,8 @@ TIDY = {
 'prac.other.s':('שיעורים קצרים, גוף ובריאות, וכל המשחקים במקום אחד.', 'Short lessons, body and health, and all the games in one place.',
                'De courtes leçons, le corps et la santé, et tous les jeux au même endroit.', 'Короткие уроки, тело и здоровье и все игры в одном месте.',
                'دروس قصيرة، الجسم والصحة، وكل الألعاب في مكان واحد.'),
+'prac.gm.t': ('משחקים', 'Games', 'Jeux', 'Игры', 'الألعاب'),
+'prac.gm.s': ('6 משחקים לשחק יחד בטלפון אחד, ומשחקים קצרים של דקה', '6 games to play together on one phone, and one-minute games', '6\xa0jeux à plusieurs sur un seul téléphone, et des jeux d’une minute', '6 игр вместе на одном телефоне и игры на минуту', '6 ألعاب نلعبها معًا على هاتف واحد، وألعاب قصيرة لدقيقة'),
 'prac.games': ('משחקים', 'Games', 'Jeux', 'Игры', 'ألعاب'),
 'prac.ahead': ('לתכנן את מחר', 'Plan tomorrow', 'Planifier demain', 'Спланировать завтра', 'خطّط للغد'),
 'prac.back':  ('לתרגול', 'Back to Practice', 'Retour à Pratique', 'Назад к практике', 'العودة إلى التمرين'),

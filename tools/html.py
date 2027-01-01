@@ -92,7 +92,8 @@ def prac_row(act, ic_, k, d):
     sub = f'<small data-i18n="{d}"></small>' if d else ''
     return f'<button class="pr-item" data-prac="{act}">{i(ic_)}<span><b data-i18n="{k}"></b>{sub}</span>{i("chevron")}</button>'
 def practice_html():
-    out = []
+    out = [f'<button type="button" class="pr-gmhero" data-prac="page:games"><span class="pr-gmic" aria-hidden="true">🎲</span>'
+           f'<span><b data-i18n="prac.gm.t"></b><small data-i18n="prac.gm.s"></small></span>{i("chevron")}</button>']
     groups = [('pause', ('stress', 'strong', 'sad')), ('choose', ('decide', 'lost', 'fear')),
               ('init', ('procr', 'energy', 'phone')), ('ahead', ('time', 'much', 'forget'))]
     hard = ''.join(f'<details class="hd-g v-{v}"><summary><span data-i18n="path.{v}"></span><span class="hd-n numf">{len(ks)}</span>{i("chevron")}</summary><div class="hd-chips">' +
