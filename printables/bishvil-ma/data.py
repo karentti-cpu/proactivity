@@ -21,7 +21,7 @@ SIT={
 ('📝','ציון נמוך במבחן','Une mauvaise note à un contrôle','A low mark on a test','Плохая оценка за контрольную','علامة منخفضة في الامتحان'),
 ('⚽','הקבוצה שלנו הפסידה','Notre équipe a perdu','Our team lost','Наша команда проиграла','خسر فريقنا'),
 ('🧹','התור שלי לסדר את הכיתה','C’est mon tour de ranger la classe','My turn to tidy the classroom','Моё дежурство по классу','دوري في ترتيب الصف'),
-('👋','ילד חדש בכיתה','Un nouvel élève dans la classe','A new kid in class','Новенький в классе','تلميذ جديد في الصف'),
+('👋','מישהו חדש בכיתה','Un nouvel élève dans la classe','A new kid in class','Новенький в классе','تلميذ جديد في الصف'),
 ('🎹','אימון ארוך על כלי הנגינה','Un long entraînement à l’instrument','A long practice on my instrument','Долгие занятия на инструменте','تدريب طويل على آلتي الموسيقية'),
 ('👵','סבתא גרה רחוק','Mamie habite loin','Grandma lives far away','Бабушка живёт далеко','جدّتي تسكن بعيدًا'),
 ('🛋️','מישהו במשפחה צריך עכשיו הרבה מנוחה','Quelqu’un de la famille a besoin de beaucoup de repos en ce moment','Someone in the family needs a lot of rest right now','Кому-то в семье сейчас нужно много отдыхать','أحد أفراد العائلة يحتاج الآن إلى راحة كثيرة'),
@@ -51,10 +51,10 @@ SIT={
 ('✈️','חבר קרוב עובר לגור בארץ אחרת','Un ami proche part vivre dans un autre pays','A close friend is moving to another country','Близкий друг переезжает в другую страну','صديق مقرّب ينتقل للعيش في بلد آخر')],
 'a3':[
 ('⏳','המתנה ארוכה אצל הרופא','Une longue attente chez le médecin','A long wait at the doctor’s','Долгое ожидание у врача','انتظار طويل عند الطبيب'),
-('🍽️','ארוחת שישי עם כל המשפחה','Le repas du vendredi soir avec toute la famille','Friday dinner with the whole family','Пятничный ужин всей семьёй','عشاء يوم الجمعة مع كل العائلة'),
+('🍽️','ארוחה גדולה עם כל המשפחה','Un grand repas avec toute la famille','A big meal with the whole family','Большой обед всей семьёй','وجبة كبيرة مع كل العائلة'),
 ('📦','עוברים דירה','On déménage','Moving house','Переезжаем','ننتقل إلى شقة جديدة'),
 ('👵','סבתא כבר לא זוכרת הכול','Mamie ne se souvient plus de tout','Grandma doesn’t remember everything anymore','Бабушка уже не всё помнит','جدّتي لم تعد تتذكّر كل شيء'),
-('💼','יום עבודה ארוך לאמא או לאבא','Une longue journée de travail pour papa ou maman','A long workday for Mum or Dad','Долгий рабочий день у мамы или папы','يوم عمل طويل لأمي أو لأبي'),
+('💼','יום עבודה ארוך לאחד ההורים','Une longue journée de travail pour l’un des parents','A long workday for one of the parents','Долгий рабочий день у одного из родителей','يوم عمل طويل لأحد الوالدين'),
 ('🌿','גינה קטנה במרפסת','Un petit potager sur le balcon','A little garden on the balcony','Маленький сад на балконе','حديقة صغيرة على الشرفة'),
 ('🐾','המקום של הכלב שלנו ריק עכשיו','La place de notre chien est vide maintenant','Our dog’s spot is empty now','Место нашей собаки теперь пустое','مكان كلبنا فارغ الآن'),
 ('🤒','כל המשפחה חולה באותו שבוע','Toute la famille est malade la même semaine','The whole family is sick the same week','Вся семья болеет в одну неделю','كل العائلة مريضة في الأسبوع نفسه'),
@@ -80,8 +80,8 @@ PATHS=[
 ('stance','🧭','#3B5BA5',
  ('לבחור עמדה','Choisir son attitude','Choosing an attitude','Выбирать отношение','اختيار الموقف'),
  ('מה כאן אי אפשר לשנות, ואיך בוחרים לעמוד מולו?','Qu’est-ce qu’on ne peut pas changer ici, et quelle attitude choisit-on'+N+'?','What here can’t be changed, and how do we choose to face it?','Что здесь нельзя изменить, и как мы выбираем к этому относиться?','ما الذي لا يمكن تغييره هنا، وكيف نختار أن نقف أمامه؟'),
- ('מה אפשר להגיד לעצמנו, כשאי אפשר לשנות?','Que peut-on se dire quand on ne peut rien changer'+N+'?','What could we tell ourselves when we can’t change it?','Что можно сказать себе, когда ничего не изменить?','ماذا يمكن أن نقول لأنفسنا عندما لا نستطيع التغيير؟'),
- ('למשל: סבלנות, אומץ, הומור, לבקש עזרה, לזכור מה חשוב לנו.','Par exemple'+N+': la patience, le courage, l’humour, demander de l’aide, se rappeler ce qui compte pour nous.','For example: patience, courage, humour, asking for help, remembering what matters to us.','Например: терпение, смелость, юмор, просьба о помощи, память о том, что для нас важно.','مثلًا: الصبر، الشجاعة، روح الدعابة، طلب المساعدة، تذكّر ما يهمّنا.'))]
+ ('מה מרגישים, ומה יכול לעזור כשאי אפשר לשנות?','Qu’est-ce qu’on ressent, et qu’est-ce qui peut aider quand on ne peut rien changer'+N+'?','What do we feel, and what could help when we can’t change it?','Что мы чувствуем, и что может помочь, когда ничего не изменить?','بماذا نشعر، وما الذي يمكن أن يساعدنا عندما لا نستطيع التغيير؟'),
+ ('למשל: לתת מקום לעצב, סבלנות, אומץ, לבקש עזרה, לזכור מה חשוב לנו.','Par exemple'+N+': laisser de la place à la tristesse, la patience, le courage, demander de l’aide, se rappeler ce qui compte pour nous.','For example: making room for sadness, patience, courage, asking for help, remembering what matters to us.','Например: дать место грусти, терпение, смелость, просьба о помощи, память о том, что для нас важно.','مثلًا: أن نعطي مكانًا للحزن، الصبر، الشجاعة، طلب المساعدة، تذكّر ما يهمّنا.'))]
 for a,v in SIT.items():
     assert len(v)==15,a
     for r in v: assert len(r)==6 and all(r),r
