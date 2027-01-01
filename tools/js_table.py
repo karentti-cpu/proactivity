@@ -42,6 +42,18 @@ function tbOpen(g){
 }
 function tbGoal(g,v,n){ return g==='circle' ? (v==='a1'?6:10) : g==='mean' ? 12 : g==='gl' ? (v==='a1'?6:8) : g==='sp' ? (n||2)*tbSpEach(v) : g==='ur' ? (v==='a1'?6:8) : 6; }
 function tbSpEach(v){ return v==='a1' ? 2 : 3; }
+/* the "in short" box: the game, the goal and how it ends, for the chosen mode */
+function tbAbK(g,m,w,v){
+  var pts=g==='circle' || g==='gl' || g==='sp' || g==='ur';
+  if(w==='e' && pts && m!=='co') return m==='solo' ? 'tb.ab.first7' : 'tb.ab.pair7';
+  if(w==='e' && g==='circle' && m==='co' && v==='a1') return 'tb.ab.circle.co.e0';
+  if(w==='g' && m==='pair' && g!=='circle' && g!=='mean') return 'tb.ab.pair.g2';
+  return 'tb.ab.'+g+'.'+m+'.'+w;
+}
+function tbAbout(g,m,v,n){
+  var o={g:tbGoal(g,v,n), k:tbSpEach(v)}, row=function(l,k){ return '<p><b>'+esc(t('tb.ab.'+l))+'</b> '+esc(t(k,o))+'</p>'; };
+  return '<div class="tb-about" role="note" aria-label="'+esc(t('tb.ab.t'))+'">'+row('game','tb.ab.'+g)+row('goal',tbAbK(g,m,'g',v))+row('end',tbAbK(g,m,'e',v))+'</div>';
+}
 function tbStart(){
   tbStop();
   var co=tbSet.mode==='co', young=tbSet.ver==='a1';
@@ -173,7 +185,7 @@ function renderTable(){
         return '<button type="button" data-tbv="'+v+'" class="'+(tbSet.ver===v?'on':'')+'" aria-pressed="'+(tbSet.ver===v)+'">'+esc(t('tb.v.'+v))+'</button>'; }).join('')+'</div>'+
       '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
         return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
-      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tb.g==='sp' ? 'tb.sp.'+tbSet.mode+'.d' : tb.g==='ur' ? 'tb.ur.'+tbSet.mode+'.d' : tb.g==='stuck' ? 'tb.st.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver, tbSet.names.length), k:tbSpEach(tbSet.ver)}))+'</p>'+
+      tbAbout(tb.g, tbSet.mode, tbSet.ver, tbSet.names.length)+(pairBad ? '<p class="tb-desc bad">'+esc(t('tb.ab.need'))+'</p>' : '')+
       '<p class="tb-lab">'+esc(t('tb.players'))+'</p><div class="tb-pls">'+tbSet.names.map(function(n,i){
         var ph=t('tb.pl',{n:i+1});
         return '<div class="tb-pl">'+(tbSet.mode==='pair' ? '<span class="tb-team t'+(i%2)+'">'+(i%2+1)+'</span>' : '')+
@@ -198,7 +210,8 @@ function renderTable(){
   h+=tbBoard();
   if(tb.step==='pass'){
     h+='<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
-      (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+'<p class="tb-desc">'+esc(t('tb.pass'))+'</p><button class="btn btn-primary btn-block" id="tbDraw">'+esc(t('tb.go'))+'</button></div>';
+      (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+'<p class="tb-desc">'+esc(t('tb.pass'))+'</p><button class="btn btn-primary btn-block" id="tbDraw">'+esc(t('tb.go'))+'</button></div>'+
+      '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>';
   }
   else if(tb.g==='circle') h+=tbCircle(p);
   else if(tb.g==='mean') h+=tbMean(p);
