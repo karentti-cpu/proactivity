@@ -25,7 +25,7 @@ T={
  qr='המשחק באפליקציה, לכמה שחקנים על טלפון אחד:',
  pathL='קלף דרך',youngQ='לגילאי 4–7:',cmpT='המצפן שלי',task='משימת המשמעות שלי לשבוע:',when='מתי?',blank='מצב משלכם',indirect='✏️ אפשר לדייק: מה קרה אצלנו?',
  lab=dict(a1='🌱 גילאי 4–7',a2='🚀 גילאי 8–12',a4='🎧 מתבגרים',a3='🏡 הורה וילד'),cutPg='לגזור',pg='עמוד',pathsPg='קלפי דרך ומצפן',
- others=[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?']]),
+ others=[['/kit/','בידיים שלי?'],['/kit/stuck/','מה עוצר אותי?'],['/kit/glasses/','המשקפיים הטובים'],['/kit/strengths/','ראיתי בך חוזקה']]),
 'fr':dict(dir='ltr',name='Qu’est-ce qui donne du sens ?',top='Qu’est-ce qui donne du sens ? Kit à imprimer',
  hp='14 pages A4 : un plateau, les règles, un guide pour les parents et les thérapeutes, 9 cartes Chemin, 9 cartes Boussole et 60 cartes Situation en quatre versions selon l’âge. Le fichier est envoyé par e-mail.',
  dl='⬇️ Recevoir le PDF par e-mail',pr='🖨️ Imprimer',more='D’autres jeux à imprimer :',
@@ -50,7 +50,7 @@ T={
  qr='Le jeu dans l’application, à plusieurs sur un seul téléphone :',
  pathL='Carte Chemin',youngQ='Pour les 4–7 ans :',cmpT='Ma boussole',task='Mon geste qui a du sens cette semaine :',when='Quand ?',blank='Une situation à vous',indirect='✏️ On peut préciser : que s’est-il passé chez nous ?',
  lab=dict(a1='🌱 4–7 ans',a2='🚀 8–12 ans',a4='🎧 Ados',a3='🏡 Parent et enfant'),cutPg='À découper',pg='page',pathsPg='Chemins et boussoles',
- others=[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?']]),
+ others=[['/kit/fr/','Ça dépend de moi ?'],['/kit/stuck/fr/','Qu’est-ce qui me bloque ?'],['/kit/glasses/fr/','Le regard équilibré'],['/kit/strengths/fr/','J’ai vu une force en toi']]),
 'en':dict(dir='ltr',name='What gives it meaning?',top='What gives it meaning? Printable kit',
  hp='14 A4 pages: a game board, rules, a guide for parents and therapists, 9 path cards, 9 compass cards and 60 situation cards in four age versions. The file is sent by email.',
  dl='⬇️ Get the PDF by email',pr='🖨️ Print',more='More printable games:',
@@ -75,7 +75,7 @@ T={
  qr='The game in the app, for several players on one phone:',
  pathL='Path card',youngQ='Ages 4–7:',cmpT='My compass',task='My meaningful task this week:',when='When?',blank='Your own situation',indirect='✏️ You can make it specific: what happened for you?',
  lab=dict(a1='🌱 Ages 4–7',a2='🚀 Ages 8–12',a4='🎧 Teens',a3='🏡 Parent & child'),cutPg='Cut out',pg='page',pathsPg='Paths and compasses',
- others=[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?']])}
+ others=[['/kit/en/','In my control?'],['/kit/stuck/en/','What’s stopping me?'],['/kit/glasses/en/','Balanced thinking'],['/kit/strengths/en/','I spotted a strength in you']])}
 def frfix(o):
     if isinstance(o,str): return fr(o)
     if isinstance(o,list): return [frfix(x) for x in o]

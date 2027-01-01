@@ -2613,6 +2613,15 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-three{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;gap:6px;}
 .tb-three li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:var(--r-ctl);background:var(--ink-2);font-weight:700;}
 .tb-three li span:first-child{font-size:22px;}
+.tb-str{text-align:start;}
+.tb-str b{display:block;}
+.tb-str small{display:block;font-weight:500;color:var(--ink-6,inherit);margin-top:2px;}
+.tb-str.on{border-color:var(--acc);background:var(--acc-dim);}
+.tb-sent{margin:0 0 var(--s2);padding:var(--s3);border-radius:var(--r-ctl);background:var(--ink-2);font-weight:700;line-height:1.5;}
+.tb-wall{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;gap:8px;}
+.tb-wall li{display:grid;gap:4px;}
+.tb-wall li>span{display:flex;flex-wrap:wrap;gap:6px;}
+.tb-wall .tb-chip{min-height:0;padding:4px 10px;font-size:var(--t-sm);cursor:default;}
 .tb-cmp{letter-spacing:2px;font-family:"Noto Color Emoji",var(--f-ui);}
 .tb-dot{font-style:normal;color:var(--fg-3);display:inline-block;width:1.1em;text-align:center;}
 """
