@@ -1003,6 +1003,7 @@ function gmRecord(R,c,ok){
 function gmStop(){ if(gmTick){ clearInterval(gmTick); gmTick=null; } }
 function gmStart(id){
   gmStop();
+  if(tb){ tb=null; renderTable(); }
   var pool=gmPool(id), maxLv=Math.max.apply(null,pool.map(function(c){ return c.lv; })), L=gmState().lvl[id]||0;
   gmRun={id:id, pool:pool, maxLv:maxLv, lv:Math.min(maxLv,Math.max(1,L)), streak:0, cards:[], i:0, n:0, right:0, pts:0, answered:null};
   renderGames();
@@ -1023,6 +1024,7 @@ function gmFeel(k){ var f=pzF(k); return (f?f.e+' ':'')+esc(pzLabel(k)); }
 function gmLvLabel(id){ var L=Math.max(1,gmState().lvl[id]||0); return '<span class="gm-lv l'+L+'">'+esc(t('gm.lv'+L))+'</span>'; }
 function renderGames(){
   var box=document.getElementById('gmBox'); if(!box) return;
+  var tbb=document.getElementById('tbBox'); if(tbb) tbb.hidden=!!gmRun;
   var st=gmState(), daily=gmDaily();
   if(!gmRun){
     gmStop();

@@ -1917,7 +1917,7 @@ function goPage(name, fromHistory){
   if(name==='step'){ orderStep(); renderStep(); addMinChips(document.getElementById('page-step')); }
   if(name==='more'){ orderPractice(); pracUsedMarks(); addMinChips(document.getElementById('page-more')); }
   if(name==='sheet') renderTrackers();
-  if(name==='games'){ gmRun=null; renderGames(); }
+  if(name==='games'){ gmRun=null; renderGames(); renderTable(); }
   if(name==='body') renderBodyGate();
   window.scrollTo(0,0);
 }

@@ -532,6 +532,7 @@ def build_body(logo):
 
  <div class="page" id="page-games" role="tabpanel">
   <h2 class="ptitle" data-i18n="gm.t"></h2><p class="psub" data-i18n="gm.s"></p>
+  <section class="dash-box tb-box" id="tbBox"></section>
   <section class="dash-box" id="gmBox"></section>
  </div>
 
