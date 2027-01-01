@@ -1,0 +1,35 @@
+.wall{background:#3D7B5E;box-shadow:0 0 0 8mm #dcebe3,0 0 0 16mm #f6efe1}
+.bd .slots{margin-bottom:2mm}.bd .slots .slot{height:40mm}
+.bd h4{margin:0 0 2mm;font-size:13pt;color:var(--g2)}
+.pt{margin-top:3mm!important}
+.glasses{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.gbox{--c:#999;border:0.8mm solid var(--c);border-radius:4mm;padding:2.5mm 2.5mm;background:color-mix(in srgb,var(--c) 9%,#fff);text-align:center}
+.gbox .ge{display:block;font-size:11mm;line-height:1.1;font-family:"Noto Color Emoji",sans-serif}
+.gbox b{display:block;color:var(--c);font-size:11.5pt;margin:1mm 0;line-height:1.2}
+.gbox p{margin:0;font-size:9pt;line-height:1.3}
+.qpanel{margin-top:4mm;border:0.6mm solid #3D7B5E;border-radius:4mm;padding:3mm 4mm;background:#f1f7f3}
+.qpanel h4{margin-bottom:1.5mm!important}
+.qrow{display:flex;align-items:center;gap:2.5mm;font-weight:700;font-size:11.5pt;padding:1mm 0}
+.qrow .qe{font-size:6.5mm;font-family:"Noto Color Emoji",sans-serif}
+.lenses{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:1mm}
+.pair{display:flex;align-items:center;justify-content:center}
+.lens{width:17mm;height:17mm;border-radius:50%;border:0.9mm solid #3D7B5E;background:#fff;display:grid;place-items:center;font-weight:800;color:var(--g2);font-size:12pt}
+.bridge{width:5mm;height:2.5mm;border-top:0.9mm solid #3D7B5E;border-radius:50% 50% 0 0;margin-top:-3mm}
+.guide h3{margin:4mm 0 1.5mm}.guide li{font-size:10.6pt;margin-bottom:1.1mm}
+.gc{--c:#999}.gc .strip{background:var(--c)}
+.gc .emo{margin:4mm 0 1mm;font-size:15mm}
+.gc .pn{font-weight:800;color:var(--c);font-size:13pt;margin-bottom:1.5mm}
+.gc .txt{font-size:10.5pt;margin-bottom:auto}
+.gc .fit{font-size:9pt;font-style:italic}
+.gc .no4{font-size:7.5pt;color:var(--mut);margin-top:1mm}
+.qc{align-items:stretch;text-align:start}.qc .strip{background:#3D7B5E}
+.qc .rows{display:grid;gap:3mm;margin:auto 0}
+.qc .qrow{font-size:11pt}
+.my{align-items:stretch;text-align:start;padding-bottom:4mm}.my .strip{background:#3D7B5E}
+.my .tk{font-size:9pt;color:var(--mut);font-weight:600;margin-top:3mm}
+.my .ln{display:block;border-bottom:0.35mm solid var(--line);height:7mm;margin-bottom:2mm}
+.my .qrow{display:grid;grid-template-columns:auto 1fr;font-size:9pt;color:var(--mut);padding:0;margin-top:1.5mm}
+.my .qrow .qe{font-size:4.5mm}
+.my .qrow i{grid-column:1/-1;display:block;border-bottom:0.35mm solid var(--line);height:7mm}
+[dir=ltr] .guide li{font-size:9.9pt}[dir=ltr] .gbox p{font-size:8.6pt}[dir=ltr] .gc .txt{font-size:9.8pt}[dir=ltr] .gc .fit{font-size:8.5pt}
+[dir=ltr] .cov li{font-size:10.5pt;margin-bottom:1mm}[dir=ltr] .cov .sub{font-size:12.5pt}

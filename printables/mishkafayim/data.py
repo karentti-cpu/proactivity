@@ -1,0 +1,88 @@
+# "המשקפיים הטובים" for several players. Rows: (emoji, he, fr, en, ru, ar). Everyday setbacks only.
+N='\u00a0'
+SIT={
+'a1':[
+('🧃','המיץ נשפך על החולצה','Le jus s’est renversé sur mon tee-shirt','Juice spilled on my shirt','Сок пролился на футболку','انسكب العصير على قميصي'),
+('🎈','הבלון התפוצץ','Le ballon a éclaté','The balloon popped','Шарик лопнул','انفجر البالون'),
+('🧩','חסר חלק בפאזל','Il manque une pièce au puzzle','A puzzle piece is missing','В пазле не хватает детали','قطعة ناقصة في لعبة التركيب'),
+('🛝','התור לנדנדה ארוך','Il y a une longue file pour la balançoire','There’s a long line for the swing','Длинная очередь на качели','الدور على الأرجوحة طويل'),
+('🍪','העוגיות נגמרו','Il n’y a plus de biscuits','The cookies are all gone','Печенье закончилось','نفد البسكويت'),
+('🖍️','הטוש שלי התייבש','Mon feutre est sec','My marker dried out','Мой фломастер высох','جفّ قلمي الملوّن'),
+('👟','קשה לי לקשור שרוכים','J’ai du mal à faire mes lacets','Tying my laces is hard','Мне трудно завязать шнурки','يصعب عليّ ربط حذائي'),
+('🌧️','ירד גשם בדרך לגן','Il pleut sur le chemin de l’école','It’s raining on the way to kindergarten','По дороге в садик пошёл дождь','أمطرت في الطريق إلى الروضة'),
+('🏆','הפסדתי במשחק','J’ai perdu au jeu','I lost the game','Проигрыш в игре','خسرت في اللعبة'),
+('🏰','ארמון החול נהרס','Mon château de sable s’est effondré','My sandcastle got knocked down','Мой замок из песка разрушился','تهدّمت قلعتي الرملية'),
+('📺','נגמר הזמן של הטלוויזיה','Le temps d’écran est fini','TV time is over','Время мультиков закончилось','انتهى وقت التلفاز'),
+('🤝','חבר לא רצה לשחק איתי','Un copain n’a pas voulu jouer avec moi','A friend didn’t want to play with me','Друг не захотел со мной играть','صديقي لم يرد أن يلعب معي'),
+('🦷','צריך ללכת לרופא שיניים','Il faut aller chez le dentiste','I have to go to the dentist','Надо идти к зубному врачу','عليّ الذهاب إلى طبيب الأسنان'),
+('🎨','הציור נקרע','Mon dessin s’est déchiré','My drawing got torn','Мой рисунок порвался','تمزّقت رسمتي'),
+('🍝','לארוחת ערב יש אוכל שלא בא לי','Au dîner, il y a un plat que je n’aime pas','Dinner is something I don’t like','На ужин то, что я не люблю','في العشاء طعام لا أحبّه')],
+'a2':[
+('📝','שכחתי את שיעורי הבית בבית','J’ai oublié mes devoirs à la maison','I left my homework at home','Домашнее задание осталось дома','نسيت واجبي في البيت'),
+('⚽','לא בחרו בי ראשון לקבוצה','Quand on fait les équipes, mon nom arrive en dernier','I wasn’t picked first for the team','Меня выбрали в команду не сразу','لم يختاروني أولًا للفريق'),
+('🎤','התבלבלתי בהצגה מול הכיתה','J’ai eu un trou pendant mon exposé','I mixed up my words in front of the class','На выступлении перед классом всё перепуталось','تلعثمت أمام الصف'),
+('🚲','האופניים התפנצ׳רו','Mon vélo a crevé','My bike got a flat tyre','У велосипеда спустило колесо','ثُقب إطار درّاجتي'),
+('📱','חבר לא ענה להודעה','Un copain n’a pas répondu à mon message','A friend didn’t answer my message','Друг не ответил на сообщение','صديقي لم يردّ على رسالتي'),
+('🧪','הניסוי במדעים לא הצליח','L’expérience de sciences a raté','My science experiment didn’t work','Опыт на уроке не получился','لم تنجح تجربة العلوم'),
+('🏊','לא עברתי את מבחן השחייה','Je n’ai pas réussi le test de natation','I didn’t pass the swimming test','Тест по плаванию не сдан','لم أنجح في اختبار السباحة'),
+('🎮','כל ההתקדמות במשחק נמחקה','J’ai perdu toute ma progression dans le jeu','I lost all my progress in the game','Весь прогресс в игре пропал','ضاع كل تقدّمي في اللعبة'),
+('👕','צחקו על הבגדים שלי','On s’est moqué de mes vêtements','Someone laughed at my clothes','Надо мной посмеялись из-за одежды','ضحكوا على ملابسي'),
+('🎂','המסיבה שלי נדחתה','Ma fête est reportée','My party was postponed','Мой праздник перенесли','تأجّلت حفلتي'),
+('🧮','לא הבנתי את השיעור','Je n’ai pas compris la leçon','I didn’t understand the lesson','Урок остался непонятным','لم أفهم الدرس'),
+('🐶','הכלב לעס לי את הנעל','Le chien a mâchouillé ma chaussure','The dog chewed up my shoe','Собака сгрызла мой ботинок','مضغ الكلب حذائي'),
+('🎹','טעיתי בקטע בהופעה','J’ai fait une fausse note au spectacle','I made a mistake at the recital','На концерте вышла ошибка','أخطأت في العرض'),
+('🍕','המסעדה שרצינו הייתה סגורה','Le restaurant qu’on voulait était fermé','The restaurant we wanted was closed','Ресторан, куда мы хотели, был закрыт','المطعم الذي أردناه كان مغلقًا'),
+('🤒','חליתי בדיוק ביום הטיול','Malade pile le jour de la sortie','I got sick on the day of the trip','Болезнь прямо в день экскурсии','مرضت في يوم الرحلة بالذات')],
+'a4':[
+('📉','ציון נמוך ממה שציפיתי','Une note plus basse que prévu','A lower grade than I expected','Оценка ниже ожидаемой','علامة أقل مما توقّعت'),
+('💬','ראו את ההודעה ולא ענו','Message lu, mais pas de réponse','Left on read','Сообщение прочитали, но не ответили','قرأوا رسالتي ولم يردّوا'),
+('📸','אף אחד לא הגיב לפוסט שלי','Personne n’a réagi à ma publication','Nobody reacted to my post','Никто не отреагировал на мой пост','لم يتفاعل أحد مع منشوري'),
+('🚌','פספסתי את האוטובוס','J’ai raté le bus','I missed the bus','Автобус ушёл без меня','فاتني الباص'),
+('🧑‍🏫','המורה העיר לי מול כולם','Le prof m’a fait une remarque devant tout le monde','The teacher called me out in front of everyone','Учитель сделал мне замечание при всех','وبّخني المعلّم أمام الجميع'),
+('💼','לא קיבלו אותי לעבודה','Ma candidature pour le job n’a pas été retenue','I didn’t get the job','Меня не взяли на работу','لم يقبلوني في العمل'),
+('📱','הטלפון נפל והמסך נסדק','Mon téléphone est tombé et l’écran est fissuré','My phone fell and the screen cracked','Телефон упал, и экран треснул','سقط هاتفي وتشقّقت الشاشة'),
+('🗓️','שלושה מבחנים באותו שבוע','Trois contrôles la même semaine','Three tests in the same week','Три контрольные за одну неделю','ثلاثة امتحانات في الأسبوع نفسه'),
+('🧍','לא הזמינו אותי ליציאה עם החבר׳ה','Pas d’invitation pour moi à la sortie entre amis','I wasn’t invited when the group went out','Меня не позвали погулять с компанией','لم يدعوني للخروج مع الأصدقاء'),
+('🏀','ישבתי על הספסל כל המשחק','Tout le match sur le banc','I sat on the bench the whole game','Весь матч на скамейке запасных','جلست على مقعد الاحتياط طوال المباراة'),
+('🎸','האודישן לא הלך טוב','L’audition ne s’est pas bien passée','The audition didn’t go well','Прослушивание прошло неудачно','لم تسر تجربة الأداء جيدًا'),
+('🏠','בבית לא הרשו לי לצאת','À la maison, on ne m’a pas laissé sortir','At home they wouldn’t let me go out','Дома меня не отпустили гулять','لم يسمحوا لي في البيت بالخروج'),
+('🏃','לא עמדתי ביעד באימון','Je n’ai pas atteint mon objectif à l’entraînement','I missed my goal at training','На тренировке цель не достигнута','لم أحقّق هدفي في التدريب'),
+('🤐','אמרתי משהו מביך','J’ai dit quelque chose de gênant','I said something embarrassing','Вырвалось что-то неловкое','قلت شيئًا محرجًا'),
+('💸','החסכונות לא מספיקים למה שרציתי','Mes économies ne suffisent pas pour ce que je voulais','My savings aren’t enough for what I wanted','Накоплений не хватает на то, что хотелось','مدّخراتي لا تكفي لما أردت')],
+'a3':[
+('🚗','המכונית לא מתניעה בבוקר','La voiture ne démarre pas le matin','The car won’t start in the morning','Утром машина не заводится','السيارة لا تعمل في الصباح'),
+('🎂','העוגה נשרפה','Le gâteau a brûlé','The cake burned','Пирог подгорел','احترقت الكعكة'),
+('⛺','יורד גשם בטיול המשפחתי','Il pleut pendant la sortie en famille','It rains on the family outing','На семейной прогулке пошёл дождь','أمطرت في النزهة العائلية'),
+('🔑','שכחנו את המפתחות בבית','On a oublié les clés à la maison','We left the keys at home','Мы забыли ключи дома','نسينا المفاتيح في البيت'),
+('🧺','הכביסה יצאה ורודה','Le linge est ressorti tout rose','The laundry came out pink','Бельё полиняло и стало розовым','خرج الغسيل ورديًّا'),
+('🎟️','הכרטיסים להופעה אזלו','Les billets pour le spectacle sont épuisés','The show tickets sold out','Билеты на концерт закончились','نفدت تذاكر العرض'),
+('📶','האינטרנט נפל בערב','Internet a coupé ce soir','The internet went down tonight','Вечером пропал интернет','انقطع الإنترنت في المساء'),
+('🧳','המזוודה הגיעה באיחור','La valise est arrivée en retard','The suitcase arrived late','Чемодан прибыл с опозданием','وصلت الحقيبة متأخرة'),
+('🍳','המתכון לא יצא כמו בתמונה','La recette ne ressemble pas à la photo','The recipe didn’t look like the picture','Блюдо получилось не как на картинке','لم تخرج الوصفة كما في الصورة'),
+('🏖️','החוף היה מלא אנשים','La plage était bondée','The beach was packed','Пляж был переполнен','كان الشاطئ مزدحمًا'),
+('🪴','העציץ שגידלנו נבל','La plante qu’on faisait pousser a fané','The plant we were growing wilted','Растение, которое мы растили, завяло','ذبلت النبتة التي زرعناها'),
+('🎲','רבנו באמצע משחק קופסה','On s’est disputés au milieu d’un jeu de société','We argued in the middle of a board game','Мы поссорились посреди настольной игры','تشاجرنا في منتصف لعبة لوحية'),
+('⏰','התעוררנו מאוחר','On s’est réveillés en retard','We overslept','Мы проспали','استيقظنا متأخرين'),
+('🛒','שכחנו משהו חשוב בסופר','On a oublié quelque chose d’important au supermarché','We forgot something important at the supermarket','Забыли купить что-то важное','نسينا شيئًا مهمًّا في السوبرماركت'),
+('🧹','הבית הפוך לפני שמגיעים אורחים','La maison est en désordre juste avant l’arrivée des invités','The house is a mess right before guests arrive','Дома беспорядок, а скоро придут гости','البيت في فوضى قبل وصول الضيوف')]}
+# glasses: key, emoji, colour, name, what they do, example thought. Texts: (he, fr, en, ru, ar)
+GL=[
+('black','🕶️','#4A4F5C',('משקפיים שחורים','Tout voir en noir','Doom and gloom','Чёрные очки','النظارة السوداء'),
+ ('רואים רק את הרע: „תמיד”, „הכול”, „אף פעם”.','On ne voit que le négatif'+N+': «'+N+'toujours'+N+'», «'+N+'tout'+N+'», «'+N+'jamais'+N+'».','Only the bad shows: “always”, “everything”, “never”.','Видно только плохое: «всегда», «всё», «никогда».','لا نرى إلا السيّئ: «دائمًا»، «كلّ شيء»، «أبدًا».'),
+ ('„זה תמיד קורה לי. הכול הרוס.”','«'+N+'Ça m’arrive toujours. Tout est fichu.'+N+'»','“This always happens to me. Everything’s ruined.”','«Со мной всегда так. Всё пропало.»','«هذا يحدث لي دائمًا. كل شيء خرب.»')),
+('rose','🌸','#C2477A',('משקפיים ורודים','Voir la vie en rose','Rose-tinted glasses','Розовые очки','النظارة الوردية'),
+ ('לא רואים את הקושי בכלל: „אין שום בעיה”, „לא אכפת לי”.','On ne voit pas du tout la difficulté'+N+': «'+N+'aucun problème'+N+'», «'+N+'je m’en fiche'+N+'».','The hard part disappears: “no problem at all”, “I don’t care”.','Трудность не видна совсем: «никаких проблем», «мне всё равно».','لا نرى الصعوبة أبدًا: «لا مشكلة إطلاقًا»، «لا يهمّني».'),
+ ('„זה בכלל לא משנה. הכול מושלם.”','«'+N+'Ça ne change rien. Tout est parfait.'+N+'»','“It doesn’t matter at all. Everything’s perfect.”','«Это вообще неважно. Всё идеально.»','«هذا لا يهمّ أبدًا. كل شيء مثالي.»')),
+('blame','👉','#B5523B',('הכול בגללי','Tout est de ma faute','All my fault','Всё из-за меня','كلّه بسببي'),
+ ('רואים רק את החלק שלנו, ומאשימים את עצמנו בכול.','On ne voit que sa propre part, et on se reproche tout.','We only see our own part, and blame ourselves for everything.','Видим только свою часть и виним себя во всём.','لا نرى إلا دورنا، ونلوم أنفسنا على كل شيء.'),
+ ('„זה קרה רק בגללי. הכול באשמתי.”','«'+N+'C’est arrivé à cause de moi. Tout est de ma faute.'+N+'»','“It only happened because of me. It’s all my fault.”','«Это случилось только из-за меня. Это всё моя вина.»','«حدث هذا بسببي فقط. كلّه ذنبي.»')),
+('good','👓','#3D7B5E',('המשקפיים הטובים','Le regard équilibré','Balanced thinking','Взвешенный взгляд','النظرة المتوازنة'),
+ ('רואים את הקושי, וגם את הטוב, ומה אפשר לעשות.','On voit la difficulté, le positif aussi, et ce qu’on peut faire.','We see the hard part, the good too, and what we can do.','Видим трудность, и хорошее тоже, и что можно сделать.','نرى الصعوبة، والخير أيضًا، وما يمكن أن نفعله.'),
+ ('„זה מבאס, ויש גם משהו טוב. מה אפשר לעשות עכשיו?”','«'+N+'C’est dommage, et il y a aussi du positif. Qu’est-ce que je peux faire maintenant'+N+'?'+N+'»','“That’s a pity, and there’s something good too. What can I do now?”','«Обидно, но есть и хорошее. Что я могу сделать сейчас?»','«هذا مزعج، وهناك شيء جيد أيضًا. ماذا يمكنني أن أفعل الآن؟»'))]
+# the three parts of a balanced thought
+Q=[('😕','מה קשה כאן?','Qu’est-ce qui est difficile'+N+'?','What’s hard here?','Что здесь трудно?','ما الصعب هنا؟'),
+   ('🌱','מה בכל זאת טוב?','Qu’est-ce qui va quand même bien'+N+'?','What’s still good?','Что всё-таки хорошо?','ما الجيد رغم ذلك؟'),
+   ('👣','מה אפשר לעשות?','Qu’est-ce qu’on peut faire'+N+'?','What can we do?','Что можно сделать?','ماذا يمكن أن نفعل؟')]
+for a,v in SIT.items():
+    assert len(v)==15,a
+    for r in v: assert len(r)==6 and all(r),r

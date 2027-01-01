@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Table games: the two printable kits played by several players on one phone."""
+"""Table games: the printable kits played by several players on one phone."""
 JS_TABLE = r'''
 /* ================= table games: several players on one phone =================
    "In my control?" and "What's stopping me?", the two printable kits
@@ -14,15 +14,17 @@ var TB_MN={"a1": ["🍦", "🌧️", "👶", "🧸", "🏗️", "🛏️", "🎂
 var TB_MNP=[["give", "🎁", "#C9821F"], ["live", "❤️", "#B5523B"], ["stance", "🧭", "#3B5BA5"]];   /* Frankl's three paths to meaning: give, experience and love, choose an attitude */
 var TB_IN={a1:8, a2:7, a4:7, a3:7};   /* the first n situations are in my control, the rest are not (the kit's order) */
 var TB_BLOCKS=['bore','fear','unclear','big','tired','perfect'];   /* as in the app's "What's stopping me?" tool (tl2.r.*) */
-var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭'};
+var TB_GL={"a1": ["🧃", "🎈", "🧩", "🛝", "🍪", "🖍️", "👟", "🌧️", "🏆", "🏰", "📺", "🤝", "🦷", "🎨", "🍝"], "a2": ["📝", "⚽", "🎤", "🚲", "📱", "🧪", "🏊", "🎮", "👕", "🎂", "🧮", "🐶", "🎹", "🍕", "🤒"], "a4": ["📉", "💬", "📸", "🚌", "🧑‍🏫", "💼", "📱", "🗓️", "🧍", "🏀", "🎸", "🏠", "🏃", "🤐", "💸"], "a3": ["🚗", "🎂", "⛺", "🔑", "🧺", "🎟️", "📶", "🧳", "🍳", "🏖️", "🪴", "🎲", "⏰", "🛒", "🧹"]};
+var TB_GLG=[["black", "🕶️", "#4A4F5C"], ["rose", "🌸", "#C2477A"], ["blame", "👉", "#B5523B"], ["good", "👓", "#3D7B5E"]];   /* the glasses of "Balanced thinking" (Seligman's explanatory style: always and everything, all fine, all my fault; and balanced) */
+var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭', gl:'👓'};
 var tb=null, tbTick=null;
 var tbSet={ver:null, mode:'solo', names:null};
 function tbDefVer(){ var a=gmAge(); return a==='k' ? 'a2' : a==='t' ? 'a4' : 'a3'; }
-function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':'')+l; }
+function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':g==='gl'?'glasses/':'')+l; }
 function bdi(n){ return '<bdi>'+esc(n)+'</bdi>'; }
 function tbT(k,n,v){ var o=Object.assign({},v||{}); o.n='\u0001'; return esc(t(k,o)).split('\u0001').join(bdi(n)); }
-function tbName(g){ return t(g==='circle' ? 'gm.circle' : g==='mean' ? 'tb.mn.t' : 'tl2.stuck.t'); }
-function tbSub(g){ return t(g==='mean' ? 'tb.mn.s' : 'tb.'+g+'.s'); }
+function tbName(g){ return t(g==='circle' ? 'gm.circle' : g==='mean' ? 'tb.mn.t' : g==='gl' ? 'gm.opt' : 'tl2.stuck.t'); }
+function tbSub(g){ return t(g==='mean' ? 'tb.mn.s' : g==='gl' ? 'tb.gl.s' : 'tb.'+g+'.s'); }
 function tbStop(){ if(tbTick){ clearInterval(tbTick); tbTick=null; } }
 function tbPairOk(){ var n=tbSet.names.length; return n===4 || n===6; }
 function tbOpen(g){
@@ -30,13 +32,14 @@ function tbOpen(g){
   if(!tbSet.names){ tbSet.names=[(P.name||'').trim()].concat((S.kids||[]).map(function(k){ return k.name; })).slice(0,6); if(tbSet.names.length<2) tbSet.names.push(''); }
   tb={g:g, step:'setup'}; renderTable();
 }
+function tbGoal(g,v){ return g==='circle' ? (v==='a1'?6:10) : g==='mean' ? 12 : g==='gl' ? (v==='a1'?6:8) : 6; }
 function tbStart(){
   tbStop();
   var co=tbSet.mode==='co', young=tbSet.ver==='a1';
   var pl=tbSet.names.map(function(n,i){ return {n:String(n||'').trim() || t('tb.pl',{n:i+1}), pts:0, team:i%2}; });
   tb={g:tb.g, ver:tbSet.ver, mode:tbSet.mode, pl:pl, deck:[], cur:0, done:0, step:'pass', hist:[],
-      goal: tb.g==='circle' ? (young?6:10) : tb.g==='mean' ? 12 : 6,
-      end: co && !young && tb.g!=='mean' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning is not found against the clock */
+      goal: tbGoal(tb.g, tbSet.ver),
+      end: co && !young && tb.g!=='mean' && tb.g!=='gl' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
   pl.forEach(function(p){ p.paths={}; });
   if(tb.end) tbTick=setInterval(tbClock,1000);
   renderTable();
@@ -44,8 +47,9 @@ function tbStart(){
 }
 function tbDraw(){
   if(!tb.deck.length) tb.deck=gmShuffle([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]);
-  tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : 'guess';
+  tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : tb.g==='gl' ? 'secret' : 'guess';
   if(tb.g==='mean') tb.path=tbDeal();
+  if(tb.g==='gl'){ if(!tb.lensDeck || !tb.lensDeck.length) tb.lensDeck=gmShuffle(tbGlKeys().concat(tbGlKeys())); tb.lens=tb.lensDeck.pop(); tb.peek=false; }
   if(tb.g==='stuck'){
     /* three small steps to talk about: two that suit the block best, once it is known, and one other */
     tb.opts=null;
@@ -60,6 +64,9 @@ function tbDeal(){
 }
 function tbPathOf(k){ return TB_MNP.filter(function(x){ return x[0]===k; })[0]; }
 function tbCompass(i){ var h=tbHas(i); return TB_MNP.map(function(x){ return h[x[0]] ? x[1] : '<i class="tb-dot" aria-hidden="true">·</i>'; }).join(''); }
+/* "Balanced thinking": the glasses. Ages 4-7 play without "all my fault". */
+function tbGlKeys(){ return tb.ver==='a1' ? ['black','rose','good'] : ['black','rose','blame','good']; }
+function tbGlOf(k){ return TB_GLG.filter(function(x){ return x[0]===k; })[0]; }
 function tbLeft(){ return Math.max(0, Math.ceil((tb.end-Date.now())/1000)); }
 function tbClock(){
   if(!tb || !tb.end || tb.step==='end'){ tbStop(); return; }
@@ -87,7 +94,7 @@ function tbNext(){
 function tbPairLabel(k){ return esc(t('tb.pair',{n:k+1}))+': '+bdi(tb.pl.filter(function(p){ return p.team===k; }).map(function(p){ return p.n; }).join(' + ')); }
 function tbBoard(){
   if(tb.mode==='co'){
-    return '<div class="tb-board"><span class="tb-goal">'+esc(t(tb.g==='stuck'?'tb.path':tb.g==='mean'?'tb.mn.tree':'tb.goal',{n:tb.done, g:tb.goal}))+'</span>'+
+    return '<div class="tb-board"><span class="tb-goal">'+esc(t(tb.g==='stuck'?'tb.path':tb.g==='mean'?'tb.mn.tree':tb.g==='gl'?'tb.gl.board':'tb.goal',{n:tb.done, g:tb.goal}))+'</span>'+
       (tb.end ? '<span class="tb-clock numf" id="tbClock" role="timer">'+Math.floor(tbLeft()/60)+':'+('0'+tbLeft()%60).slice(-2)+'</span>' : '')+'</div>';
   }
   if(tb.g==='mean'){
@@ -104,7 +111,7 @@ function renderTable(){
   if(!tb){
     tbStop();
     box.innerHTML='<div class="tb-head"><b>'+ic('users')+esc(t('tb.t'))+'</b><small>'+esc(t('tb.s'))+'</small></div><div class="tb-games">'+
-      ['circle','stuck','mean'].map(function(g){
+      ['circle','stuck','mean','gl'].map(function(g){
         return '<div class="tb-game"><button type="button" class="gm-card" data-tbg="'+g+'"><span class="gm-ic tb-gic" aria-hidden="true">'+TB_EMO[g]+'</span>'+
           '<span class="gm-txt"><b>'+esc(tbName(g))+'</b><small>'+esc(tbSub(g))+'</small></span></button>'+
           '<a class="tb-kit" href="'+tbKit(g)+'" target="_blank" rel="noopener">'+ic('book')+'<span>'+esc(t('tb.print'))+'</span></a></div>'; }).join('')+'</div>';
@@ -118,7 +125,7 @@ function renderTable(){
         return '<button type="button" data-tbv="'+v+'" class="'+(tbSet.ver===v?'on':'')+'" aria-pressed="'+(tbSet.ver===v)+'">'+esc(t('tb.v.'+v))+'</button>'; }).join('')+'</div>'+
       '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
         return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
-      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d'))+'</p>'+
+      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver)}))+'</p>'+
       '<p class="tb-lab">'+esc(t('tb.players'))+'</p><div class="tb-pls">'+tbSet.names.map(function(n,i){
         var ph=t('tb.pl',{n:i+1});
         return '<div class="tb-pl">'+(tbSet.mode==='pair' ? '<span class="tb-team t'+(i%2)+'">'+(i%2+1)+'</span>' : '')+
@@ -146,6 +153,7 @@ function renderTable(){
   }
   else if(tb.g==='circle') h+=tbCircle(p);
   else if(tb.g==='mean') h+=tbMean(p);
+  else if(tb.g==='gl') h+=tbGl(p);
   else h+=tbStuck(p);
   h+='<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('tb.quit'))+'</button>';
   box.innerHTML=h;
@@ -182,6 +190,34 @@ function tbMean(p){
     '<p class="gm-ask">'+tbT('tb.mn.first',p.n)+'</p>'+
     '<div class="tb-row"><button class="btn btn-primary" id="tbMnOk">'+esc(t('tb.mn.found'))+'</button><button class="btn btn-quiet" id="tbMnOther">'+esc(t('tb.mn.other'))+'</button></div>';
   return h;
+}
+/* "Balanced thinking": the player looks at secret glasses and says a thought through them, everyone
+   guesses which glasses, and then everyone says it together with balanced thinking */
+function tbGl(p){
+  var v=tb.ver, i=tb.card, G=tbGlOf(tb.lens), gk='tb.gl.g.'+tb.lens;
+  var h=tbCardHtml(tb.real!=null ? '✏️' : TB_GL[v][i], tb.real!=null ? tb.real : t('tb.gl.'+v+'.'+(i+1)));
+  var lenses=function(rev){ return '<div class="gm-opts two tb-circ tb-lenses">'+tbGlKeys().map(function(k){ var x=tbGlOf(k);
+    return '<button type="button" class="gm-opt'+(rev && k===tb.lens ? ' best' : '')+'" style="--c:'+x[2]+'" disabled><span aria-hidden="true">'+x[1]+'</span><span>'+esc(t('tb.gl.g.'+k))+'</span></button>'; }).join('')+'</div>'; };
+  if(tb.step==='secret'){
+    if(!tb.peek){
+      h+=(tb.realEdit ? '<div class="tb-row"><input type="text" class="tl2-in" id="tbRealIn" maxlength="80" placeholder="'+esc(t('tb.gl.editph'))+'"><button class="btn btn-primary" id="tbRealOk">'+ic('check')+'</button></div>'
+          : '<button type="button" class="tb-link" id="tbReal">'+esc(t('tb.gl.edit'))+'</button>');
+      return h+'<p class="gm-ask">'+tbT('tb.gl.peek',p.n)+'</p><button class="btn btn-primary btn-block" id="tbPeek">'+esc(t('tb.gl.peekb'))+'</button>';
+    }
+    return h+'<div class="tb-path" style="--c:'+G[2]+'"><b><span aria-hidden="true">'+G[1]+'</span> '+esc(t(gk))+'</b><p>'+esc(t(gk+'.d'))+'</p><p class="tb-small">'+esc(t(gk+'.ex'))+'</p></div>'+
+      '<p class="tb-q">'+esc(t('tb.gl.say'))+'</p><button class="btn btn-primary btn-block" id="tbHide">'+esc(t('tb.gl.hide'))+'</button>';
+  }
+  if(tb.step==='guess') return h+'<p class="gm-ask">'+esc(t('tb.gl.guess'))+'</p>'+lenses(false)+'<button class="btn btn-primary btn-block" id="tbReveal">'+esc(t('tb.gl.reveal'))+'</button>';
+  if(tb.step==='who'){
+    var others=tb.pl.map(function(x,j){ return {x:x,j:j}; }).filter(function(o){ return o.j!==tb.cur; });
+    return h+lenses(true)+'<p class="tb-q">'+esc(t('tb.who'))+'</p>'+(tb.mode==='pair'?'<p class="tb-desc">'+esc(t('tb.who.p'))+'</p>':'')+
+      '<div class="tb-whos">'+others.map(function(o){ var two=tb.mode==='pair' && o.x.team===p.team;
+        return '<button type="button" class="tb-chip'+(tb.got[o.j]?' on':'')+'" data-tbgot="'+o.j+'" aria-pressed="'+!!tb.got[o.j]+'">'+(tb.got[o.j]?'✓ ':'')+bdi(o.x.n)+(two?' <bdi dir="ltr">×2</bdi>':'')+'</button>'; }).join('')+'</div>'+
+      '<button class="btn btn-primary btn-block" id="tbGlWho">'+esc(t('tb.cont'))+'</button>';
+  }
+  return h+lenses(true)+'<p class="tb-q">'+esc(t(tb.lens==='good' ? 'tb.gl.good2' : 'tb.gl.good'))+'</p><ul class="tb-three">'+
+    ['😕','🌱','👣'].map(function(e,j){ return '<li><span aria-hidden="true">'+e+'</span><span>'+esc(t('tb.gl.q.'+(j+1)))+'</span></li>'; }).join('')+'</ul>'+
+    '<button class="btn btn-primary btn-block" id="tbGlOk">'+esc(t('tb.gl.said'))+'</button>';
 }
 /* "What's stopping me?": everyone guesses the block, the player reveals it, a small step, and when */
 function tbStuck(p){
@@ -233,6 +269,17 @@ function tbBind(box){
     tb.pl[tb.cur].pts=Object.keys(tb.pl[tb.cur].paths).length;
     tb.hist.push({path:tb.path}); tb.realEdit=false; tbNext(); });
   var mx=box.querySelector('#tbMnOther'); if(mx) mx.addEventListener('click',function(){ var k=tb.path; tbDraw(); tb.path=k; tb.realEdit=false; renderTable(); });
+  var pk=box.querySelector('#tbPeek'); if(pk) pk.addEventListener('click',function(){ tb.peek=true; tb.realEdit=false; renderTable(); });
+  var hd=box.querySelector('#tbHide'); if(hd) hd.addEventListener('click',function(){ tb.step='guess'; renderTable(); });
+  var rv=box.querySelector('#tbReveal'); if(rv) rv.addEventListener('click',function(){ tb.step=tb.mode==='co' ? 'good' : 'who'; renderTable(); });
+  var gw=box.querySelector('#tbGlWho'); if(gw) gw.addEventListener('click',function(){
+    var me=tb.pl[tb.cur], any=false;
+    Object.keys(tb.got).forEach(function(j){ if(tb.got[j]){ any=true; tbScore(+j, tb.mode==='pair' && tb.pl[j].team===me.team ? 2 : 1); } });
+    if(any) tbScore(tb.cur,1);
+    tb.step='good'; renderTable(); });
+  var go=box.querySelector('#tbGlOk'); if(go) go.addEventListener('click',function(){
+    if(tb.mode==='co') tb.done++;
+    tb.hist.push({lens:tb.lens, real:tb.real}); tbNext(); });
   var rl=box.querySelector('#tbReal'); if(rl) rl.addEventListener('click',function(){ tb.realEdit=true; renderTable(); var i=document.getElementById('tbRealIn'); if(i) i.focus(); });
   var ro=box.querySelector('#tbRealOk'); if(ro) ro.addEventListener('click',function(){ var v=document.getElementById('tbRealIn').value.trim(); tb.realEdit=false; if(v) tb.real=v; renderTable(); });
   box.querySelectorAll('[data-tbb]').forEach(function(b){ b.addEventListener('click',function(){ tb.block=b.dataset.tbb; tb.step=tb.mode==='co' ? 'steps' : 'who'; renderTable(); }); });
@@ -260,11 +307,18 @@ function tbEnd(box,h){
     ? [0,1].map(function(k){ return '<li><span>'+tbPairLabel(k)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.map(function(p){ return p.team; }).indexOf(k)) : tbTeamPts(k))+'</b></li>'; }).join('')
     : tb.pl.slice().sort(function(a,b){ return b.pts-a.pts; }).map(function(p){ return '<li><span>'+bdi(p.n)+'</span><b class="numf">'+(tb.g==='mean' ? tbCompass(tb.pl.indexOf(p)) : p.pts)+'</b></li>'; }).join('');
   h+='<div class="tb-end">'+(title?'<p class="tb-title">'+title+'</p>':'')+(rows?'<p class="tb-lab">'+esc(t('tb.score'))+'</p><ol class="tb-scores">'+rows+'</ol>':'')+
-    '<p class="tb-close">'+esc(t(tb.g==='circle'?'tb.end.circle':tb.g==='mean'?'tb.mn.end':'tb.end.stuck'))+'</p>';
+    '<p class="tb-close">'+esc(t(tb.g==='circle'?'tb.end.circle':tb.g==='mean'?'tb.mn.end':tb.g==='gl'?'tb.gl.end':'tb.end.stuck'))+'</p>';
   if(tb.g==='mean'){
     if(!tb.goPath) tb.goPath=(tb.hist[tb.hist.length-1]||{path:'give'}).path;
     h+='<div class="tb-go"><p class="tb-q">'+esc(t('tb.mn.go.t'))+'</p><p class="tb-desc">'+esc(t('tb.mn.go.s'))+'</p><div class="tb-whos">'+TB_MNP.map(function(x){ return '<button type="button" class="tb-chip'+(tb.goPath===x[0]?' on':'')+'" data-tbgp="'+x[0]+'" aria-pressed="'+(tb.goPath===x[0])+'">'+x[1]+' '+esc(t('tb.mn.p.'+x[0]))+'</button>'; }).join('')+'</div>'+
       '<input type="text" class="tl2-in" id="tbGoTask" maxlength="80" placeholder="'+esc(t('tb.mn.go.ph'))+'" value="'+esc(tb.goTask||'')+'">'+
+      (tb.goDone ? '<p class="tb-done" role="status">'+esc(t('tb.go.done'))+'</p>' : '<button class="btn btn-primary btn-block" id="tbGoAdd">'+esc(t('tb.go.add'))+'</button>')+'</div>';
+  }
+  if(tb.g==='gl'){
+    var lastReal=tb.hist.filter(function(x){ return x.real!=null; }).pop();
+    h+='<div class="tb-go"><p class="tb-q">'+esc(t('tb.gl.go.t'))+'</p><p class="tb-desc">'+esc(t('tb.gl.go.s'))+'</p>'+
+      (lastReal ? '<p class="tb-pickstep">✏️ '+esc(lastReal.real)+'</p>' : '')+
+      '<input type="text" class="tl2-in" id="tbGoTask" maxlength="80" placeholder="'+esc(t('tb.gl.go.ph'))+'" value="'+esc(tb.goTask||'')+'">'+
       (tb.goDone ? '<p class="tb-done" role="status">'+esc(t('tb.go.done'))+'</p>' : '<button class="btn btn-primary btn-block" id="tbGoAdd">'+esc(t('tb.go.add'))+'</button>')+'</div>';
   }
   if(tb.g==='stuck'){
@@ -285,7 +339,7 @@ function tbEnd(box,h){
   box.querySelectorAll('[data-tbgs]').forEach(function(b){ b.addEventListener('click',function(){ tb.goStep=tb.steps[+b.dataset.tbgs].step; renderTable(); }); });
   var ga=box.querySelector('#tbGoAdd'); if(ga) ga.addEventListener('click',function(){
     var task=(document.getElementById('tbGoTask').value||'').trim(); if(!task){ document.getElementById('tbGoTask').focus(); return; }
-    if(addDayItem(tb.g==='mean' ? tbPathOf(tb.goPath)[1]+' '+task : tb.goStep ? task+' · 👣 '+tb.goStep : task)){ tb.goDone=true; tb.goTask=task; renderTable(); } });
+    if(addDayItem(tb.g==='mean' ? tbPathOf(tb.goPath)[1]+' '+task : tb.g==='gl' ? '👓 '+task : tb.goStep ? task+' · 👣 '+tb.goStep : task)){ tb.goDone=true; tb.goTask=task; renderTable(); } });
   box.querySelector('#tbAgain').addEventListener('click',function(){ tbStart(); });
   box.querySelector('#tbSetup').addEventListener('click',function(){ tb={g:tb.g, step:'setup'}; renderTable(); });
   box.querySelector('#tbQuit').addEventListener('click',function(){ tb=null; renderTable(); });

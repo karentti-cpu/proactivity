@@ -2608,6 +2608,11 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-path{--c:#888;margin:var(--s2) 0 var(--s3);padding:var(--s3) var(--s4);border-radius:var(--r-card);border:2px solid var(--c);background:color-mix(in srgb,var(--c) 10%,var(--ink-0));text-align:center;}
 .tb-path b{display:block;color:var(--c);font-size:var(--t-h3);}
 .tb-path p{margin:6px 0 0;font-weight:700;font-size:var(--t-h3);line-height:1.4;}
+.tb-lenses .gm-opt{--c:var(--ink-4);}
+.tb-lenses .gm-opt.best{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--ink-0));color:var(--ink-9,inherit);opacity:1;}
+.tb-three{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;gap:6px;}
+.tb-three li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:var(--r-ctl);background:var(--ink-2);font-weight:700;}
+.tb-three li span:first-child{font-size:22px;}
 .tb-cmp{letter-spacing:2px;font-family:"Noto Color Emoji",var(--f-ui);}
 .tb-dot{font-style:normal;color:var(--fg-3);display:inline-block;width:1.1em;text-align:center;}
 """
