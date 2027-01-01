@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"__ATTR__><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+__HEAD__<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#3D7B5E;--g2:#24533E;--or:#F0A247;--br:#B5523B;--cr:#FBF8F1;--ink:#1d2b24;--mut:#5b6b62;--teal:#2A8C8C;--plum:#8C5A9E;--navy:#3B5BA5;--line:#c9d6ce}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e9e1da;color:var(--ink);font:16px/1.5 Rubik,"Noto Color Emoji",system-ui,sans-serif}
+.top{max-width:900px;margin:0 auto;padding:20px max(5vw,16px,env(safe-area-inset-right,0px)) 4px max(5vw,16px,env(safe-area-inset-left,0px))}
+.top h1{margin:0 0 6px;font-size:clamp(26px,5vw,38px);line-height:1.1}
+.top p{margin:0 0 12px;color:var(--mut)}
+.home{display:inline-block;margin:0 0 10px;color:var(--mut);font-size:15px}
+.more a{color:var(--g2);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--g);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:#fff;color:var(--g2);border:1px solid var(--line)}
+.btn:focus-visible,.langs a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.langs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff;gap:2px}
+.langs a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;color:var(--ink);font-weight:600;text-decoration:none}
+.langs a[aria-current=page]{background:var(--g);color:#fff}
+.pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px 0 40px}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+@page{size:A4;margin:0}
+@media print{body{background:#fff}.top{display:none}.pages{display:block;padding:0}.page{box-shadow:none;break-after:page;zoom:1!important}}
+.cov{padding:22mm 18mm;display:flex;flex-direction:column;height:100%;background:linear-gradient(180deg,#fbf3ee,#fff 60%)}
+.brand{font-weight:700;color:var(--g);font-size:13pt}
+.cov h2{font-size:46pt;line-height:1;margin:10mm 0 4mm;color:var(--g2);max-width:100mm}
+[dir=ltr] .cov h2{font-size:38pt}
+.cov .sub{font-size:14pt;margin:0 0 6mm;max-width:100mm}
+.wall{position:absolute;inset-inline-end:16mm;top:20mm;width:56mm;height:56mm;border-radius:50%;background:var(--br);display:grid;place-items:center;font-size:28mm;box-shadow:0 0 0 8mm #f3ddd5,0 0 0 16mm #f6efe1}
+h3{font-size:15pt;margin:6mm 0 2mm;color:var(--g2)}
+ul{margin:0;padding-inline-start:6mm}
+li{margin:0 0 1.5mm;font-size:11.5pt}
+.vers{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm}
+.ver{border-radius:4mm;padding:3.5mm;color:#fff;font-size:10pt;line-height:1.35}
+.ver b{display:block;font-size:12.5pt}
+.v1{background:var(--or);color:#3b2608}.v2{background:var(--teal)}.v3{background:var(--plum)}.v4{background:var(--navy)}
+.foot{margin-top:auto;font-size:9.5pt;color:var(--mut)}
+/* board */
+.bd{display:flex;flex-direction:column;height:100%;padding:11mm 12mm 10mm}
+.bd h2{margin:0;font-size:25pt;color:var(--g2);text-align:center}
+.bd .tip{margin:1mm 0 4mm;font-size:10.5pt;color:var(--mut);text-align:center}
+.zone h4{margin:0 0 2mm;font-size:14pt;color:var(--g2)}
+.zone{margin-bottom:4mm}
+.slot{border:0.6mm dashed #9aa9a0;border-radius:4mm;height:64mm;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mut);font-size:11pt;background:#fbfaf7}
+.row1{display:grid;grid-template-columns:70mm 1fr;gap:6mm;align-items:end}
+.row1 .slot{height:60mm}
+.arrow{margin:0;font-size:11.5pt;color:var(--mut)}
+.arrow b{display:block;font:800 30pt/1 Rubik,sans-serif;color:var(--br);margin-top:2mm}
+.obs{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
+.ob{--c:#999;border:0.8mm solid var(--c);border-radius:4mm;height:34mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5mm;text-align:center;padding:2mm 3mm;background:color-mix(in srgb,var(--c) 10%,#fff);font-weight:700;font-size:12pt;line-height:1.2}
+.ob span{font-size:15mm;line-height:1;font-family:"Noto Color Emoji",sans-serif}
+.other{margin:2mm 0 0;font-size:10pt;color:var(--mut);text-align:center}
+.row3{display:grid;grid-template-columns:70mm 1fr;gap:6mm;align-items:end}
+.row3 .slot{height:60mm}
+.when{height:60mm;justify-content:center}
+.when{border:0.6mm solid var(--line);border-radius:4mm;padding:4mm 5mm;display:flex;flex-direction:column;gap:4mm;font-size:11pt}
+.when h4{margin:0;font-size:14pt;color:var(--g2)}
+.when div{display:flex;gap:3mm;align-items:flex-end}
+.when div i{flex:1;border-bottom:0.35mm solid var(--line);height:6mm}
+.when div span{flex:none}
+/* rules and guide */
+.rules,.guide{padding:12mm 15mm;height:100%;display:flex;flex-direction:column}
+.rules h2,.guide h2{margin:0 0 2mm;font-size:24pt;color:var(--g2)}
+.lead{margin:0 0 3mm;font-size:11.5pt;color:var(--mut)}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3mm}
+.mode{border:0.6mm solid var(--line);border-radius:4mm;padding:4mm;font-size:10.5pt;line-height:1.42}
+.mode h4{margin:0 0 2mm;font-size:13pt}
+.mode p{margin:0 0 1.6mm}
+.m1{border-color:var(--g);background:#f1f7f3}.m2{border-color:var(--or);background:#fdf6ea}.m3{border-color:var(--teal);background:#eef7f7}
+.box{border-radius:4mm;background:var(--cr);padding:3.5mm 5mm;margin-top:3.5mm;font-size:10.5pt}
+.box h4{margin:0 0 1.5mm;font-size:12.5pt;color:var(--g2)}
+.box li{font-size:10.5pt}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.q{display:flex;gap:6mm;align-items:center;margin-top:auto;border-top:0.4mm solid var(--line);padding-top:5mm}
+.q svg{width:32mm;height:32mm;flex:none}
+.q p{margin:0;font-size:11pt}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:2mm}
+.say div{background:#fbf3ee;border-radius:3mm;padding:3mm 4mm;font-size:11pt}
+[dir=ltr] .rules h2,[dir=ltr] .guide h2{font-size:21pt}
+[dir=ltr] .lead{font-size:10.5pt}
+[dir=ltr] .mode{font-size:9.4pt;padding:3.2mm;line-height:1.36}[dir=ltr] .mode h4{font-size:11.5pt}
+[dir=ltr] .box,[dir=ltr] .box li{font-size:9.6pt}[dir=ltr] .box li{margin-bottom:1mm}
+[dir=ltr] .guide li{font-size:10.4pt;margin-bottom:1.2mm}[dir=ltr] .guide h3{font-size:13.5pt;margin:5mm 0 1.5mm}
+[dir=ltr] .say div{font-size:10pt;padding:2.5mm 3.5mm}
+[dir=ltr] .cov li{font-size:11pt}
+/* cards */
+.grid{position:absolute;left:10.5mm;top:16.5mm;width:189mm;height:264mm;display:grid;grid-template-columns:repeat(3,63mm);grid-template-rows:repeat(3,88mm)}
+.card{border:0.35mm dashed #9aa9a0;position:relative;display:flex;flex-direction:column;align-items:center;padding:0 5mm 6mm;text-align:center}
+.card .emo{margin-top:auto}.card .txt{margin-bottom:auto}
+.card.blank .emo,.card.blank .txt,.card.go .txt{margin:0}
+.strip{white-space:nowrap;align-self:stretch;margin:4mm -1mm 0;border-radius:2.5mm;padding:1.3mm 3mm;font-size:8.5pt;font-weight:700;display:flex;justify-content:space-between;gap:2mm;color:#fff}
+.a1 .strip{background:var(--or);color:#3b2608}.a2 .strip{background:var(--teal)}.a3 .strip{background:var(--plum)}.a4 .strip{background:var(--navy)}
+.st .strip{background:var(--c)}
+.go .strip{background:var(--br)}
+.emo{font-size:21mm;line-height:1;margin:6mm 0 3mm;font-family:"Noto Color Emoji",sans-serif}
+.a1 .emo{font-size:26mm}
+.txt{font-weight:700;font-size:14pt;line-height:1.2;text-wrap:balance}
+.a1 .txt{font-size:15pt}
+.st{--c:#999}
+.st .txt{font-size:14.5pt}
+.fit{align-self:stretch;border-top:0.3mm solid var(--line);padding-top:1.5mm;font-size:8.5pt;line-height:1.3;color:var(--mut)}
+.fit b{color:var(--c)}
+.blank .lines{margin-top:5mm;align-self:stretch;display:grid;gap:7mm}
+.blank .lines i,.go i{display:block;border-bottom:0.35mm solid var(--line)}
+.blank .txt{font-size:11pt;font-weight:500;color:var(--mut);margin-top:6mm}
+.go .emo{font-size:11mm;margin:3mm 0 1mm}
+.go .txt{font-size:15pt;color:var(--br)}
+.go .fs{align-self:stretch;display:grid;gap:2mm;margin-top:2mm;text-align:start;font-size:9.5pt;color:var(--mut)}
+.go .fs i{height:6mm}
+.pgno{position:absolute;bottom:5mm;left:0;right:0;text-align:center;font-size:8pt;color:var(--mut)}
+</style>
+</head><body>
+<header class="top">
+  <a class="home" id="home" href="/" hidden>karenmor.com</a>
+  <h1 id="h1">מה עוצר אותי? ערכה להדפסה</h1>
+  <p id="hp"></p>
+  <div class="acts" id="acts" hidden><a class="btn" id="dl" download></a><button type="button" class="btn alt" id="pr"></button></div>
+  <nav class="langs" aria-label="שפה · Langue · Language">
+    <a id="b-he" href="#he" hreflang="he" lang="he">עברית</a>
+    <a id="b-fr" href="#fr" hreflang="fr" lang="fr">Français</a>
+    <a id="b-en" href="#en" hreflang="en" lang="en">English</a>
+  </nav>
+  <p class="more" id="more" hidden></p>
+</header>
+<div class="pages" id="pages"></div>
+<script>
+{
+const N='\u00a0';
+const QR=QR_JSON;
+/* The six blocks and their colours, as in the app's "What's stopping me?" tool (tl2.r.*) */
+const OB=['bore','fear','unclear','big','tired','perfect'];
+const OE={bore:'😴',fear:'😟',unclear:'❓',big:'🏔️',tired:'🔋',perfect:'✨'};
+const OC={bore:'#C9821F',fear:'#8C5A9E',unclear:'#2A8C8C',big:'#3B5BA5',tired:'#3D7B5E',perfect:'#B5523B'};
+const PDF={he:'ma-otzer-oti-he.pdf',fr:'qu-est-ce-qui-me-bloque-fr.pdf',en:'whats-stopping-me-en.pdf'};
+const T={
+he:{dir:'rtl',name:'מה עוצר אותי?',top:'מה עוצר אותי? ערכה להדפסה',hp:'15 עמודי A4: לוח משחק, כללים, הסבר להורים ולמטפלים, 18 צעדים קטנים ו־72 קלפי משימות בארבע גרסאות גיל. להורדה, להדפסה ולמשחק.',
+ dl:'⬇️ להוריד PDF',pr:'🖨️ להדפיס',more:'עוד משחק להדפסה:',moreName:'בידיים שלי?',
+ brand:'Proacty · משחקים לתרגול',sub:'משחק קלפים על דחיינות: מזהים מה עוצר אותנו מלהתחיל, ובוחרים צעד קטן שמתאים. לילדים, להורים ולמבוגרים.',
+ inKit:'מה בערכה',kit:['לוח משחק עם ששת הדברים שהכי הרבה עוצרים אותנו','18 קלפי „צעד קטן”','60 קלפי משימות בארבע גרסאות גיל, ועוד 12 קלפים ריקים למשימות משלכם','6 כרטיסי „מתחילים!” לקחת הביתה','דף כללים: 🤝 יחד · 🏆 כל אחד לעצמו · 👥 זוגות','דף הסבר להורים ולמטפלים'],
+ versT:'ארבע גרסאות',vers:[['🌱 גילאי 4–7','משימות קטנות מהיום. המבוגר קורא, והילד מצביע על התמונה.'],['🚀 גילאי 8–12','שיעורי בית, החדר, חברים וחוגים.'],['🎧 מתבגרים','גילאי 13–18: לימודים, הודעות קשות, עבודה ומסכים.'],['🏡 הורה וילד','משימות של ילדים ושל מבוגרים, לשחק יחד.']],
+ printT:'איך מדפיסים',print:['מדפיסים על A4, רצוי על נייר עבה.','גוזרים את הקלפים ואת כרטיסי „מתחילים!” לאורך הקווים המקווקווים.','את הלוח לא גוזרים.'],
+ foot:'מבוסס על מחקרים על דחיינות כדרך להתמודד עם רגש לא נעים (סירואה ופייקל, 2013) ועל „כוונות יישום” (גולוויצר, 1999). השימוש בערכה אינו מחליף טיפול.',
+ bTip:'שלושה שלבים בכל תור: המשימה, מה עוצר, וצעד קטן.',s1:'1 · המשימה',s1Tip:'או משימה אמיתית שמחכה לכם. עכשיו מנחשים: מה עוצר?',slot1:'מניחים כאן קלף משימה',s2:'2 · מה עוצר?',other:'משהו אחר? אומרים אותו בקול.',s3:'3 · צעד קטן',slot3:'מניחים כאן את הצעד שנבחר',s4:'4 · מתי מתחילים?',when:['היום בשעה','מחר בשעה','אחר:'],
+ ob:{bore:'משעמם',fear:'מפחיד או מלחיץ',unclear:'לא ברור מאיפה מתחילים',big:'גדול מדי',tired:'אין לי כוח',perfect:'רוצה שיהיה מושלם'},
+ how:'איך משחקים',prep:'הכנה: מניחים את הלוח באמצע. מערבבים את קלפי המשימות של גרסה אחת ומניחים אותם בערימה הפוכה. כל שחקן מקבל 3 קלפי „צעד קטן”, ושאר הקלפים הם ערימה לשליפה.',
+ turnT:'בכל תור',turn:['מי שבתור שולף משימה וקורא אותה בקול. אפשר גם לבחור משימה אמיתית שמחכה.','כולם מנחשים מה עוצר את מי שבתור: בספירה עד שלוש, כל אחד מצביע על אחד מששת הדברים בלוח.','מי שבתור מגלה מה באמת עוצר, ומסביר במשפט אחד.','השאר מציעים צעד קטן מהקלפים שבידיהם, ומסבירים איך הוא עוזר. מי שבתור בוחר את הצעד שהכי יעזור, ומחליטים מתי מתחילים.','מי שהציע קלף שולף קלף חדש מהערימה.'],
+ modes:[['🤝 יחד',['כולם קבוצה אחת, ומחפשים צעדים יחד.','את הצעדים שנבחרו מניחים בשורה: „שביל ההתחלה”.','<b>מנצחים</b> אם בשביל יש 6 קלפים לפני שעברו 10 דקות.','מתאים לילדים שקשה להם להפסיד, ולהורה וילד.']],
+  ['🏆 כל אחד לעצמו',['ניחוש נכון של מה עוצר: נקודה.','הצעד שלך נבחר: נקודה.','מי שבתור מקבל נקודה כשהוא אומר מתי יתחיל.','<b>הראשון</b> ל־7 נקודות מנצח.']],
+  ['👥 זוגות',['כמו „כל אחד לעצמו”, אבל זוג מול זוג.','כשהתור של השותף שלכם, אתם מנחשים ראשונים: ניחוש נכון שווה 2 נקודות. מי מכיר אותך הכי טוב?','הזוג השני מציע צעד קטן יחד.','למשל: הורה וילד מול הורה וילד.']]],
+ allT:'כללים לכל המשחקים',all:['אין תשובה לא נכונה על מה עוצר: רק מי שבתור יודע מה עוצר אותו.','כל צעד יכול להתאים, אם מסבירים למה. הסימן על הקלף רק עוזר לבחור.','מותר לדלג על משימה ולשלוף אחרת, בלי להסביר.','בסוף המשחק כל אחד בוחר משימה אמיתית אחת, וממלא כרטיס „מתחילים!”.'],
+ youngT:'🌱 לגילאי 4–7',young:'המבוגר קורא את המשימה. מנחשים בהצבעה על התמונות בלוח. במקום נקודות, כל צעד שנבחר מקבל מדבקה. 4 או 5 משימות מספיקות.',
+ teenT:'🎧 למתבגרים',teen:'עובד טוב בקבוצה. אפשר להחליף את קלפי המשימות במשימות אמיתיות שכל אחד כותב על קלף ריק. לא חייבים לספר מה עוצר באמת: אפשר לענות בשביל „מישהו בגיל שלי”.',
+ gT:'להורים ולמטפלים',gLead:'המשחק מתרגל שתי מיומנויות: לזהות מה עוצר אותנו מלהתחיל משימה, ולבחור צעד קטן שמתאים לסיבה.',
+ whyT:'למה זה עוזר',why:['דחיינות היא לא עצלנות. לרוב זו דרך להתרחק מרגש לא נעים: שעמום, פחד, בלבול או עייפות (פושיה סירואה וטימותי פייקל, 2013).','כשנותנים שם לסיבה, ברור יותר מה יעזור. צעד שמתאים לסיבה קל יותר מ„פשוט להתחיל”.','החלטה מראש מתי ואיפה מתחילים מגדילה את הסיכוי שזה באמת יקרה. במחקר זה נקרא „כוונות יישום” (פטר גולוויצר, 1999).'],
+ sayT:'מה אפשר להגיד בזמן המשחק',say:['„מה הכי עוצר אותך כאן?”','„זה נשמע מלחיץ. מה הצעד הכי קטן?”','„מה עזר לך בפעם הקודמת?”','„מתי ואיפה אפשר להתחיל?”'],
+ oneT:'חשוב לדעת',one:['הניחושים של האחרים פותחים שיחה: „חשבתי שמשעמם לך, ובעצם זה מלחיץ”. כך הורים וילדים לומדים זה על זה.','אין קלף נכון. אם ילד בוחר צעד שנראה לא מתאים, שואלים: „איך זה יעזור לך?”. לפעמים ההסבר מפתיע.','אם „מפחיד או מלחיץ” או „אין לי כוח” חוזרים הרבה, כדאי לעצור ולדבר על זה. זה יכול להצביע על חרדה או על עייפות שכדאי להתייחס אליהן ברצינות.','עם מתבגרים: משימות אמיתיות שהם כותבים בעצמם עובדות הכי טוב. לא חייבים להראות אותן.'],
+ afterT:'אחרי המשחק',after:['בסוף המשחק כל אחד ממלא כרטיס „מתחילים!” למשימה אמיתית, ושם אותו במקום שרואים.','כשילד נתקע במהלך השבוע, אפשר לשאול בקצרה: „מה עוצר אותך?”, ולבחור יחד צעד מהקלפים.','בקליניקה: שולחים הביתה כרטיס „מתחילים!”, ומסתכלים עליו יחד בפגישה הבאה, בלי ציון ובלי ביקורת.'],
+ qr:'<b>להמשיך באפליקציה Proacty:</b> סריקת הקוד פותחת את הכלי „מה עוצר אותי?”, בחינם ובלי הרשמה.',
+ stepL:'👣 צעד קטן',fitL:'עוזר במיוחד כש:',blankT:'משימה משלכם:',blankS:'צעד משלכם:',goT:'מתחילים!',goF:['המשימה:','מה עוצר:','הצעד הקטן:','מתי:'],
+ cutPg:'✂ לגזור לאורך הקווים',pg:'עמוד',stepsPg:'👣 צעדים קטנים',
+ lab:{a1:'🌱 4–7',a2:'🚀 8–12',a4:'🎧 13–18',a3:'🏡 הורה וילד'}},
+fr:{dir:'ltr',name:'Qu’est-ce qui me bloque'+N+'?',top:'Qu’est-ce qui me bloque'+N+'? Kit à imprimer',hp:'15 pages A4'+N+': plateau, règles, guide pour les parents et les thérapeutes, 18 petits pas et 72 cartes tâches en quatre versions selon l’âge. À télécharger, imprimer et jouer.',
+ dl:'⬇️ Télécharger le PDF',pr:'🖨️ Imprimer',more:'Un autre jeu à imprimer'+N+':',moreName:'Ça dépend de moi'+N+'?',
+ brand:'Proacty · Jeux pour pratiquer',sub:'Un jeu de cartes sur la procrastination'+N+': on repère ce qui nous empêche de commencer, et on choisit un petit pas adapté. Pour les enfants, les parents et les adultes.',
+ inKit:'Contenu du kit',kit:['Un plateau de jeu avec les six freins les plus courants','18 cartes «'+N+'Petit pas'+N+'»','60 cartes tâches en quatre versions selon l’âge, et 12 cartes vierges pour vos propres tâches','6 cartes «'+N+'Je me lance'+N+'» à emporter','Une page de règles'+N+': 🤝 Ensemble · 🏆 Chacun pour soi · 👥 En binômes','Un guide pour les parents et les thérapeutes'],
+ versT:'Quatre versions',vers:[['🌱 4–7 ans','Petites tâches du quotidien. L’adulte lit, l’enfant montre l’image.'],['🚀 8–12 ans','Devoirs, chambre, amis et activités.'],['🎧 Ados','13–18 ans'+N+': études, messages difficiles, petits boulots et écrans.'],['🏡 Parent et enfant','Tâches d’enfants et d’adultes, à jouer ensemble.']],
+ printT:'Comment imprimer',print:['Imprimez en A4, de préférence sur papier épais.','Découpez les cartes et les cartes «'+N+'Je me lance'+N+'» le long des pointillés.','Le plateau ne se découpe pas.'],
+ foot:'D’après les travaux sur la procrastination comme façon de fuir une émotion désagréable (Sirois et Pychyl, 2013) et sur les «'+N+'intentions de mise en œuvre'+N+'» (Gollwitzer, 1999). Ce kit ne remplace pas un suivi thérapeutique.',
+ bTip:'Trois étapes à chaque tour'+N+': la tâche, ce qui bloque, et un petit pas.',s1:'1 · La tâche',s1Tip:'Ou une vraie tâche qui vous attend. Maintenant, on devine'+N+': qu’est-ce qui bloque'+N+'?',slot1:'Posez ici une carte tâche',s2:'2 · Qu’est-ce qui bloque'+N+'?',other:'Autre chose'+N+'? On le dit à voix haute.',s3:'3 · Un petit pas',slot3:'Posez ici le petit pas choisi',s4:'4 · Quand commencer'+N+'?',when:['Aujourd’hui à','Demain à','Autre'+N+':'],
+ ob:{bore:'C’est ennuyeux',fear:'Ça fait peur ou ça stresse',unclear:'Je ne sais pas par où commencer',big:'C’est trop gros',tired:'Pas d’énergie',perfect:'Je veux que ce soit parfait'},
+ how:'Comment jouer',prep:'Préparation'+N+': posez le plateau au centre. Mélangez les cartes tâches d’une version et placez-les en pile, face cachée. Chaque joueur reçoit 3 cartes «'+N+'Petit pas'+N+'»'+N+'; les autres forment la pioche.',
+ turnT:'À chaque tour',turn:['Le joueur dont c’est le tour pioche une tâche et la lit à voix haute. Il peut aussi choisir une vraie tâche qui l’attend.','Tout le monde devine ce qui le bloquerait'+N+': à trois, chacun montre un des six freins du plateau.','Le joueur révèle ce qui le bloque vraiment, et explique en une phrase.','Les autres proposent un petit pas parmi leurs cartes et expliquent comment il aide. Le joueur choisit celui qui l’aiderait le plus, et l’on décide quand il commence.','Ceux qui ont proposé une carte en reprennent une dans la pioche.'],
+ modes:[['🤝 Ensemble',['Tout le monde joue dans la même équipe et cherche ensemble.','Les petits pas choisis sont posés en ligne'+N+': c’est le «'+N+'chemin du départ'+N+'».','<b>On gagne</b> si le chemin compte 6 cartes avant la fin d’un minuteur de 10 minutes.','Idéal pour les enfants qui ont du mal à perdre, et entre parent et enfant.']],
+  ['🏆 Chacun pour soi',['Deviner le bon frein'+N+': 1 point.','Votre petit pas est choisi'+N+': 1 point.','Le joueur dont c’est le tour gagne 1 point s’il dit quand il commencera.','<b>Le premier</b> à 7 points gagne.']],
+  ['👥 En binômes',['Comme «'+N+'Chacun pour soi'+N+'», mais à deux contre deux.','Quand c’est le tour de votre partenaire, vous devinez en premier'+N+': la bonne réponse vaut 2 points. Qui vous connaît le mieux'+N+'?','L’autre binôme propose un petit pas ensemble.','Par exemple'+N+': parent et enfant contre parent et enfant.']]],
+ allT:'Règles pour tous les jeux',all:['Il n’y a pas de mauvaise réponse sur le frein'+N+': seul le joueur sait ce qui le bloque.','Tout petit pas peut convenir si l’on explique pourquoi. Le symbole sur la carte aide seulement à choisir.','On peut passer une tâche et en piocher une autre, sans se justifier.','À la fin, chacun choisit une vraie tâche et remplit une carte «'+N+'Je me lance'+N+'».'],
+ youngT:'🌱 Pour les 4–7 ans',young:'L’adulte lit la tâche. Pour deviner, on montre les images du plateau. Au lieu des points, chaque petit pas choisi gagne un autocollant. 4 ou 5 tâches suffisent.',
+ teenT:'🎧 Pour les ados',teen:'Fonctionne bien en groupe. Chacun peut remplacer les cartes tâches par de vraies tâches écrites sur des cartes vierges. Rien n’oblige à dire ce qui bloque vraiment'+N+': on peut répondre pour «'+N+'quelqu’un de mon âge'+N+'».',
+ gT:'Pour les parents et les thérapeutes',gLead:'Le jeu entraîne deux compétences'+N+': repérer ce qui nous empêche de commencer une tâche, et choisir un petit pas adapté à cette raison.',
+ whyT:'Pourquoi ça aide',why:['Procrastiner, ce n’est pas de la paresse. C’est souvent une façon de fuir une émotion désagréable'+N+': ennui, peur, confusion ou fatigue (Fuschia Sirois et Timothy Pychyl, 2013).','Nommer la raison aide à voir ce qui peut aider. Un pas adapté à la raison est plus facile que «'+N+'il suffit de s’y mettre'+N+'».','Décider à l’avance quand et où l’on commence augmente les chances de le faire vraiment. La recherche parle d’«'+N+'intentions de mise en œuvre'+N+'» (Peter Gollwitzer, 1999).'],
+ sayT:'Ce que vous pouvez dire pendant le jeu',say:['«'+N+'Qu’est-ce qui te bloque le plus ici'+N+'?'+N+'»','«'+N+'Ça a l’air stressant. Quel serait le plus petit pas'+N+'?'+N+'»','«'+N+'Qu’est-ce qui t’a aidé la dernière fois'+N+'?'+N+'»','«'+N+'Quand et où pourrais-tu commencer'+N+'?'+N+'»'],
+ oneT:'Bon à savoir',one:['Les devinettes des autres ouvrent la discussion'+N+': «'+N+'Je pensais que tu t’ennuyais, en fait ça te stresse.'+N+'» Parents et enfants apprennent ainsi à se connaître.','Il n’y a pas de bonne carte. Si un enfant choisit un pas qui semble peu adapté, demandez'+N+': «'+N+'Comment est-ce que ça t’aiderait'+N+'?'+N+'» L’explication surprend parfois.','Si «'+N+'Ça fait peur ou ça stresse'+N+'» ou «'+N+'Pas d’énergie'+N+'» reviennent souvent, prenez le temps d’en parler. Cela peut signaler une anxiété ou une fatigue à prendre au sérieux.','Avec les ados, les vraies tâches qu’ils écrivent eux-mêmes marchent le mieux. Rien ne les oblige à les montrer.'],
+ afterT:'Après le jeu',after:['À la fin, chacun remplit une carte «'+N+'Je me lance'+N+'» pour une vraie tâche, et la pose là où on la voit.','Quand un enfant bloque dans la semaine, il suffit de demander'+N+': «'+N+'Qu’est-ce qui te bloque'+N+'?'+N+'», puis de choisir ensemble un petit pas dans les cartes.','En séance'+N+': confiez une carte «'+N+'Je me lance'+N+'» pour la maison, et regardez-la ensemble au rendez-vous suivant, sans note ni critique.'],
+ qr:'<b>Continuer dans l’application Proacty'+N+':</b> le code ouvre l’outil «'+N+'Qu’est-ce qui me bloque'+N+'?'+N+'», gratuit et sans inscription.',
+ stepL:'👣 Petit pas',fitL:'Aide surtout si'+N+':',blankT:'Votre tâche'+N+':',blankS:'Votre petit pas'+N+':',goT:'Je me lance'+N+'!',goF:['La tâche'+N+':','Ce qui bloque'+N+':','Mon petit pas'+N+':','Quand'+N+':'],
+ cutPg:'✂ Découper le long des pointillés',pg:'Page',stepsPg:'👣 Petits pas',
+ lab:{a1:'🌱 4–7 ans',a2:'🚀 8–12 ans',a4:'🎧 13–18 ans',a3:'🏡 Parent et enfant'}},
+en:{dir:'ltr',name:'What’s stopping me?',top:'What’s stopping me? Printable kit',hp:'15 A4 pages: a game board, rules, a guide for parents and therapists, 18 small steps and 72 task cards in four age versions. Download, print and play.',
+ dl:'⬇️ Download the PDF',pr:'🖨️ Print',more:'Another printable game:',moreName:'In my control?',
+ brand:'Proacty · Games to practise',sub:'A card game about procrastination: spot what keeps us from starting, and pick a small step that fits. For children, parents and adults.',
+ inKit:'In the kit',kit:['A game board with the six most common blocks','18 “Small step” cards','60 task cards in four age versions, plus 12 blank cards for your own tasks','6 “I’m starting” cards to take home','A rules page: 🤝 Together · 🏆 Every player for themselves · 👥 Pairs','A guide for parents and therapists'],
+ versT:'Four versions',vers:[['🌱 Ages 4–7','Small everyday tasks. An adult reads, the child points to the picture.'],['🚀 Ages 8–12','Homework, bedroom, friends and clubs.'],['🎧 Teens','Ages 13–18: studying, hard messages, jobs and screens.'],['🏡 Parent & child','Children’s and adults’ tasks, to play together.']],
+ printT:'How to print',print:['Print on A4, ideally on thick paper.','Cut out the cards and the “I’m starting” cards along the dotted lines.','The board is not cut.'],
+ foot:'Based on research on procrastination as a way of coping with an unpleasant feeling (Sirois & Pychyl, 2013) and on “implementation intentions” (Gollwitzer, 1999). This kit does not replace therapy.',
+ bTip:'Three stages each turn: the task, what’s stopping you, and a small step.',s1:'1 · The task',s1Tip:'Or a real task that is waiting for you. Now guess: what’s stopping you?',slot1:'Place a task card here',s2:'2 · What’s stopping me?',other:'Something else? Say it out loud.',s3:'3 · A small step',slot3:'Place the chosen small step here',s4:'4 · When do I start?',when:['Today at','Tomorrow at','Other:'],
+ ob:{bore:'It’s boring',fear:'It’s scary or stressful',unclear:'Not sure where to start',big:'It’s too big',tired:'No energy',perfect:'I want it to be perfect'},
+ how:'How to play',prep:'Set-up: put the board in the middle. Shuffle the task cards of one version and stack them face down. Each player gets 3 “Small step” cards; the rest form a draw pile.',
+ turnT:'On each turn',turn:['The player whose turn it is draws a task and reads it out loud. They can also pick a real task that is waiting for them.','Everyone guesses what would stop them: on three, each player points to one of the six blocks on the board.','The player reveals what really stops them, and explains in one sentence.','The others offer a small step from their hand and explain how it helps. The player picks the one that would help most, and together you decide when they start.','Players who offered a card draw a new one.'],
+ modes:[['🤝 Together',['Everyone plays as one team and looks for steps together.','The chosen small steps are laid in a row: the “starting path”.','<b>You win</b> if the path reaches 6 cards before a 10-minute timer runs out.','Good for children who find losing hard, and for parent and child.']],
+  ['🏆 Every player for themselves',['Guess the right block: 1 point.','Your small step is chosen: 1 point.','The player whose turn it is gets 1 point for saying when they will start.','<b>First</b> to 7 points wins.']],
+  ['👥 Pairs',['Like “Every player for themselves”, but two against two.','When it is your partner’s turn, you guess first: a right guess is worth 2 points. Who knows you best?','The other pair offers a small step together.','For example: parent and child against parent and child.']]],
+ allT:'Rules for every game',all:['There is no wrong answer about the block: only the player knows what stops them.','Any small step can fit if you explain why. The symbol on the card only helps you choose.','You may skip a task and draw another one, with no need to explain.','At the end, everyone picks one real task and fills in an “I’m starting” card.'],
+ youngT:'🌱 For ages 4–7',young:'An adult reads the task. To guess, point to the pictures on the board. Instead of points, each chosen step earns a sticker. 4 or 5 tasks are enough.',
+ teenT:'🎧 For teens',teen:'Works well in groups. Players can swap the task cards for real tasks written on blank cards. Nobody has to say what really stops them: they can answer for “someone my age”.',
+ gT:'For parents and therapists',gLead:'The game trains two skills: noticing what keeps us from starting a task, and choosing a small step that fits that reason.',
+ whyT:'Why it helps',why:['Procrastination isn’t laziness. It is often a way to avoid an unpleasant feeling: boredom, fear, confusion or tiredness (Fuschia Sirois and Timothy Pychyl, 2013).','Naming the reason makes it clearer what will help. A step that fits the reason is easier than “just get on with it”.','Deciding ahead when and where to start makes it more likely to happen. Research calls this “implementation intentions” (Peter Gollwitzer, 1999).'],
+ sayT:'What you can say during the game',say:['“What’s stopping you most here?”','“That sounds stressful. What’s the smallest step?”','“What helped you last time?”','“When and where could you start?”'],
+ oneT:'Good to know',one:['Other players’ guesses open a conversation: “I thought you were bored, but actually it stresses you.” Parents and children learn about each other this way.','There is no right card. If a child picks a step that seems off, ask: “How would that help you?” The answer can be surprising.','If “It’s scary or stressful” or “No energy” come up often, take time to talk about it. It can point to anxiety or tiredness worth taking seriously.','With teens, real tasks they write themselves work best. They don’t have to show them.'],
+ afterT:'After the game',after:['At the end, everyone fills in an “I’m starting” card for a real task, and puts it where they can see it.','When a child gets stuck during the week, just ask: “What’s stopping you?”, and pick a small step from the cards together.','After a session: send an “I’m starting” card home, and look at it together at the next appointment, with no grading and no criticism.'],
+ qr:'<b>Keep going in the Proacty app:</b> the code opens the “What’s stopping me?” tool, free and with no sign-up.',
+ stepL:'👣 Small step',fitL:'Helps most when:',blankT:'Your task:',blankS:'Your small step:',goT:'I’m starting!',goF:['The task:','What stops me:','My small step:','When:'],
+ cutPg:'✂ Cut along the lines',pg:'Page',stepsPg:'👣 Small steps',
+ lab:{a1:'🌱 4–7',a2:'🚀 8–12',a4:'🎧 13–18',a3:'🏡 Parent & child'}}};
+/* 18 small steps, three per block, from the app's tips (tl2.tip.*): [block, emoji, he, fr, en] */
+const ST=[
+ ['bore','🎵','לשים מוזיקה','Mettre de la musique','Put on some music'],
+ ['bore','👯','לעשות את זה ליד מישהו','Le faire à côté de quelqu’un','Do it next to someone'],
+ ['bore','🎁','פרס קטן בסוף','Une petite récompense à la fin','A small reward at the end'],
+ ['fear','🌬️','ארבע נשימות לפני','Quatre respirations avant','Four breaths first'],
+ ['fear','📝','מספיקה גרסה ראשונה','Un premier jet suffit','A first draft is enough'],
+ ['fear','🗣️','לספר למישהו מה מלחיץ','Dire à quelqu’un ce qui me stresse','Tell someone what worries me'],
+ ['unclear','✏️','לכתוב שאלה אחת','Écrire une seule question','Write down one question'],
+ ['unclear','🙋','לבקש שיראו לי','Demander qu’on me montre','Ask someone to show me'],
+ ['unclear','🔎','לחפש דוגמה','Chercher un exemple','Look for an example'],
+ ['big','⏱️','צעד ראשון של 2 דקות','Un premier pas de 2 minutes','A first 2-minute step'],
+ ['big','✂️','לחלק לשלושה חלקים','Découper en trois parties','Split it into three parts'],
+ ['big','✅','לסמן כל חלק שגמרתי','Cocher chaque partie finie','Tick off each part I finish'],
+ ['tired','5️⃣','רק 5 דקות','Juste 5 minutes','Just 5 minutes'],
+ ['tired','💧','לשתות מים ולזוז רגע','Boire de l’eau et bouger un peu','Drink water and move a little'],
+ ['tired','🕐','לבחור שעה שיש בה כוח','Choisir un moment où j’ai de l’énergie','Pick a time when I have energy'],
+ ['perfect','👍','טוב מספיק זה מספיק','Assez bien, c’est bien','Good enough is enough'],
+ ['perfect','⏲️','לקבוע זמן ולעצור כשהוא נגמר','Fixer une durée et m’arrêter à la fin','Set a time and stop when it ends'],
+ ['perfect','🐢','קודם לסיים, אחר כך לשפר','D’abord finir, ensuite améliorer','Finish first, improve later']];
+/* 15 tasks per age version: [emoji, he, fr, en] */
+const TK={
+ a1:[['🧸','לסדר את הצעצועים','Ranger mes jouets','Tidy up my toys'],['👕','להתלבש בבוקר','M’habiller le matin','Get dressed in the morning'],['🥦','לטעום אוכל חדש','Goûter un nouvel aliment','Taste a new food'],['🧼','לשטוף ידיים לפני האוכל','Me laver les mains avant de manger','Wash my hands before eating'],['🛏️','ללכת לישון בזמן','Aller au lit à l’heure','Go to bed on time'],['👟','לנעול נעליים','Mettre mes chaussures','Put on my shoes'],['🎨','לצייר ציור למישהו','Faire un dessin pour quelqu’un','Draw a picture for someone'],['🧺','לשים בגדים בסל הכביסה','Mettre mes habits au panier à linge','Put my clothes in the laundry basket'],['🛝','לנסות מגלשה גבוהה','Essayer le grand toboggan','Try the big slide'],['👋','להגיד שלום לילד חדש','Dire bonjour à un nouvel enfant','Say hello to a new child'],['🍽️','לעזור לערוך את השולחן','Aider à mettre la table','Help set the table'],['🪥','לצחצח שיניים','Me brosser les dents','Brush my teeth'],['🎒','להכין את התיק','Préparer mon sac','Pack my bag'],['🧩','לגמור פאזל','Finir un puzzle','Finish a puzzle'],['🛁','להיכנס לאמבטיה','Prendre mon bain','Get in the bath']],
+ a2:[['📒','להתחיל שיעורי בית','Commencer mes devoirs','Start my homework'],['📚','ללמוד למבחן','Réviser pour un contrôle','Study for a test'],['🧹','לסדר את החדר','Ranger ma chambre','Tidy my room'],['📖','לקרוא ספר לבית הספר','Lire un livre pour l’école','Read a book for school'],['🎹','להתאמן על כלי הנגינה','M’entraîner à mon instrument','Practise my instrument'],['✍️','לכתוב חיבור','Écrire une rédaction','Write an essay'],['📞','להתקשר לחבר אחרי ריב','Appeler un ami après une dispute','Call a friend after a fight'],['🙋','לשאול שאלה בכיתה','Poser une question en classe','Ask a question in class'],['🥋','לנסות חוג חדש','Essayer une nouvelle activité','Try a new club'],['🎒','להכין את התיק בערב','Préparer mon sac la veille','Pack my bag the night before'],['⏰','לקום בזמן בבוקר','Me lever à l’heure','Get up on time'],['🧽','לעזור בבית','Aider à la maison','Help at home'],['✖️','לתרגל את לוח הכפל','Réviser les tables de multiplication','Practise my times tables'],['🎤','להציג מול הכיתה','Présenter devant la classe','Present to the class'],['💌','לכתוב ברכה ליום הולדת','Écrire une carte d’anniversaire','Write a birthday card']],
+ a4:[['🗂️','להתחיל עבודה גדולה','Commencer un gros travail à rendre','Start a big project'],['📝','ללמוד לבגרות','Réviser le bac','Study for a final exam'],['💬','לשלוח הודעה שקשה לשלוח','Envoyer un message difficile','Send a hard message'],['🧹','לסדר את החדר','Ranger ma chambre','Tidy my room'],['💼','לחפש עבודה לקיץ','Chercher un job d’été','Look for a summer job'],['🏃','להתחיל להתאמן','Me remettre au sport','Start working out'],['🧑‍🏫','לדבר עם מורה על ציון','Parler d’une note avec un prof','Talk to a teacher about a grade'],['🤝','להתכונן לראיון','Préparer un entretien','Prepare for an interview'],['🩺','לקבוע תור לרופא לבד','Prendre seul rendez-vous chez le médecin','Book a doctor’s appointment myself'],['📵','להניח את הטלפון וללכת לישון','Poser mon téléphone et aller dormir','Put my phone down and go to sleep'],['📄','לכתוב קורות חיים','Écrire mon CV','Write my CV'],['🙏','לבקש סליחה','Présenter mes excuses','Apologise'],['☕','להציע לחבר להיפגש','Proposer à un ami de se voir','Ask a friend to meet up'],['🎨','להתחיל תחביב חדש','Commencer un nouveau loisir','Start a new hobby'],['👵','להתקשר לסבתא','Appeler ma grand-mère','Call my grandma']],
+ a3:[['👔','לסדר את הארון','Ranger l’armoire','Sort out the wardrobe'],['🧾','לשלם חשבונות','Payer les factures','Pay the bills'],['🩺','לקבוע תור לרופא','Prendre un rendez-vous médical','Book a doctor’s appointment'],['🚶','לצאת להליכה','Sortir marcher','Go for a walk'],['🥗','לתכנן ארוחות לשבוע','Prévoir les repas de la semaine','Plan the week’s meals'],['🗣️','שיחה קשה במשפחה','Une conversation difficile en famille','A hard talk in the family'],['📧','לענות למיילים','Répondre aux e-mails','Answer emails'],['🗺️','לתכנן טיול משפחתי','Organiser une sortie en famille','Plan a family trip'],['📒','להכין שיעורי בית יחד','Faire les devoirs ensemble','Do homework together'],['🚗','לנקות את המכונית','Nettoyer la voiture','Clean the car'],['📞','להתקשר לחבר ותיק','Appeler un vieil ami','Call an old friend'],['🛏️','ללכת לישון מוקדם יותר','Se coucher plus tôt','Go to bed earlier'],['📸','לסדר תמונות ישנות','Trier les vieilles photos','Sort old photos'],['🎁','להכין מתנה לסבא וסבתא','Préparer un cadeau pour les grands-parents','Make a gift for the grandparents'],['🌱','ללמוד משהו חדש יחד','Apprendre quelque chose ensemble','Learn something new together']]};
+const LI={he:2,fr:3,en:4}, LT={he:1,fr:2,en:3};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const root=document.documentElement, BASE=root.dataset.base||'';
+const page=(inner,no,t,lab)=>'<section class="page">'+inner+(no?'<div class="pgno">'+t.cutPg+' · '+lab+' · '+t.pg+' '+no+'</div>':'')+'</section>';
+function build(l){
+  const t=T[l];
+  root.lang=l; root.dir=t.dir; if(!BASE) document.title=t.top;
+  document.getElementById('h1').textContent=t.top; document.getElementById('hp').textContent=t.hp;
+  ['he','fr','en'].forEach(k=>{ const a=document.getElementById('b-'+k); if(BASE) a.href=BASE+(k==='he'?'':k+'/'); if(k===l) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  if(BASE){
+    const acts=document.getElementById('acts'), dl=document.getElementById('dl'), home=document.getElementById('home'), more=document.getElementById('more');
+    acts.hidden=false; dl.href=BASE+PDF[l]; dl.textContent=t.dl; document.getElementById('pr').textContent=t.pr;
+    home.hidden=false; home.href={he:'/',fr:'/fr/',en:'/en/'}[l];
+    more.hidden=false; more.innerHTML=esc(t.more)+' <a href="/kit/'+(l==='he'?'':l+'/')+'">'+esc(t.moreName)+'</a>';
+  }
+  let h=page('<div class="cov"><div class="brand">'+t.brand+'</div><div class="wall" aria-hidden="true">🧱</div><h2>'+t.name+'</h2><p class="sub">'+t.sub+'</p>'+
+    '<h3>'+t.inKit+'</h3>'+li(t.kit)+'<h3>'+t.versT+'</h3><div class="vers">'+t.vers.map((v,i)=>'<div class="ver v'+[1,2,4,3][i]+'"><b>'+v[0]+'</b>'+v[1]+'</div>').join('')+'</div>'+
+    '<h3>'+t.printT+'</h3>'+li(t.print)+'<p class="foot">'+t.foot+'</p></div>');
+  h+=page('<div class="bd"><h2>'+t.name+'</h2><p class="tip">'+t.bTip+'</p>'+
+    '<div class="zone row1"><div><h4>'+t.s1+'</h4><div class="slot">'+t.slot1+'</div></div><p class="arrow">'+t.s1Tip+'<b aria-hidden="true">↓</b></p></div>'+
+    '<div class="zone"><h4>'+t.s2+'</h4><div class="obs">'+OB.map(k=>'<div class="ob" style="--c:'+OC[k]+'"><span>'+OE[k]+'</span>'+t.ob[k]+'</div>').join('')+'</div><p class="other">'+t.other+'</p></div>'+
+    '<div class="zone row3"><div><h4>'+t.s3+'</h4><div class="slot">'+t.slot3+'</div></div><div class="when"><h4>'+t.s4+'</h4>'+t.when.map(w=>'<div><span>'+w+'</span><i></i></div>').join('')+'</div></div></div>');
+  h+=page('<div class="rules"><h2>'+t.how+'</h2><p class="lead">'+t.prep+'</p><div class="box"><h4>'+t.turnT+'</h4>'+li(t.turn)+'</div>'+
+    '<div class="modes">'+t.modes.map((m,i)=>'<div class="mode m'+(i+1)+'"><h4>'+m[0]+'</h4>'+m[1].map(p=>'<p>'+p+'</p>').join('')+'</div>').join('')+'</div>'+
+    '<div class="box"><h4>'+t.allT+'</h4>'+li(t.all)+'</div><div class="two"><div class="box"><h4>'+t.youngT+'</h4>'+t.young+'</div><div class="box"><h4>'+t.teenT+'</h4>'+t.teen+'</div></div></div>');
+  h+=page('<div class="guide"><h2>'+t.gT+'</h2><p class="lead">'+t.gLead+'</p><h3>'+t.whyT+'</h3>'+li(t.why)+'<h3>'+t.sayT+'</h3><div class="say">'+t.say.map(s=>'<div>'+s+'</div>').join('')+'</div>'+
+    '<h3>'+t.oneT+'</h3>'+li(t.one)+'<h3>'+t.afterT+'</h3>'+li(t.after)+
+    '<div class="q"><svg viewBox="'+QR[l].vb+'" role="img" aria-label="QR">'+QR[l].p+'</svg><p>'+t.qr+'<br><span dir="ltr">karenmor.com/proacty</span></p></div></div>');
+  let pg=4;
+  const grid=(cards,lab)=>{ for(let p=0;p*9<cards.length;p++){ pg++; h+=page('<div class="grid">'+cards.slice(p*9,p*9+9).join('')+'</div>',pg,t,lab); } };
+  const sstrip=k=>'<div class="strip"><span>'+t.stepL+'</span><span aria-hidden="true">'+(k?OE[k]:'')+'</span></div>';
+  const steps=ST.map(s=>'<div class="card st" style="--c:'+OC[s[0]]+'">'+sstrip(s[0])+'<div class="emo">'+s[1]+'</div><div class="txt">'+esc(s[LI[l]])+'</div><div class="fit">'+t.fitL+' <b>'+OE[s[0]]+' '+esc(t.ob[s[0]])+'</b></div></div>');
+  for(let i=0;i<3;i++) steps.push('<div class="card st blank" style="--c:#7b8a82">'+sstrip('')+'<div class="txt">'+t.blankS+'</div><div class="lines"><i></i><i></i><i></i><i></i></div></div>');
+  for(let i=0;i<6;i++) steps.push('<div class="card go"><div class="strip"><span aria-hidden="true">'+['🧱','👣','🚀'].join(t.dir==='rtl'?' ← ':' → ')+'</span><span>Proacty</span></div><div class="emo">🚀</div><div class="txt">'+t.goT+'</div><div class="fs">'+t.goF.map(f=>'<span>'+f+'<i></i></span>').join('')+'</div></div>');
+  grid(steps,t.stepsPg);
+  for(const k of ['a1','a2','a4','a3']){
+    const strip='<div class="strip"><span>'+t.lab[k]+'</span><span aria-hidden="true">🧱 👣</span></div>';
+    const cards=TK[k].map(c=>'<div class="card '+k+'">'+strip+'<div class="emo">'+c[0]+'</div><div class="txt">'+esc(c[LT[l]])+'</div></div>');
+    for(let i=0;i<3;i++) cards.push('<div class="card blank '+k+'">'+strip+'<div class="txt">'+t.blankT+'</div><div class="lines"><i></i><i></i><i></i><i></i></div></div>');
+    grid(cards,t.lab[k]);
+  }
+  document.getElementById('pages').innerHTML=h;
+  fit();
+}
+function fit(){ if(matchMedia('print').matches) return; const w=Math.min(1,(root.clientWidth-24)/794); document.querySelectorAll('.page').forEach(p=>p.style.zoom=w); }
+const pick=()=>{ if(root.dataset.def) return root.dataset.def; const h=location.hash.slice(1); return T[h] ? h : 'he'; };
+document.getElementById('pr').addEventListener('click',()=>{ try{ window.print(); }catch(e){} });
+addEventListener('hashchange',()=>{ if(!root.dataset.def) build(pick()); });
+addEventListener('resize',fit);
+build(pick());
+}
+</script>
+</body></html>
