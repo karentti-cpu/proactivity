@@ -2548,6 +2548,13 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-seg{margin-top:6px;margin-bottom:0;}
 .tb-seg.four{grid-template-columns:1fr 1fr;border-radius:22px;}
 .tb-seg.four button{border-radius:18px;}
+.tb-seg.five{grid-template-columns:1fr 1fr;border-radius:22px;}
+.tb-seg.five button{border-radius:18px;}
+.tb-seg.five button:last-child{grid-column:1/-1;}
+.tb-mine{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;gap:6px;}
+.tb-mine li{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:8px;padding:6px 10px;border-radius:var(--r-ctl);background:var(--ink-2);}
+.tb-mine .tb-x{width:32px;height:32px;}
+.tb-min{display:block;text-align:center;font-size:28px;margin:var(--s2) 0;}
 .tb-seg.three{grid-template-columns:repeat(3,1fr);}
 .tb-seg button{min-height:44px;font:inherit;font-size:var(--t-sm);font-weight:600;color:var(--fg-2);background:none;cursor:pointer;line-height:1.25;}
 .tb-desc{margin:6px 0 0;color:var(--fg-2);font-size:var(--t-sm);}

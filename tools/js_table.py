@@ -21,16 +21,19 @@ var TB_SPY=["creat", "curio", "brave", "perse", "honest", "lovea", "kind", "team
 var TB_SPM={"a1": ["🏠", "🧸", "🍽️", "🌙", "🏫", "🛝", "🎨", "🤝", "😢", "🆕", "🧩", "🎁", "🚗", "🐶", "👵"], "a2": ["🏫", "📝", "⚽", "🤝", "🏠", "😬", "🆕", "🙋", "😂", "🎮", "🎂", "🧑‍🤝‍🧑", "🗣️", "🎨", "🚶"], "a4": ["📚", "💬", "🤝", "🏃", "💼", "🏠", "😬", "⚖️", "🗣️", "🙋", "🆕", "🎧", "🌍", "😂", "📅"], "a3": ["🍳", "🧺", "🚗", "🛒", "🌙", "☀️", "🎲", "🏖️", "😬", "🗣️", "🙋", "🎂", "📝", "😂", "💛"]};   /* "I spotted a strength in you": the 24 VIA strengths (names are the app's v.*), the twelve for ages 4-7, and the moment cards */
 var TB_URQ=[["now", "⭐", "#C2473D"], ["plan", "📅", "#3D7B5E"], ["short", "⏰", "#C9821F"], ["later", "💨", "#5B6B8C"]];
 var TB_UR={a1:["🧸","🦷","🎨","📺","🚽","🎒","🐟","🧩","🌧️","🤕","🥣","🌱","🎈","🛁","🎵"],a2:["📝","💬","📚","🎮","⚽","🎁","🐶","🎹","🧹","📖","🤝","📱","🧪","💧","😴"],a4:["📲","🧮","💼","🏃","🔔","🗓️","🗣️","🎧","🧺","🫂","📸","🌙","📄","🦷","💰"],a3:["🛒","🧾","🎲","📞","👟","🩺","🧹","🧒","🏖️","📧","📺","🚲","🍝","☎️","🧘"]};   /* "Important or urgent?": Covey's four squares and the task cards */
+/* the adult version (a5) of every game */
+TB_C.a5=["📧","🛌","🙅","📱","🤝","🚶","🙏","🏢","🚆","💸","🧓","🗞️","💬","🤒","🌦️"]; TB_IN.a5=7; TB_T.a5=["📧","🩺","🧾","🏃","📞","💼","🗣️","📦","💰","📚","🔧","✍️","🧘","🌙","🎁"]; TB_MN.a5=["⏳","🍼","🏥","🤲","📦","💼","🌅","🧓","🎓","🚑","🍲","💔","🎶","🩺","🧑‍💼"]; TB_GL.a5=["📉","📵","🍝","🅿️","🏋️","💼","😳","🧾","⏰","🗯️","💻","🎒","✈️","📊","🎉"]; TB_SPM.a5=["💼","🗓️","🤝","😬","🍽️","📱","🆕","😂","🧩","🏠","🎉","🗣️","🚶","🫶","🎯"]; TB_UR.a5=["📧","🩺","🔔","🏃","🧾","📞","🫂","📈","🧺","🎂","💻","🌙","🚰","📚","💑"];
 var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭', gl:'👓', sp:'💪', ur:'⏳'};
 var tb=null, tbTick=null;
 var tbSet={ver:null, mode:'solo', names:null};
-function tbDefVer(){ var a=gmAge(); return a==='k' ? 'a2' : a==='t' ? 'a4' : 'a3'; }
+function tbDefVer(){ var a=gmAge(); return a==='k' ? 'a2' : a==='t' ? 'a4' : 'a5'; }
 function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':g==='gl'?'glasses/':g==='sp'?'strengths/':g==='ur'?'urgent/':'')+l; }
 function bdi(n){ return '<bdi>'+esc(n)+'</bdi>'; }
 function tbT(k,n,v){ var o=Object.assign({},v||{}); o.n='\u0001'; return esc(t(k,o)).split('\u0001').join(bdi(n)); }
 function tbName(g){ return t(g==='circle' ? 'gm.circle' : g==='mean' ? 'tb.mn.t' : g==='gl' ? 'gm.opt' : g==='sp' ? 'tb.sp.t' : g==='ur' ? 'tb.ur.t' : 'tl2.stuck.t'); }
 function tbSub(g){ return t(g==='mean' ? 'tb.mn.s' : g==='gl' ? 'tb.gl.s' : g==='sp' ? 'tb.sp.sub' : 'tb.'+g+'.s'); }
-function tbStop(){ if(tbTick){ clearInterval(tbTick); tbTick=null; } }
+var tbMinT=null;
+function tbStop(){ if(tbTick){ clearInterval(tbTick); tbTick=null; } if(tbMinT){ clearInterval(tbMinT); tbMinT=null; } }
 function tbPairOk(){ var n=tbSet.names.length; return n===4 || n===6; }
 function tbOpen(g){
   if(!tbSet.ver) tbSet.ver=tbDefVer();
@@ -45,8 +48,9 @@ function tbStart(){
   var pl=tbSet.names.map(function(n,i){ return {n:String(n||'').trim() || t('tb.pl',{n:i+1}), pts:0, team:i%2}; });
   tb={g:tb.g, ver:tbSet.ver, mode:tbSet.mode, pl:pl, deck:[], cur:0, done:0, step:'pass', hist:[],
       goal: tbGoal(tb.g, tbSet.ver, pl.length),
-      end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
-  pl.forEach(function(p){ p.paths={}; p.got=[]; });
+      end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' && tb.g!=='stuck' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
+  pl.forEach(function(p){ p.paths={}; p.got=[]; p.tasks=[]; });
+  if(tb.g==='stuck'){ tb.step='prep'; tb.prepI=0; tb.prepPeek=false; tb.prepTask=null; tb.prepIdeas=null; }
   if(tb.end) tbTick=setInterval(tbClock,1000);
   renderTable();
   var b=document.getElementById('tbBox'); if(b) b.scrollIntoView({block:'start'});
@@ -59,8 +63,9 @@ function tbDraw(){
   if(tb.g==='sp'){ tb.rec=tbSpRecip(); tb.opts=tbSpDeal([]); tb.pick=null; tb.peek=false; tb.mom=null; }
   if(tb.g==='gl'){ if(!tb.lensDeck || !tb.lensDeck.length) tb.lensDeck=gmShuffle(tbGlKeys().concat(tbGlKeys())); tb.lens=tb.lensDeck.pop(); tb.peek=false; }
   if(tb.g==='stuck'){
-    /* three small steps to talk about: two that suit the block best, once it is known, and one other */
-    tb.opts=null;
+    /* the player's own secret tasks, in random order; three small steps come once the block is known */
+    var mine=tb.pl[tb.cur].tasks.filter(function(x){ return !x.played; });
+    tb.task=gmShuffle(mine)[0]; tb.task.played=true; tb.real=tb.task.t; tb.opts=null; tb.step='guess'; tb.minEnd=0;
   }
 }
 /* "What gives it meaning?": the path card. In a compass game it comes from the paths this player (or pair) still needs. */
@@ -111,7 +116,15 @@ function tbScore(i,n){
   tb.pl[i].pts+=n;
 }
 function tbTeamPts(k){ return tb.pl.filter(function(p){ return p.team===k; }).reduce(function(s,p){ return s+p.pts; },0); }
+function tbStLeft(){ return tb.pl.reduce(function(s,p){ return s+p.tasks.filter(function(x){ return !x.played; }).length; },0); }
 function tbWinner(){
+  if(tb.g==='stuck'){   /* played until every secret card is played: together wins, otherwise most points (or a tie) */
+    if(tbStLeft()) return null;
+    if(tb.mode==='co') return true;
+    if(tb.mode==='pair'){ var a=tbTeamPts(0), b=tbTeamPts(1); return a===b ? {tie:true} : {team:a>b?0:1}; }
+    var top=Math.max.apply(null,tb.pl.map(function(p){ return p.pts; })), best=tb.pl.filter(function(p){ return p.pts===top; });
+    return best.length>1 ? {tie:true} : {p:best[0]};
+  }
   if(tb.mode==='co') return tb.done>=tb.goal ? true : null;
   if(tb.g==='mean'){ for(var i=0;i<tb.pl.length;i++) if(Object.keys(tbHas(i)).length>=3) return tb.mode==='pair' ? {team:tb.pl[i].team} : {p:tb.pl[i]}; return null; }
   if(tb.mode==='pair'){ for(var k=0;k<2;k++) if(tbTeamPts(k)>=7) return {team:k}; return null; }
@@ -119,7 +132,10 @@ function tbWinner(){
 }
 function tbNext(){
   if(tbWinner()){ tb.step='end'; tbStop(); }
-  else { tb.cur=(tb.cur+1)%tb.pl.length; tb.step='pass'; }
+  else { tb.cur=(tb.cur+1)%tb.pl.length;
+    if(tb.g==='stuck') while(!tb.pl[tb.cur].tasks.some(function(x){ return !x.played; })) tb.cur=(tb.cur+1)%tb.pl.length;   /* someone with no card left is skipped */
+    tb.step='pass'; }
+  if(tbMinT){ clearInterval(tbMinT); tbMinT=null; }
   renderTable();
   var b=document.getElementById('tbBox'); if(b) b.scrollIntoView({block:'start'});
 }
@@ -153,11 +169,11 @@ function renderTable(){
   var h='<div class="tb-top"><b><span aria-hidden="true">'+TB_EMO[tb.g]+'</span> '+esc(tbName(tb.g))+'</b></div>';
   if(tb.step==='setup'){
     var pairBad=tbSet.mode==='pair' && !tbPairOk(), young=tbSet.ver==='a1';
-    h+='<p class="tb-lab">'+esc(t('tb.ver'))+'</p><div class="t3seg tb-seg four">'+['a1','a2','a4','a3'].map(function(v){
+    h+='<p class="tb-lab">'+esc(t('tb.ver'))+'</p><div class="t3seg tb-seg five">'+['a1','a2','a4','a5','a3'].map(function(v){
         return '<button type="button" data-tbv="'+v+'" class="'+(tbSet.ver===v?'on':'')+'" aria-pressed="'+(tbSet.ver===v)+'">'+esc(t('tb.v.'+v))+'</button>'; }).join('')+'</div>'+
       '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
         return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
-      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tb.g==='sp' ? 'tb.sp.'+tbSet.mode+'.d' : tb.g==='ur' ? 'tb.ur.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver, tbSet.names.length), k:tbSpEach(tbSet.ver)}))+'</p>'+
+      '<p class="tb-desc'+(pairBad?' bad':'')+'">'+esc(t(tb.g==='mean' ? 'tb.mn.'+tbSet.mode+'.d' : tb.g==='gl' ? 'tb.gl.'+tbSet.mode+'.d' : tb.g==='sp' ? 'tb.sp.'+tbSet.mode+'.d' : tb.g==='ur' ? 'tb.ur.'+tbSet.mode+'.d' : tb.g==='stuck' ? 'tb.st.'+tbSet.mode+'.d' : tbSet.mode==='co' ? (young?'tb.m.co.d0':'tb.m.co.d') : 'tb.m.'+tbSet.mode+'.d', {g:tbGoal(tb.g, tbSet.ver, tbSet.names.length), k:tbSpEach(tbSet.ver)}))+'</p>'+
       '<p class="tb-lab">'+esc(t('tb.players'))+'</p><div class="tb-pls">'+tbSet.names.map(function(n,i){
         var ph=t('tb.pl',{n:i+1});
         return '<div class="tb-pl">'+(tbSet.mode==='pair' ? '<span class="tb-team t'+(i%2)+'">'+(i%2+1)+'</span>' : '')+
@@ -176,6 +192,7 @@ function renderTable(){
     box.querySelector('#tbQuit').addEventListener('click',function(){ tb=null; renderTable(); });
     return;
   }
+  if(tb.step==='prep'){ box.innerHTML=h+tbPrep()+'<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button>'; tbBindPrep(box); return; }
   var p=tb.pl[tb.cur], pn=p.n;
   if(tb.step==='end'){ tbEnd(box,h); return; }
   h+=tbBoard();
@@ -308,16 +325,55 @@ function tbSp(p){
     '<p class="tb-desc">'+tbT2('tb.sp.thanks',p.n,rn)+'</p><button class="btn btn-primary btn-block" id="tbSpOk">'+esc(t('tb.sp.given'))+'</button>';
 }
 /* "What's stopping me?": everyone guesses the block, the player reveals it, a small step, and when */
+/* "What's stopping me?": before the game every player, alone with the phone, picks 2-3 real things they put off
+   (their own words, or an idea card that is really true for them) and marks in secret what really stops them */
+function tbPrep(){
+  var P=tb.pl[tb.prepI], v=tb.ver;
+  if(!tb.prepPeek) return '<div class="tb-pass"><p class="tb-who">'+tbT('tb.st.prep.t',P.n)+'</p><p class="tb-desc">'+esc(t('tb.st.prep.s'))+'</p><p class="tb-desc">'+esc(t('tb.st.prep.help'))+'</p>'+
+    '<button class="btn btn-primary btn-block" id="tbPrepGo">'+esc(t('tb.gl.peekb'))+'</button></div>';
+  if(tb.prepTask) return tbCardHtml(tb.prepTask.emo, tb.prepTask.t)+'<p class="tb-q">'+esc(t('tb.st.block'))+'</p><div class="tb-blocks">'+
+    TB_BLOCKS.map(function(k){ return '<button type="button" class="tb-block b-'+k+'" data-tbpb="'+k+'">'+esc(t('tl2.r.'+k))+'</button>'; }).join('')+'</div>';
+  if(!tb.prepIdeas) tb.prepIdeas=gmShuffle(TB_T[v].map(function(e,i){ return i; }));
+  var has=P.tasks.map(function(x){ return x.t; }), ideas=tb.prepIdeas.filter(function(i){ return has.indexOf(t('tb.t.'+v+'.'+(i+1)))<0; }).slice(0,6);
+  var h='<p class="tb-q">'+tbT('tb.st.prep.t',P.n)+'</p>';
+  if(P.tasks.length) h+='<p class="tb-lab">'+esc(t('tb.st.mine'))+'</p><ul class="tb-mine">'+P.tasks.map(function(x,i){
+    return '<li><span aria-hidden="true">'+x.emo+'</span><span>'+esc(x.t)+'</span><span aria-hidden="true">🔒</span><button type="button" class="tb-x" data-tbpx="'+i+'" aria-label="'+esc(t('tb.st.rm',{n:x.t}))+'">'+ic('x')+'</button></li>'; }).join('')+'</ul>';
+  if(P.tasks.length<3) h+='<div class="tb-row"><input type="text" class="tl2-in" id="tbPrepIn" maxlength="60" placeholder="'+esc(t('tb.st.addph'))+'"><button class="btn btn-primary" id="tbPrepAdd" aria-label="'+esc(t('tb.st.addph'))+'">'+ic('plus')+'</button></div>'+
+    '<p class="tb-desc">'+esc(t('tb.st.ideas'))+'</p><div class="tb-whos">'+ideas.map(function(i){ return '<button type="button" class="tb-chip" data-tbpi="'+i+'">'+TB_T[v][i]+' '+esc(t('tb.t.'+v+'.'+(i+1)))+'</button>'; }).join('')+'</div>'+
+    '<button type="button" class="tb-link" id="tbPrepMore">'+esc(t('tb.st.more'))+'</button>';
+  else h+='<p class="tb-desc">'+esc(t('tb.st.max'))+'</p>';
+  return h+'<button class="btn btn-primary btn-block" id="tbPrepDone"'+(P.tasks.length?'':' disabled')+'>'+esc(t('tb.st.done'))+'</button>';
+}
+function tbBindPrep(box){
+  var P=tb.pl[tb.prepI], v=tb.ver, q=function(id){ return box.querySelector(id); };
+  q('#tbQuit').addEventListener('click',function(){ tb=null; renderTable(); });
+  if(q('#tbPrepGo')) q('#tbPrepGo').addEventListener('click',function(){ tb.prepPeek=true; renderTable(); });
+  var add=function(){ var i=q('#tbPrepIn'), x=(i.value||'').trim(); if(!x){ i.focus(); return; } tb.prepTask={t:x, emo:'✏️'}; renderTable(); };
+  if(q('#tbPrepAdd')){ q('#tbPrepAdd').addEventListener('click',add); q('#tbPrepIn').addEventListener('keydown',function(e){ if(e.key==='Enter') add(); }); }
+  box.querySelectorAll('[data-tbpi]').forEach(function(b){ b.addEventListener('click',function(){ var i=+b.dataset.tbpi; tb.prepTask={t:t('tb.t.'+v+'.'+(i+1)), emo:TB_T[v][i]}; renderTable(); }); });
+  box.querySelectorAll('[data-tbpb]').forEach(function(b){ b.addEventListener('click',function(){ P.tasks.push({t:tb.prepTask.t, emo:tb.prepTask.emo, block:b.dataset.tbpb}); tb.prepTask=null; renderTable(); }); });
+  box.querySelectorAll('[data-tbpx]').forEach(function(b){ b.addEventListener('click',function(){ P.tasks.splice(+b.dataset.tbpx,1); renderTable(); }); });
+  if(q('#tbPrepMore')) q('#tbPrepMore').addEventListener('click',function(){ tb.prepIdeas=null; renderTable(); });
+  if(q('#tbPrepDone')) q('#tbPrepDone').addEventListener('click',function(){
+    tb.prepI++; tb.prepPeek=false; tb.prepIdeas=null; tb.prepTask=null;
+    if(tb.prepI>=tb.pl.length){ tb.goal=tbStLeft(); tb.cur=0; tb.step='pass'; }
+    renderTable(); var bx=document.getElementById('tbBox'); if(bx) bx.scrollIntoView({block:'start'}); });
+}
 function tbStuck(p){
-  var v=tb.ver, i=tb.card, pn=p.n, task=tb.real!=null ? tb.real : t('tb.t.'+v+'.'+(i+1));
-  var h=tbCardHtml(tb.real!=null ? '✏️' : TB_T[v][i], task);
+  var pn=p.n, h=tbCardHtml(tb.task.emo, tb.task.t);
   if(tb.step==='guess'){
-    return h+(tb.realEdit ? '<div class="tb-row"><input type="text" class="tl2-in" id="tbRealIn" maxlength="60" placeholder="'+esc(t('tb.realph'))+'"><button class="btn btn-primary" id="tbRealOk">'+ic('check')+'</button></div>'
-        : '<button type="button" class="tb-link" id="tbReal">'+esc(t('tb.realtask'))+'</button>')+
-      '<p class="gm-ask">'+tbT('tb.guess',pn)+'</p><p class="tb-q">'+tbT('tb.real',pn)+'</p>'+
-      '<div class="tb-blocks">'+TB_BLOCKS.map(function(k){ return '<button type="button" class="tb-block b-'+k+'" data-tbb="'+k+'">'+esc(t('tl2.r.'+k))+'</button>'; }).join('')+'</div>';
+    return h+'<p class="tb-desc">'+esc(t('tb.st.mime'))+'</p><p class="gm-ask">'+tbT('tb.guess',pn)+'</p>'+
+      '<div class="tb-blocks">'+TB_BLOCKS.map(function(k){ return '<button type="button" class="tb-block b-'+k+'" disabled>'+esc(t('tl2.r.'+k))+'</button>'; }).join('')+'</div>'+
+      '<button class="btn btn-primary btn-block" id="tbStOpen">'+esc(t('tb.st.open'))+'</button><button type="button" class="tb-link" id="tbStSkip">'+esc(t('tb.st.skip'))+'</button>';
   }
-  h+='<p class="tb-picked">'+esc(t('tl2.r.'+tb.block))+'</p>';
+  if(tb.step==='min'){
+    var left=tb.minEnd ? Math.max(0,Math.ceil((tb.minEnd-Date.now())/1000)) : 60;
+    return h+'<div class="tb-go"><p class="tb-q">'+esc(t('tb.st.min.t'))+'</p><p class="tb-desc">'+esc(t('tb.st.min.s'))+'</p><p class="tb-pickstep">'+(tb.stepEmo||'👣')+' '+esc(tb.stepTxt)+'</p>'+
+      (tb.minEnd ? '<p class="tb-clock numf tb-min" id="tbMin" role="timer">'+Math.floor(left/60)+':'+('0'+left%60).slice(-2)+'</p>' : '<button class="btn btn-quiet btn-block" id="tbMinGo">'+esc(t('tb.st.min.go'))+'</button>')+'</div>'+
+      '<div class="tb-row"><button class="btn btn-primary" id="tbMinOk">'+esc(t('tb.st.min.ok'))+'</button><button class="btn btn-quiet" id="tbMinNo">'+esc(t('tb.st.min.no'))+'</button></div>';
+  }
+  h+='<p class="tb-picked">🔓 '+esc(t('tl2.r.'+tb.block))+'</p>';
+  if(tb.step==='who' || (tb.step==='steps' && tb.mode==='co')) h+='<p class="tb-q">'+tbT('tb.st.why',pn)+'</p>';
   if(tb.step==='who'){
     var others=tb.pl.map(function(x,j){ return {x:x,j:j}; }).filter(function(o){ return o.j!==tb.cur; });
     return h+'<p class="tb-q">'+esc(t('tb.who'))+'</p>'+(tb.mode==='pair'?'<p class="tb-desc">'+esc(t('tb.who.p'))+'</p>':'')+
@@ -392,14 +448,21 @@ function tbBind(box){
   var ow=box.querySelector('#tbOwn'); if(ow) ow.addEventListener('click',function(){ tb.ownEdit=true; renderTable(); var i=document.getElementById('tbOwnIn'); if(i) i.focus(); });
   var oo=box.querySelector('#tbOwnOk'); if(oo) oo.addEventListener('click',function(){ var v=document.getElementById('tbOwnIn').value.trim(); tb.ownEdit=false; if(v){ tb.stepTxt=v; tb.stepEmo='👣'; tb.step='when'; } renderTable(); });
   box.querySelectorAll('[data-tbwhen]').forEach(function(b){ b.addEventListener('click',function(){
-    var task=tb.real!=null ? tb.real : t('tb.t.'+tb.ver+'.'+(tb.card+1));
-    tb.hist.push({step:tb.stepTxt, emo:tb.stepEmo||'👣', task:task, real:tb.real!=null});
+    tb.hist.push({step:tb.stepTxt, emo:tb.stepEmo||'👣', task:tb.real, real:true, when:b.dataset.tbwhen});
     tbScore(tb.cur,1); if(tb.mode==='co') tb.done++;
-    tb.ownEdit=false; tbNext(); }); });
+    tb.ownEdit=false; tb.step='min'; renderTable(); }); });
+  var so2=box.querySelector('#tbStOpen'); if(so2) so2.addEventListener('click',function(){ tb.block=tb.task.block; tb.step=tb.mode==='co' ? 'steps' : 'who'; renderTable(); });
+  var sk2=box.querySelector('#tbStSkip'); if(sk2) sk2.addEventListener('click',function(){ if(tb.mode==='co') tb.goal--; tbNext(); });
+  var mg=box.querySelector('#tbMinGo'); if(mg) mg.addEventListener('click',function(){ tb.minEnd=Date.now()+60000; renderTable();
+    tbMinT=setInterval(function(){ var el=document.getElementById('tbMin'); if(!el || !tb || tb.step!=='min'){ clearInterval(tbMinT); tbMinT=null; return; }
+      var s2=Math.max(0,Math.ceil((tb.minEnd-Date.now())/1000)); el.textContent=Math.floor(s2/60)+':'+('0'+s2%60).slice(-2); if(!s2){ el.textContent='🎉'; clearInterval(tbMinT); tbMinT=null; } },1000); });
+  var mk=box.querySelector('#tbMinOk'); if(mk) mk.addEventListener('click',function(){ tbScore(tb.cur,1); tb.hist[tb.hist.length-1].tried=true; tbNext(); });
+  var mn=box.querySelector('#tbMinNo'); if(mn) mn.addEventListener('click',tbNext);
 }
 function tbEnd(box,h){
   var w=tbWinner(), title;
   if(tb.mode==='co') title=esc(w===true ? t('tb.co.win') : t('tb.co.lose',{n:tb.done}));
+  else if(w && w.tie) title=esc(t('tb.tie'));
   else if(w && w.team!=null) title=esc(t('tb.win',{n:'\u0001'})).split('\u0001').join(tbPairLabel(w.team));
   else if(w) title=tbT('tb.win',w.p.n);
   else title='';
