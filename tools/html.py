@@ -67,7 +67,7 @@ VERBS = [('pause', 'wind', [('pz:day', 'wind', 'pz.btn', 'pz.d.s'), ('tool:stop'
                            ('tool:ground', 'seedling', 'tl2.ground.t', 'tl2.ground.s'), ('pz:feel', 'face', 'pz.ck.t', 'pz.ck.s')],
           [('tool:therm', 'gauge', 'tl2.therm.t', 'tl2.therm.s'), ('tool:mind', 'sun', 'tl2.mind.t', 'tl2.mind.s'), ('tool:name', 'face', 'tl2.name.t', 'tl2.name.s'),
            ('pz:sc', 'shield', 'sc.t', None), ('tool:calmbox', 'gift', 'tl2.calmbox.t', 'tl2.calmbox.s'), ('tool:move', 'activity', 'tl2.move.t', 'tl2.move.s')],
-          ['calm', 'feel', 'kind']),
+          ['c60', 'calm', 'feel', 'kind']),
          ('choose', 'compass', [('page:values', 'compass', 'vl.t', 'more.values'), ('page:goals', 'target', 'sp.goal.t', 'sp.goal.s'),
                                 ('page:circle', 'shield', 'cir.t', 'more.circle'), ('tool:pros', 'target', 'tl2.pros.t', 'tl2.pros.s')],
           [('tool:ten', 'clock', 'tl2.ten.t', 'tl2.ten.s'), ('page:sheetc', 'calendar', 'sp.trkc.t', 'sp.trkc.s'), ('tool:friend', 'users', 'tl2.friend.t', 'tl2.friend.s'), ('tool:vfit', 'compass', 'tl2.vfit.t', 'tl2.vfit.s'),
@@ -86,7 +86,7 @@ VERBS = [('pause', 'wind', [('pz:day', 'wind', 'pz.btn', 'pz.d.s'), ('tool:stop'
           ['opt'])]
 OTHER = [('page:well', 'sparkles', 'wl.t', 'more.well'), ('page:learn', 'brain', 'n.tab.learn', 'more.learn'),
          ('page:body', 'activity', 'a.tab.body', 'more.body'), ('page:games', 'star', 'gm.t', 'more.games')]
-GAME_ICONS = {'circle': 'compass', 'flip': 'refresh', 'react': 'shield', 'calm': 'wind', 'feel': 'face', 'step': 'flag',
+GAME_ICONS = {'c60': 'drop', 'circle': 'compass', 'flip': 'refresh', 'react': 'shield', 'calm': 'wind', 'feel': 'face', 'step': 'flag',
               'speed': 'zap', 'opt': 'sun', 'kind': 'seedling', 'str': 'gem', 'vact': 'compass'}
 def prac_row(act, ic_, k, d):
     sub = f'<small data-i18n="{d}"></small>' if d else ''

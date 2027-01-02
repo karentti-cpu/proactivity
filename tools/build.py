@@ -56,6 +56,7 @@ from i18n_pro import PRO
 from i18n_avatar import AVATAR
 from i18n_simple import SIMPLE
 from i18n_table import TABLE
+from i18n_calm import CALM
 from assets import sprite
 from css import CSS
 from html import build_body, FAQ_SHOWN
@@ -72,6 +73,7 @@ from js_self import JS_SELF
 from js_tools2 import JS_TOOLS2
 from js_simple import JS_SIMPLE
 from js_table import JS_TABLE
+from js_calm import JS_CALM
 
 LANGS = ['he', 'en', 'fr', 'ru', 'ar']
 OUT = os.path.join(ROOT, 'index.html')
@@ -84,7 +86,7 @@ def merged_table():
                       (MINI, 'i18n_mini'), (FOOD, 'i18n_food'),
                       (QUIZ, 'i18n_quiz'), (HOME, 'i18n_home'),
                       (QBANDS, 'i18n_qbands'), (CHAIN, 'i18n_chain'), (SUGGEST, 'i18n_suggest'), (READY, 'i18n_ready'), (GAMES, 'i18n_games'), (GAMES2, 'i18n_games2'), (HELP, 'i18n_help'), (PAUSE, 'i18n_pause'), (FEEL, 'i18n_feel'), (TOOLS, 'i18n_tools'), (WELL, 'i18n_well'), (WELL2, 'i18n_well2'), (PATH, 'i18n_path'), (PATH2, 'i18n_path2'), (KIDS, 'i18n_kids'), (KIDGAMES, 'i18n_kidgames'), (FB, 'i18n_fb'), (VALUES, 'i18n_values'), (VIA, 'i18n_via'), (VACT, 'i18n_vact'), (MEAN, 'i18n_mean'), (QUICK, 'i18n_quick'), (TIDY, 'i18n_tidy'), (TOOLS2, 'i18n_tools2'), (DEC, 'i18n_dec'), (REG, 'i18n_reg'), (STEP, 'i18n_step'), (TILES, 'i18n_tiles'), (TIMEM, 'i18n_time'),
-                      (PRO, 'i18n_pro'), (AVATAR, 'i18n_avatar'), (SIMPLE, 'i18n_simple'), (TABLE, 'i18n_table')):
+                      (PRO, 'i18n_pro'), (AVATAR, 'i18n_avatar'), (SIMPLE, 'i18n_simple'), (TABLE, 'i18n_table'), (CALM, 'i18n_calm')):
         for k, v in src.items():
             if k in table:
                 raise SystemExit(f'duplicate translation key {k!r} (in {name})')
@@ -427,7 +429,7 @@ def main():
              "}catch(e){}})();")
 
     js = '\n'.join([i18n_js(table), JS_CORE, JS_QUIZ, JS_APP, JS_PRO, JS_DATA,
-                    JS_AVATAR, JS_CHAIN, JS_MINI, JS_SELF, JS_TABLE, JS_TOOLS2, JS_SIMPLE, JS_RENDER])
+                    JS_AVATAR, JS_CHAIN, JS_MINI, JS_SELF, JS_TABLE, JS_CALM, JS_TOOLS2, JS_SIMPLE, JS_RENDER])
 
     html = (
         '<!DOCTYPE html>\n'

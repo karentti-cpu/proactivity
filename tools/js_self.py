@@ -898,7 +898,8 @@ var GM_WORDS={feel:{keys:function(){ return FEELINGS.map(function(f){ return f.k
               str:{keys:function(){ return VS_KEYS; }, lab:function(k){ return t('vs.'+k); }, emo:function(){ return ''; }}};
 var GAME_VACT=[[1,1,'honest'],[2,1,'kind'],[3,1,'perse'],[4,2,'grat'],[5,2,'fair'],[6,2,'brave'],[7,3,'forg'],[8,3,'selfr'],[9,3,'lovea'],[10,4,'curio'],[11,4,'team'],[12,4,'hope']];
 GAME_IDS.push({id:'vact',icon:'compass'});
-var GAME_NEW=['step','speed','calm','feel','opt','kind','str','vact'], GAME_LEN=6, GAME_SECS=45;
+GAME_IDS.splice(3,0,{id:'c60',icon:'drop'});
+var GAME_NEW=['c60','step','speed','calm','feel','opt','kind','str','vact'], GAME_LEN=6, GAME_SECS=45;
 var gmRun=null, gmTick=null;
 /* who is playing: me, one of my children, or someone else (an age group,
    nothing saved). The cards follow the player's age: k up to 12, t up to
@@ -948,6 +949,7 @@ function gmPool(id){
 }
 function gmPoolAll(id){
   var age=gmAge(), pool=[];
+  if(id==='c60') return [{key:'c6', lv:1}];
   if(id==='circle') GAME_CIRCLE[age].forEach(function(c){ pool.push({key:'gm.circle.'+age+c[0], lv:c[1], ans:c[2]}); });
   else if(id==='feel') GAME_FEEL.forEach(function(c){ pool.push({key:'gm.fl.'+c[0], lv:c[1], ans:c[2], near:c[3]}); });
   else if(id==='str') GAME_STR.forEach(function(c){ pool.push({key:'gm.str.'+c[0], lv:c[1], ans:c[2], near:c[3]}); });
@@ -1058,6 +1060,7 @@ function renderGames(){
   }
   var R=gmRun;
   if(R.id==='speed'){ gmSpeed(box); return; }
+  if(R.id==='c60'){ c6Render(box); return; }
   if(R.i>=GAME_LEN || (R.i>=R.cards.length && !gmPick(R))){ gmFinish(box); return; }
   var c=R.cards[R.i];
   var dots='<div class="gm-dots">'+Array.apply(null,Array(GAME_LEN)).map(function(_,k){ return '<i class="'+(k<R.i?'on':k===R.i?'cur':'')+'"></i>'; }).join('')+'</div>';

@@ -154,6 +154,8 @@ function tl2Intro(id){
     (d.ex ? '<p class="tl2-ex"><b>'+esc(t('tl2.ex'))+':</b> '+esc(t('tl2.'+id+'.ex.'+ageK()))+'</p>' : '')+
     (d.dex ? '<p class="tl2-ex">'+esc(t('dc.ex.'+ageK()))+'</p>' : '');
 }
+/* from a tool straight into a game, after the tool's window has closed */
+function tl2ToGame(id){ tl2Close(); setTimeout(function(){ gmPlayer={k:'me'}; goPage('games'); gmStart(id); }, 120); }
 function tl2ToPause(mode){ var had=tl2Hist; tl2Close(true); if(had) pzHist=true; pzOpen(mode); }
 /* the end of every tool: a step was taken, and did it help? */
 function tl2Done(msg){
@@ -290,7 +292,7 @@ function tl2Render(){
       (tl2.f ? '<div class="tl2-tip rg-say">'+ic('sparkles')+'<p>'+esc(t('tl2.name.say',{f:t('fe.'+tl2.f).toLowerCase()}))+'</p></div><button class="btn btn-primary btn-block" id="rgDone">'+esc(t('dc.done'))+'</button>' : '');
   }
   else if(d.kind==='therm'){
-    var go={2:['tool:name'],3:['pz:day'],4:['tool:stop'],5:['tool:ground','tool:calmbox']};
+    var go={2:['tool:name'],3:['pz:day','game:c60'],4:['game:c60','tool:stop'],5:['game:c60','tool:ground','tool:calmbox']};
     html+='<div class="rg-therm">'+[5,4,3,2,1].map(function(n){ return '<button type="button" class="rg-t t'+n+(tl2.n===n?' on':'')+'" data-rgt="'+n+'"><b class="numf">'+n+'</b><span>'+esc(t('tl2.therm.l'+n))+'</span></button>'; }).join('')+'</div>'+
       (tl2.n ? '<div class="tl2-tip">'+ic('sparkles')+'<p>'+esc(t('tl2.therm.a'+tl2.n))+'</p></div>'+
         (go[tl2.n]||[]).map(function(a){ var L=pracLabel(a); return '<button class="pr-item" data-rggo="'+a+'">'+ic(L[0])+'<span><b>'+esc(L[1])+'</b></span>'+ic('chevron')+'</button>'; }).join('')+
@@ -305,6 +307,7 @@ function tl2Render(){
       '<div class="rg-box"><b>🧰 '+esc(t('tl2.calmbox.mine'))+'</b>'+(mine.length ? '<div class="rg-items">'+mine.map(function(x,i){
         return '<span class="ns-chip">'+esc(x)+'<button type="button" class="rg-x" data-rgcbdel="'+i+'" aria-label="'+esc(t('c.delete'))+'">'+ic('x')+'</button></span>'; }).join('')+'</div>'
         : '<p class="hint">'+esc(t('tl2.calmbox.empty'))+'</p>')+'</div>'+
+      '<button class="pr-item" data-rggo="game:c60">'+ic('drop')+'<span><b>'+esc(t('gm.c60'))+'</b><small>'+esc(t('gm.c60.s'))+'</small></span>'+ic('chevron')+'</button>'+
       '<button class="btn btn-primary btn-block" id="rgDone">'+esc(t('dc.done'))+'</button>';
   }
   else if(d.kind in DEC_KINDS) html+=DEC_KINDS[d.kind]();
@@ -319,7 +322,7 @@ function regBind(box,d){
   box.querySelectorAll('[data-rgf]').forEach(function(b){ b.addEventListener('click',function(){ tl2.f=b.dataset.rgf; tl2Render(); }); });
   box.querySelectorAll('[data-rgt]').forEach(function(b){ b.addEventListener('click',function(){ tl2.n=+b.dataset.rgt; tl2Render(); }); });
   box.querySelectorAll('[data-rggo]').forEach(function(b){ b.addEventListener('click',function(){ var a=b.dataset.rggo;
-    if(a.indexOf('pz:')===0) tl2ToPause(a.slice(3)); else tl2Open(a.slice(5)); }); });
+    if(a.indexOf('pz:')===0) tl2ToPause(a.slice(3)); else if(a.indexOf('game:')===0) tl2ToGame(a.slice(5)); else tl2Open(a.slice(5)); }); });
   box.querySelectorAll('[data-rgcb]').forEach(function(b){ b.addEventListener('click',function(){ var x=b.dataset.rgcb, i=S.calmbox.indexOf(x);
     if(i<0) S.calmbox.push(x); else S.calmbox.splice(i,1); save(); tl2Render(); }); });
   box.querySelectorAll('[data-rgcbdel]').forEach(function(b){ b.addEventListener('click',function(){ S.calmbox.splice(+b.dataset.rgcbdel,1); save(); tl2Render(); }); });
@@ -390,7 +393,7 @@ function tl2Frog(i){
 
 /* ================= what is hard for me now ================= */
 var HARD={procr:['tool:five','tool:tiny','tool:stuck'], time:['tool:top3','tool:matrix','tool:blocks'], much:['page:notes','tool:top3','tool:frog'],
-          energy:['tool:two','tool:five','pz:day'], stress:['tool:stop','pz:day','tool:ground'], strong:['tool:therm','tool:ground','tool:calmbox'], lost:['page:values','vision','mean'],
+          energy:['tool:two','tool:five','pz:day'], stress:['game:c60','tool:stop','pz:day','tool:ground'], strong:['game:c60','tool:therm','tool:ground','tool:calmbox'], lost:['page:values','vision','mean'],
           decide:['tool:pros','tool:ten','tool:coin'], fear:['tool:draft','tool:tiny','pz:sc'], sad:['tool:name','pz:sc','game:kind'],
           phone:['tool:phone','tool:focus','tool:five'], forget:['page:notes','tool:ifthen','tool:blocks']};
 var hardOn=null;
