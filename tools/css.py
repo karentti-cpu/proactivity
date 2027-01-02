@@ -2619,6 +2619,8 @@ html.lv-set:not(.lv-all) #homeOrd, html.lv-set:not(.lv-all) #feelBtn, html.lv-se
 .tb-prac{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 var(--s3);padding:8px 12px;border-radius:12px;background:#F1ECFB;border:1.5px solid #C6B7EC;color:#4B3C8A;}
 .tb-prac .btn{min-height:44px;}
 .tb-pt{text-align:center;font-size:calc(var(--t-body)*1.25);font-weight:800;margin:var(--s3) 0;overflow-wrap:anywhere;}
+.tb-ptbox{padding:var(--s4) 0 var(--s2);}
+.tb-ptbox .tb-pt{margin:0 0 var(--s2);}
 .tb-steps3{list-style:none;margin:0;padding:0;display:grid;gap:6px;}
 .tb-steps3 li{display:flex;gap:10px;align-items:center;font-size:var(--t-body);color:var(--fg);}
 .tb-steps3 li>span:first-child{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink-0,#fff);font-size:18px;}

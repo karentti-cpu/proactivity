@@ -51,9 +51,12 @@ function tbAbK(g,m,w,v){
   if(w==='g' && m==='pair' && g!=='circle' && g!=='mean') return 'tb.ab.pair.g2';
   return 'tb.ab.'+g+'.'+m+'.'+w;
 }
+var TB_HOW={circle:[['🃏','tb.c.h1'],['✋','tb.c.h2'],['💡','tb.c.h3']], stuck:[['🤫','tb.h.stuck.1'],['🎭','tb.h.stuck.2'],['👣','tb.h.stuck.3']],
+  mean:[['🃏','tb.h.mean.1'],['🧭','tb.h.mean.2'],['🙋','tb.h.mean.3']], gl:[['🤫','tb.h.gl.1'],['🗣️','tb.h.gl.2'],['👓','tb.h.gl.3']],
+  sp:[['🤫','tb.h.sp.1'],['🗣️','tb.h.sp.2'],['💛','tb.h.sp.3']], ur:[['🃏','tb.h.ur.1'],['🤫','tb.h.ur.2'],['📅','tb.h.ur.3']]};
 function tbAbout(g,m,v,n){
   var o={g:tbGoal(g,v,n), k:tbSpEach(v)}, row=function(l,k){ return '<p><b>'+esc(t('tb.ab.'+l))+'</b> '+esc(t(k,o))+'</p>'; };
-  var game=g==='circle' ? '<p><b>'+esc(t('tb.how'))+'</b></p><ol class="tb-steps3">'+[['🃏','tb.c.h1'],['✋','tb.c.h2'],['💡','tb.c.h3']].map(function(x){ return '<li><span aria-hidden="true">'+x[0]+'</span><span>'+esc(t(x[1]))+'</span></li>'; }).join('')+'</ol>' : row('game','tb.ab.'+g);
+  var H=TB_HOW[g], game=H ? '<p><b>'+esc(t('tb.how'))+'</b></p><ol class="tb-steps3">'+H.map(function(x){ return '<li><span aria-hidden="true">'+x[0]+'</span><span>'+esc(t(x[1]))+'</span></li>'; }).join('')+'</ol>' : row('game','tb.ab.'+g);
   return '<div class="tb-about" role="note" aria-label="'+esc(t('tb.ab.t'))+'">'+game+row('goal',tbAbK(g,m,'g',v))+row('end',tbAbK(g,m,'e',v))+'</div>';
 }
 function tbStart(){
@@ -64,7 +67,7 @@ function tbStart(){
       goal: tbGoal(tb.g, tbSet.ver, pl.length),
       end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' && tb.g!=='stuck' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
   pl.forEach(function(p){ p.paths={}; p.got=[]; p.tasks=[]; });
-  tb.prac=tb.g==='circle' && !tbSet.pracDone[tb.g];   /* the first game of a session starts with a guided practice turn, no points */
+  tb.prac=!tbSet.pracDone[tb.g];   /* the first game of a session starts with a guided practice turn, no points */
   if(tb.g==='ur'){ tb.step='learn'; tb.urL=null; }
   if(tb.g==='stuck'){ tb.step='prep'; tb.prepI=0; tb.prepPeek=false; tb.prepTask=null; tb.prepIdeas=null; }
   if(tb.end) tbTick=setInterval(tbClock,1000);
@@ -73,6 +76,7 @@ function tbStart(){
 }
 function tbDraw(){
   if(!tb.deck.length) tb.deck=gmShuffle([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]);
+  tb.turn0={pts:tb.pl.map(function(x){ return x.pts; }), done:tb.done};
   tb.card=tb.deck.pop(); tb.ans=null; tb.real=null; tb.block=null; tb.got={}; tb.step=tb.g==='circle' ? 'card' : tb.g==='mean' ? 'mean' : tb.g==='gl' || tb.g==='sp' || tb.g==='ur' ? 'secret' : 'guess';
   if(tb.g==='mean') tbMnRound();
   if(tb.g==='ur'){ tb.qk=null; tb.peek=false; tb.urW=null; tb.urWhere=''; }
@@ -127,6 +131,7 @@ function tbScore(i,n){
 function tbTeamPts(k){ return tb.pl.filter(function(p){ return p.team===k; }).reduce(function(s,p){ return s+p.pts; },0); }
 function tbStLeft(){ return tb.pl.reduce(function(s,p){ return s+p.tasks.filter(function(x){ return !x.played; }).length; },0); }
 function tbWinner(){
+  if(tb.prac) return null;
   if(tb.g==='stuck'){   /* played until every secret card is played: together wins, otherwise most points (or a tie) */
     if(tbStLeft()) return null;
     if(tb.mode==='co') return true;
@@ -170,11 +175,44 @@ function tbVoice(){ if(!('speechSynthesis' in window) || typeof SpeechSynthesisU
 function tbSay(txt){ return tbVoice() ? '<button type="button" class="tb-say" data-tbsay="'+esc(txt)+'" aria-label="'+esc(t('tb.say'))+'" title="'+esc(t('tb.say'))+'">🔊</button>' : ''; }
 function tbSpeak(txt){ try{ var v=tbVoice(), u=new SpeechSynthesisUtterance(txt); speechSynthesis.cancel(); u.lang=TB_LANG[cur]||cur; if(v && v!==true) u.voice=v; u.rate=.9; speechSynthesis.speak(u); }catch(e){} }
 function tbTip(k){ return tb.prac ? '<p class="tb-tip" role="note"><span aria-hidden="true">👇</span> '+esc(t(k))+'</p>' : ''; }
-function tbPracEnd(){ tb.prac=false; tbSet.pracDone[tb.g]=true; }
+function tbPracEnd(){   /* the practice turn counts for nothing: back to a clean board (a played secret card stays played) */
+  tb.prac=false; tbSet.pracDone[tb.g]=true; tb.done=0; tb.hist=[];
+  tb.pl.forEach(function(p){ p.pts=0; p.paths={}; p.got=[]; });
+  if(tb.g==='stuck') tb.goal=tbStLeft();
+  if(tbMinT){ clearInterval(tbMinT); tbMinT=null; }
+}
+function tbNextIdx(){ var n=tb.pl.length, j=(tb.cur+1)%n;
+  if(tb.g==='stuck') for(var k=0;k<n && !tb.pl[j].tasks.some(function(x){ return !x.played; });k++) j=(j+1)%n;
+  return j; }
 function tbNextBtn(){
-  var lab=tb.prac ? t('tb.next') : tbWinner() ? t('tb.toend') : null, nx=tb.pl[(tb.cur+1)%tb.pl.length].n;
+  var lab=tb.prac ? t('tb.next') : tbWinner() ? t('tb.toend') : null, nx=tb.pl[tbNextIdx()].n;
   return '<button class="btn btn-primary btn-block" id="tbNext">'+(lab ? esc(lab) : tbT('tb.nextto',nx))+'</button>'; }
-function tbCardHtml(emo,txt){ return '<div class="tb-card"><span class="tb-emo" aria-hidden="true">'+emo+'</span><p class="tb-txt">'+esc(txt)+'</p></div>'; }
+function tbCardHtml(emo,txt){ return '<div class="tb-card">'+tbSay(txt)+'<span class="tb-emo" aria-hidden="true">'+emo+'</span><p class="tb-txt">'+esc(txt)+'</p></div>'; }
+function tbTurnEnd(){ if(tbMinT){ clearInterval(tbMinT); tbMinT=null; } if(tb.prac){ tbNext(); return; } tb.step='pt'; renderTable(); var b=document.getElementById('tbBox'); if(b) b.scrollIntoView({block:'start'}); }
+function tbPtHtml(){
+  var T=tb.turn0||{pts:[],done:0}, rows=[];
+  if(tb.mode==='co') rows.push(esc(t(tb.done>T.done ? 'tb.pt.co' : 'tb.pt.none')));
+  else tb.pl.forEach(function(p,i){ var d=p.pts-(T.pts[i]||0); if(d>0) rows.push(d===1 ? tbT('tb.pt.one',p.n) : d===2 ? tbT('tb.pt.two',p.n) : tbT('tb.pt.n',p.n,{k:d})); });
+  if(!rows.length) rows.push(esc(t('tb.pt.none')));
+  return tbRhythm(3)+'<div class="tb-ptbox" role="status">'+rows.map(function(r){ return '<p class="tb-pt">'+r+'</p>'; }).join('')+'</div>'+tbNextBtn();
+}
+/* who does what now, for the five games built on secret, guess and reveal */
+function tbGuide(p){
+  var g=tb.g, s=tb.step, G=function(n,me,all,tip,x){ return {n:n, me:me, all:all, tip:tip, x:x}; }, away=t('tb.r.away'), guess=t('tb.r.guess');
+  if((g==='gl' || g==='sp' || g==='ur') && s==='secret' && !tb.peek) return G(0,t('tb.r.peek'),away,'tb.pr.peek');
+  if(s==='who') return G(2,t('tb.r.mark'),null,'tb.pr.who');
+  if(g==='gl'){ if(s==='secret') return G(1,t('tb.gl.r.say'),away,'tb.pr.hide'); if(s==='guess') return G(1,t('tb.gl.r.tell'),guess,'tb.pr.reveal'); return G(2,null,t('tb.gl.r.good'),'tb.pr.said'); }
+  if(g==='sp'){ if(s==='secret') return G(1,t('tb.sp.r.pick'),away,'tb.pr.pick2'); if(s==='tell') return G(1,t('tb.sp.r.tell'),away,'tb.pr.hide'); if(s==='guess') return G(1,t('tb.sp.r.tell'),guess,'tb.pr.reveal');
+    return G(2,t('tb.sp.r.say'),null,'tb.pr.said',{n:tb.pl[tb.rec].n, txt:t('tb.sp.r.thx')}); }
+  if(g==='ur'){ if(s==='secret') return G(1,t('tb.ur.r.place'),away,'tb.pr.pick'); if(s==='guess') return G(1,t('tb.r.wait'),guess,'tb.pr.reveal'); return G(2,t('tb.ur.r.why'),null,'tb.pr.cont'); }
+  if(g==='stuck'){ if(s==='guess') return G(1,t('tb.st.r.mime'),guess,'tb.pr.reveal'); if(s==='steps') return G(2,t('tb.st.r.step'),t('tb.st.r.help'),'tb.pr.step');
+    if(s==='when') return G(2,t('tb.st.r.when'),null,'tb.pr.when'); return G(3,t('tb.st.r.min'),t('tb.st.r.cheer'),'tb.pr.min'); }
+  return G(1,null,t('tb.mn.r.all'),'tb.pr.mean',{n:tbMnWho().n, txt:t('tb.mn.r.add')});
+}
+function tbGuideHtml(p){
+  var G=tbGuide(p);
+  return tbRhythm(G.n)+(G.me ? tbRole(p.n,G.me) : '')+(G.x ? tbRole(G.x.n,G.x.txt) : '')+(G.all ? tbRole(null,G.all) : '')+tbTip(G.tip);
+}
 function renderTable(){
   var box=document.getElementById('tbBox'); if(!box) return;
   var gb=document.getElementById('gmBox'); if(gb) gb.hidden=!!tb;
@@ -221,23 +259,20 @@ function renderTable(){
   if(tb.prac) h+='<div class="tb-prac" role="note"><b>'+esc(t('tb.pr.t'))+'</b><button type="button" class="btn btn-quiet btn-sm" id="tbPracSkip">'+esc(t('tb.pr.skip'))+'</button></div>';
   h+=tbBoard();
   if(tb.step==='ready') h+='<div class="tb-pass"><p class="tb-who">'+esc(t('tb.pr.done'))+'</p><button class="btn btn-primary btn-block" id="tbReady">'+esc(t('tb.pr.go'))+'</button></div>';
-  else if(tb.step==='pass' && tb.g==='circle'){
-    h+=tbRhythm(0)+'<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
-      tbRole(null,t('tb.c.r.pass'))+tbTip('tb.pr.pass')+'<button class="btn btn-primary btn-block" id="tbDraw"><span aria-hidden="true">🃏</span> '+esc(t('tb.go'))+'</button></div>'+
-      '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>';
-  }
   else if(tb.step==='pass'){
-    h+='<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
-      (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+'<p class="tb-desc">'+esc(t('tb.pass'))+'</p><button class="btn btn-primary btn-block" id="tbDraw">'+esc(t('tb.go'))+'</button></div>'+
+    var sec=tb.g==='gl' || tb.g==='sp' || tb.g==='ur';
+    h+=tbRhythm(0)+'<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
+      (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+tbRole(null,sec ? t('tb.r.pass.sec',{n:pn}) : t('tb.c.r.pass'))+tbTip('tb.pr.pass')+'<button class="btn btn-primary btn-block" id="tbDraw"><span aria-hidden="true">🃏</span> '+esc(t('tb.go'))+'</button></div>'+
       '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>'+
       (tb.g==='ur' ? '<details class="tb-aboutd"><summary>'+esc(t('tb.ur.l.det'))+'</summary>'+tbUrDefs()+'</details>' : '');
   }
+  else if(tb.step==='pt') h+=tbPtHtml();
   else if(tb.g==='circle') h+=tbCircle(p);
-  else if(tb.g==='mean') h+=tbMean(p);
-  else if(tb.g==='gl') h+=tbGl(p);
-  else if(tb.g==='sp') h+=tbSp(p);
-  else if(tb.g==='ur') h+=tbUr(p);
-  else h+=tbStuck(p);
+  else if(tb.g==='mean') h+=tbGuideHtml(p)+tbMean(p);
+  else if(tb.g==='gl') h+=tbGuideHtml(p)+tbGl(p);
+  else if(tb.g==='sp') h+=tbGuideHtml(p)+tbSp(p);
+  else if(tb.g==='ur') h+=tbGuideHtml(p)+tbUr(p);
+  else h+=tbGuideHtml(p)+tbStuck(p);
   h+='<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('tb.quit'))+'</button>';
   box.innerHTML=h;
   var dr=box.querySelector('#tbDraw'); if(dr) dr.addEventListener('click',function(){ tbDraw(); renderTable(); });
@@ -299,7 +334,7 @@ function tbMnStep(){
   for(var k=1;k<=n;k++){ var j=(R.i+k)%n; if(!R.out[j]){ R.i=j; return true; } }
   return false;
 }
-function tbMnCardEnd(){ if(tbMinT){ clearInterval(tbMinT); tbMinT=null; } tb.realEdit=false; tbNext(); }
+function tbMnCardEnd(){ if(tbMinT){ clearInterval(tbMinT); tbMinT=null; } tb.realEdit=false; tbTurnEnd(); }
 function tbMnAdd(k){
   var R=tb.mr, W=tbMnWho();
   R.n++; tb.hist.push({path:k, who:R.i});
@@ -414,13 +449,13 @@ function tbSp(p){
    (their own words, or an idea card that is really true for them) and marks in secret what really stops them */
 function tbPrep(){
   var P=tb.pl[tb.prepI], v=tb.ver;
-  if(!tb.prepPeek) return '<div class="tb-pass"><p class="tb-who">'+tbT('tb.st.prep.t',P.n)+'</p><p class="tb-desc">'+esc(t('tb.st.prep.s'))+'</p><p class="tb-desc">'+esc(t('tb.st.prep.help'))+'</p>'+
+  if(!tb.prepPeek) return tbRole(null,t('tb.r.pass.sec',{n:P.n}))+'<div class="tb-pass"><p class="tb-who">'+tbT('tb.st.prep.t',P.n)+'</p><p class="tb-desc">'+esc(t('tb.st.prep.s'))+'</p><p class="tb-desc">'+esc(t('tb.st.prep.help'))+'</p>'+
     '<button class="btn btn-primary btn-block" id="tbPrepGo">'+esc(t('tb.gl.peekb'))+'</button></div>';
   if(tb.prepTask) return tbCardHtml(tb.prepTask.emo, tb.prepTask.t)+'<p class="tb-q">'+esc(t('tb.st.block'))+'</p><div class="tb-blocks">'+
     TB_BLOCKS.map(function(k){ return '<button type="button" class="tb-block b-'+k+'" data-tbpb="'+k+'">'+esc(t('tl2.r.'+k))+'</button>'; }).join('')+'</div>';
   if(!tb.prepIdeas) tb.prepIdeas=gmShuffle(TB_T[v].map(function(e,i){ return i; }));
   var has=P.tasks.map(function(x){ return x.t; }), ideas=tb.prepIdeas.filter(function(i){ return has.indexOf(t('tb.t.'+v+'.'+(i+1)))<0; }).slice(0,6);
-  var h='<p class="tb-q">'+tbT('tb.st.prep.t',P.n)+'</p>';
+  var h=tbRole(P.n,t('tb.st.r.prep'))+tbRole(null,t('tb.r.away'))+'<p class="tb-q">'+tbT('tb.st.prep.t',P.n)+'</p>';
   if(P.tasks.length) h+='<p class="tb-lab">'+esc(t('tb.st.mine'))+'</p><ul class="tb-mine">'+P.tasks.map(function(x,i){
     return '<li><span aria-hidden="true">'+x.emo+'</span><span>'+esc(x.t)+'</span><span aria-hidden="true">🔒</span><button type="button" class="tb-x" data-tbpx="'+i+'" aria-label="'+esc(t('tb.st.rm',{n:x.t}))+'">'+ic('x')+'</button></li>'; }).join('')+'</ul>';
   if(P.tasks.length<3) h+='<div class="tb-row"><input type="text" class="tl2-in" id="tbPrepIn" maxlength="60" placeholder="'+esc(t('tb.st.addph'))+'"><button class="btn btn-primary" id="tbPrepAdd" aria-label="'+esc(t('tb.st.addph'))+'">'+ic('plus')+'</button></div>'+
@@ -494,7 +529,7 @@ function tbBind(box){
     renderTable(); }); });   /* the point is shown before the next turn */
   box.querySelectorAll('[data-tbsay]').forEach(function(b){ b.addEventListener('click',function(){ tbSpeak(b.dataset.tbsay); }); });
   var rd=box.querySelector('#tbReady'); if(rd) rd.addEventListener('click',function(){ tb.step='pass'; renderTable(); });
-  var ps=box.querySelector('#tbPracSkip'); if(ps) ps.addEventListener('click',function(){ tbPracEnd(); tb.step='pass'; tb.ans=null; tb.what=false; renderTable(); });
+  var ps=box.querySelector('#tbPracSkip'); if(ps) ps.addEventListener('click',function(){ tbPracEnd(); tb.step='pass'; tb.ans=null; tb.what=false; tb.peek=false; tb.realEdit=false; renderTable(); });
   var nx=box.querySelector('#tbNext'); if(nx) nx.addEventListener('click',tbNext);
   box.querySelectorAll('[data-tbmp]').forEach(function(b){ b.addEventListener('click',function(){ tbMnAdd(b.dataset.tbmp); }); });
   var mp=box.querySelector('#tbMnPass'); if(mp) mp.addEventListener('click',tbMnPass);
@@ -508,13 +543,13 @@ function tbBind(box){
   var sm=box.querySelector('#tbSpMom'); if(sm) sm.addEventListener('click',function(){ var m; do{ m=Math.floor(Math.random()*15); } while(m===tb.mom); tb.mom=m; renderTable(); });
   var sk=box.querySelector('#tbSpOk'); if(sk) sk.addEventListener('click',function(){
     tb.pl[tb.rec].got.push(tb.pick); if(tb.mode==='co') tb.done++;
-    tb.hist.push({str:tb.pick, to:tb.rec}); tbNext(); });
+    tb.hist.push({str:tb.pick, to:tb.rec}); tbTurnEnd(); });
   box.querySelectorAll('[data-tbur]').forEach(function(b){ b.addEventListener('click',function(){ tb.qk=b.dataset.tbur; tb.step='guess'; renderTable(); }); });
   var uw=box.querySelector('#tbUrWhere'); if(uw) uw.addEventListener('input',function(){ tb.urWhere=uw.value; });
   box.querySelectorAll('[data-tburw]').forEach(function(b){ b.addEventListener('click',function(){ tb.urW=tb.urW===b.dataset.tburw ? null : b.dataset.tburw; renderTable(); }); });
   var uo=box.querySelector('#tbUrOk'); if(uo) uo.addEventListener('click',function(){
     if(tb.mode==='co') tb.done++;
-    tb.hist.push({q:tb.qk, task:tbUrTask(), emo:tb.real!=null ? '✏️' : TB_UR[tb.ver][tb.card], when:tb.qk==='plan' ? tbUrWhen(tb.urW,tb.urWhere) : ''}); tbNext(); });
+    tb.hist.push({q:tb.qk, task:tbUrTask(), emo:tb.real!=null ? '✏️' : TB_UR[tb.ver][tb.card], when:tb.qk==='plan' ? tbUrWhen(tb.urW,tb.urWhere) : ''}); tbTurnEnd(); });
   var pk=box.querySelector('#tbPeek'); if(pk) pk.addEventListener('click',function(){ tb.peek=true; tb.realEdit=false; renderTable(); });
   var hd=box.querySelector('#tbHide'); if(hd) hd.addEventListener('click',function(){ tb.step='guess'; renderTable(); });
   var rv=box.querySelector('#tbReveal'); if(rv) rv.addEventListener('click',function(){ tb.step=tb.mode==='co' ? 'good' : 'who'; renderTable(); });
@@ -525,7 +560,7 @@ function tbBind(box){
     tb.step='good'; renderTable(); });
   var go=box.querySelector('#tbGlOk'); if(go) go.addEventListener('click',function(){
     if(tb.mode==='co') tb.done++;
-    tb.hist.push({lens:tb.lens, real:tb.real}); tbNext(); });
+    tb.hist.push({lens:tb.lens, real:tb.real}); tbTurnEnd(); });
   var rl=box.querySelector('#tbReal'); if(rl) rl.addEventListener('click',function(){ tb.realEdit=true; renderTable(); var i=document.getElementById('tbRealIn'); if(i) i.focus(); });
   var ro=box.querySelector('#tbRealOk'); if(ro) ro.addEventListener('click',function(){ var v=document.getElementById('tbRealIn').value.trim(); tb.realEdit=false; if(v) tb.real=v; if(tb.g==='mean' && !tb.mr.n) tbMnRound(); renderTable(); });
   box.querySelectorAll('[data-tbb]').forEach(function(b){ b.addEventListener('click',function(){ tb.block=b.dataset.tbb; tb.step=tb.mode==='co' ? 'steps' : 'who'; renderTable(); }); });
@@ -546,8 +581,8 @@ function tbBind(box){
   var mg=box.querySelector('#tbMinGo'); if(mg) mg.addEventListener('click',function(){ tb.minEnd=Date.now()+60000; renderTable();
     tbMinT=setInterval(function(){ var el=document.getElementById('tbMin'); if(!el || !tb || tb.step!=='min'){ clearInterval(tbMinT); tbMinT=null; return; }
       var s2=Math.max(0,Math.ceil((tb.minEnd-Date.now())/1000)); el.textContent=Math.floor(s2/60)+':'+('0'+s2%60).slice(-2); if(!s2){ el.textContent='🎉'; clearInterval(tbMinT); tbMinT=null; } },1000); });
-  var mk=box.querySelector('#tbMinOk'); if(mk) mk.addEventListener('click',function(){ tbScore(tb.cur,1); tb.hist[tb.hist.length-1].tried=true; tbNext(); });
-  var mn=box.querySelector('#tbMinNo'); if(mn) mn.addEventListener('click',tbNext);
+  var mk=box.querySelector('#tbMinOk'); if(mk) mk.addEventListener('click',function(){ tbScore(tb.cur,1); tb.hist[tb.hist.length-1].tried=true; tbTurnEnd(); });
+  var mn=box.querySelector('#tbMinNo'); if(mn) mn.addEventListener('click',tbTurnEnd);
 }
 function tbEnd(box,h){
   var w=tbWinner(), title;
