@@ -26,7 +26,7 @@ var TB_UR={a1:["🧸","🦷","🎨","📺","🚽","🎒","🐟","🧩","🌧️"
 TB_C.a5=["📧","🛌","🙅","📱","🤝","🚶","🙏","🏢","🚆","💸","🧓","🗞️","💬","🤒","🌦️"]; TB_IN.a5=7; TB_T.a5=["📧","🩺","🧾","🏃","📞","💼","🗣️","📦","💰","📚","🔧","✍️","🧘","🌙","🎁"]; TB_MN.a5=["⏳","🍼","🏥","🤲","📦","💼","🌅","🧓","🎓","🚑","🍲","💔","🎶","🩺","🧑‍💼"]; TB_GL.a5=["📉","📵","🍝","🅿️","🏋️","💼","😳","🧾","⏰","🗯️","💻","🎒","✈️","📊","🎉"]; TB_SPM.a5=["💼","🗓️","🤝","😬","🍽️","📱","🆕","😂","🧩","🏠","🎉","🗣️","🚶","🫶","🎯"]; TB_UR.a5=["📧","🩺","🔔","🏃","🧾","📞","🫂","📈","🧺","🎂","💻","🌙","🚰","📚","💑"];
 var TB_EMO={circle:'✋', stuck:'🧱', mean:'🧭', gl:'👓', sp:'💪', ur:'⏳'};
 var tb=null, tbTick=null;
-var tbSet={ver:null, mode:'solo', names:null};
+var tbSet={ver:null, mode:'solo', names:null, pracDone:{}};   /* pracDone: games whose guided practice turn was played this session */
 function tbDefVer(){ var a=gmAge(); return a==='k' ? 'a2' : a==='t' ? 'a4' : 'a5'; }
 function tbKit(g){ var l=cur==='he' ? '' : cur==='fr' ? 'fr/' : 'en/'; return 'https://www.karenmor.com/kit/'+(g==='stuck'?'stuck/':g==='mean'?'meaning/':g==='gl'?'glasses/':g==='sp'?'strengths/':g==='ur'?'urgent/':'')+l; }
 function bdi(n){ return '<bdi>'+esc(n)+'</bdi>'; }
@@ -53,7 +53,8 @@ function tbAbK(g,m,w,v){
 }
 function tbAbout(g,m,v,n){
   var o={g:tbGoal(g,v,n), k:tbSpEach(v)}, row=function(l,k){ return '<p><b>'+esc(t('tb.ab.'+l))+'</b> '+esc(t(k,o))+'</p>'; };
-  return '<div class="tb-about" role="note" aria-label="'+esc(t('tb.ab.t'))+'">'+row('game','tb.ab.'+g)+row('goal',tbAbK(g,m,'g',v))+row('end',tbAbK(g,m,'e',v))+'</div>';
+  var game=g==='circle' ? '<p><b>'+esc(t('tb.how'))+'</b></p><ol class="tb-steps3">'+[['🃏','tb.c.h1'],['✋','tb.c.h2'],['💡','tb.c.h3']].map(function(x){ return '<li><span aria-hidden="true">'+x[0]+'</span><span>'+esc(t(x[1]))+'</span></li>'; }).join('')+'</ol>' : row('game','tb.ab.'+g);
+  return '<div class="tb-about" role="note" aria-label="'+esc(t('tb.ab.t'))+'">'+game+row('goal',tbAbK(g,m,'g',v))+row('end',tbAbK(g,m,'e',v))+'</div>';
 }
 function tbStart(){
   tbStop();
@@ -63,6 +64,7 @@ function tbStart(){
       goal: tbGoal(tb.g, tbSet.ver, pl.length),
       end: co && !young && tb.g!=='mean' && tb.g!=='gl' && tb.g!=='sp' && tb.g!=='ur' && tb.g!=='stuck' ? Date.now()+(tb.g==='circle'?5:10)*60000 : 0};   /* meaning, and a balanced thought, are not found against the clock */
   pl.forEach(function(p){ p.paths={}; p.got=[]; p.tasks=[]; });
+  tb.prac=tb.g==='circle' && !tbSet.pracDone[tb.g];   /* the first game of a session starts with a guided practice turn, no points */
   if(tb.g==='ur'){ tb.step='learn'; tb.urL=null; }
   if(tb.g==='stuck'){ tb.step='prep'; tb.prepI=0; tb.prepPeek=false; tb.prepTask=null; tb.prepIdeas=null; }
   if(tb.end) tbTick=setInterval(tbClock,1000);
@@ -119,7 +121,7 @@ function tbClock(){
   if(!s){ tb.step='end'; tb.lost=true; tbStop(); renderTable(); }
 }
 function tbScore(i,n){
-  if(tb.mode==='co') return;
+  if(tb.mode==='co' || tb.prac) return;
   tb.pl[i].pts+=n;
 }
 function tbTeamPts(k){ return tb.pl.filter(function(p){ return p.team===k; }).reduce(function(s,p){ return s+p.pts; },0); }
@@ -137,6 +139,7 @@ function tbWinner(){
   var w=tb.pl.filter(function(p){ return p.pts>=7; })[0]; return w ? {p:w} : null;
 }
 function tbNext(){
+  if(tb.prac){ tbPracEnd(); tb.step='ready'; renderTable(); return; }
   if(tbWinner()){ tb.step='end'; tbStop(); }
   else { tb.cur=(tb.cur+1)%tb.pl.length;
     if(tb.g==='stuck') while(!tb.pl[tb.cur].tasks.some(function(x){ return !x.played; })) tb.cur=(tb.cur+1)%tb.pl.length;   /* someone with no card left is skipped */
@@ -154,6 +157,23 @@ function tbBoard(){
   if(tb.mode==='pair') return '<div class="tb-board">'+[0,1].map(function(k){ return '<span class="tb-sc'+(tb.pl[tb.cur].team===k?' on':'')+'">'+tbPairLabel(k)+' <b class="numf">'+tbTeamPts(k)+'</b></span>'; }).join('')+'</div>';
   return '<div class="tb-board">'+tb.pl.map(function(p,i){ return '<span class="tb-sc'+(i===tb.cur?' on':'')+'">'+bdi(p.n)+' <b class="numf">'+p.pts+'</b></span>'; }).join('')+'</div>';
 }
+/* clarity: the turn's four steps, who does what now, read aloud, and the practice turn's pointer */
+var TB_RHY=[['card','🃏'],['think','💭'],['show','👀'],['pt','⭐']];
+function tbRhythm(n){ return '<ol class="tb-rhy" aria-label="'+esc(t('tb.rhy'))+'">'+TB_RHY.map(function(r,i){
+  return '<li class="'+(i<n?'done':i===n?'on':'')+'"'+(i===n?' aria-current="step"':'')+'><span aria-hidden="true">'+r[1]+'</span><small>'+esc(t('tb.rhy.'+r[0]))+'</small></li>'; }).join('')+'</ol>'; }
+function tbRole(who,txt){ var c=cur==='fr' ? '\u00a0:' : ':';
+  return '<p class="tb-role'+(who==null?' all':'')+'"><span class="tb-rw" aria-hidden="true">'+(who==null?'👥':'👤')+'</span><span><b>'+(who==null?esc(t('tb.all')):bdi(who))+c+'</b> '+esc(txt)+'</span></p>'; }
+var TB_LANG={he:'he-IL', en:'en-GB', fr:'fr-FR', ru:'ru-RU', ar:'ar'};
+function tbVoice(){ if(!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance==='undefined') return false;
+  var vs=speechSynthesis.getVoices(); if(!vs.length) return true;   /* voices load late: offer the button, the phone picks a voice */
+  return vs.filter(function(v){ return (v.lang||'').toLowerCase().indexOf(cur)===0; })[0] || false; }
+function tbSay(txt){ return tbVoice() ? '<button type="button" class="tb-say" data-tbsay="'+esc(txt)+'" aria-label="'+esc(t('tb.say'))+'" title="'+esc(t('tb.say'))+'">🔊</button>' : ''; }
+function tbSpeak(txt){ try{ var v=tbVoice(), u=new SpeechSynthesisUtterance(txt); speechSynthesis.cancel(); u.lang=TB_LANG[cur]||cur; if(v && v!==true) u.voice=v; u.rate=.9; speechSynthesis.speak(u); }catch(e){} }
+function tbTip(k){ return tb.prac ? '<p class="tb-tip" role="note"><span aria-hidden="true">👇</span> '+esc(t(k))+'</p>' : ''; }
+function tbPracEnd(){ tb.prac=false; tbSet.pracDone[tb.g]=true; }
+function tbNextBtn(){
+  var lab=tb.prac ? t('tb.next') : tbWinner() ? t('tb.toend') : null, nx=tb.pl[(tb.cur+1)%tb.pl.length].n;
+  return '<button class="btn btn-primary btn-block" id="tbNext">'+(lab ? esc(lab) : tbT('tb.nextto',nx))+'</button>'; }
 function tbCardHtml(emo,txt){ return '<div class="tb-card"><span class="tb-emo" aria-hidden="true">'+emo+'</span><p class="tb-txt">'+esc(txt)+'</p></div>'; }
 function renderTable(){
   var box=document.getElementById('tbBox'); if(!box) return;
@@ -173,15 +193,15 @@ function renderTable(){
     var pairBad=tbSet.mode==='pair' && !tbPairOk(), young=tbSet.ver==='a1';
     h+='<p class="tb-lab">'+esc(t('tb.ver'))+'</p><div class="t3seg tb-seg five">'+['a1','a2','a4','a5','a3'].map(function(v){
         return '<button type="button" data-tbv="'+v+'" class="'+(tbSet.ver===v?'on':'')+'" aria-pressed="'+(tbSet.ver===v)+'">'+esc(t('tb.v.'+v))+'</button>'; }).join('')+'</div>'+
-      '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
-        return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
-      tbAbout(tb.g, tbSet.mode, tbSet.ver, tbSet.names.length)+(pairBad ? '<p class="tb-desc bad">'+esc(t('tb.ab.need'))+'</p>' : '')+
       '<p class="tb-lab">'+esc(t('tb.players'))+'</p><div class="tb-pls">'+tbSet.names.map(function(n,i){
         var ph=t('tb.pl',{n:i+1});
         return '<div class="tb-pl">'+(tbSet.mode==='pair' ? '<span class="tb-team t'+(i%2)+'">'+(i%2+1)+'</span>' : '')+
           '<input type="text" maxlength="20" data-tbn="'+i+'" value="'+esc(n)+'" placeholder="'+esc(ph)+'" aria-label="'+esc(ph)+'">'+
           (tbSet.names.length>2 ? '<button type="button" class="tb-x" data-tbx="'+i+'" aria-label="'+esc(t('tb.rm',{n:n||ph}))+'">'+ic('x')+'</button>' : '')+'</div>'; }).join('')+'</div>'+
       (tbSet.names.length<6 ? '<button type="button" class="btn btn-quiet btn-sm tb-add" id="tbAdd">'+ic('plus')+'<span>'+esc(t('tb.add'))+'</span></button>' : '')+
+      '<p class="tb-lab">'+esc(t('tb.mode'))+'</p><div class="t3seg tb-seg three">'+['co','solo','pair'].map(function(m){
+        return '<button type="button" data-tbm="'+m+'" class="'+(tbSet.mode===m?'on':'')+'" aria-pressed="'+(tbSet.mode===m)+'">'+esc(t('tb.m.'+m))+'</button>'; }).join('')+'</div>'+
+      tbAbout(tb.g, tbSet.mode, tbSet.ver, tbSet.names.length)+(pairBad ? '<p class="tb-desc bad">'+esc(t('tb.ab.need'))+'</p>' : '')+
       '<button class="btn btn-primary btn-block" id="tbGo"'+(pairBad?' disabled':'')+'>'+esc(t('tb.start'))+'</button>'+
       '<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button>';
     box.innerHTML=h;
@@ -198,8 +218,15 @@ function renderTable(){
   if(tb.step==='prep'){ box.innerHTML=h+tbPrep()+'<button class="btn btn-quiet btn-sm tb-quit" id="tbQuit">'+esc(t('gm.done'))+'</button>'; tbBindPrep(box); return; }
   var p=tb.pl[tb.cur], pn=p.n;
   if(tb.step==='end'){ tbEnd(box,h); return; }
+  if(tb.prac) h+='<div class="tb-prac" role="note"><b>'+esc(t('tb.pr.t'))+'</b><button type="button" class="btn btn-quiet btn-sm" id="tbPracSkip">'+esc(t('tb.pr.skip'))+'</button></div>';
   h+=tbBoard();
-  if(tb.step==='pass'){
+  if(tb.step==='ready') h+='<div class="tb-pass"><p class="tb-who">'+esc(t('tb.pr.done'))+'</p><button class="btn btn-primary btn-block" id="tbReady">'+esc(t('tb.pr.go'))+'</button></div>';
+  else if(tb.step==='pass' && tb.g==='circle'){
+    h+=tbRhythm(0)+'<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
+      tbRole(null,t('tb.c.r.pass'))+tbTip('tb.pr.pass')+'<button class="btn btn-primary btn-block" id="tbDraw"><span aria-hidden="true">🃏</span> '+esc(t('tb.go'))+'</button></div>'+
+      '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>';
+  }
+  else if(tb.step==='pass'){
     h+='<div class="tb-pass"><p class="tb-who">'+tbT('tb.turn',pn)+'</p>'+(tb.mode==='pair' ? '<p class="tb-desc">'+esc(t('tb.pair',{n:p.team+1}))+'</p>' : '')+
       (tb.g==='sp' ? '<p class="tb-desc">'+tbT2('tb.sp.for',pn,tb.pl[tbSpRecip()].n)+'</p>' : '')+'<p class="tb-desc">'+esc(t('tb.pass'))+'</p><button class="btn btn-primary btn-block" id="tbDraw">'+esc(t('tb.go'))+'</button></div>'+
       '<details class="tb-aboutd"><summary>'+esc(t('tb.ab.t'))+'</summary>'+tbAbout(tb.g, tb.mode, tb.ver, tb.pl.length)+'</details>'+
@@ -219,21 +246,25 @@ function renderTable(){
 }
 /* "In my control?": sort, explain, and for a card in the cloud find what is in my control */
 function tbCircle(p){
-  var v=tb.ver, i=tb.card, truth=i<TB_IN[v] ? 'in' : 'out', key='tb.c.'+v+'.'+(i+1), h=tbCardHtml(TB_C[v][i], t(key));
+  var v=tb.ver, i=tb.card, truth=i<TB_IN[v] ? 'in' : 'out', key='tb.c.'+v+'.'+(i+1), txt=t(key), pn=p.n;
+  var card='<div class="tb-card'+(tb.ans?' sm':'')+'">'+tbSay(txt+'. '+t('tb.c.q'))+'<span class="tb-emo" aria-hidden="true">'+TB_C[v][i]+'</span><p class="tb-txt">'+esc(txt)+'</p></div>';
+  var opt=function(a,on){ return '<button type="button" class="gm-opt'+(on?'':(a===truth?' best':'')+(a===tb.ans?' picked':''))+'"'+(on?' data-tba="'+a+'"':' disabled')+'><span aria-hidden="true">'+(a==='in'?'✋':'☁️')+'</span><span>'+esc(t('tb.'+a))+'</span></button>'; };
   if(!tb.ans){
-    return h+'<p class="gm-ask">'+esc(t('tb.explain'))+'</p><div class="gm-opts two tb-circ">'+
-      '<button type="button" class="gm-opt" data-tba="in"><span aria-hidden="true">✋</span><span>'+esc(t('tb.in'))+'</span></button>'+
-      '<button type="button" class="gm-opt" data-tba="out"><span aria-hidden="true">☁️</span><span>'+esc(t('tb.out'))+'</span></button></div>';
+    return tbRhythm(1)+tbRole(pn,t('tb.c.r.card'))+card+'<p class="tb-bigq">'+esc(t('tb.c.q'))+'</p><p class="tb-small tb-mid">'+esc(t('tb.c.why'))+'</p>'+tbTip('tb.pr.card')+
+      '<div class="gm-opts two tb-circ">'+opt('in',1)+opt('out',1)+'</div>'+tbRole(null,t('tb.c.r.listen'));
   }
-  var ok=tb.ans===truth;
-  h+='<div class="gm-opts two tb-circ">'+['in','out'].map(function(a){ return '<button type="button" class="gm-opt'+(a===truth?' best':'')+(a===tb.ans?' picked':'')+'" disabled><span aria-hidden="true">'+(a==='in'?'✋':'☁️')+'</span><span>'+esc(t('tb.'+a))+'</span></button>'; }).join('')+'</div>'+
+  var ok=tb.ans===truth, open=truth==='out' && !tb.what;
+  /* after the answer: the card shrinks and one line shows the circle it belongs in, so the next step stays in view */
+  var h=tbRhythm(open?2:3)+card+'<p class="tb-ansl"><span aria-hidden="true">'+(truth==='in'?'✋':'☁️')+'</span> '+esc(t('tb.'+truth))+'</p>'+
     '<div class="gm-fb '+(ok?'good':'soft')+'" role="status"><p>'+esc(ok ? t('tb.ok') : '💡 '+t('tb.'+truth+'.x'))+'</p>'+(ok?'':'<p class="tb-small">'+esc(t('tb.talk'))+'</p>')+'</div>';
-  if(truth==='out' && !tb.what){
+  if(open){
     var hint=t(key+'.h'); if(hint===key+'.h') hint=t('tb.hint0');
-    return h+'<div class="tb-what"><p class="tb-q">'+esc(t('tb.what'))+'</p><details class="tb-hint"><summary>'+esc(t('tb.hint'))+'</summary><p>'+esc(hint)+'</p></details>'+
-      '<div class="tb-row"><button class="btn btn-primary" data-tbw="1">'+esc(t('tb.found'))+(tb.mode==='co'?'':' <bdi dir="ltr">+1</bdi>')+'</button><button class="btn btn-quiet" data-tbw="0">'+esc(t('tb.skip'))+'</button></div></div>';
+    return h+'<div class="tb-what">'+tbRole(null,t('tb.c.r.what'))+'<p class="tb-q">'+esc(t('tb.what'))+'</p><details class="tb-hint"><summary>'+esc(t('tb.hint'))+'</summary><p>'+esc(hint)+'</p></details>'+tbTip('tb.pr.what')+
+      '<div class="tb-row"><button class="btn btn-primary" data-tbw="1">'+esc(t('tb.found'))+(tb.mode==='co'||tb.prac?'':' <bdi dir="ltr">+1</bdi>')+'</button><button class="btn btn-quiet" data-tbw="0">'+esc(t('tb.skip'))+'</button></div></div>';
   }
-  return h+'<button class="btn btn-primary btn-block" id="tbNext">'+esc(t('tb.next'))+'</button>';
+  var got=(ok?1:0)+(tb.whatOk?1:0);
+  var pt=tb.prac ? '' : tb.mode==='co' ? esc(t(tb.coStep ? 'tb.pt.co' : 'tb.pt.none')) : got ? tbT(got>1 ? 'tb.pt.two' : 'tb.pt.one', pn) : esc(t('tb.pt.none'));
+  return h+(pt ? '<p class="tb-pt" role="status">'+pt+'</p>' : '')+tbTip('tb.pr.next')+tbNextBtn();
 }
 /* "What gives it meaning?": a situation and a path; the player answers first, then everyone adds one idea */
 /* "What gives it meaning?": the card brings a worked example (a meaning and its why), then, around the
@@ -452,15 +483,18 @@ function tbStuck(p){
 }
 function tbBind(box){
   box.querySelectorAll('[data-tba]').forEach(function(b){ b.addEventListener('click',function(){
-    var v=tb.ver, truth=tb.card<TB_IN[v] ? 'in' : 'out'; tb.ans=b.dataset.tba; tb.what=false;
+    var v=tb.ver, truth=tb.card<TB_IN[v] ? 'in' : 'out'; tb.ans=b.dataset.tba; tb.what=false; tb.whatOk=false; tb.coStep=false;
     var ok=tb.ans===truth;
     if(ok) tbScore(tb.cur,1);
-    if(tb.mode==='co' && ok && truth==='in') tb.done++;
+    if(tb.mode==='co' && ok && truth==='in' && !tb.prac){ tb.done++; tb.coStep=true; }
     tb.okCard=ok; renderTable(); }); });
   box.querySelectorAll('[data-tbw]').forEach(function(b){ b.addEventListener('click',function(){
     tb.what=true;
-    if(b.dataset.tbw==='1'){ tbScore(tb.cur,1); if(tb.mode==='co' && tb.okCard) tb.done++; }
-    tbNext(); }); });
+    if(b.dataset.tbw==='1'){ tbScore(tb.cur,1); tb.whatOk=true; if(tb.mode==='co' && tb.okCard && !tb.prac){ tb.done++; tb.coStep=true; } }
+    renderTable(); }); });   /* the point is shown before the next turn */
+  box.querySelectorAll('[data-tbsay]').forEach(function(b){ b.addEventListener('click',function(){ tbSpeak(b.dataset.tbsay); }); });
+  var rd=box.querySelector('#tbReady'); if(rd) rd.addEventListener('click',function(){ tb.step='pass'; renderTable(); });
+  var ps=box.querySelector('#tbPracSkip'); if(ps) ps.addEventListener('click',function(){ tbPracEnd(); tb.step='pass'; tb.ans=null; tb.what=false; renderTable(); });
   var nx=box.querySelector('#tbNext'); if(nx) nx.addEventListener('click',tbNext);
   box.querySelectorAll('[data-tbmp]').forEach(function(b){ b.addEventListener('click',function(){ tbMnAdd(b.dataset.tbmp); }); });
   var mp=box.querySelector('#tbMnPass'); if(mp) mp.addEventListener('click',tbMnPass);
